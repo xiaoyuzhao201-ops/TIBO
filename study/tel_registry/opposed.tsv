@@ -1,0 +1,14 @@
+node	id	gate	unit_k	unit_z	k	z	unit_loci	run_loci	lost
+i10-n00948	tbc077eb15e05df7b7bc69b	candidate	ab	bc	absent	absent	231	0	a
+i10-n01032	tbc768173b4682eaef20365	candidate	ab	bc	changed_sister	changed_sister	54	0	c
+i10-n01089	tbc5986f887b9d34ceb69c7	no_majority	ab	ac	changed_sister	changed_sister	186	0	c
+i10-n02083	tbcdeaf78adccdbfed9118e	candidate	ab	bc	ab	bc	22	22	
+i10-n05702	tbcdc45c9a1a33df1fe0661	candidate	ab	ac	ab	ac	293	293	
+i10-n11365	tbc7c197ab7de31402ffb8d	start_sensitive	ab	bc	ab	bc	167	167	
+i10-n15953	tbc88c618c9f24efe88bc11	candidate	ab	ac	ab	ac	53	53	
+i10-n22079	tbcdf8a98f987fef521f3aa	candidate	ab	bc	ab	bc	60	60	
+i10-n29169	tbcc1372c874ca974d40cb9	candidate	ab	ac	absent	absent	318	0	bc
+i10-n29452	tbca2600e7e517c957cfacb	candidate	ab	ac	absent	absent	135	0	ab
+i10-n30655	tbcda3d9f9cb9138fc258d4	start_sensitive	ab	bc	absent	absent	304	0	a
+i10-n37069	tbc607ca74535a671f38404	start_sensitive	ab	bc	changed_sister	changed_sister	288	0	c
+i10-n37320	tbca8a621ea2064aa7c910b	candidate	ab	ac	absent	absent	176	0	b

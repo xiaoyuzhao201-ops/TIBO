@@ -1,0 +1,116 @@
+{
+  "anchors": {
+    "expanded": {
+      "both": 2802,
+      "genetic": 2896,
+      "local": 11963,
+      "no_contrary": 11947,
+      "published": 11641
+    },
+    "g22_lost_nodes": [],
+    "g22_new_nodes": [
+      "i10-n40169"
+    ],
+    "multiple": {
+      "i10-n01257": 2,
+      "i10-n08457": 2
+    },
+    "scoped": {
+      "both": 2803,
+      "genetic": 2897,
+      "local": 11963,
+      "no_contrary": 11947,
+      "published": 11641
+    },
+    "stable": 2952,
+    "tested": 1011,
+    "tested_claims": {
+      "strict": {
+        "absent": 1,
+        "many": 427,
+        "one": 583
+      },
+      "working": {
+        "many": 183,
+        "one": 828
+      }
+    },
+    "tested_in_layers": {
+      "expanded_both": 1011,
+      "g23_challenged": 1011,
+      "g23_working": 1011,
+      "g24_strict": 1011,
+      "g24_working": 1011,
+      "g25_strict": 1010,
+      "g25_working": 1011,
+      "g27_g23_challenged": 1011,
+      "g27_g23_working": 1011,
+      "g27_g24_strict": 1011,
+      "g27_g24_working": 1011,
+      "g27_g25_strict": 1010,
+      "g27_g25_working": 1011,
+      "g31_N_strict": 1010,
+      "g31_N_working": 1011,
+      "g33_strict": 998,
+      "g33_working": 1009,
+      "scoped_both": 1011
+    },
+    "tested_nodes": 1009,
+    "tested_nodes_in_layers": {
+      "expanded_both": 1009,
+      "g23_challenged": 1009,
+      "g23_working": 1009,
+      "g24_strict": 1009,
+      "g24_working": 1009,
+      "g25_strict": 1008,
+      "g25_working": 1009,
+      "g27_g23_challenged": 1009,
+      "g27_g23_working": 1009,
+      "g27_g24_strict": 1009,
+      "g27_g24_working": 1009,
+      "g27_g25_strict": 1008,
+      "g27_g25_working": 1009,
+      "g31_N_strict": 1008,
+      "g31_N_working": 1009,
+      "g33_strict": 996,
+      "g33_working": 1007,
+      "scoped_both": 1009
+    }
+  },
+  "blocked": {
+    "add_anchors": 184,
+    "direct": {
+      "nuclear_disjoint_runs0": 2,
+      "nuclear_disjoint_runs1": 21,
+      "nuclear_partial_runs1": 210
+    },
+    "distinct": 226,
+    "historical": 225,
+    "no_anchors": 147,
+    "only_anchors_outside": 172,
+    "unit_count": 233,
+    "unit_links": 528
+  },
+  "crosswalk": {
+    "expanded_compatible": 2914,
+    "expanded_crossing": 106,
+    "expanded_exact": 40617,
+    "previous_compatible": 209,
+    "previous_exact": 40617,
+    "previous_split_unit": 956
+  },
+  "events": {
+    "join": 724,
+    "split": 1
+  },
+  "literal_control": {
+    "changed": 1379,
+    "units": 23232
+  },
+  "records": 30770,
+  "units": {
+    "expanded": 22006,
+    "previous": 22729,
+    "scoped": 22005
+  }
+}

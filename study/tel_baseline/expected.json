@@ -1,0 +1,2065 @@
+{
+  "examples": {
+    "baseline.0.1.1": {
+      "collections": 12,
+      "edges": "77909b0d66da51d8f70393a7aa9714f3b22496bbbd8ea043b106fbb9c475b2dc",
+      "json": "4cb6cf4f8b8ad88d82c05c23ea691494ccfd245448f3f33cb38fa1599f8e6740",
+      "lines": "e7209dede6a14c3bb549ff9c2ce5860390356754077f03a2c58ca444cf164131",
+      "links": 60,
+      "members": "f936ff60d69a3f7cb762f6dbb7cb930c19882f0fa2789a747c862bbcf453647d",
+      "records": 26,
+      "tel": "0.1.1"
+    },
+    "baseline.0.1.2": {
+      "collections": 12,
+      "edges": "77909b0d66da51d8f70393a7aa9714f3b22496bbbd8ea043b106fbb9c475b2dc",
+      "json": "1af29979fd58debc8a3908a8abfd83513cc52edfe641abb4617ea689c2f3249e",
+      "lines": "47e296434d3cc032bb18f75cf9ec36a6af7e47381ca2a1d9ef05f4ef6ba253b7",
+      "links": 60,
+      "members": "f936ff60d69a3f7cb762f6dbb7cb930c19882f0fa2789a747c862bbcf453647d",
+      "records": 26,
+      "tel": "0.1.2"
+    },
+    "baseline.0.13.0": {
+      "collections": 30,
+      "edges": "acb41287b54c265ed7fb01773561071f5359b606271a70188cf06c1e8cabb9bb",
+      "json": "2ef2e954e6d3e83ca1eb90db0d5e0f2ba19a04e7c3cb74bb1a9b5ea5454a3022",
+      "lines": "2114f56728592e37e5b02c0d29c0f2819f864fb2081edad27040151e78126638",
+      "links": 151,
+      "members": "197775feb40a6c8a002060f611ef7855569fc876973682d752453d690515f8bc",
+      "records": 58,
+      "tel": "0.13.0"
+    },
+    "baseline.0.14.0": {
+      "collections": 30,
+      "edges": "acb41287b54c265ed7fb01773561071f5359b606271a70188cf06c1e8cabb9bb",
+      "json": "76b918fc2311f0a27a67ec52a7a7d16710f7b01f94b8d17cd210b85df5dab39f",
+      "lines": "0baebe8a9b1d41267e79cb6bfe9f24e4b362bf3dcda5db9215137f8f8c13c607",
+      "links": 151,
+      "members": "197775feb40a6c8a002060f611ef7855569fc876973682d752453d690515f8bc",
+      "records": 58,
+      "tel": "0.14.0"
+    },
+    "baseline.0.3.0": {
+      "collections": 26,
+      "edges": "547eae0d06a8ea5bc3aa9e166623cad1aba739f715c9679ee82d8b260e2f0c7b",
+      "json": "d03683900aa4a3cd8bff03438594a8df0768eb706f98a5a6076da7785289eadd",
+      "lines": "d2d48908a13c85bf9519d2451cea8c19ddab4226181b0590a56fcd17d0ba4b92",
+      "links": 137,
+      "members": "3e1a5789bdff6c586974093aa83d40c32225d9060051fd80f007d9554bddf741",
+      "records": 54,
+      "tel": "0.3.0"
+    },
+    "test.001": {
+      "collections": 13,
+      "edges": "77909b0d66da51d8f70393a7aa9714f3b22496bbbd8ea043b106fbb9c475b2dc",
+      "json": "a671395a4d1be0ffefd199a0f5cfee9f134634ac662dc7faae52418cca061f55",
+      "lines": "9a341cca3a90e429a494608a9c6e792f89c5bc92776dca15a46ca9bf96dc7a0c",
+      "links": 60,
+      "members": "f936ff60d69a3f7cb762f6dbb7cb930c19882f0fa2789a747c862bbcf453647d",
+      "records": 26,
+      "tel": "0.1.3"
+    },
+    "test.002": {
+      "collections": 26,
+      "edges": "547eae0d06a8ea5bc3aa9e166623cad1aba739f715c9679ee82d8b260e2f0c7b",
+      "json": "e8df3329121659e0e43034230bc82bc3e647c4875b786d671896a9cdfaf33fbc",
+      "lines": "def9a997734aad1aa87d498730bb4c11281d124a1284c8bba7f6520136030a5b",
+      "links": 137,
+      "members": "3e1a5789bdff6c586974093aa83d40c32225d9060051fd80f007d9554bddf741",
+      "records": 54,
+      "tel": "0.2.0"
+    },
+    "test.004": {
+      "collections": 27,
+      "edges": "acb41287b54c265ed7fb01773561071f5359b606271a70188cf06c1e8cabb9bb",
+      "json": "81199bcdc67a2c6b50153aa8f44dd3f811bc8cde8beb38e700df496be35050b0",
+      "lines": "3f1a64c9461aa558f836281b1557326c7e41e18d5eaf8e13a5af309016f13008",
+      "links": 151,
+      "members": "197775feb40a6c8a002060f611ef7855569fc876973682d752453d690515f8bc",
+      "records": 58,
+      "tel": "0.4.0"
+    },
+    "test.005": {
+      "collections": 28,
+      "edges": "29c3b7f1420045bbdf11f39d64ba288d3f791d9a27943bf62a0af473906a8cf2",
+      "json": "0977b46cc9a42c34bfb6012f18b5e246c859b8ee3bc385dde61e692d282d7d82",
+      "lines": "00de25b77b8d7da7af59f76dd6425ba77ec7141cf2542d1965ee517490eec65b",
+      "links": 154,
+      "members": "98e019ff3b8e641588f1d0b2af628bc2323730e31a843053a5840fbf7336f95a",
+      "records": 61,
+      "tel": "0.5.0"
+    },
+    "test.006": {
+      "collections": 28,
+      "edges": "6ff4ed1130d9574cf0841b5a9744c3f05e3959a8db317c4c943d9f3338e3833d",
+      "json": "21c949e7ca4688dfb98897a89fdca65e996d4a474d8e6b288c2d9f5ff457df5d",
+      "lines": "accede03aaf74927261b7f950c12874936e7d79a226fcf0231b5e2679c28823b",
+      "links": 175,
+      "members": "12dfc2a9516be5364bb4692e55c9323647a1651a32b2ebca629798fc8bd3cc06",
+      "records": 68,
+      "tel": "0.6.0"
+    },
+    "test.007": {
+      "collections": 29,
+      "edges": "b6deca586c7c2e3da261e1655633bb6a41303635c7da05d2bb5e3c3b80afb183",
+      "json": "1ac980e45882aae60e007edca5f324470c75540462980c480eade4008c4c9da7",
+      "lines": "02335ac4eaa621f875d1d27bfbd5536c751cbb9109e38591f58823fd6db30cdd",
+      "links": 164,
+      "members": "b423aaf7e711ce3cccf485c542ba8325683e8a886030a48d3dfdd3c48e4c7222",
+      "records": 65,
+      "tel": "0.7.0"
+    },
+    "test.008": {
+      "collections": 29,
+      "edges": "d742541447673abbe3b4466b7502c1246e1295ce917d15352db1f18efcaa3cbe",
+      "json": "a606529fec60d5590d36b25e07e7952d46745fcc61b21dcd4ab0a9b73384ecd2",
+      "lines": "121cfaafb9b32f6618419db5bd9946b16ac469e4827f44b331eeb22888b05436",
+      "links": 168,
+      "members": "1d7dd07858bfe97253868d7f6f7b52bdb75d2de8e14e7f6792928189ff268026",
+      "records": 67,
+      "tel": "0.8.0"
+    },
+    "test.009": {
+      "collections": 29,
+      "edges": "e4b607634da8c43a63bc77c7cdeadacb4cc343feb70680c2febe670ced7ad971",
+      "json": "65afab8f6de3d8a3b7b50c3ad46d79b6bf847ea77f77a056edc1a01b41d24247",
+      "lines": "858fb926c6ceb5362b8d8f75969618e21968c0da01912d2d86dcb5faf7a3a41c",
+      "links": 212,
+      "members": "6582b0915060053190367d5cd9195c0f15dd8eea059a51b3f824ee9cd0de977f",
+      "records": 80,
+      "tel": "0.9.0"
+    },
+    "test.010": {
+      "collections": 29,
+      "edges": "b6deca586c7c2e3da261e1655633bb6a41303635c7da05d2bb5e3c3b80afb183",
+      "json": "88e811b968af645551baae5ff3306b445ba73eb5c510560f1ef21d4e75f39b54",
+      "lines": "c7064630b554fbacec0117c1eb225b1c0408b67793e2695690964e5b11906008",
+      "links": 164,
+      "members": "75ecf8ae269cf97402227a78d7938e2b5d7db728838755aadc3d775dc06fcd9e",
+      "records": 65,
+      "tel": "0.10.0"
+    },
+    "test.010.states": {
+      "collections": 29,
+      "edges": "726b7b08b0473bb87b82595af91cba99463fec74622e9d4d277333b01e9813f0",
+      "json": "19be8f8fc474df94481ea64727392fbdd6577aef1dd36a629608c9744f9673d2",
+      "lines": "ebf9492ef55af8f282e5957f87717380569e954647b3a259a3069001682ad018",
+      "links": 143,
+      "members": "347fcd4116cdfb8c627ac4a032c733a76c7b5128a98257d626dd0efc48d8cd41",
+      "records": 56,
+      "tel": "0.10.0"
+    },
+    "test.011": {
+      "collections": 30,
+      "edges": "70a6dc8a11ae18e0b83e2178db0524717abfd2cb03a7cb9dc55bc47cd7f49553",
+      "json": "1bbd5d528acf04cbf1ac6fa7421c5aaa84579b2fc861a568fe5af810441b41b1",
+      "lines": "80b53aa16fee724912e96c912dfb2eb92a22b08b44300424f18ac9fc1ae191ff",
+      "links": 183,
+      "members": "15c9add6437a33ee7083b9e16052d9236925031ab4fe67660507572d731ae95b",
+      "records": 69,
+      "tel": "0.11.0"
+    },
+    "test.012": {
+      "collections": 30,
+      "edges": "95bd5028406c53d2a336e917475fd261565f5c2c163567a61821975be348344e",
+      "json": "d015a43443a887158ccdc8bbf3b8ca48fce175bedbf08a9f5da642ae363e51a4",
+      "lines": "2cd111a3c9254c11a5735415922d8918d8e21158e88b36356cd044504be2ae64",
+      "links": 195,
+      "members": "d7aaccd08d8da2fc6410c1f607df76cab4da793795e9c2fb44bff4df55c77b84",
+      "records": 72,
+      "tel": "0.12.0"
+    },
+    "test.015.legacy": {
+      "collections": 32,
+      "edges": "acb41287b54c265ed7fb01773561071f5359b606271a70188cf06c1e8cabb9bb",
+      "json": "56aab88a5aeca0b4a4f46b0118d73ba088d339a254a39b5857b6cbc93f2f902b",
+      "lines": "caa44fd19ef835a6f7407dfb6e2c7e4c5229cfb827b457f874f4154ed383c7e6",
+      "links": 151,
+      "members": "197775feb40a6c8a002060f611ef7855569fc876973682d752453d690515f8bc",
+      "records": 58,
+      "tel": "0.15.0"
+    }
+  },
+  "schema": {
+    "0.1.1": {
+      "closure": "0c72529be575661e8e1170d94f08a57bdd13f4bfa57de78ef2669faa6502084e",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "observation"
+        ],
+        [
+          "references",
+          "reference"
+        ],
+        [
+          "changes",
+          "change"
+        ],
+        [
+          "events",
+          "event"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric"
+        ]
+      ],
+      "definitions": 14,
+      "layout": "7d3da6a8db8d556c5372ed6e9ceebdc38094caae977b1dedd61a9e9a38d42f1d"
+    },
+    "0.1.2": {
+      "closure": "0c72529be575661e8e1170d94f08a57bdd13f4bfa57de78ef2669faa6502084e",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "observation"
+        ],
+        [
+          "references",
+          "reference"
+        ],
+        [
+          "changes",
+          "change"
+        ],
+        [
+          "events",
+          "event"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric"
+        ]
+      ],
+      "definitions": 14,
+      "layout": "46ae8a6778e38244473de3cbcd337d444bab6e34a58a73bb3b35f1c7e474cbd1"
+    },
+    "0.1.3": {
+      "closure": "a0f16b68584fc72c2d3fbabd024f19ad25b10a461476bc209839b0a38f8fc698",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "observation"
+        ],
+        [
+          "references",
+          "reference"
+        ],
+        [
+          "changes",
+          "change"
+        ],
+        [
+          "events",
+          "event"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ]
+      ],
+      "definitions": 15,
+      "layout": "43f87a5a4166d5b25eebcb71e9bdb889600a6758a57ffe288a7ac863a75ae3ff"
+    },
+    "0.10.0": {
+      "closure": "3ed109098ce92347c3706b53117137a199487234332e7c821e42aa1ddd136a20",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line08"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event08"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric06"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy10"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrix10"
+        ],
+        [
+          "reconstructions",
+          "model10"
+        ],
+        [
+          "extents",
+          "extent"
+        ],
+        [
+          "ensembles",
+          "panel09"
+        ],
+        [
+          "inferences",
+          "fit10"
+        ]
+      ],
+      "definitions": 63,
+      "layout": "e0828c7a8c4fe261eec675a89cf7d904dcde38bae615d3826c89f0c42908e38a"
+    },
+    "0.11.0": {
+      "closure": "9cf67e557a39a26a1757cce3d4c19d6754ba90c1bd4cb2cf5a5059c6dfd4e10c",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line08"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event08"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric06"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy10"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrix10"
+        ],
+        [
+          "reconstructions",
+          "model10"
+        ],
+        [
+          "extents",
+          "extent"
+        ],
+        [
+          "ensembles",
+          "panel09"
+        ],
+        [
+          "inferences",
+          "fit10"
+        ],
+        [
+          "extensions",
+          "extension"
+        ]
+      ],
+      "definitions": 66,
+      "layout": "5864369cb1822996cd95469865f669afaf9b1ef4fa07cdb5cb5444c531d30de0"
+    },
+    "0.12.0": {
+      "closure": "a7758397fad4dce19121d1d3b036dc9cd20a19a57b25c33b577e67bdbe62c4d7",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line08"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event08"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric06"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy10"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrix10"
+        ],
+        [
+          "reconstructions",
+          "model10"
+        ],
+        [
+          "extents",
+          "extent"
+        ],
+        [
+          "ensembles",
+          "panel09"
+        ],
+        [
+          "inferences",
+          "fit10"
+        ],
+        [
+          "extensions",
+          "extension12"
+        ]
+      ],
+      "definitions": 69,
+      "layout": "720bfc26febff8095f5c5213ee9bea6e8ab46efaf0c6bb0c7aa216a567fbe4c8"
+    },
+    "0.13.0": {
+      "closure": "bc8fef9176e61874b0f83883174599d450eaf7652fd6270deaf13024b50c611f",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line08"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event08"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric06"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy10"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrix10"
+        ],
+        [
+          "reconstructions",
+          "model10"
+        ],
+        [
+          "extents",
+          "extent"
+        ],
+        [
+          "ensembles",
+          "panel09"
+        ],
+        [
+          "inferences",
+          "fit10"
+        ],
+        [
+          "extensions",
+          "extension13"
+        ]
+      ],
+      "definitions": 72,
+      "layout": "93294204056837b4724b9f940917d8ec9d7cd63acf6489c4e6bbd5f233ffed59"
+    },
+    "0.14.0": {
+      "closure": "76adb13935009edd84b4ab9a9156f46ff2cb088d65ac652e77b74f03fd2bf412",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line08"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event08"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric06"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy10"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrix10"
+        ],
+        [
+          "reconstructions",
+          "model10"
+        ],
+        [
+          "extents",
+          "extent"
+        ],
+        [
+          "ensembles",
+          "panel14"
+        ],
+        [
+          "inferences",
+          "fit10"
+        ],
+        [
+          "extensions",
+          "extension13"
+        ]
+      ],
+      "definitions": 74,
+      "layout": "f80c2004e37512fe62a5e27d4d9ec28451322d370b8d45e0ebd060dcd4b87efc"
+    },
+    "0.15.0": {
+      "closure": "68d153c0d64974b636c7fe3168ecfbe9ad3eb460029943514acba2c204d356b6",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line08"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event08"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric06"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy10"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrix10"
+        ],
+        [
+          "reconstructions",
+          "model10"
+        ],
+        [
+          "extents",
+          "extent"
+        ],
+        [
+          "ensembles",
+          "panel14"
+        ],
+        [
+          "inferences",
+          "fit10"
+        ],
+        [
+          "extensions",
+          "extension13"
+        ],
+        [
+          "assemblies",
+          "assembly"
+        ],
+        [
+          "spectra",
+          "spectrum"
+        ]
+      ],
+      "definitions": 78,
+      "layout": "02c4d0242c189636d335cef230ff50038848cbbb5a70b1fd0e052a9e1600aef6"
+    },
+    "0.2.0": {
+      "closure": "5d5f7fd55fb76265777104b76d536b1ccfca5a3becf93c2a1b5f05a171f2c8bf",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event2"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrix"
+        ],
+        [
+          "reconstructions",
+          "modelSpec"
+        ]
+      ],
+      "definitions": 33,
+      "layout": "210c67f67c5b2b61b17437fed95f2652285e6938c1fcae0ec0824ee9152827fd"
+    },
+    "0.3.0": {
+      "closure": "f84fe3ffad3372104e8adfb91e095cb0fc7ece63a117e092577fab94f9b1633a",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event2"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrixSpec"
+        ],
+        [
+          "reconstructions",
+          "currentModel"
+        ]
+      ],
+      "definitions": 37,
+      "layout": "a99cf52661c6df18350a4b1e00a4cb51961cd6b54bcaf90a1b25dc50f571f82c"
+    },
+    "0.4.0": {
+      "closure": "04ac2142f0429020a53f0b7741f589acdd787d2852656b4ff9f6b54f965d90c7",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event2"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrixSpec"
+        ],
+        [
+          "reconstructions",
+          "model04"
+        ],
+        [
+          "extents",
+          "extent"
+        ]
+      ],
+      "definitions": 40,
+      "layout": "c1b503140a760354b3cd8fcdefc65ede4e2e08c26cd7ada60fb674581e797723"
+    },
+    "0.5.0": {
+      "closure": "796d3fae6099cace194db8dbd61ca5b94091c4ef73b70607693d8d9fa4a67b53",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event2"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric05"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrixSpec"
+        ],
+        [
+          "reconstructions",
+          "model04"
+        ],
+        [
+          "extents",
+          "extent"
+        ],
+        [
+          "ensembles",
+          "ensemble"
+        ]
+      ],
+      "definitions": 43,
+      "layout": "e029c2c65ad8ff699de8b96b18f9b3e51b8dc5ac554c94797ce406b17a3ec84b"
+    },
+    "0.6.0": {
+      "closure": "f97f2976cd857845671fa64f394be067ee86f9c0343dd2856b036b54cd94930c",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event2"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric06"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrixSpec"
+        ],
+        [
+          "reconstructions",
+          "model04"
+        ],
+        [
+          "extents",
+          "extent"
+        ],
+        [
+          "ensembles",
+          "panelSpec"
+        ]
+      ],
+      "definitions": 47,
+      "layout": "1ffedd6c5710e1450e21d3a60083e902caba515126a151c8ab921b5206a1af62"
+    },
+    "0.7.0": {
+      "closure": "27198d791592b22e20b3343bf4de34d0868a682fa3dbb9511cc6c7f96865f976",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event2"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric06"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrixSpec"
+        ],
+        [
+          "reconstructions",
+          "model04"
+        ],
+        [
+          "extents",
+          "extent"
+        ],
+        [
+          "ensembles",
+          "panel07"
+        ],
+        [
+          "inferences",
+          "fit"
+        ]
+      ],
+      "definitions": 50,
+      "layout": "a02345c9f167cac4ccabe242bf682670df2638b889a120aad4ff3dca411286f5"
+    },
+    "0.8.0": {
+      "closure": "cede1c6b2b6126df4a15b477faf8f75ce8d88b79c0c744cfabeb525fa771de4f",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line08"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event08"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric06"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrixSpec"
+        ],
+        [
+          "reconstructions",
+          "model04"
+        ],
+        [
+          "extents",
+          "extent"
+        ],
+        [
+          "ensembles",
+          "panel07"
+        ],
+        [
+          "inferences",
+          "fit"
+        ]
+      ],
+      "definitions": 53,
+      "layout": "1224f1363732e67916b954e8ca357266b9fb67abf0992cbe00b9b4dec71986e3"
+    },
+    "0.9.0": {
+      "closure": "f69bffb62e00aae22197868297c7a16b1a48a96dcec31648057f6a3da68763c2",
+      "collections": [
+        [
+          "sources",
+          "citation"
+        ],
+        [
+          "evidence",
+          "line08"
+        ],
+        [
+          "taxa",
+          "taxon"
+        ],
+        [
+          "trees",
+          "tree"
+        ],
+        [
+          "nodes",
+          "node"
+        ],
+        [
+          "observations",
+          "materialObservation"
+        ],
+        [
+          "references",
+          "identifiedReference"
+        ],
+        [
+          "changes",
+          "detailedChange"
+        ],
+        [
+          "events",
+          "event08"
+        ],
+        [
+          "placements",
+          "placement"
+        ],
+        [
+          "relations",
+          "relation"
+        ],
+        [
+          "metrics",
+          "metric06"
+        ],
+        [
+          "reticulations",
+          "reticulation"
+        ],
+        [
+          "traits",
+          "trait"
+        ],
+        [
+          "organisms",
+          "organism"
+        ],
+        [
+          "populations",
+          "population"
+        ],
+        [
+          "genealogies",
+          "genealogy"
+        ],
+        [
+          "lineages",
+          "lineage"
+        ],
+        [
+          "states",
+          "biologicalState"
+        ],
+        [
+          "homologies",
+          "homology"
+        ],
+        [
+          "structures",
+          "structure"
+        ],
+        [
+          "hypotheses",
+          "hypothesis"
+        ],
+        [
+          "projections",
+          "projection"
+        ],
+        [
+          "temporal",
+          "temporal"
+        ],
+        [
+          "matrices",
+          "matrixSpec"
+        ],
+        [
+          "reconstructions",
+          "model04"
+        ],
+        [
+          "extents",
+          "extent"
+        ],
+        [
+          "ensembles",
+          "panel09"
+        ],
+        [
+          "inferences",
+          "fit"
+        ]
+      ],
+      "definitions": 55,
+      "layout": "f7ce2dad5d1999b6ab7a7b4e9aabcf76f13d102bebb0b587827033a189d6e4fa"
+    }
+  }
+}

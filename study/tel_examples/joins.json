@@ -1,0 +1,148 @@
+{
+  "checks": {
+    "blocked": {
+      "anchors": [
+        "tbm019449",
+        "tbm019450"
+      ],
+      "contexts": {
+        "ctx-52f88df11797718783e0": "supports",
+        "ctx-b640e54bc1eeaf7c5291": "supports",
+        "ctx-c7ac53abc8ad522f1e36": "supports"
+      },
+      "forbidden_record": "tbm005925",
+      "forced_by": "tbm019450",
+      "old_branch": "tbg470aa561630983712b61",
+      "projection": "tbc0565f3667f8df8291348",
+      "source": "i10-n40515",
+      "status": "none",
+      "target": "tbc9538d8eae813a1756073",
+      "unit": "tbuf9f1ff55282f2c0151b5",
+      "ways": "0"
+    },
+    "boundary": {
+      "additional_units": 21643,
+      "current_units": 362,
+      "group": "tbg9001cf3c9c7a34b7321b",
+      "mrca": "tbg84197d88b8bbadc31288",
+      "previous_units": 388,
+      "records": 576
+    },
+    "missing": {
+      "evidence": "no_observations",
+      "optima": "0,0,0",
+      "records": [
+        "tbm014287",
+        "tbm014307",
+        "tbm014346",
+        "tbm014545",
+        "tbm014731",
+        "tbm014877"
+      ],
+      "view": "onekp"
+    },
+    "restored": {
+      "anchors": [
+        "tbm019276",
+        "tbm019277",
+        "tbm019278",
+        "tbm019279",
+        "tbm019280",
+        "tbm019281"
+      ],
+      "expanded": {
+        "tbm009489": "tbue73e263a4aeb88a9b95f",
+        "tbm019281": "tbu0a1c0f8aa5fe0dcf7060"
+      },
+      "full": "tbgf2851e2373369dfb6796",
+      "g25_context": "not_tested",
+      "pair": [
+        "tbm009489",
+        "tbm019281"
+      ],
+      "previous_and_revised": "tbu34d4d46f76cace77e2b7",
+      "records": [
+        "tbm005387",
+        "tbm009489",
+        "tbm014379",
+        "tbm019276",
+        "tbm019277",
+        "tbm019278",
+        "tbm019279",
+        "tbm019280",
+        "tbm019281"
+      ],
+      "scope_before_after": [
+        "missing_b",
+        "direct"
+      ],
+      "source": "i10-n40169",
+      "strict_before_after": "01",
+      "target": "tbcc0b70764f68d70eefc32",
+      "usable": {
+        "paired_kew4": 292,
+        "paired_nuclear": 292,
+        "z24": 328,
+        "z24cut": 328,
+        "z24raw": 328,
+        "z24retained": 328
+      }
+    },
+    "scope": {
+      "coding": {
+        "g27_working": 301,
+        "g27_working_linked": 506
+      },
+      "optima": "0,3,1|0,4,0",
+      "source": "i10-n00065",
+      "target": "tbc9d3184c08f1ec0cb2caf",
+      "topology": "4c5f48517ee51cadf490edce8ee1c59ab0d4d678ae57c27483e917e431577106"
+    }
+  },
+  "conditions": {
+    "g28": [
+      "all18",
+      "projected",
+      "strict"
+    ],
+    "g29": [
+      "marine",
+      "all",
+      "0",
+      "1:1",
+      "hard"
+    ]
+  },
+  "legacy_locator": {
+    "canonical_sha256": "0b752e9312ad184e970318f409e0fc588a737cf908e1d10f894318e1a9978344",
+    "release": "r20261226.20",
+    "tel": "0.15.0"
+  },
+  "sha256": {
+    "study/g27/delta/candidates.tsv.gz": "f8b501b841e5400b64f79539cf920515aabf4e98a95cf5b29b224bdc996bf43b",
+    "study/g27/delta/summary.json": "dd9092eb1d9de32a08d1139803b48063fcd8464cbb434150eba72277ba51cc30",
+    "study/g27/g25/results/contexts.tsv.gz": "ce2b3ec07b31544eb3059e7b2ce37ffbfa49c33e79bf381fbe02d5a2938c5cf6",
+    "study/g27/g25/results/decisions.tsv.gz": "86d80fc6ef22f4bba43819060187987131268a500efe2f5f0601af4ee2185d93",
+    "study/g27/g25/results/strict.tsv.gz": "74fcc780d355184f6f27e44118948569776ccab6bdddb2d04f05733584405410",
+    "study/g27/g25/results/working.tsv.gz": "acb3c7dc01fe7eb61374655e14b36344940ec6b21217addb205c67c0e1373f67",
+    "study/g27/initial/changes.tsv": "659d3b5170d362f4ec2df2847d775254598eaf89f1b92bf27410c728d22151c7",
+    "study/g27/initial/scope.tsv.gz": "114647aba1e42d0714b9e4f594b0c88e878988cf8e750c3e1eefd18cb0be5708",
+    "study/g28/results/claims.tsv.gz": "f574b5a7f28b78d1959f0113564cfb60c7f572dddd61a3d7d941577dcba770a7",
+    "study/g28/results/strict.tsv.gz": "98e791a8c67bcc6f28c15279f5a5f0a15f76bd15f825b6c199ca044434996af7",
+    "study/g28/results/summary.json": "b8846047d6db346877027cf754fad08567392b70cd64ad9934389b0e2626a25b",
+    "study/g28/results/units.tsv.gz": "4f1d9f77c14c10a759e84f666821a1340171ca0ecfe80ec624ae99dfb9b79ef3",
+    "study/g29/results/exact.tsv.gz": "5c19a277f6f0c11d54e058285ea83ece9ec25b226d48bf3acd921c660a05058e",
+    "study/g29/results/observations.tsv.gz": "68dfeb94166df5891a4da3de820557bc5820d822c6783c6e29d33a61d10a9721",
+    "study/g29/results/summary.json": "5160a1f4c1b5e02745ddefde7491d8b3373a1ba3b14ba7657c2b3325b9b06242",
+    "study/g29/trees/nodes.tsv.gz": "ca27fc40a9fa701d85648a9c18d2732cf2534cd6ddc5edd6832f1334e3773a6d",
+    "study/g29/trees/views.tsv": "8421a729384da4a4d4266f411afed0336005063fd5ebaae9bbd7d105244fb265",
+    "study/registry/inputs/clades.tsv.gz": "f69120321a8d6c0513d636cf39fdcd0a280f386dbefd8816a5cd88b07611fee7",
+    "study/registry/inputs/records.tsv.gz": "8cad7e94223177f121dc7db4e29ef331f138ea42a1dd65b8e1c8d1ad3c4f3e1e",
+    "study/registry/inputs/sources.tsv": "1b42350c219b9e4306ba4b0acfdc0a80de6119e4a22845702efe7d67798994db"
+  },
+  "versions": [
+    "g20261227.27",
+    "g20261227.28",
+    "g20261227.29"
+  ]
+}
