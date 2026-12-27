@@ -100,7 +100,7 @@ def run(args):
     files = {n: (args.trees or root / "data") / n / "topologies.tsv.gz" for n in topo_names}
     tr = json.loads((args.trials / "trials.json").read_text())
     check({k: digest(v) for k, v in files.items()} == tr["panels"], "panel digest")
-    source = root / "study" / args.study / "inputs"
+    source = args.inputs or root / "study" / args.study / "inputs"
     check(digest(source / "manifest.json") == tr["inputs"], "input ledger digest")
     links = defaultdict(dict)
     for r in readrows(source / "matching.tsv.gz"):
@@ -169,6 +169,7 @@ if __name__ == "__main__":
     a.add_argument("--root", type=Path, default=Path.cwd())
     a.add_argument("--trees", type=Path, help="directory with published numeric panels")
     a.add_argument("--study", choices=["g23", "g24", "g25"], default="g23")
+    a.add_argument("--inputs", type=Path, help="alternative ledger for the stated stage")
     a.add_argument("--build", type=Path, required=True)
     a.add_argument("--trials", type=Path, required=True)
     run(a.parse_args())

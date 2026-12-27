@@ -1,0 +1,225 @@
+{
+  "candidates": 20473,
+  "changed": {
+    "literal_runs": {
+      "paired_kew4,paired_nuclear": 1
+    },
+    "same_unit": {
+      "z24,z24retained,z24cut,z24raw,paired_kew4,paired_nuclear": 1
+    }
+  },
+  "new_cells": 22335722,
+  "old_cells": 22332898,
+  "panels": {
+    "literal_runs_paired_kew4": {
+      "added_side": {
+        "a": 2,
+        "b": 6,
+        "c": 7,
+        "d": 7256
+      },
+      "directions": {
+        "ab->ab": 3386,
+        "absent->ab": 1,
+        "bc->bc": 2,
+        "changed_sister->changed_sister": 1498,
+        "undecided->undecided": 2381,
+        "unseen->unseen": 3
+      },
+      "loci": {
+        "gained_existing": 25,
+        "gained_restored": 292,
+        "new_usable": 1745752,
+        "old_usable": 1745435,
+        "rows_with_gain": 4
+      },
+      "projected_new": 7271,
+      "projected_old": 7270,
+      "visible_loci": 339
+    },
+    "literal_runs_paired_nuclear": {
+      "added_side": {
+        "a": 2,
+        "b": 6,
+        "c": 7,
+        "d": 7256
+      },
+      "directions": {
+        "ab->ab": 2917,
+        "absent->ab": 1,
+        "ac->ac": 5,
+        "bc->bc": 5,
+        "changed_sister->changed_sister": 1498,
+        "undecided->undecided": 2842,
+        "unseen->unseen": 3
+      },
+      "loci": {
+        "gained_existing": 25,
+        "gained_restored": 292,
+        "new_usable": 1745752,
+        "old_usable": 1745435,
+        "rows_with_gain": 4
+      },
+      "projected_new": 7271,
+      "projected_old": 7270,
+      "visible_loci": 339
+    },
+    "same_unit_paired_kew4": {
+      "added_side": {
+        "a": 2,
+        "b": 6,
+        "c": 7,
+        "d": 8107
+      },
+      "directions": {
+        "ab->ab": 3817,
+        "absent->ab": 1,
+        "bc->bc": 2,
+        "changed_sister->changed_sister": 1585,
+        "undecided->undecided": 2714,
+        "unseen->unseen": 3
+      },
+      "loci": {
+        "gained_existing": 25,
+        "gained_restored": 292,
+        "new_usable": 1975211,
+        "old_usable": 1974894,
+        "rows_with_gain": 4
+      },
+      "projected_new": 8122,
+      "projected_old": 8121,
+      "visible_loci": 339
+    },
+    "same_unit_paired_nuclear": {
+      "added_side": {
+        "a": 2,
+        "b": 6,
+        "c": 7,
+        "d": 8107
+      },
+      "directions": {
+        "ab->ab": 3262,
+        "absent->ab": 1,
+        "ac->ac": 12,
+        "bc->bc": 12,
+        "changed_sister->changed_sister": 1585,
+        "undecided->undecided": 3247,
+        "unseen->unseen": 3
+      },
+      "loci": {
+        "gained_existing": 25,
+        "gained_restored": 292,
+        "new_usable": 1975211,
+        "old_usable": 1974894,
+        "rows_with_gain": 4
+      },
+      "projected_new": 8122,
+      "projected_old": 8121,
+      "visible_loci": 339
+    },
+    "same_unit_z24": {
+      "added_side": {
+        "a": 2,
+        "b": 6,
+        "c": 7,
+        "d": 8107
+      },
+      "directions": {
+        "ab->ab": 3106,
+        "absent->ab": 1,
+        "ac->ac": 19,
+        "bc->bc": 29,
+        "changed_sister->changed_sister": 1585,
+        "undecided->undecided": 3382
+      },
+      "loci": {
+        "gained_existing": 10,
+        "gained_restored": 328,
+        "new_usable": 2343580,
+        "old_usable": 2343242,
+        "rows_with_gain": 4
+      },
+      "projected_new": 8122,
+      "projected_old": 8121,
+      "visible_loci": 339
+    },
+    "same_unit_z24cut": {
+      "added_side": {
+        "a": 2,
+        "b": 6,
+        "c": 7,
+        "d": 8107
+      },
+      "directions": {
+        "ab->ab": 3099,
+        "absent->ab": 1,
+        "ac->ac": 20,
+        "bc->bc": 29,
+        "changed_sister->changed_sister": 1585,
+        "undecided->undecided": 3388
+      },
+      "loci": {
+        "gained_existing": 10,
+        "gained_restored": 328,
+        "new_usable": 2347075,
+        "old_usable": 2346737,
+        "rows_with_gain": 4
+      },
+      "projected_new": 8122,
+      "projected_old": 8121,
+      "visible_loci": 339
+    },
+    "same_unit_z24raw": {
+      "added_side": {
+        "a": 2,
+        "b": 6,
+        "c": 7,
+        "d": 8107
+      },
+      "directions": {
+        "ab->ab": 3268,
+        "absent->ab": 1,
+        "ac->ac": 24,
+        "bc->bc": 39,
+        "changed_sister->changed_sister": 1585,
+        "undecided->undecided": 3205
+      },
+      "loci": {
+        "gained_existing": 10,
+        "gained_restored": 328,
+        "new_usable": 2347075,
+        "old_usable": 2346737,
+        "rows_with_gain": 4
+      },
+      "projected_new": 8122,
+      "projected_old": 8121,
+      "visible_loci": 339
+    },
+    "same_unit_z24retained": {
+      "added_side": {
+        "a": 2,
+        "b": 6,
+        "c": 7,
+        "d": 8107
+      },
+      "directions": {
+        "ab->ab": 3271,
+        "absent->ab": 1,
+        "ac->ac": 22,
+        "bc->bc": 38,
+        "changed_sister->changed_sister": 1585,
+        "undecided->undecided": 3205
+      },
+      "loci": {
+        "gained_existing": 10,
+        "gained_restored": 328,
+        "new_usable": 2343580,
+        "old_usable": 2343242,
+        "rows_with_gain": 4
+      },
+      "projected_new": 8122,
+      "projected_old": 8121,
+      "visible_loci": 339
+    }
+  }
+}

@@ -128,13 +128,13 @@ def sources():
     return source, anchor, ordinals, scaffold
 
 
-def registrations():
+def registrations(*, start=ROOT23, expected=(20475, 8123, 7272, 56, 383)):
     registers = {key: [] for key in SCOPE}
     for n in range(1, 20476):
         registers[SCOPE[0]].append(
             {"peer": "kew4", "policy": "all", "left": n, "right": n, "peer_sample": f"k4-s{n:05d}"}
         )
-    for r in rows(ROOT23 / "inputs/matching.tsv.gz"):
+    for r in rows(start / "inputs/matching.tsv.gz"):
         key = r["peer"], r["policy"]
         if key in registers:
             registers[key].append(r)
@@ -146,14 +146,14 @@ def registrations():
             "not one-to-one",
         )
         masks[key] = sum(1 << (n - 1) for n in left)
-    ensure([m.bit_count() for m in masks.values()] == [20475, 8123, 7272, 56, 383], "registry drift")
+    ensure([m.bit_count() for m in masks.values()] == list(expected), "registry drift")
     return registers, masks
 
 
-def prior_queries():
+def prior_queries(*, start=ROOT23):
     lookup = defaultdict(list)
     for r, data in zip(
-        rows(ROOT23 / "inputs/comparisons.tsv.gz"), rows(ROOT23 / "inputs/matrix.tsv.gz"), strict=True
+        rows(start / "inputs/comparisons.tsv.gz"), rows(start / "inputs/matrix.tsv.gz"), strict=True
     ):
         ensure(data["test"] == r["test"], "misaligned G23 matrix")
         key = r["peer"], r["policy"]
@@ -164,13 +164,13 @@ def prior_queries():
     return lookup
 
 
-def prepare():
+def prepare(*, start=ROOT23, registration=None):
     source, anchor, ordinals, scaffold = sources()
-    registers, masks = registrations()
-    prior = prior_queries()
+    registers, masks = registration if registration is not None else registrations(start=start)
+    prior = prior_queries(start=start)
     census, crossings, projections, matrix, queries = [], [], [], [], []
     seen, active = {}, set()
-    candidates = [r for r in rows(ROOT23 / "inputs/candidates.tsv.gz") if r["local"] == "1"]
+    candidates = [r for r in rows(start / "inputs/candidates.tsv.gz") if r["local"] == "1"]
     ensure(len(candidates) == 11963, "G23 local scope")
     for c in candidates:
         node, label = c["node"], c["id"]
@@ -447,7 +447,7 @@ def adjudicate(g23, cross, checks, fit):
     }
 
 
-def products(inputs, evidence):
+def products(inputs, evidence, *, start=ROOT23, edition=VERSION):
     tests = list(assess(inputs, evidence))
     reports = list(opponents(inputs, tests))
     by_node = defaultdict(list)
@@ -456,14 +456,14 @@ def products(inputs, evidence):
     fits = {r["previous"]: r for r in rows(ROOT / "study/g11/decisions.tsv.gz") if r["previous"]}
     census = {r["node"]: r for r in rows(inputs / "census.tsv.gz")}
     decisions = []
-    for r in rows(ROOT23 / "results/decisions.tsv.gz"):
+    for r in rows(start / "results/decisions.tsv.gz"):
         node = r["node"]
         decisions.append(adjudicate(r, census.pop(node, None), by_node.pop(node, []), fits.get(node)))
     ensure(not by_node and not census and len(decisions) == 20473, "scope mismatch")
     ensure(all(d["strict"] <= d["working"] <= int(d["g23_working"]) for d in decisions), "bad nesting")
     tree = Index(
         {"id": r["node"], "parent": r["parent"], "sample": r["sample"], "label": r["id"]}
-        for r in rows(ROOT23 / "inputs/scaffold.tsv.gz")
+        for r in rows(start / "inputs/scaffold.tsv.gz")
     )
     result = {"evidence": evidence, "comparisons": tests, "checks": reports, "decisions": decisions}
     counts = {}
@@ -482,7 +482,7 @@ def products(inputs, evidence):
         }
     crossed = [d for d in decisions if d["kew"] == "crossed"]
     stats = {
-        "version": VERSION,
+        "version": edition,
         "universe": 20475,
         "scope": dict(Counter(r["kew"] for r in decisions)),
         "full_pairs": len(reports),
@@ -520,7 +520,7 @@ def products(inputs, evidence):
     return result
 
 
-def match_prior(inputs, results, cells=None, previous=None):
+def match_prior(inputs, results, cells=None, previous=None, *, start=ROOT23):
     """Check every earlier question with the same arms, including duplicate references."""
     links = {
         r["test"]: r["prior"].split(",") for r in rows(inputs / "comparisons.tsv.gz") if r["prior"]
@@ -529,7 +529,7 @@ def match_prior(inputs, results, cells=None, previous=None):
     def index(folder):
         return {(r["test"], r["profile"], r["side"]): r for r in rows(folder / "evidence.tsv.gz")}
 
-    old = index(ROOT23 / "results")
+    old = index(start / "results")
     cur = index(results)
     for test, refs in links.items():
         for prior in refs:
@@ -546,7 +546,7 @@ def match_prior(inputs, results, cells=None, previous=None):
             ensure(m["inputs"] == check_file(ledger / "manifest.json"), "trial ledger mismatch")
             return m
 
-        current, before = load(cells, inputs), load(previous, ROOT23 / "inputs")
+        current, before = load(cells, inputs), load(previous, start / "inputs")
         ensure(current["panels"] == before["panels"], "mismatched panel data")
 
         def key(t):

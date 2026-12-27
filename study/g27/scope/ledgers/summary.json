@@ -1,0 +1,116 @@
+{
+  "literal_runs": {
+    "g22_after": {
+      "absent": 13202,
+      "changed_sister": 1498,
+      "direct": 5771,
+      "direct_empty_d": 2
+    },
+    "g22_before": {
+      "absent": 13203,
+      "changed_sister": 1498,
+      "direct": 5770,
+      "direct_empty_d": 2
+    },
+    "g22_direct_added": {
+      "a": 2,
+      "b": 5,
+      "c": 5,
+      "d": 5759
+    },
+    "g22_direct_local": 3232,
+    "g23_contexts": 692,
+    "g23_prior_g22": 65,
+    "g23_projected_branches": 718,
+    "g23_three": 49,
+    "g24_added": {
+      "d": 189,
+      "x": 3,
+      "y": 2,
+      "z": 4
+    },
+    "g24_contexts": 198,
+    "g24_prior_both": 3,
+    "g24_prior_g22": 10,
+    "g24_prior_g23": 80,
+    "g24_prior_g23_links": 85,
+    "g24_queries": 162,
+    "g24_regions": 158,
+    "g25_changed_by_side": {
+      "d": 713,
+      "x": 4,
+      "y": 3,
+      "z": 6
+    },
+    "g25_changed_complete": 726,
+    "g25_changed_main_by_node": {
+      "i10-n00004": 4,
+      "i10-n00037": 4,
+      "i10-n00057": 3
+    },
+    "g25_changed_main_complete": 13,
+    "g25_changed_main_contexts": 11,
+    "g25_changed_main_queries": 13,
+    "g25_changed_queries": 726,
+    "g25_contexts": 890,
+    "g25_missing_neighbour": 50
+  },
+  "same_unit": {
+    "g22_after": {
+      "absent": 12351,
+      "changed_sister": 1585,
+      "direct": 6535,
+      "direct_empty_d": 2
+    },
+    "g22_before": {
+      "absent": 12352,
+      "changed_sister": 1585,
+      "direct": 6534,
+      "direct_empty_d": 2
+    },
+    "g22_direct_added": {
+      "a": 2,
+      "b": 5,
+      "c": 5,
+      "d": 6523
+    },
+    "g22_direct_local": 3641,
+    "g23_contexts": 1512,
+    "g23_prior_g22": 76,
+    "g23_projected_branches": 1553,
+    "g23_three": 92,
+    "g24_added": {
+      "d": 197,
+      "x": 3,
+      "y": 8,
+      "z": 4
+    },
+    "g24_contexts": 212,
+    "g24_prior_both": 3,
+    "g24_prior_g22": 10,
+    "g24_prior_g23": 80,
+    "g24_prior_g23_links": 85,
+    "g24_queries": 173,
+    "g24_regions": 168,
+    "g25_changed_by_side": {
+      "d": 1521,
+      "x": 4,
+      "y": 13,
+      "z": 6
+    },
+    "g25_changed_complete": 1541,
+    "g25_changed_main_by_node": {
+      "i10-n00004": 4,
+      "i10-n00005": 5,
+      "i10-n00006": 5,
+      "i10-n00037": 4,
+      "i10-n00057": 3
+    },
+    "g25_changed_main_complete": 20,
+    "g25_changed_main_contexts": 21,
+    "g25_changed_main_queries": 23,
+    "g25_changed_queries": 1544,
+    "g25_contexts": 1724,
+    "g25_missing_neighbour": 49
+  }
+}

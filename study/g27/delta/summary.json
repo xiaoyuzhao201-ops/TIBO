@@ -1,0 +1,105 @@
+{
+  "version": "g20261227.27",
+  "stages": {
+    "g23": {
+      "tests": 3995,
+      "scope": {
+        "d": 3957,
+        "same": 38
+      },
+      "panels": 23818,
+      "cells": 8428960,
+      "same_usable": 3840682,
+      "changed_cells": 8048538,
+      "changed_usable": 3685294,
+      "newly_usable": 0,
+      "xz": 1659635430,
+      "xy": 1686396460,
+      "yz": 424294139,
+      "unresolved": 8286675,
+      "changed_vote": 0,
+      "changed_halves": 0
+    },
+    "g24": {
+      "tests": 1285,
+      "scope": {
+        "same": 950,
+        "y": 7,
+        "d": 314,
+        "x": 6,
+        "z": 8
+      },
+      "panels": 2960,
+      "cells": 1044880,
+      "same_usable": 327578,
+      "changed_cells": 681390,
+      "changed_usable": 197546,
+      "newly_usable": 0,
+      "xz": 323700438,
+      "xy": 669882092,
+      "yz": 195065394,
+      "unresolved": 1198466,
+      "changed_vote": 0,
+      "changed_halves": 0
+    },
+    "g25": {
+      "tests": 9294,
+      "scope": {
+        "d": 2234,
+        "same": 7024,
+        "y": 16,
+        "x": 8,
+        "z": 12
+      },
+      "panels": 15846,
+      "cells": 5614135,
+      "same_usable": 2074807,
+      "changed_cells": 1539060,
+      "changed_usable": 680746,
+      "newly_usable": 0,
+      "xz": 363925876,
+      "xy": 389401378,
+      "yz": 111390007,
+      "unresolved": 5284215,
+      "changed_vote": 0,
+      "changed_halves": 0
+    }
+  },
+  "total": {
+    "panels": 42624,
+    "cells": 15087975,
+    "same_usable": 6243067,
+    "changed_cells": 10268988,
+    "changed_usable": 4563586,
+    "newly_usable": 0,
+    "xz": 2347261744,
+    "xy": 2745679930,
+    "yz": 730749540,
+    "unresolved": 14769356,
+    "changed_vote": 0,
+    "changed_halves": 0
+  },
+  "tests": 14574,
+  "different_scope": 6562,
+  "candidates": 20473,
+  "changed_stages": {
+    "initial_genetic": 1,
+    "initial_both": 1,
+    "g23_replicated": 1,
+    "g23_challenged": 1,
+    "g24_strict": 1,
+    "g25_strict": 1
+  },
+  "changed_candidates": [
+    "i10-n40169"
+  ],
+  "near": {
+    "contexts": 3580,
+    "different_scope": 2614,
+    "changed_main": 0,
+    "changed_categories": 0,
+    "control_rows": 45536,
+    "different_controls": 18400,
+    "changed_controls": 0
+  }
+}

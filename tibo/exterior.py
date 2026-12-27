@@ -164,11 +164,11 @@ def shape(a, b, d):
     return "partial"
 
 
-def prepare():
+def prepare(*, start=G23, reference=G24, registration=None):
     published, fitted, _, _ = sources()
     A, K = Layers.from_masks(fitted), Layers.from_masks(published)
     del published, fitted
-    matching, universes = registrations()
+    matching, universes = registration if registration is not None else registrations(start=start)
     trees = {k: Layers.published(k[0], matching[k]) for k in SCOPE if k != FULL}
     trees[FULL] = K
     cases = []
@@ -222,7 +222,7 @@ def prepare():
         )
         return x, z, y, d
 
-    for trial in rows(G23 / "results/comparisons.tsv.gz"):
+    for trial in rows(start / "results/comparisons.tsv.gz"):
         if trial["primary"] != "1":
             continue
         arms = record(
@@ -237,8 +237,8 @@ def prepare():
             [v.bit_count() for v in arms] == [int(trial[k]) for k in (*ABC, "d")], "G23 sample counts"
         )
     ensure(len(cases) == 2220, "G23 coverage")
-    oldtests = {r["test"]: r for r in rows(G24 / "inputs/comparisons.tsv.gz")}
-    for r in rows(G24 / "results/checks.tsv.gz"):
+    oldtests = {r["test"]: r for r in rows(reference / "inputs/comparisons.tsv.gz")}
+    for r in rows(reference / "results/checks.tsv.gz"):
         node, branch = r["node"], r["branch"]
         full = universes[FULL] & ~(A.members[node] | K.members[branch])
         aa, bb = A.nearest(node, full), K.nearest(branch, full)
@@ -260,7 +260,7 @@ def prepare():
     originals = {(r["origin"], r["test"]): r["base"] for r in cases}
     # Require actual identities, not just equal region counts.
     matrix = {r["test"]: r for r in index.matrix}
-    for name, source in (("g23", G23), ("g24", G24)):
+    for name, source in (("g23", start), ("g24", reference)):
         for r in rows(source / "inputs/matrix.tsv.gz"):
             key = (name, r["test"])
             if key not in originals:
@@ -308,7 +308,7 @@ def sided(peer):
 class Transcript:
     """Keep compact bytes only. Expand individual per-locus series on demand."""
 
-    def __init__(self, archive, folder):
+    def __init__(self, archive, folder, *, profiles=False):
         from .challenge import CELL, read_transcript
         from .systematics import check_file
 
@@ -330,7 +330,7 @@ class Transcript:
         self.totals = 0
         for t in meta["trials"]:
             if t["profile"] != "main":
-                ensure(archive in (G23, G24), "non-primary G25 profile")
+                ensure(profiles or archive in (G23, G24), "non-primary G25 profile")
                 continue
             peer = t["peer"]
             which = t["side"]
@@ -445,14 +445,14 @@ def controls(trial, cases):
                 yield dict(context=context, side=side, view=name, **r)
 
 
-def quantify(inputs, folder, prior=None):
+def quantify(inputs, folder, prior=None, *, origins=(G23, G24)):
     from .challenge import summarize
 
     cases = list(rows(inputs / "contexts.tsv.gz"))
     trial = Transcript(inputs.parent, folder)
     if prior:
-        for source, region, p in zip(("g23", "g24"), (G23, G24), prior, strict=True):
-            reconcile(cases, trial, Transcript(region, p), source)
+        for source, region, p in zip(("g23", "g24"), origins, prior, strict=True):
+            reconcile(cases, trial, Transcript(region, p, profiles=True), source)
     raw = []
     for r in rows(inputs / "comparisons.tsv.gz"):
         key = r["test"]
@@ -516,11 +516,11 @@ def combined(outcomes):
     return "open"
 
 
-def interpret(inputs, data):
+def interpret(inputs, data, *, start=G23, reference=G24):
     from .benchmark import verdict
 
     prior = {}
-    for source, archive in (("g23", G23), ("g24", G24)):
+    for source, archive in (("g23", start), ("g24", reference)):
         for r in rows(archive / "results/evidence.tsv.gz"):
             if r["profile"] == "main":
                 prior[source, r["test"], r["side"]] = r
@@ -649,20 +649,20 @@ def select(before, records):
     }
 
 
-def products(inputs, data):
+def products(inputs, data, *, start=G23, reference=G24, edition=VERSION):
     from .challenge import build_tree
     from .systematics.tree import Index
 
-    results = list(interpret(inputs, data))
+    results = list(interpret(inputs, data, start=start, reference=reference))
     grouped = defaultdict(list)
     for row in results:
         grouped[row["node"]].append(row)
-    base = list(rows(G24 / "results/decisions.tsv.gz"))
+    base = list(rows(reference / "results/decisions.tsv.gz"))
     decisions = [select(r, grouped.pop(r["node"], [])) for r in base]
     ensure(not grouped and len(results) == 3580 and len(decisions) == 20473, "incomplete G25 edition")
     tree = Index(
         {"id": r["node"], "parent": r["parent"], "sample": r["sample"], "label": r["id"]}
-        for r in rows(G23 / "inputs/scaffold.tsv.gz")
+        for r in rows(start / "inputs/scaffold.tsv.gz")
     )
     out = {
         **data,
@@ -686,7 +686,7 @@ def products(inputs, data):
             "largest_fan": max(map(len, new.children.values())),
         }
     summary = {
-        "version": VERSION,
+        "version": edition,
         "terminals": 20475,
         "contexts": len(results),
         "unique_scopes": len({r["context"] for r in results}),
@@ -700,7 +700,7 @@ def products(inputs, data):
     cohorts = {
         "g23": {
             r["node"]
-            for r in rows(G23 / "results/decisions.tsv.gz")
+            for r in rows(start / "results/decisions.tsv.gz")
             if r["crossed"] == r["challenged"] == "1"
         },
         "g24": {r["node"] for r in base if r["kew"] == "crossed" and r["strict"] == "1"},

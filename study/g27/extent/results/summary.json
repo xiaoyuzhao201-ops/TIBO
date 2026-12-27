@@ -1,0 +1,189 @@
+{
+  "changes": [
+    {
+      "changed_records": 1450,
+      "gained": {
+        "1": 2,
+        "2": 724
+      },
+      "lost": {
+        "1": 1448,
+        "2": 1
+      },
+      "retained": 21280,
+      "source": "previous",
+      "target": "expanded"
+    },
+    {
+      "changed_records": 2,
+      "gained": {
+        "2": 1
+      },
+      "lost": {
+        "1": 2
+      },
+      "retained": 22004,
+      "source": "expanded",
+      "target": "scoped"
+    },
+    {
+      "changed_records": 1448,
+      "gained": {
+        "2": 724
+      },
+      "lost": {
+        "1": 1448
+      },
+      "retained": 21281,
+      "source": "previous",
+      "target": "scoped"
+    }
+  ],
+  "consensus": {
+    "rows": 119428,
+    "sha256": "484fc26fe0ba1923a1a8cc4166b4ae1a3900ad255319e8caf6cca47523f7aeae"
+  },
+  "cuts": {
+    "expanded": 528,
+    "scoped": 528
+  },
+  "layers": {
+    "all": {
+      "both_rows": 290,
+      "different_both": 9,
+      "different_patterns": {
+        "100": 226,
+        "111": 8703
+      },
+      "different_split_pair": 0,
+      "different_unique": 1331,
+      "group_sha": "d0ff7f29701532882a2104e4e03928789695082f5f19dd79662119c8dab8c94c",
+      "groups": 8929,
+      "patterns": {
+        "100": 2308,
+        "111": 206502
+      },
+      "rows": 208810,
+      "unique_failed_rows": 1,
+      "unique_in_history": 1245,
+      "unique_rows": 2292
+    },
+    "g26": {
+      "both_rows": 181,
+      "different_both": 9,
+      "different_patterns": {
+        "100": 184,
+        "111": 8328
+      },
+      "different_split_pair": 0,
+      "different_unique": 1331,
+      "group_sha": "1198a24f28075a2d62d6881a979cb8a00a7cd28b8d34a0be7ff6830dff461d86",
+      "groups": 8512,
+      "patterns": {
+        "100": 1352,
+        "111": 118076
+      },
+      "rows": 119428,
+      "unique_failed_rows": 1,
+      "unique_in_history": 1245,
+      "unique_rows": 2292
+    },
+    "history": {
+      "both_rows": 109,
+      "different_both": 9,
+      "different_patterns": {
+        "100": 225,
+        "111": 8618
+      },
+      "different_split_pair": 0,
+      "different_unique": 0,
+      "group_sha": "f05f588db30940673194cbaaf9519b30ff4548af29fa65dde49b6dab5fd5d108",
+      "groups": 8843,
+      "patterns": {
+        "100": 956,
+        "111": 88426
+      },
+      "rows": 89382,
+      "unique_failed_rows": 0,
+      "unique_in_history": 0,
+      "unique_rows": 0
+    },
+    "strict": {
+      "both_rows": 72,
+      "different_both": 4,
+      "different_patterns": {
+        "100": 158,
+        "111": 2452
+      },
+      "different_split_pair": 0,
+      "different_unique": 17,
+      "group_sha": "f0ee0b2380dccdb83e1a5cf6c1d625cf11659620a676d1b62b01d761efee05a2",
+      "groups": 2610,
+      "patterns": {
+        "100": 633,
+        "111": 28543
+      },
+      "rows": 29176,
+      "unique_failed_rows": 0,
+      "unique_in_history": 9,
+      "unique_rows": 129
+    },
+    "working": {
+      "both_rows": 109,
+      "different_both": 9,
+      "different_patterns": {
+        "100": 184,
+        "111": 8328
+      },
+      "different_split_pair": 0,
+      "different_unique": 1331,
+      "group_sha": "1198a24f28075a2d62d6881a979cb8a00a7cd28b8d34a0be7ff6830dff461d86",
+      "groups": 8512,
+      "patterns": {
+        "100": 719,
+        "111": 89533
+      },
+      "rows": 90252,
+      "unique_failed_rows": 1,
+      "unique_in_history": 1245,
+      "unique_rows": 2163
+    }
+  },
+  "records": 30770,
+  "records_sha": "84197d88b8bbadc312880601359df2aef60d2e5c9ff2f4bf5667888893c90072",
+  "registrations": {
+    "expanded": {
+      "sizes": {
+        "1": 13638,
+        "2": 7973,
+        "3": 394,
+        "4": 1
+      },
+      "units": 22006,
+      "units_sha": "e6e54f72ccbfc2c423c70f8d36373b3fb106ada48072ab19190e4458d1226c47"
+    },
+    "previous": {
+      "sizes": {
+        "1": 15084,
+        "2": 7250,
+        "3": 394,
+        "4": 1
+      },
+      "units": 22729,
+      "units_sha": "24dd03d439f41ace76829d1413d737df23e26cfdb5f1ae4f537bbce578affb1a"
+    },
+    "scoped": {
+      "sizes": {
+        "1": 13636,
+        "2": 7974,
+        "3": 394,
+        "4": 1
+      },
+      "units": 22005,
+      "units_sha": "9a5d99d90d9d5d015ceff1eeae4acd49528c6e2b6c59ac6c2b575c1081c6d7aa"
+    }
+  },
+  "scoped_cut_units": 233,
+  "scoped_cuts_with_kew_inside": 66,
+  "scoped_max_cuts": 19
+}

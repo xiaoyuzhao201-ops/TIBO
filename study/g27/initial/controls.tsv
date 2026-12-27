@@ -1,0 +1,15 @@
+registration	condition	from_policy	from_panel	to_policy	to_panel	from_edges	to_edges	compared_edges	different_sister	cells	equal_cells
+expanded	collapse	same_unit	z24raw	same_unit	z24cut	8121	8121	8121	0	2866713	2261804
+expanded	collapse	same_unit	z24retained	same_unit	z24	8121	8121	8121	0	2866713	2265761
+expanded	subset	same_unit	z24raw	same_unit	z24retained	8121	8121	8121	0	2866713	89331
+expanded	subset	same_unit	z24cut	same_unit	z24	8121	8121	8121	0	2866713	89331
+expanded	shared	same_unit	z24	same_unit	paired_nuclear	8121	8121	8121	0	2866713	0
+expanded	runs	same_unit	paired_kew4	literal_runs	paired_kew4	8121	7270	7075	195	2497475	0
+expanded	runs	same_unit	paired_nuclear	literal_runs	paired_nuclear	8121	7270	7075	195	2497475	0
+scoped	collapse	same_unit	z24raw	same_unit	z24cut	8122	8122	8122	0	2867066	2262153
+scoped	collapse	same_unit	z24retained	same_unit	z24	8122	8122	8122	0	2867066	2266111
+scoped	subset	same_unit	z24raw	same_unit	z24retained	8122	8122	8122	0	2867066	89342
+scoped	subset	same_unit	z24cut	same_unit	z24	8122	8122	8122	0	2867066	89342
+scoped	shared	same_unit	z24	same_unit	paired_nuclear	8122	8122	8122	0	2867066	0
+scoped	runs	same_unit	paired_kew4	literal_runs	paired_kew4	8122	7271	7076	195	2497828	0
+scoped	runs	same_unit	paired_nuclear	literal_runs	paired_nuclear	8122	7271	7076	195	2497828	0

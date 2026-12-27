@@ -1,0 +1,195 @@
+{
+  "old": {
+    "g23": {
+      "panels": 23818,
+      "controls": 0,
+      "results": {
+        "vote": {
+          "missing": 18,
+          "mixed": 3093,
+          "xy": 6616,
+          "xz": 14073,
+          "yz": 18
+        },
+        "half0": {
+          "missing": 18,
+          "mixed": 3450,
+          "single": 54,
+          "xy": 6777,
+          "xz": 13483,
+          "yz": 36
+        },
+        "half1": {
+          "missing": 18,
+          "mixed": 3679,
+          "xy": 6391,
+          "xz": 13721,
+          "yz": 9
+        },
+        "shown": {
+          "any": 8,
+          "exact": 8
+        }
+      }
+    },
+    "g24": {
+      "panels": 2960,
+      "controls": 0,
+      "results": {
+        "vote": {
+          "missing": 12,
+          "mixed": 485,
+          "xy": 1052,
+          "xz": 1399,
+          "yz": 12
+        },
+        "half0": {
+          "missing": 12,
+          "mixed": 491,
+          "xy": 1153,
+          "xz": 1292,
+          "yz": 12
+        },
+        "half1": {
+          "missing": 12,
+          "mixed": 634,
+          "single": 15,
+          "xy": 845,
+          "xz": 1454
+        },
+        "shown": {}
+      }
+    },
+    "g25": {
+      "panels": 15846,
+      "controls": 45536,
+      "results": {
+        "vote": {
+          "missing": 9384,
+          "mixed": 8083,
+          "single": 18,
+          "xy": 13307,
+          "xz": 30548,
+          "yz": 42
+        },
+        "half0": {
+          "missing": 9385,
+          "mixed": 8889,
+          "single": 18,
+          "xy": 13573,
+          "xz": 29469,
+          "yz": 48
+        },
+        "half1": {
+          "missing": 9438,
+          "mixed": 9572,
+          "single": 278,
+          "xy": 12492,
+          "xz": 29574,
+          "yz": 28
+        },
+        "shown": {
+          "any": 63,
+          "exact": 63
+        }
+      }
+    }
+  },
+  "new": {
+    "g23": {
+      "panels": 23818,
+      "controls": 0,
+      "results": {
+        "vote": {
+          "missing": 18,
+          "mixed": 3093,
+          "xy": 6616,
+          "xz": 14073,
+          "yz": 18
+        },
+        "half0": {
+          "missing": 18,
+          "mixed": 3450,
+          "single": 54,
+          "xy": 6777,
+          "xz": 13483,
+          "yz": 36
+        },
+        "half1": {
+          "missing": 18,
+          "mixed": 3679,
+          "xy": 6391,
+          "xz": 13721,
+          "yz": 9
+        },
+        "shown": {
+          "any": 8,
+          "exact": 8
+        }
+      }
+    },
+    "g24": {
+      "panels": 2960,
+      "controls": 0,
+      "results": {
+        "vote": {
+          "missing": 12,
+          "mixed": 485,
+          "xy": 1052,
+          "xz": 1399,
+          "yz": 12
+        },
+        "half0": {
+          "missing": 12,
+          "mixed": 491,
+          "xy": 1153,
+          "xz": 1292,
+          "yz": 12
+        },
+        "half1": {
+          "missing": 12,
+          "mixed": 634,
+          "single": 15,
+          "xy": 845,
+          "xz": 1454
+        },
+        "shown": {}
+      }
+    },
+    "g25": {
+      "panels": 15846,
+      "controls": 45536,
+      "results": {
+        "vote": {
+          "missing": 9384,
+          "mixed": 8083,
+          "single": 18,
+          "xy": 13307,
+          "xz": 30548,
+          "yz": 42
+        },
+        "half0": {
+          "missing": 9385,
+          "mixed": 8889,
+          "single": 18,
+          "xy": 13573,
+          "xz": 29469,
+          "yz": 48
+        },
+        "half1": {
+          "missing": 9438,
+          "mixed": 9572,
+          "single": 278,
+          "xy": 12492,
+          "xz": 29574,
+          "yz": 28
+        },
+        "shown": {
+          "any": 63,
+          "exact": 63
+        }
+      }
+    }
+  },
+  "boundaries": 1406
+}

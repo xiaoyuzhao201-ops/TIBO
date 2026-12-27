@@ -1,0 +1,29 @@
+{
+  "archive": "4f6986218317925884851da4e7f498857e97279165b0f84bcd4063b27873f40a",
+  "cells": {
+    "literal_runs-expanded-paired_kew4.bin": "f763cee8796aa44afbea2be896fca148aa097228136b30c89cd0b29c141362c5",
+    "literal_runs-expanded-paired_nuclear.bin": "7f3a219b77af11e21fed09afc8a03dd709215adec0134ff8a81b041e7e670cb8",
+    "literal_runs-scoped-paired_kew4.bin": "c9ebd33faf0344c5f18356b9f582ff337fb1600c433d6640b63182b0615e912e",
+    "literal_runs-scoped-paired_nuclear.bin": "55dd06de86a703cc29ca886d807fe08d81c5e0de4d6cf3ae37f3f0b9226bb47d",
+    "same_unit-expanded-paired_kew4.bin": "048dd7e6524709af35bfbd759b03bb02dc56528cfb86ff36cadf5022c7e7b09b",
+    "same_unit-expanded-paired_nuclear.bin": "17f2949dcf1155eabbb89ec5b58d2efc3c33684fdb089c1b54cd6bf837992df0",
+    "same_unit-expanded-z24.bin": "45d9c13f704b234982dbf8984f38175a3e2c37d9ec39bd43e581f5ac7e099e23",
+    "same_unit-expanded-z24cut.bin": "be69b061c8a0d688db386006045c896b7a08703e332a3d0e5781ac5a47ec9e09",
+    "same_unit-expanded-z24raw.bin": "83c97efcdd35d6f7383cd38ccf413b61ca31edbcdcf9362f133c1843e9d54246",
+    "same_unit-expanded-z24retained.bin": "3ba508bd956d846c007bcbdb34a9ff861ef366ea5b4847b357ed9da7ca4631ab",
+    "same_unit-scoped-paired_kew4.bin": "f1af07c14bd42f32d25a5f7dab4d40e0b837ef2758178704c878f95ed479c828",
+    "same_unit-scoped-paired_nuclear.bin": "be28074e7dfb0150014eec2f6b643489268c90bc4d65d4415581b0b7ddba5a8d",
+    "same_unit-scoped-z24.bin": "ae76d0a40b6d38dce8c02fcdc4b2f30124fff297c5c82ab0631d597a87ab0014",
+    "same_unit-scoped-z24cut.bin": "4593b5dc1eec8776b91fca32cdf99bf8bb43f4f5c9f8427328736244e9e17bce",
+    "same_unit-scoped-z24raw.bin": "b50696e3ff8bb6dc81bbe1a81544e8092a8a0b610c7f312456649a6973bb2677",
+    "same_unit-scoped-z24retained.bin": "666aa09675972729237664435969a8228a1e86c4307b7a47ff12dfd9164a13c4"
+  },
+  "source": {
+    "site/data/nuclear.json.gz": "65655bfb857d2ed088e78a4cdc4198fd0e79fc9ed2a8c6c9de2c33d0dd9db893",
+    "study/g23/inputs/candidates.tsv.gz": "55d4db20ea1bc75dac7d84d7ead14cd383d845b75fdd287b2c57e95b8c078db5",
+    "study/g23/inputs/matching.tsv.gz": "b30e75bee23edacd04ae2a70437967c0dea94ad424cbb2c4bfac51c55dd8cc94",
+    "study/g23/inputs/scaffold.tsv.gz": "53b4114cbd420faa399aadebcc7e1d412ff0022e10bfbb1c9c9f1df2568fb69c",
+    "study/voucher2/changes.tsv": "6c157159baabe136eee7e9f11231518ca0a1ca3c4c60958fcc764ff09ea506cd",
+    "study/voucher2/matching_delta.tsv": "88e019ed38124959eda3287bdc85a84560bd8c06b11e2fd51f2892218057ea5c"
+  }
+}

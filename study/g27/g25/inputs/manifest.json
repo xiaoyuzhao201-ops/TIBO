@@ -1,0 +1,18 @@
+{
+  "contexts.tsv.gz": {
+    "sha256": "c1e9e7835c0af02ea4862fff0f671f068c51d6a39e1f76eb179326ae85bc3c81",
+    "bytes": 1146973
+  },
+  "comparisons.tsv.gz": {
+    "sha256": "732446dd8025e13d918720da5704b582f32c995a11dc954505ebdd7c33f8afca",
+    "bytes": 1134052
+  },
+  "matrix.tsv.gz": {
+    "sha256": "07c4aa9b30e5732c124fb362cc63d9792f194df99c82eb5407d1a79ed5ec97ce",
+    "bytes": 24608624
+  },
+  "matching.tsv.gz": {
+    "sha256": "12fa049937e2fbdbdb79ab0b4bef2109e8754e951c360db6a1a55a7ee4417edc",
+    "bytes": 1192497
+  }
+}
