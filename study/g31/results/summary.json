@@ -1,0 +1,181 @@
+{
+  "version": "g20261227.31",
+  "inputs": "092055edf3108f3f96501b6c8e4d95af8fc9ac16818d0984e8acaec2b1372d66",
+  "origins": {
+    "g23": 2204,
+    "g24": 410
+  },
+  "cases": 2614,
+  "targets": 338,
+  "tests": 6516,
+  "measured": 2286038,
+  "cells": 4600296,
+  "visibility": {
+    "shared": 864797,
+    "separate": 2505,
+    "left": 210732,
+    "right": 340702,
+    "neither": 881412
+  },
+  "by_window": {
+    "M": {
+      "working": {
+        "disputed": 288,
+        "tested": 215,
+        "halves": 44,
+        "kew": 102,
+        "other": 197,
+        "unique": 114
+      },
+      "strict": {
+        "disputed": 31,
+        "tested": 31,
+        "halves": 23,
+        "kew": 5,
+        "other": 27,
+        "unique": 8
+      }
+    },
+    "S": {
+      "working": {
+        "disputed": 286,
+        "tested": 213,
+        "halves": 43,
+        "kew": 102,
+        "other": 195,
+        "unique": 113
+      },
+      "strict": {
+        "disputed": 31,
+        "tested": 31,
+        "halves": 22,
+        "kew": 5,
+        "other": 27,
+        "unique": 8
+      }
+    },
+    "N": {
+      "working": {
+        "disputed": 270,
+        "tested": 197,
+        "halves": 38,
+        "kew": 101,
+        "other": 179,
+        "unique": 104
+      },
+      "strict": {
+        "disputed": 24,
+        "tested": 24,
+        "halves": 20,
+        "kew": 5,
+        "other": 20,
+        "unique": 5
+      }
+    }
+  },
+  "trees": {
+    "S_working": {
+      "terminals": 20475,
+      "nonroot": 11780,
+      "withdrawn": [
+        "i10-n04428",
+        "i10-n37369"
+      ],
+      "root_fan": 2,
+      "largest_fan": 281
+    },
+    "S_whole_working": {
+      "terminals": 22005,
+      "nonroot": 6265,
+      "withdrawn": [
+        "i10-n37369"
+      ],
+      "root_fan": 4037,
+      "largest_fan": 4037
+    },
+    "S_strict": {
+      "terminals": 20475,
+      "nonroot": 2795,
+      "withdrawn": [],
+      "root_fan": 1199,
+      "largest_fan": 1199
+    },
+    "S_whole_strict": {
+      "terminals": 22005,
+      "nonroot": 1093,
+      "withdrawn": [],
+      "root_fan": 9730,
+      "largest_fan": 9730
+    },
+    "N_working": {
+      "terminals": 20475,
+      "nonroot": 11764,
+      "withdrawn": [
+        "i10-n04428",
+        "i10-n04429",
+        "i10-n04430",
+        "i10-n04482",
+        "i10-n11580",
+        "i10-n12972",
+        "i10-n13019",
+        "i10-n13451",
+        "i10-n15123",
+        "i10-n15127",
+        "i10-n15129",
+        "i10-n28433",
+        "i10-n28706",
+        "i10-n39612",
+        "i10-n39637",
+        "i10-n39642",
+        "i10-n40368",
+        "i10-n40370"
+      ],
+      "root_fan": 2,
+      "largest_fan": 281
+    },
+    "N_whole_working": {
+      "terminals": 22005,
+      "nonroot": 6256,
+      "withdrawn": [
+        "i10-n12972",
+        "i10-n13019",
+        "i10-n13451",
+        "i10-n15123",
+        "i10-n15127",
+        "i10-n15129",
+        "i10-n28706",
+        "i10-n39612",
+        "i10-n39637",
+        "i10-n39642"
+      ],
+      "root_fan": 4037,
+      "largest_fan": 4037
+    },
+    "N_strict": {
+      "terminals": 20475,
+      "nonroot": 2788,
+      "withdrawn": [
+        "i10-n06671",
+        "i10-n09173",
+        "i10-n11658",
+        "i10-n12952",
+        "i10-n12972",
+        "i10-n26911",
+        "i10-n27122"
+      ],
+      "root_fan": 1199,
+      "largest_fan": 1199
+    },
+    "N_whole_strict": {
+      "terminals": 22005,
+      "nonroot": 1090,
+      "withdrawn": [
+        "i10-n12952",
+        "i10-n12972",
+        "i10-n26911"
+      ],
+      "root_fan": 9730,
+      "largest_fan": 9730
+    }
+  }
+}

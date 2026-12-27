@@ -1,4 +1,4 @@
-"""Independently recount G23, G24 or G25 trial cells using numeric Newick inputs.
+"""Independently recount G23–G25 or G31 trial cells using numeric Newick inputs.
 
 From the repository root run
   python3 -IB tools/independent/recount.py --trials TIBO-G23-quartets --build scratch
@@ -32,7 +32,7 @@ def check(ok, why):
         raise ValueError(why)
 
 
-def trial_data(trial, cells, topos, links, queries):
+def trial_data(trial, cells, topos, links, queries, *, separate=False):
     order = {k: j for j, k in enumerate(links)}
     ids = trial["tests"]
     check(list(queries) == ids, "test order")
@@ -45,7 +45,7 @@ def trial_data(trial, cells, topos, links, queries):
     }[trial["peer"]]
     side = trial["side"]
     check(
-        side == "pair" if peer == "z24-loci" else side in {"left", "right"},
+        side == "pair" if peer == "z24-loci" and not separate else side in {"left", "right"},
         "trial side",
     )
     modes = {
@@ -97,10 +97,15 @@ def trial_data(trial, cells, topos, links, queries):
 def run(args):
     root = args.root
     topo_names = ["loci", "z24-loci", "z24-raw", "chen-loci", "onekp-loci"]
+    separate = args.study == "g31"
+    exterior = args.study in {"g25", "g31"}
+    if separate:
+        topo_names = ["loci", "z24-loci"]
     files = {n: (args.trees or root / "data") / n / "topologies.tsv.gz" for n in topo_names}
     tr = json.loads((args.trials / "trials.json").read_text())
     check({k: digest(v) for k, v in files.items()} == tr["panels"], "panel digest")
-    source = args.inputs or root / "study" / args.study / "inputs"
+    edition = "g27/g25" if separate else args.study
+    source = args.inputs or root / "study" / edition / "inputs"
     check(digest(source / "manifest.json") == tr["inputs"], "input ledger digest")
     links = defaultdict(dict)
     for r in readrows(source / "matching.tsv.gz"):
@@ -113,10 +118,10 @@ def run(args):
     for r in readrows(source / "matrix.tsv.gz"):
         mode = r.get("mode", "exclude")
         check(
-            mode in {"include", "exclude"} and (args.study == "g25") == ("mode" in r),
+            mode in {"include", "exclude"} and exterior == ("mode" in r),
             "D mode",
         )
-        fields = ("x", "z", "y", "d" if args.study == "g25" else "exclude")
+        fields = ("x", "z", "y", "d" if exterior else "exclude")
         parts = [array("H", map(int, r[k].split(","))) if r[k] else [] for k in fields]
         check(
             len(set().union(*parts)) == sum(map(len, parts)) and r["test"] not in matrices,
@@ -131,8 +136,15 @@ def run(args):
     expected = {
         (p, q, m, s)
         for p, q in queries
-        for m in (["main", "raw_mask", "raw"] if p == "nuclear" and args.study != "g25" else ["main"])
-        for s in (["pair"] if p == "nuclear" else ["left"] if p == "kew4" else ["left", "right"])
+        if not separate or p == "nuclear"
+        for m in (["main", "raw_mask", "raw"] if p == "nuclear" and not exterior else ["main"])
+        for s in (
+            ["pair"]
+            if p == "nuclear" and not separate
+            else ["left"]
+            if p == "kew4"
+            else ["left", "right"]
+        )
     }
     with tempfile.TemporaryDirectory(dir=args.build) as tmp:
         exe = Path(tmp) / "recount"
@@ -153,7 +165,9 @@ def run(args):
             key = item["peer"], item["policy"]
             expected.remove((*key, item["profile"], item["side"]))
             with subprocess.Popen([str(exe)], stdin=subprocess.PIPE, stdout=subprocess.PIPE) as p:
-                for chunk in trial_data(item, args.trials, files, links[key], queries[key]):
+                for chunk in trial_data(
+                    item, args.trials, files, links[key], queries[key], separate=separate
+                ):
                     p.stdin.write(chunk)
                 p.stdin.close()
                 n, m = map(int, p.stdout.read().split())
@@ -168,7 +182,7 @@ if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("--root", type=Path, default=Path.cwd())
     a.add_argument("--trees", type=Path, help="directory with published numeric panels")
-    a.add_argument("--study", choices=["g23", "g24", "g25"], default="g23")
+    a.add_argument("--study", choices=["g23", "g24", "g25", "g31"], default="g23")
     a.add_argument("--inputs", type=Path, help="alternative ledger for the stated stage")
     a.add_argument("--build", type=Path, required=True)
     a.add_argument("--trials", type=Path, required=True)
