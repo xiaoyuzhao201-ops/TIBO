@@ -22,7 +22,7 @@ from tibo.systematics import DATA, dump, check_file, ensure, rows
 PUBLIC = ROOT / "study/g23"
 CELL = struct.Struct("<4H4Q")
 LEFT = "loci"
-SOURCE = {"nuclear": "z24-loci", "onekp": "onekp-loci", "chen": "chen-loci"}
+SOURCE = {"kew4": LEFT, "nuclear": "z24-loci", "onekp": "onekp-loci", "chen": "chen-loci"}
 TAXA = {"loci": 20485, "z24-loci": 9524, "z24-raw": 9524, "chen-loci": 95, "onekp-loci": 1178}
 LENGTH = {"loci": 353, "z24-loci": 353, "z24-raw": 353, "chen-loci": 1005, "onekp-loci": 410}
 PROFILES = ("main", "raw_mask", "raw")
@@ -90,7 +90,9 @@ def compile_worker(dest):
 
 
 def plans(peer):
-    if peer == "nuclear":
+    if peer == "kew4":
+        yield "main", "left"
+    elif peer == "nuclear":
         for name in PROFILES:
             yield name, "pair"
     else:

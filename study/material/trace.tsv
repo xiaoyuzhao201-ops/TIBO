@@ -1,0 +1,1550 @@
+left	kew	k_row	k_accession	k_name	k_specimen	k_voucher	z	z_row	z_accession	z_name	z_voucher	same_name_only	site	material	voucher_id	decimal_only
+649	k4-s00649	871	ERR10977914	Ammocharis coranica	0	1	s06405	8801	ERR10977914	Ammocharis coranica	1		identical	missing	missing	0
+650	k4-s00650	4921	ERR16920029	Crinum moorei	0	1							identical	missing	missing	0
+651	k4-s00651	4922	ERR7618664	Crinum natans	0	1	s06392	8812	ERR7618664	Crinum natans	1		identical	missing	missing	0
+652	k4-s00652	4919	ERR14012976	Crinum lakefieldensis	0	0							outside	outside	outside	0
+653	k4-s00653	4920	ERR14012993	Crinum luteolum	0	0							outside	outside	outside	0
+810	k4-s00810	4617	SRR8298305	Convallaria pseudomajalis	0	0	s31534	8887	SRR8298305	Convallaria pseudomajalis	0		outside	outside	outside	0
+811	k4-s00811	4616	SRR8298304	Convallaria keiskei	0	0	s20207	8886	SRR8298304	Convallaria keiskei	0		outside	outside	outside	0
+838	k4-s00838	9315	SRR9046726	Hosta plantaginea	0	0							outside	outside	outside	0
+839	k4-s00839	9317	SRR15506205	Hosta venusta	0	0							outside	outside	outside	0
+840	k4-s00840	9316	SRR13871372	Hosta ventricosa	0	0							outside	outside	outside	0
+841	k4-s00841	9314	SRR10901763	Hosta clausa	0	0	s20499	8907	SRR10901763	Hosta clausa	0		outside	outside	outside	0
+842	k4-s00842	17228	ERR16921339	Schoenolirion croceum	1	1							identical	identical	identical	0
+843	k4-s00843	9017	ERR2040720	Hesperaloe parviflora	0	0	s17157	8906	ERR2040720	Hesperaloe parviflora	0		outside	outside	outside	0
+844	k4-s00844	9016	SRR15506282	Hesperaloe nocturna	0	0						8905	outside	outside	outside	0
+845	k4-s00845	3982	ERR2040719	Chlorogalum pomeridianum	0	0	s17891	8882	ERR2040719	Chlorogalum pomeridianum	0		outside	outside	outside	0
+846	k4-s00846	8743	ERR16921624	Hastingsia alba	1	1							identical	identical	identical	0
+847	k4-s00847	3142	ERR16921627	Camassia leichtlinii	1	1							identical	identical	identical	0
+848	k4-s00848	3143	SRR3734429	Camassia quamash	0	0	s24253	8880	SRR3734429	Camassia quamash	0		outside	outside	outside	0
+849	k4-s00849	20346	SRR29754191	Yucca jaegeriana	0	0							outside	outside	outside	0
+850	k4-s00850	20343	ERR2040718	Yucca brevifolia	0	0	s18415	8942	ERR2040718	Yucca brevifolia	0		outside	outside	outside	0
+851	k4-s00851	9035	ERR16921625	Hesperoyucca whipplei	1	1							identical	identical	identical	0
+852	k4-s00852	20344	ERR364399	Yucca filamentosa	0	0	s17497	8943	ERR364399	Yucca filamentosa	0		outside	outside	outside	0
+853	k4-s00853	20342	SRR6603971	Yucca aloifolia	0	0							outside	outside	outside	0
+854	k4-s00854	20345	SRR30854362	Yucca gloriosa	0	0							outside	outside	outside	0
+855	k4-s00855	2309	SRR5687735	Beschorneria yuccoides	0	0	s20051	8875	SRR5687735	Beschorneria yuccoides	0		outside	outside	outside	0
+856	k4-s00856	7790	ERR16750246	Furcraea andina	0	1							outside	outside	outside	0
+857	k4-s00857	7792	ERR16922452	Furcraea pubescens	1	1							identical	different	different	1
+858	k4-s00858	7791	ERR16922451	Furcraea guatemalensis	1	1							identical	different	different	1
+859	k4-s00859	13842	SRR5687662	Paleoagave bracteosa	0	0							outside	outside	outside	0
+860	k4-s00860	11550	SRR5687684	Manfreda scabra	0	0							outside	outside	outside	0
+861	k4-s00861	485	GCA_034783775.1	Agave potatorum	0	0							outside	outside	outside	0
+862	k4-s00862	483	GCA_032274185.1	Agave fourcroydes	0	0							outside	outside	outside	0
+863	k4-s00863	484	GCA_035584695.1	Agave karwinskii	0	0							outside	outside	outside	0
+864	k4-s00864	486	ERR2040717	Agave tequilana	0	0	s17647	8865	ERR2040717	Agave tequilana	1		outside	outside	outside	0
+865	k4-s00865	481	GCA_032274545.1	Agave americana	0	0							outside	outside	outside	0
+866	k4-s00866	482	GCA_035584285.1	Agave angustifolia	0	0							outside	outside	outside	0
+1497	k4-s01497	18643	ERR7622404	Taeniophyllum sp.	1	1	s25707	9384	ERR7622404	Taeniophyllum sp.	1		identical	identical	identical	0
+1498	k4-s01498	18642	ERR7622431	Taeniophyllum multiflorum	1	1	s25771	9383	ERR7622431	Taeniophyllum multiflorum	1		identical	identical	identical	0
+3652	k4-s03652	3948	ERR7599427	Chionochloa frigida	1	1	s28067	7869	ERR7599427	Chionochloa frigida	1		outside	outside	outside	0
+3653	k4-s03653	3947	SRR15686591	Chionochloa flavicans	0	0							outside	outside	outside	0
+3654	k4-s03654	3949	SRR3105314	Chionochloa macra	0	0						7870	outside	outside	outside	0
+3655	k4-s03655	3951	SRR28238442	Chionochloa rubra	0	0							outside	outside	outside	0
+3656	k4-s03656	3950	SRR11515344	Chionochloa pallens	0	0						7871	outside	outside	outside	0
+3657	k4-s03657	14269	ERR16921556	Pentameris thuarii	1	1							identical	identical	identical	0
+3658	k4-s03658	1941	ERR7619901	Austroderia richardii	1	1	s09521	7811	ERR7619901	Austroderia richardii	1		identical	identical	identical	0
+3659	k4-s03659	1942	SRR15699939	Austroderia toetoe	0	0	s31245	7812	SRR15699939	Austroderia toetoe	1		outside	outside	outside	0
+3660	k4-s03660	5461	ERR14981190	Danthonia decumbens	1	1							outside	outside	outside	0
+3661	k4-s03661	4713	ERR16917889	Cortaderia selloana	0	1							missing	missing	missing	0
+3662	k4-s03662	4712	SRR15529137	Cortaderia jubata	0	0	s31283	7897	SRR15529137	Cortaderia jubata	1		outside	outside	outside	0
+3663	k4-s03663	5460	SRR15712495	Danthonia californica	0	0						7918	outside	outside	outside	0
+3664	k4-s03664	5462	SRR16249083	Danthonia intermedia	0	0	s31291	7919	SRR16249083	Danthonia intermedia	1		outside	outside	outside	0
+3665	k4-s03665	3928	ERR7619902	Chimaerochloa archboldii	1	1	s09523	7865	ERR7619902	Chimaerochloa archboldii	1		identical	identical	identical	0
+3666	k4-s03666	15131	ERR7620870	Plinthanthesis paradoxa	1	1	s13317	8261	ERR7620870	Plinthanthesis paradoxa	1		identical	identical	identical	0
+3667	k4-s03667	13131	ERR7599443	Notochloe microdon	1	1	s28101	8183	ERR7599443	Notochloe microdon	1		outside	outside	outside	0
+3668	k4-s03668	15717	ERR16920036	Pseudopentameris caespitosa	1	1							identical	identical	identical	0
+3669	k4-s03669	3767	ERR16920032	Chaetobromus involucratus	1	1							identical	identical	identical	0
+3670	k4-s03670	14483	ERR7619904	Phaenanthoecium koestlinii	1	1	s09529	8243	ERR7619904	Phaenanthoecium koestlinii	1		identical	identical	identical	0
+3671	k4-s03671	18802	ERR16921565	Tenaxia disticha	1	1							identical	identical	identical	0
+3672	k4-s03672	17158	SRR16368902	Schismus barbatus	0	0						8332	outside	outside	outside	0
+3673	k4-s03673	19289	ERR16920045	Tribolium hispidum	1	1							identical	identical	identical	0
+3674	k4-s03674	16797	SRR10326346	Rytidosperma semiannulare	0	0	s20917	8323	SRR10326384	Rytidosperma semiannulare	0		outside	outside	outside	0
+3675	k4-s03675	16796	ERR7599737	Rytidosperma erianthum	1	1	s26651	8322	ERR7599737	Rytidosperma erianthum	1		outside	outside	outside	0
+4247	k4-s04247	3269	SRR4280861	Capillipedium parviflorum	0	0	s20101	7849	SRR4280861	Capillipedium parviflorum	0		outside	outside	outside	0
+4248	k4-s04248	12166	SRR16480619	Microstegium fasciculatum	0	0	s31397	8142	SRR16480619	Microstegium fasciculatum	1		outside	outside	outside	0
+4537	k4-s04537	11707	ERR16917460_ERR7621656	Mauloutchia chapelieri	1	1	s18639	7315	ERR7621656	Mauloutchia chapelieri	1		identical	identical	identical	0
+4538	k4-s04538	12840	ERR16917496	Neobrochoneura acuminata	1	1	s18779	7318	ERR7621706	Neobrochoneura acuminata	1		identical	identical	identical	0
+5053	k4-s05053	1080	SRR3233423	Anemonastrum flaccidum	0	0							outside	outside	outside	0
+5054	k4-s05054	1081	ERR7621849	Anemonastrum polyanthes	1	1	s19119	6973	ERR7621849	Anemonastrum polyanthes	1		identical	identical	identical	0
+5055	k4-s05055	8972	SRR14864498	Hepatica henryi	0	0							outside	outside	outside	0
+5056	k4-s05056	8973	ERR7621786	Hepatica maxima	0	1	s18971	6994	ERR7621786	Hepatica maxima	0		identical	missing	missing	0
+5057	k4-s05057	8971	DRR120884	Hepatica asiatica	0	0							outside	outside	outside	0
+5058	k4-s05058	8974	DRR120883	Hepatica nobilis	0	0	s20467	6995	DRR120883	Hepatica nobilis	0		outside	outside	outside	0
+5059	k4-s05059	10151	ERR7621797	Knowltonia anemonoides	1	1	s18993	6974	ERR7621797	Anemone anemonoides	1		identical	missing	missing	0
+5060	k4-s05060	238	ERR7619218	Actaea heracleifolia	0	1	s08100	6971	ERR7619218	Actaea heracleifolia	1		identical	missing	missing	0
+5061	k4-s05061	15935	SRR22101317	Pulsatilla chinensis	0	0						7002	outside	outside	outside	0
+5062	k4-s05062	15936	SRR10230556	Pulsatilla patens	0	0							outside	outside	outside	0
+5063	k4-s05063	15937	UPOG	Pulsatilla vulgaris	0	0	s18185	7003	ERR2040186	Pulsatilla vulgaris	1		outside	outside	outside	0
+5064	k4-s05064	6963	ERR2040184	Eriocapitella hupehensis	0	0	s18511	6989	ERR2040184	Eriocapitella hupehensis	0		outside	outside	outside	0
+5065	k4-s05065	2972	ERR16918816	Calathodes oxycarpa	1	1							identical	identical	identical	0
+5066	k4-s05066	1083	ERR16921575	Anemone multifida	1	1							identical	identical	identical	0
+5067	k4-s05067	1082	ERR16921576	Anemone lancifolia	1	1							identical	identical	identical	0
+5147	k4-s05147	10433	ERR7599539	Lasjia claudiensis	1	1	s26843	6852	ERR7599539	Lasjia claudiensis	1		outside	outside	outside	0
+5148	k4-s05148	2622	ERR16921080	Brabejum stellatifolium	1	1							identical	identical	identical	0
+5149	k4-s05149	13900	ERR16920731	Panopsis rubescens	1	1							identical	identical	identical	0
+5150	k4-s05150	13117	ERR7599543	Nothorites megacarpus	1	1	s26853	6861	ERR7599543	Nothorites megacarpus	1		outside	outside	outside	0
+5151	k4-s05151	11337	SRR10424522	Macadamia tetraphylla	0	0							outside	outside	outside	0
+5152	k4-s05152	11336	SRR16642637	Macadamia ternifolia	0	0							outside	outside	outside	0
+5153	k4-s05153	11334	GCF_013358625.1	Macadamia integrifolia	0	0	s24585	6856	GCA_013358625.1	Macadamia integrifolia	0		outside	outside	outside	0
+5154	k4-s05154	11335	SRR21236275	Macadamia sp.	0	0							outside	outside	outside	0
+5155	k4-s05155	3504	ERR7599531	Catalepidia heyana	1	1	s26835	6833	ERR7599531	Catalepidia heyana	1		outside	outside	outside	0
+5156	k4-s05156	20001	ERR16921060	Virotia vieillardii	1	1							identical	identical	identical	0
+5157	k4-s05157	1866	ERR7599524	Athertonia diversifolia	1	1	s26727	6825	ERR7599524	Athertonia diversifolia	1		outside	outside	outside	0
+5158	k4-s05158	3336	ERR7599529	Cardwellia sublimis	1	1	s26847	6831	ERR7599529	Cardwellia sublimis	1		outside	outside	outside	0
+5159	k4-s05159	8045	SRR2787826	Gevuina avellana	0	0	s24257	6844	SRR2787826	Gevuina avellana	0		outside	outside	outside	0
+5160	k4-s05160	2408	ERR7599527	Bleasdalea bleasdalei	1	1	s26845	6829	ERR7599527	Bleasdalea bleasdalei	1		outside	outside	outside	0
+5161	k4-s05161	9126	ERR7599537	Hicksbeachia pinnatifolia	1	1	s26733	6849	ERR7599537	Hicksbeachia pinnatifolia	1		outside	outside	outside	0
+5162	k4-s05162	10080	ERR7619410	Kermadecia vitiensis	1	1	s07846	6873	ERR7619410	Turrillia vitiensis	1		identical	identical	identical	0
+5163	k4-s05163	7342	ERR16922566	Euplassa cantareirae	1	1							identical	different	different	1
+5164	k4-s05164	7343	ERR16922567	Euplassa nebularis	1	1							identical	different	different	1
+6990	k4-s06990	15860	ERR5033919	Pterolepis glomerata	0	1	s06245	5891	ERR5033919	Pterolepis glomerata	1		identical	missing	missing	0
+6991	k4-s06991	15857	ERR5033918	Pterogastra divaricata	0	1	s06244	5890	ERR5033918	Pterogastra divaricata	1		identical	missing	missing	0
+7089	k4-s07089	12371	ERR5033997	Monolena primuliflora	0	1	s06341	5862	ERR5033997	Monolena primuliflora	1		identical	missing	missing	0
+7090	k4-s07090	19453	ERR5033998	Triolena amazonica	0	1	s06342	5914	ERR5033998	Triolena amazonica	1		identical	missing	missing	0
+7091	k4-s07091	16079	ERR5034114	Quipuanthus epipetricus	1	1	s07075	5892	ERR5034114	Quipuanthus epipetricus	1		identical	identical	missing	0
+7092	k4-s07092	705	ERR5033900	Alloneuron ulei	0	1	s06224	5775	ERR5033900	Alloneuron ulei	1		identical	missing	missing	0
+7093	k4-s07093	703	ERR5033899	Allomaieta hirsuta	0	1	s06222	5774	ERR5033899	Allomaieta hirsuta	1		identical	missing	missing	0
+7094	k4-s07094	20221	ERR5033901	Wurdastom hexamera	0	1	s06225	5920	ERR5033901	Wurdastom hexamera	1		identical	missing	missing	0
+7931	k4-s07931	16292	ERR7621724	Rhaphiolepis indica	1	1	s18819	3954	ERR7621724	Rhaphiolepis indica	1		identical	identical	identical	0
+7960	k4-s07960	9029	ERR7621721	Hesperomeles ferruginea	1	1	s18813	3922	ERR7621721	Hesperomeles ferruginea	1		identical	identical	identical	0
+7961	k4-s07961	9030	SRR12879568	Hesperomeles obtusifolia	0	0	s31185	3923	SRR12879568	Hesperomeles obtusifolia	0		outside	outside	outside	0
+7986	k4-s07986	6962	SRR4195881	Eriobotrya japonica	0	0	s20355	3953	SRR4195881	Rhaphiolepis bibas	0		outside	outside	outside	0
+10529	k4-s10529	1178	ERR5034805	Annesijoa novoguineensis	0	1	s05982	4567	ERR5034805	Annesijoa novoguineensis	1		identical	missing	missing	0
+10530	k4-s10530	9451	ERR16918647	Hylandia dockrillii	1	1							identical	identical	identical	0
+10531	k4-s10531	644	GCA_948193065.1	Aleurites moluccanus	0	0						4563	outside	outside	outside	0
+10532	k4-s10532	7677	SRR13285870	Fontainea picrosperma	0	0							outside	outside	outside	0
+10533	k4-s10533	7678	ERR5033390	Fontainea venosa	0	1	s04252	4620	ERR5033390	Fontainea venosa	1		identical	missing	missing	0
+10534	k4-s10534	2076	ERR16918635	Baloghia inophylla	1	1							identical	identical	identical	0
+10535	k4-s10535	4377	ERR7618109	Cocconerion balansae	0	1	s04187	4595	ERR7618109	Cocconerion balansae	1		identical	missing	missing	0
+10536	k4-s10536	2542	ERR16916900_ERR7618073	Borneodendron aenigmaticum	0	1	s21327	4580	ERR7618073	Borneodendron aenigmaticum	1		identical	missing	missing	0
+10537	k4-s10537	760	ERR7618128	Alphandia resinosa	0	1	s04209	4564	ERR7618128	Alphandia resinosa	1		identical	missing	missing	0
+10538	k4-s10538	12616	ERR5034669	Myricanthe discolor	1	1	s04147	4656	ERR5034669	Myricanthe discolor	1		identical	missing	missing	0
+10539	k4-s10539	2328	ERR16916912_ERR7618122	Beyeria viscosa	0	1	s24821	4577	ERR7618122	Beyeria viscosa	1		identical	missing	missing	0
+10540	k4-s10540	2304	ERR5034671	Bertya brownii	0	1	s04199	4576	ERR5034671	Bertya brownii	1		identical	missing	missing	0
+10541	k4-s10541	17559	ERR7618086	Shonia carinata	0	1	s04156	4690	ERR7618086	Shonia carinata	1		identical	missing	missing	0
+10542	k4-s10542	16507	ERR7618090	Ricinocarpos muricatus	0	1	s04160	4678	ERR7618090	Ricinocarpos muricatus	1		identical	missing	missing	0
+10543	k4-s10543	2068	ERR7618083	Baliospermum calycinum	0	1	s04152	4573	ERR7618083	Baliospermum calycinum	1		identical	missing	missing	0
+10544	k4-s10544	7890	GCA_947685225.1	Garcia nutans	0	0						4621	outside	outside	outside	0
+10545	k4-s10545	4395	GCA_948294925.1	Codiaeum variegatum	0	0						4596	outside	outside	outside	0
+10546	k4-s10546	18413	ERR16916899_ERR7618071	Strophioblachia fimbricalyx	1	1	s24817	4692	ERR7618071	Strophioblachia fimbricalyx	1		identical	missing	missing	0
+10547	k4-s10547	15168	ERR7619598	Podadenia sapida	0	1	s08454	4674	ERR7619598	Podadenia sapida	1		identical	missing	missing	0
+10548	k4-s10548	19533	ERR16916901_ERR7618077	Tritaxis glabella	0	1	s19581	4704	ERR7618077	Tritaxis glabella	1		identical	missing	missing	0
+10549	k4-s10549	19431	ERR14013553	Trigonostemon inopinatus	0	0							outside	outside	outside	0
+10550	k4-s10550	19430	ERR7618143	Trigonostemon capillipes	0	1	s04229	4703	ERR7618143	Trigonostemon capillipes	1		identical	missing	missing	0
+10551	k4-s10551	13314	ERR16921490	Oligoceras eberhardtii	1	1							identical	identical	identical	0
+10552	k4-s10552	19896	GCA_949750685.1	Vernicia montana	0	0						4705	outside	outside	outside	0
+10553	k4-s10553	19895	SRR18158673	Vernicia fordii	0	0							outside	outside	outside	0
+10554	k4-s10554	16252	ERR16918630	Reutealis trisperma	1	1							identical	identical	identical	0
+10555	k4-s10555	5727	ERR16922271	Deutzianthus tonkinensis	0	1							identical	missing	missing	0
+10556	k4-s10556	18710	ERR16917179_ERR7618572	Tapoides villamilii	0	1	s05989	4697	ERR7618572	Tapoides villamilii	1		identical	missing	missing	0
+10557	k4-s10557	5726	ERR16918652	Deutzianthus thyrsiflorus	1	1							identical	identical	identical	0
+10952	k4-s10952	6068	ERR5033195	Diploglottis campbellii	0	1	s03039	5580	ERR5033195	Diploglottis campbellii	1		identical	missing	missing	0
+10953	k4-s10953	6603	ERR14013502	Elattostachys microcarpa	0	0							outside	outside	outside	0
+10954	k4-s10954	6602	ERR5033287	Elattostachys apetala	0	1	s01110	5585	ERR5033287	Elattostachys apetala	1		identical	missing	missing	0
+10955	k4-s10955	15187	ERR5034645	Podonephelium homei	0	1	s01154	5640	ERR5034645	Podonephelium homei	1		different	missing	missing	0
+10956	k4-s10956	10489	ERR5033281	Lecaniodiscus cupanioides	0	1	s01122	5609	ERR5033281	Lecaniodiscus cupanioides	1		different	missing	missing	0
+10957	k4-s10957	634	ERR14013499	Alectryon connatus	0	0							outside	outside	outside	0
+10958	k4-s10958	633	ERR5033290	Alectryon carinatus	0	1	s01253	5547	ERR5033290	Alectryon carinatus	1		different	missing	missing	0
+10959	k4-s10959	19420	ERR5034648	Trigonachras postardanjeisin	0	1	s01108	5666	ERR5034648	Trigonachras postardanjeisin	1		identical	missing	missing	0
+10960	k4-s10960	9858	ERR5033206	Jagera javanica	0	1	s00970	5606	ERR5033206	Jagera javanica	1		identical	missing	missing	0
+10961	k4-s10961	9859	ERR14013505	Jagera pseudorhus	0	0							outside	outside	outside	0
+10962	k4-s10962	8452	SAMN39988516	Guioa pubescens	0	0							outside	outside	outside	0
+10963	k4-s10963	8451	ERR14013503	Guioa acutifolia	0	0							outside	outside	outside	0
+10964	k4-s10964	8453	ERR5034646	Guioa rhoifolia	0	1	s01113	5597	ERR5034646	Guioa rhoifolia	1		identical	missing	missing	0
+10965	k4-s10965	10628	ERR5084250	Lepidopetalum sp.	0	1	s01119	5616	ERR5084250	Lepidopetalum sp.	0		identical	missing	missing	0
+10966	k4-s10966	8240	ERR5084264	Gongrodiscus sp.	0	1	s04737	5595	ERR5084264	Gongrodiscus sp.	1		identical	missing	missing	0
+10967	k4-s10967	17015	ERR14013507	Sarcopteryx martyana	0	0							outside	outside	outside	0
+10968	k4-s10968	17016	ERR5034712	Sarcopteryx squamosa	0	1	s04736	5648	ERR5034712	Sarcopteryx squamosa	1		identical	missing	missing	0
+10969	k4-s10969	12268	ERR5033475	Mischarytera lautereriana	0	1	s04715	5627	ERR5033475	Mischarytera lautereriana	1		identical	missing	missing	0
+10970	k4-s10970	16482	ERR5033476	Rhysotoechia robertsonii	0	1	s04723	5646	ERR5033476	Rhysotoechia robertsonii	1		identical	missing	missing	0
+10971	k4-s10971	16481	ERR5034706	Rhysotoechia flavescens	0	1	s04721	5645	ERR5034706	Rhysotoechia flavescens	1		identical	missing	missing	0
+10972	k4-s10972	4352	ERR5033466	Cnesmocarpon dasyantha	0	1	s04698	5566	ERR5033466	Cnesmocarpon dasyantha	1		identical	missing	missing	0
+10973	k4-s10973	17021	ERR5033477	Sarcotoechia cuneata	0	1	s04724	5649	ERR5033477	Sarcotoechia cuneata	1		identical	missing	missing	0
+10974	k4-s10974	18354	ERR5033485	Storthocalyx chryseus	0	1	s04741	5656	ERR5033485	Storthocalyx chryseus	1		identical	missing	missing	0
+10975	k4-s10975	11685	ERR5084244	Matayba sp.	0	1	s03065	5625	ERR5084244	Matayba sp.	1		identical	missing	missing	0
+10976	k4-s10976	19154	ERR5033483	Toechima erythrocarpum	0	1	s04738	5664	ERR5033483	Toechima erythrocarpum	1		identical	missing	missing	0
+10977	k4-s10977	11684	SRR19237481	Matayba domingensis	0	0							outside	outside	outside	0
+10978	k4-s10978	14290	ERR5034704	Pentascyphus thyrsiflorus	0	1	s04718	5637	ERR5034704	Pentascyphus thyrsiflorus	1		identical	missing	missing	0
+10979	k4-s10979	5079	ERR5006129	Cupania rubiginosa	0	1	s00923	5569	ERR5006129	Cupania rubiginosa	1		different	missing	missing	0
+10980	k4-s10980	20052	ERR5033481	Vouarana guianensis	0	1	s04732	5673	ERR5033481	Vouarana guianensis	1		identical	missing	missing	0
+10981	k4-s10981	12317	ERR5034711	Molinaea sessilifolia	0	1	s04734	5629	ERR5034711	Molinaea sessilifolia	1		identical	missing	missing	0
+10982	k4-s10982	19126	ERR5034709	Tina tamatavensis	0	1	s04729	5663	ERR5034709	Tina tamatavensis	1		identical	missing	missing	0
+10983	k4-s10983	19125	ERR5236286	Tina coursii	1	1	s10457	5662	ERR5236286	Tina coursii	1		identical	identical	identical	0
+10984	k4-s10984	7374	ERR5033203	Eurycorymbus cavaleriei	0	1	s03069	5589	ERR5033203	Eurycorymbus cavaleriei	1		identical	missing	missing	0
+10985	k4-s10985	12269	ERR5033196	Mischocarpus pyriformis	0	1	s02855	5628	ERR5033196	Mischocarpus pyriformis	1		identical	missing	missing	0
+10986	k4-s10986	8246	ERR16918649	Gongrospermum philippinense	1	1							identical	identical	identical	0
+10987	k4-s10987	10622	ERR5034728	Lepidocupania arcuata	0	1	s04782	5613	ERR5034728	Lepidocupania arcuata	1		identical	missing	missing	0
+10988	k4-s10988	10624	ERR5034721	Lepidocupania squamosa	1	1	s04764	5615	ERR5034721	Lepidocupania squamosa	1		identical	identical	identical	0
+10989	k4-s10989	10623	ERR5034727	Lepidocupania lepidota	0	1	s04781	5614	ERR5034727	Lepidocupania lepidota	1		identical	missing	missing	0
+10990	k4-s10990	10605	ERR5034722	Lepiderema sericolignis	1	1	s04771	5612	ERR5034722	Lepiderema sericolignis	1		identical	identical	identical	0
+10991	k4-s10991	5871	ERR5034030	Dictyoneura obtusa	0	1	s06607	5576	ERR5034030	Dictyoneura obtusa	1		identical	missing	missing	0
+10992	k4-s10992	10604	ERR5033493	Lepiderema punctulata	1	1	s04770	5611	ERR5033493	Lepiderema punctulata	1		identical	identical	missing	0
+10993	k4-s10993	10603	ERR5034723	Lepiderema ixiocarpa	1	1	s04772	5610	ERR5034723	Lepiderema ixiocarpa	1		identical	identical	identical	0
+10994	k4-s10994	18582	ERR5033289	Synima cordierorum	0	1	s01101	5657	ERR5033289	Synima cordierorum	1		identical	missing	missing	0
+10995	k4-s10995	12823	ERR16921588	Neoarytera collina	1	1							identical	identical	identical	0
+10996	k4-s10996	1693	ERR5034624	Arytera litoralis	0	1	s03060	5553	ERR5034624	Arytera litoralis	1		identical	missing	missing	0
+10997	k4-s10997	1694	ERR14013500	Arytera pauciflora	0	0							outside	outside	outside	0
+10998	k4-s10998	3482	ERR5033465	Castanospora alphandii	0	1	s04696	5565	ERR5033465	Castanospora alphandii	1		identical	missing	missing	0
+10999	k4-s10999	5083	ERR5034720	Cupaniopsis trigonocarpa	1	1	s04763	5572	ERR5034720	Cupaniopsis trigonocarpa	1		identical	identical	identical	0
+11000	k4-s11000	5080	ERR5006157	Cupaniopsis anacardioides	0	1	s00856	5570	ERR5006157	Cupaniopsis anacardioides	1		different	missing	missing	0
+11001	k4-s11001	5082	ERR5033495	Cupaniopsis macropetala	0	1							different	missing	missing	0
+11002	k4-s11002	5081	ERR5033497	Cupaniopsis flagelliformis	0	1						5571	identical	missing	missing	0
+11525	k4-s11525	12529	ERR2040459	Muntingia calabura	0	0	s17023	5109	ERR2040459	Muntingia calabura	1		outside	outside	outside	0
+11584	k4-s11584	5389	ERR4180156	Cytinus sanguineus	0	1	s01306	4950	ERR4180156	Cytinus sanguineus	1		different	missing	missing	0
+12152	k4-s12152	5603	SRR22519343	Delpinophytum patagonicum	0	1	s30543	4107	SRR22519343	Delpinophytum patagonicum	1		outside	outside	outside	0
+12153	k4-s12153	10609	GCA_009757365.2	Lepidium campestre	0	0	s24577	4158	GCA_009757365.1	Lepidium campestre	0		outside	outside	outside	0
+12154	k4-s12154	10607	SRR22519501	Lepidium aretioides	1	1							outside	outside	outside	0
+12155	k4-s12155	10614	SRR28146411	Lepidium ruderale	0	0							outside	outside	outside	0
+12156	k4-s12156	10611	GCA_963920545.1	Lepidium didymum	0	0							outside	outside	outside	0
+12157	k4-s12157	10608	GCA_900406435.1	Lepidium aucheri	0	0							outside	outside	outside	0
+12158	k4-s12158	10613	SRR22519454	Lepidium latifolium	1	1							outside	outside	outside	0
+12159	k4-s12159	10615	ERR14980623	Lepidium virginicum	1	1							outside	outside	outside	0
+12160	k4-s12160	10610	ERR14929229	Lepidium coronopus	1	1							outside	outside	outside	0
+12161	k4-s12161	10606	GCA_900406405.1	Lepidium africanum	0	0							outside	outside	outside	0
+12162	k4-s12162	10612	ERR14929476	Lepidium graminifolium	1	1							outside	outside	outside	0
+13937	k4-s13937	1483	ERR5034291	Arctopus echinatus	1	1	s07584	51	ERR5034291	Arctopus echinatus	1		identical	missing	missing	0
+13938	k4-s13938	636	ERR5034284	Alepidea amatymbica	0	1	s07573	35	ERR5034284	Alepidea amatymbica	1		identical	missing	missing	0
+13939	k4-s13939	637	ERR5970515	Alepidea natalensis	0	1	s07572	36	ERR5970515	Alepidea natalensis	1		identical	missing	missing	0
+13940	k4-s13940	256	ERR5034334	Actinolema eryngioides	1	1	s11289	27	ERR5034334	Actinolema eryngioides	1		identical	identical	missing	0
+13941	k4-s13941	1823	ERR16919862	Astrantia maxima	1	1							identical	identical	identical	0
+13942	k4-s13942	1822	ERR16917903	Astrantia major	0	1							missing	missing	missing	0
+13943	k4-s13943	16946	ERR5034512	Sanicula epipactis	1	1	s10229	237	ERR5034512	Sanicula epipactis	1		identical	identical	missing	0
+13944	k4-s13944	16948	SRR8863735	Sanicula orthacantha	0	0							outside	outside	outside	0
+13945	k4-s13945	16947	GCA_041045065.1	Sanicula europaea	0	0							outside	outside	outside	0
+13946	k4-s13946	16945	GCA_043656405.1	Sanicula azorica	0	0							outside	outside	outside	0
+13947	k4-s13947	7056	SRR24322314	Eryngium foetidum	0	0							outside	outside	outside	0
+13948	k4-s13948	7057	ERR14013392	Eryngium vesiculosum	0	0							outside	outside	outside	0
+13949	k4-s13949	7053	GCA_032274865.1	Eryngium alpinum	0	0							outside	outside	outside	0
+13950	k4-s13950	7054	ERR5970588	Eryngium amorginum	1	1							identical	identical	identical	0
+13951	k4-s13951	7055	ERR14980857	Eryngium campestre	1	1							outside	outside	outside	0
+14042	k4-s14042	10495	ERR5034319	Lecokia cretica	1	1	s11259	166	ERR5034319	Lecokia cretica	1		identical	identical	missing	0
+14043	k4-s14043	17758	ERR5970522	Smyrnium perfoliatum	0	1	s07627	250	ERR5970522	Smyrnium perfoliatum	1		identical	missing	missing	0
+14044	k4-s14044	1172	ERR5034287	Anisotome haastii	0	1	s07577	44	ERR5034287	Anisotome haastii	1		identical	missing	missing	0
+14045	k4-s14045	158	ERR5034281	Aciphylla glacialis	0	1	s07569	26	ERR5034281	Aciphylla glacialis	1		identical	missing	missing	0
+14046	k4-s14046	8085	ERR14013131	Gingidia harveyana	0	0							outside	outside	outside	0
+14047	k4-s14047	8086	ERR5034508	Gingidia montana	1	1	s10221	133	ERR5034508	Gingidia montana	1		identical	identical	missing	0
+14048	k4-s14048	10862	ERR5034997	Lignocarpa carnosula	1	1	s10263	169	ERR5034997	Lignocarpa carnosula	1		identical	identical	identical	0
+14049	k4-s14049	17103	ERR16919838	Scandia rosifolia	1	1							identical	identical	identical	0
+16427	k4-s16427	8701	ERR7599378	Haptotrichion conicum	1	1	s27955	708	ERR7599378	Haptotrichion conicum	1		outside	outside	outside	0
+16428	k4-s16428	17224	SRR5237245	Schoenia filifolia	0	0	s21281	1041	SRR5237245	Schoenia filifolia	0		outside	outside	outside	0
+16429	k4-s16429	17223	ERR16917076_ERR7618464	Schoenia cassiniana	0	1	s05723	1040	ERR7618464	Schoenia cassiniana	1		identical	missing	missing	0
+17197	k4-s17197	13705	ERR10978344	Ourisia microphylla	0	1	s29467	2507	ERR10978344	Ourisia microphylla	1		identical	missing	missing	0
+17198	k4-s17198	13704	ERR7599603	Ourisia integrifolia	1	1	s28197	2506	ERR7599603	Ourisia integrifolia	1		outside	outside	outside	0
+17199	k4-s17199	11907	ERR16920261	Melosperma andicola	1	1							identical	identical	identical	0
+17200	k4-s17200	12420	ERR16920259	Monttea chilensis var. taltalensis	1	1							identical	identical	identical	0
+17201	k4-s17201	12419	ERR16919655	Monttea chilensis	1	1							identical	identical	identical	0
+17202	k4-s17202	2150	ERR16919652	Basistemon silvaticus	1	1							identical	identical	identical	0
+17203	k4-s17203	1103	ERR16919647	Angelonia campestris	1	1							identical	identical	identical	0
+17204	k4-s17204	1102	SRR17714362	Angelonia angustifolia	0	0							outside	outside	outside	0
+17205	k4-s17205	5485	ERR16919643	Darcya reliquiarum	1	1							identical	identical	identical	0
+17206	k4-s17206	11745	ERR16919649	Mecardonia grandiflora	1	1							identical	identical	identical	0
+17207	k4-s17207	11746	SRR7121950	Mecardonia procumbens	0	0							outside	outside	outside	0
+17208	k4-s17208	14552	ERR16919650	Philcoxia bahiensis	1	1							identical	identical	identical	0
+17209	k4-s17209	10375	ERR16919641	Lapaea cipoensis	1	1							identical	identical	identical	0
+17210	k4-s17210	8349	ERR14980803	Gratiola officinalis	1	1							outside	outside	outside	0
+17211	k4-s17211	8350	ERR7599756	Gratiola pubescens	1	1	s26455	2499	ERR7599756	Gratiola pubescens	1		outside	outside	outside	0
+17212	k4-s17212	7676	ERR16920260	Fonkia uliginosa	1	1							identical	identical	identical	0
+17213	k4-s17213	3992	ERR16919740	Chodaphyton ericifolium	0	1							identical	missing	missing	0
+17214	k4-s17214	2020	SRR2826837	Bacopa monnieri	0	0	s31656	2486	SRR2826837	Bacopa monnieri	0		outside	outside	outside	0
+17215	k4-s17215	2019	ERR14013409	Bacopa floribunda	0	0							outside	outside	outside	0
+17216	k4-s17216	2017	ERR16919657	Bacopa aubletiana	1	1							identical	identical	identical	0
+17217	k4-s17217	2247	ERR16919659	Benjaminia reflexa	1	1							identical	identical	identical	0
+17218	k4-s17218	2018	ERR2040602	Bacopa caroliniana	0	0	s17155	2485	ERR2040602	Bacopa caroliniana	1		outside	outside	outside	0
+17219	k4-s17219	18898	ERR16919648	Tetraulacium veroniciforme	1	1							identical	identical	identical	0
+17220	k4-s17220	17326	DRR046923	Scoparia dulcis	0	0	s20951	2514	DRR046923	Scoparia dulcis	0		outside	outside	outside	0
+17221	k4-s17221	3872	ERR16919653	Cheilophyllum radicans	1	1							identical	identical	identical	0
+17222	k4-s17222	10807	ERR16919680	Leucospora multifida	1	1							identical	identical	identical	0
+17223	k4-s17223	17161	ERR16919658	Schistophragma mexicanum	1	1							identical	identical	identical	0
+17224	k4-s17224	17162	ERR16919800	Schistophragma polystachyum	1	1							identical	identical	identical	0
+17225	k4-s17225	323	ERR7599912	Adenosma glutinosa	1	1	s22177	2480	ERR7599912	Adenosma glutinosa	1		outside	outside	outside	0
+17226	k4-s17226	18194	ERR7599753	Stemodia florulenta	1	1	s26409	2516	ERR7599753	Stemodia florulenta	1		outside	outside	outside	0
+17227	k4-s17227	19667	ERR16919644	Umbraria microphylla	1	1							identical	identical	identical	0
+17228	k4-s17228	11691	ERR16921716	Matourea sp.	0	1							identical	missing	missing	0
+17229	k4-s17229	19262	ERR16919682	Trapella sinensis	1	1							identical	identical	identical	0
+17230	k4-s17230	10898	ERR7776843	Limnophila sp.	1	1	s26525	2503	ERR7776843	Limnophila sp.	1		outside	outside	outside	0
+17231	k4-s17231	5583	ERR16919660	Deinostema violacea	1	1							identical	identical	identical	0
+17232	k4-s17232	9443	ERR16919656	Hydrotriche hottoniiflora	1	1							identical	identical	identical	0
+17233	k4-s17233	6252	ERR7599905	Dopatrium junceum	1	1	s22765	2496	ERR7599905	Dopatrium junceum	1		outside	outside	outside	0
+17234	k4-s17234	16773	ERR10978459	Russelia sarmentosa	0	1	s29941	2513	ERR10978459	Russelia sarmentosa	1		identical	missing	missing	0
+17235	k4-s17235	18870	ERR16919661	Tetranema roseum	1	1							identical	identical	identical	0
+17236	k4-s17236	10045	ERR16919663	Keckiella lemmonii	1	1							identical	identical	identical	0
+17237	k4-s17237	19173	ERR16919741	Tonella tenella	1	1							identical	identical	identical	0
+17238	k4-s17238	4483	SRR14514728	Collinsia rattanii	0	0							outside	outside	outside	0
+17239	k4-s17239	4482	SRR611170	Collinsia linearis	0	0	s20189	2492	SRR611170	Collinsia linearis	0		outside	outside	outside	0
+17240	k4-s17240	3885	ERR16921717	Chelone glabra	1	1							identical	identical	identical	0
+17241	k4-s17241	13105	ERR16919798	Nothochelone nemorosa	1	1							identical	identical	identical	0
+17242	k4-s17242	14244	SRR7866877	Penstemon fruticosus var. scouleri	0	0							outside	outside	outside	0
+17243	k4-s17243	14245	GCA_030819805.1	Penstemon newberryi var. newberryi	0	0							outside	outside	outside	0
+17244	k4-s17244	14242	GCA_034814905.1	Penstemon davidsonii	0	0							outside	outside	outside	0
+17245	k4-s17245	14248	GCA_046254845.1	Penstemon smallii	0	0							outside	outside	outside	0
+17246	k4-s17246	14249	SRR7866872	Penstemon virens	0	0							outside	outside	outside	0
+17247	k4-s17247	14246	SRR7866873	Penstemon procerus	0	0	s30877	2509	SRR7866873	Penstemon procerus	0		outside	outside	outside	0
+17248	k4-s17248	14247	GCA_044231535.1	Penstemon roseus	0	0							outside	outside	outside	0
+17249	k4-s17249	14241	SRR7866832	Penstemon barbatus	0	0	s30875	2508	SRR7866832	Penstemon barbatus	0		outside	outside	outside	0
+17250	k4-s17250	14243	SRR28928306	Penstemon eatonii	0	0							outside	outside	outside	0
+17251	k4-s17251	981	ERR16919794	Anarrhinum bellidifolium	1	1						2481	identical	identical	identical	0
+17252	k4-s17252	12703	ERR16919795	Nanorrhinum heterophyllum	1	1							identical	identical	identical	0
+17253	k4-s17253	10104	ERR14980893	Kickxia spuria	1	1							outside	outside	outside	0
+17254	k4-s17254	10103	ERR9230255	Kickxia elatine	1	1	s29509	2501	ERR9230255	Kickxia elatine	1		identical	identical	identical	0
+17255	k4-s17255	17272	ERR16919639	Schweinfurthia pedicellata	1	1							identical	identical	identical	0
+17256	k4-s17256	15737	ERR16919679	Pseudorontium cyathiferum	1	1							identical	identical	identical	0
+17257	k4-s17257	7871	ERR16919640	Galvezia fruticosa	1	1							identical	identical	identical	0
+17258	k4-s17258	1696	ERR16919664	Asarina procumbens	1	1							identical	identical	identical	0
+17259	k4-s17259	7797	ERR16908756	Gadoria falukei	1	1							outside	outside	outside	0
+17260	k4-s17260	5215	GCA_965199525.1	Cymbalaria muralis	0	0						2493	outside	outside	outside	0
+17261	k4-s17261	16357	ERR16919665	Rhodochiton atrosanguineus	1	1							identical	identical	identical	0
+17262	k4-s17262	11332	ERR16919646	Mabrya acerifolia	1	1							identical	identical	identical	0
+17263	k4-s17263	11133	ERR16919651	Lophospermum erubescens	1	1							identical	identical	identical	0
+17264	k4-s17264	9229	ERR16919796	Holmgrenanthe petrophila	1	1							identical	identical	identical	0
+17265	k4-s17265	6851	ERR16919678	Epixiphium wislizeni	1	1							identical	identical	identical	0
+17266	k4-s17266	11709	ERR16919645	Maurandella antirrhiniflora	1	1							identical	identical	identical	0
+17267	k4-s17267	11710	ERR16919738	Maurandya scandens	1	1							identical	identical	identical	0
+17268	k4-s17268	10920	ERR16919667	Linaria canadensis	1	1							identical	identical	identical	0
+17269	k4-s17269	10921	ERR10978364	Linaria triphylla	1	1	s29559	2504	ERR10978364	Linaria triphylla	1		identical	identical	identical	0
+17270	k4-s17270	10922	GCA_948329865.1	Linaria vulgaris	0	0							outside	outside	outside	0
+17271	k4-s17271	3749	ERR14981224	Chaenorhinum minus	1	1							outside	outside	outside	0
+17272	k4-s17272	611	ERR16919737	Albraunia fugax	1	1							identical	identical	identical	0
+17273	k4-s17273	9247	ERR16919666	Holzneria microcentron	1	1							identical	identical	identical	0
+17274	k4-s17274	3751	ERR11484048	Chaenorhinum villosum	0	0	s30623	2491	ERR11484048	Chaenorhinum villosum	1		outside	outside	outside	0
+17275	k4-s17275	3750	ERR9230278	Chaenorhinum origanifolium subsp. crassifolium	0	1	s29781	2490	ERR9230278	Chaenorhinum origanifolium subsp. crassifolium	1		identical	missing	missing	0
+17276	k4-s17276	1295	SRR27277266	Antirrhinum majus	0	0						2483	outside	outside	outside	0
+17277	k4-s17277	1294	ERR2040601	Antirrhinum braun-blanquetii	0	0	s18447	2482	ERR2040601	Antirrhinum braun-blanquetii	0		outside	outside	outside	0
+17278	k4-s17278	12274	GCA_946800315.1	Misopates orontium	0	0							outside	outside	outside	0
+17279	k4-s17279	12273	ERR16919642	Misopates marraicum	1	1							identical	identical	identical	0
+17280	k4-s17280	83	ERR16919671	Acanthorrhinum ramosissimum	1	1							identical	identical	identical	0
+17281	k4-s17281	15709	ERR16919638	Pseudomisopates rivas-martinezii	1	1							identical	identical	identical	0
+17282	k4-s17282	16837	ERR16919668	Sairocarpus multiflorus	1	1							identical	identical	identical	0
+17283	k4-s17283	7872	ERR16919799	Gambelia speciosa	1	1							identical	identical	identical	0
+17284	k4-s17284	12860	ERR16919669	Neogaerrhinum filipes	1	1							identical	identical	identical	0
+17285	k4-s17285	9331	ERR16919797	Howelliella ovata	1	1							identical	identical	identical	0
+17286	k4-s17286	12314	ERR16919801	Mohavea confertiflora	1	1							identical	identical	identical	0
+17287	k4-s17287	12313	ERR16919670	Mohavea breviflora	1	1							identical	identical	identical	0
+17288	k4-s17288	17581	ERR10978462	Sibthorpia repens	0	1	s29957	2515	ERR10978462	Sibthorpia repens	1		identical	missing	missing	0
+17289	k4-s17289	6650	ERR16919672	Ellisiophyllum pinnatum	1	1							identical	identical	identical	0
+17290	k4-s17290	9184	ERR9230256	Hippuris vulgaris	0	1	s29513	2500	ERR9230256	Hippuris vulgaris	1		identical	missing	missing	0
+17291	k4-s17291	3039	DRR237632	Callitriche japonica	0	0							outside	outside	outside	0
+17292	k4-s17292	3043	DRR151763	Callitriche terrestris	0	0							outside	outside	outside	0
+17293	k4-s17293	3041	DRR151744	Callitriche palustris	0	0	s20095	2487	DRR151744	Callitriche palustris	0		outside	outside	outside	0
+17294	k4-s17294	3040	GCA_965117245.1	Callitriche obtusangula	0	0							outside	outside	outside	0
+17295	k4-s17295	3042	DRR237631	Callitriche stagnalis	0	0						2488	outside	outside	outside	0
+17296	k4-s17296	3210	ERR10978398	Campylanthus parviflorus	1	1	s29683	2489	ERR10978398	Campylanthus parviflorus	1		identical	identical	identical	0
+17297	k4-s17297	8137	SRR11906423	Globularia bisnagarica	0	0	s20403	2498	SRR11906423	Globularia bisnagarica	0		outside	outside	outside	0
+17298	k4-s17298	15413	ERR16919654	Poskea socotrana	1	1							identical	identical	identical	0
+17299	k4-s17299	15412	ERR16919739	Poskea africana	1	1						2512	identical	identical	identical	0
+17300	k4-s17300	1441	ERR10978438	Aragoa lucidula	0	1	s29861	2484	ERR10978438	Aragoa lucidula	1		identical	missing	missing	0
+17301	k4-s17301	1440	GCA_036897905.1	Aragoa cleefii	0	0							outside	outside	outside	0
+17302	k4-s17302	1439	GCA_036897925.1	Aragoa abietina	0	0							outside	outside	outside	0
+17303	k4-s17303	11040	SRR12009683	Littorella uniflora	0	0						2505	outside	outside	outside	0
+17304	k4-s17304	14980	GCA_028659135.1	Plantago lanceolata	0	0							outside	outside	outside	0
+17305	k4-s17305	14983	GCA_028274465.1	Plantago ovata	0	0							outside	outside	outside	0
+17306	k4-s17306	14978	GCA_049176755.1	Plantago coronopus	0	0							outside	outside	outside	0
+17307	k4-s17307	14982	ERR2040597	Plantago maritima	0	0	s18435	2510	ERR2040597	Plantago maritima	1		outside	outside	outside	0
+17308	k4-s17308	14985	ERR2040598	Plantago virginica	0	0	s17907	2511	ERR2040598	Plantago virginica	1		outside	outside	outside	0
+17309	k4-s17309	14984	SRR6434971	Plantago rugelii	0	0							outside	outside	outside	0
+17310	k4-s17310	14979	SRR13060788	Plantago depressa	0	0							outside	outside	outside	0
+17311	k4-s17311	14981	GCA_026545765.1	Plantago major	0	0							outside	outside	outside	0
+17312	k4-s17312	6961	ERR16917898	Erinus alpinus	0	1						2497	missing	missing	missing	0
+17313	k4-s17313	5928	SRR25582084	Digitalis purpurea	0	0						2495	outside	outside	outside	0
+17314	k4-s17314	5926	SRR8895219	Digitalis ferruginea	0	0	s31657	2494	SRR8895219	Digitalis ferruginea	0		outside	outside	outside	0
+17315	k4-s17315	5927	ERR14981297	Digitalis lutea	1	1							outside	outside	outside	0
+17316	k4-s17316	10326	ERR9230260	Lagotis integrifolia	1	1	s29571	2502	ERR9230260	Lagotis integrifolia	1		identical	identical	identical	0
+17317	k4-s17317	10325	ERR16919825	Lagotis globosa	1	1							identical	identical	identical	0
+17318	k4-s17318	10324	ERR16919824	Lagotis glauca	1	1							identical	identical	identical	0
+17319	k4-s17319	19922	ERR10978467	Veronicastrum sibiricum	0	1	s29975	2520	ERR10978467	Veronicastrum sibiricum	1		identical	missing	missing	0
+17320	k4-s17320	17346	ERR16919675	Scrofella chinensis	1	1							identical	identical	identical	0
+17321	k4-s17321	20217	ERR16919676	Wulfeniopsis amherstiana	1	1							identical	identical	identical	0
+17322	k4-s17322	10037	ERR16919674	Kashmiria himalaica	1	1							identical	identical	identical	0
+17323	k4-s17323	12898	ERR16919673	Neopicrorhiza scrophulariiflora	1	1							identical	identical	identical	0
+17324	k4-s17324	13810	ERR16919826	Paederota bonarota	1	1							identical	identical	identical	0
+17325	k4-s17325	13811	ERR16919677	Paederota lutea	1	1							identical	identical	identical	0
+17326	k4-s17326	19914	GCA_965198585.1	Veronica scutellata	0	0							outside	outside	outside	0
+17327	k4-s17327	19910	ERR14981244	Veronica officinalis	1	1							outside	outside	outside	0
+17328	k4-s17328	19920	ERR14929593	Veronica urticifolia	1	1							outside	outside	outside	0
+17329	k4-s17329	19916	ERR14929272	Veronica spicata	1	1							outside	outside	outside	0
+17330	k4-s17330	19915	GCA_964197965.1	Veronica serpyllifolia	0	0							outside	outside	outside	0
+17331	k4-s17331	19903	GCA_965198525.1	Veronica anagallis-aquatica	0	0							outside	outside	outside	0
+17332	k4-s17332	19919	GCA_964188015.1	Veronica triphyllos	0	0							outside	outside	outside	0
+17333	k4-s17333	19918	SRR3491906	Veronica trichadena	0	0	s25083	2519	SRR3491906	Veronica trichadena	0		outside	outside	outside	0
+17334	k4-s17334	19905	SRR3491908	Veronica cymbalaria	0	0	s21079	2517	SRR3491908	Veronica cymbalaria	0		outside	outside	outside	0
+17335	k4-s17335	19911	SRR3491905	Veronica panormitana	0	0							outside	outside	outside	0
+17336	k4-s17336	19908	ERR16919827	Veronica mexicana	1	1							identical	identical	identical	0
+17337	k4-s17337	19904	GCA_964211895.1	Veronica arvensis	0	0							outside	outside	outside	0
+17338	k4-s17338	19921	GCA_964059225.1	Veronica verna	0	0							outside	outside	outside	0
+17339	k4-s17339	19906	ERR7599797	Veronica decorosa	1	1	s26637	2518	ERR7599797	Veronica decorosa	1		outside	outside	outside	0
+17340	k4-s17340	19907	SRR14008679	Veronica macrocarpa	0	0							outside	outside	outside	0
+17341	k4-s17341	19909	SRR14008675	Veronica ochracea	0	0							outside	outside	outside	0
+17342	k4-s17342	19917	ERR14929451	Veronica teucrium	1	1							outside	outside	outside	0
+17343	k4-s17343	19912	GCA_965211895.1	Veronica persica	0	0							outside	outside	outside	0
+17344	k4-s17344	19913	ERR14981030	Veronica polita	1	1							outside	outside	outside	0
+17345	k4-s17345	18195	ERR7619485	Stemodiopsis rivae	1	1	s07709	2396	ERR7619485	Stemodiopsis rivae	1		identical	identical	identical	0
+17346	k4-s17346	9741	ERR7619457	Isabelcristinia aromatica	0	1	s08055	2386	ERR7619457	Isabelcristinia aromatica	1		identical	missing	missing	0
+17347	k4-s17347	4906	ERR7619482	Crepidorhopalon schweinfurthii	1	1	s07705	2384	ERR7619482	Crepidorhopalon schweinfurthii	1		identical	identical	identical	0
+17348	k4-s17348	8734	ERR16920825	Hartliella capitata	1	1							identical	identical	identical	0
+17349	k4-s17349	17321	ERR7619477	Scolophyllum ilicifolium	1	1	s07698	2395	ERR7619477	Scolophyllum ilicifolium	1		identical	identical	identical	0
+17350	k4-s17350	10941	ERR7619487	Lindernia dubia	1	1	s07711	2387	ERR7619487	Lindernia dubia	1		identical	identical	identical	0
+17351	k4-s17351	10943	SRR13060765	Lindernia procumbens	0	0							outside	outside	outside	0
+17352	k4-s17352	8919	ERR7619479	Hemiarrhena plantaginea	1	1						2385	identical	identical	identical	0
+17353	k4-s17353	12077	ERR7619480	Micranthemum umbrosum	1	1	s07703	2392	ERR7619480	Micranthemum umbrosum	1		identical	identical	identical	0
+17354	k4-s17354	12075	ERR7619481	Micranthemum callitrichoides	1	1	s07704	2390	ERR7619481	Micranthemum callitrichoides	1		identical	identical	identical	0
+17355	k4-s17355	12076	ERR7619478	Micranthemum micranthemoides	1	1	s07700	2391	ERR7619478	Micranthemum micranthemoides	1		identical	identical	identical	0
+17356	k4-s17356	20333	ERR16922534	Yamazakia viscosa	1	1							identical	different	different	1
+17357	k4-s17357	19184	SRR11994233	Torenia crustacea	0	0							outside	outside	outside	0
+17358	k4-s17358	14786	ERR7619486	Pierranthus capitatus	1	1	s07710	2394	ERR7619486	Pierranthus capitatus	1		identical	identical	identical	0
+17359	k4-s17359	19186	ERR4180071	Torenia hookeri	0	1	s01081	2399	ERR4180071	Vandellia hookeri	1		different	missing	missing	0
+17360	k4-s17360	19183	SRR29225315	Torenia concolor	0	0							outside	outside	outside	0
+17361	k4-s17361	19185	SRR8449830	Torenia fournieri	0	0	s25007	2397	SRR8449830	Torenia fournieri	0		outside	outside	outside	0
+17362	k4-s17362	19187	SRR11934228	Torenia violacea	0	0	s21049	2398	SRR11934228	Torenia violacea	0		outside	outside	outside	0
+17363	k4-s17363	1628	ERR7599823	Artanema fimbriatum	1	1	s22183	2379	ERR7599823	Artanema fimbriatum	1		outside	outside	outside	0
+17364	k4-s17364	14776	SRR5942165	Picria fel-terrae	0	0	s31643	2393	SRR5942165	Picria fel-terrae	0		outside	outside	outside	0
+17365	k4-s17365	2524	ERR7599788	Bonnaya cowiei	1	1	s26485	2381	ERR7599788	Bonnaya cowiei	1		outside	outside	outside	0
+17366	k4-s17366	2525	SRR11994220	Bonnaya ruelloides	0	0	s23785	2382	SRR11994220	Bonnaya ruelloides	0		outside	outside	outside	0
+17367	k4-s17367	19811	ERR16920826	Vandellia diffusa	1	1							identical	identical	identical	0
+17368	k4-s17368	19812	GCA_028392965.1	Vandellia subracemosa	0	0							outside	outside	outside	0
+17369	k4-s17369	10944	SRR7760829	Linderniella brevidens	0	0	s31642	2389	SRR7760829	Linderniella brevidens	0		outside	outside	outside	0
+17370	k4-s17370	10942	ERR7619483	Lindernia intrepida	1	1	s07706	2388	ERR7619483	Lindernia intrepida	1		identical	identical	identical	0
+17371	k4-s17371	20332	ERR16922533	Yamazakia pusilla	1	1							identical	different	different	1
+17372	k4-s17372	4867	GCA_027422505.1	Craterostigma plantagineum	0	0						2383	outside	outside	outside	0
+17373	k4-s17373	2898	ERR2040557	Byblis gigantea	0	0	s17381	2118	ERR2040557	Byblis gigantea	1		outside	outside	outside	0
+17374	k4-s17374	3841	ERR12712724	Charadrophila capensis	1	1	s29895	2566	ERR12712724	Charadrophila capensis	1		identical	identical	identical	0
+17375	k4-s17375	8622	SRR11994238	Halleria lucida	0	0	s20443	2568	SRR11994238	Halleria lucida	0		outside	outside	outside	0
+17376	k4-s17376	13159	ERR10978468	Nuxia oppositifolia	1	1	s29977	2570	ERR10978468	Nuxia oppositifolia	1		identical	identical	identical	0
+17377	k4-s17377	9806	ERR10978401	Ixianthes retzioides	1	1							identical	identical	identical	0
+17378	k4-s17378	985	ERR10978406	Anastrabe integerrima	1	1	s29707	2563	ERR10978406	Anastrabe integerrima	1		identical	identical	identical	0
+17379	k4-s17379	2615	SRR11994209	Bowkeria verticillata	0	0	s20069	2564	SRR11994209	Bowkeria verticillata	0		outside	outside	outside	0
+17380	k4-s17380	18982	ERR10978400	Thesmophora scopulosa	1	1	s29693	2573	ERR10978400	Thesmophora scopulosa	1		identical	identical	identical	0
+17381	k4-s17381	18313	ERR4180040	Stilbe ericoides	1	1	s00738	2572	ERR4180040	Stilbe ericoides	1		identical	missing	missing	0
+17382	k4-s17382	3218	ERR10978402	Campylostachys cernua	1	1	s29697	2565	ERR10978402	Campylostachys cernua	1		identical	identical	identical	0
+17383	k4-s17383	16251	ERR10978399	Retzia capensis	1	1	s29689	2571	ERR10978399	Retzia capensis	1		identical	identical	identical	0
+17384	k4-s17384	7401	ERR10978445	Euthystachys abbreviata	1	1	s29887	2567	ERR10978445	Euthystachys abbreviata	1		identical	identical	identical	0
+17385	k4-s17385	10173	ERR10978447	Kogelbergia verticillata	1	1	s29891	2569	ERR10978447	Kogelbergia verticillata	1		identical	identical	identical	0
+17386	k4-s17386	14207	ERR9230266	Peliostomum leucorrhizum	0	1	s29719	2552	ERR9230266	Peliostomum leucorrhizum	1		missing	missing	missing	0
+17387	k4-s17387	1276	EJBY	Anticharis glandulosa	0	0	s17283	2530	ERR2040607	Anticharis glandulosa	0		outside	outside	outside	0
+17388	k4-s17388	1404	SRR14192991	Aptosimum arenarium	0	0							outside	outside	outside	0
+17389	k4-s17389	1405	ERR9230265	Aptosimum indivisum	1	1	s29717	2531	ERR9230265	Aptosimum indivisum	1		missing	missing	missing	0
+17390	k4-s17390	16125	ERR16920838	Ranopisoa rakotosonii	1	1							identical	identical	identical	0
+17391	k4-s17391	1070	ERR16920829	Androya decaryi	1	1							identical	identical	identical	0
+17392	k4-s17392	3281	ERR16920654	Capraria biflora	1	1							identical	identical	identical	0
+17393	k4-s17393	6888	ERR16921477	Eremogeton grandiflorus	1	1							identical	identical	identical	0
+17394	k4-s17394	10792	ERR16921052	Leucophyllum zygophyllum	1	1							identical	identical	identical	0
+17395	k4-s17395	10791	SRR11820727	Leucophyllum frutescens	0	0							outside	outside	outside	0
+17396	k4-s17396	6899	ERR7599577	Eremophila violacea	1	1	s28133	2537	ERR7599577	Diocirea violacea	1		outside	outside	outside	0
+17397	k4-s17397	6897	SRR10914584	Eremophila lucida	0	0							outside	outside	outside	0
+17398	k4-s17398	6898	ERR1249549	Eremophila serrulata	0	0	s25141	2540	ERR1249549	Eremophila serrulata	0		outside	outside	outside	0
+17399	k4-s17399	6896	SRR10914586	Eremophila denticulata	0	0	s20349	2539	SRR10914586	Eremophila denticulata	0		outside	outside	outside	0
+17400	k4-s17400	2528	ERR16920832	Bontia daphnoides	1	1							identical	identical	identical	0
+17401	k4-s17401	12572	ERR7618772	Myoporum montanum	0	1	s06585	2549	ERR7618772	Myoporum montanum	1		identical	missing	missing	0
+17402	k4-s17402	12574	SRR14192995	Myoporum tetrandrum	0	0							outside	outside	outside	0
+17403	k4-s17403	12570	SRR14192958	Myoporum bontioides	0	0							outside	outside	outside	0
+17404	k4-s17404	12571	ERR14013260	Myoporum brevipes	0	0							outside	outside	outside	0
+17405	k4-s17405	12573	ERR14013002	Myoporum parvifolium	0	0							outside	outside	outside	0
+17406	k4-s17406	749	ERR9230291	Alonsoa meridionalis	0	1	s29955	2529	ERR9230291	Alonsoa meridionalis	1		identical	missing	missing	0
+17407	k4-s17407	750	SRR14193016	Alonsoa unilabiata	0	0							outside	outside	outside	0
+17408	k4-s17408	5846	ERR16920834	Diclis tenella	1	1							identical	identical	identical	0
+17409	k4-s17409	8931	ERR9230273	Hemimeris racemosa	1	1	s29745	2544	ERR9230273	Hemimeris sabulosa	1		missing	missing	missing	0
+17410	k4-s17410	5777	SRR12002084	Diascia barberae	0	0	s20281	2536	SRR12002084	Diascia barberae	0		outside	outside	outside	0
+17411	k4-s17411	12811	ERR9230276	Nemesia affinis	1	1	s29757	2550	ERR9230276	Nemesia affinis	1		missing	missing	missing	0
+17412	k4-s17412	12812	ERR16917892	Nemesia fruticans	0	1							missing	missing	missing	0
+17413	k4-s17413	18769	ERR12712723	Teedia lucida	1	1	s29701	2559	ERR12712723	Teedia lucida	1		different	missing	missing	0
+17414	k4-s17414	14647	SRR11906424	Phygelius capensis	0	0	s20813	2553	SRR11906424	Phygelius capensis	0		outside	outside	outside	0
+17415	k4-s17415	14646	SRR14192971	Phygelius aequalis	0	0							outside	outside	outside	0
+17416	k4-s17416	7737	ERR10978410	Freylinia undulata	0	1	s29723	2541	ERR10978410	Freylinia undulata	1		identical	missing	missing	0
+17417	k4-s17417	13284	SRR14192975	Oftia glabra	0	0							outside	outside	outside	0
+17418	k4-s17418	13283	ERR10978408	Oftia africana	1	1	s29711	2551	ERR10978408	Oftia africana	1		different	missing	missing	0
+17419	k4-s17419	8228	ERR16921076	Gomphostigma virgatum	1	1						2542	identical	identical	identical	0
+17420	k4-s17420	2820	SRR12034786	Buddleja loricata	0	0							outside	outside	outside	0
+17421	k4-s17421	2821	SRR11679631	Buddleja officinalis	0	0							outside	outside	outside	0
+17422	k4-s17422	2818	SRR10305034	Buddleja alternifolia	0	0							outside	outside	outside	0
+17423	k4-s17423	2822	ERR3487366	Buddleja sp.	0	0	s17413	2533	ERR3487366	Buddleja sp.	1		outside	outside	outside	0
+17424	k4-s17424	2819	ERR2040608	Buddleja lindleyana	0	0	s18393	2532	ERR2040608	Buddleja lindleyana	1		outside	outside	outside	0
+17425	k4-s17425	3203	ERR16920177	Camptoloma rotundifolium	1	1							identical	identical	identical	0
+17426	k4-s17426	1228	ERR16920830	Antherothamnus pearsonii	1	1							identical	identical	identical	0
+17427	k4-s17427	2136	ERR16920831	Barthlottia madagascariensis	1	1							identical	identical	identical	0
+17428	k4-s17428	11581	ERR16921888	Manuleopsis dinteri	1	1							identical	identical	identical	0
+17429	k4-s17429	17349	ERR14929402	Scrophularia oblongifolia	1	1							outside	outside	outside	0
+17430	k4-s17430	17347	SRR14192988	Scrophularia arguta	0	0							outside	outside	outside	0
+17431	k4-s17431	17348	SRR11906425	Scrophularia nodosa	0	0	s31659	2556	SRR11906425	Scrophularia nodosa	0		outside	outside	outside	0
+17432	k4-s17432	17350	SRR9110575	Scrophularia wattii	0	0						2557	outside	outside	outside	0
+17433	k4-s17433	19877	SIBR	Verbascum arcturus	0	0	s18051	2560	ERR2040606	Verbascum arcturus	1		outside	outside	outside	0
+17434	k4-s17434	19883	ERR3487365	Verbascum sp.	0	0	s18407	2561	ERR3487365	Verbascum sp.	0		outside	outside	outside	0
+17435	k4-s17435	19878	ERR14981331	Verbascum chaixii	1	1							outside	outside	outside	0
+17436	k4-s17436	19881	GCA_964305475.1	Verbascum nigrum	0	0							outside	outside	outside	0
+17437	k4-s17437	19885	SRR14192985	Verbascum virgatum	0	0							outside	outside	outside	0
+17438	k4-s17438	19882	ERR14929341	Verbascum phlomoides	1	1							outside	outside	outside	0
+17439	k4-s17439	19880	ERR14981195	Verbascum lychnitis	1	1							outside	outside	outside	0
+17440	k4-s17440	19884	GCA_963669365.1	Verbascum thapsus	0	0							outside	outside	outside	0
+17441	k4-s17441	19879	ERR14981032	Verbascum densiflorum	1	1							outside	outside	outside	0
+17442	k4-s17442	9873	SRR14192992	Jamesbrittenia heucherifolia	0	0							outside	outside	outside	0
+17443	k4-s17443	9872	ERR9230275	Jamesbrittenia foliolosa	1	1	s29755	2545	ERR9230275	Jamesbrittenia foliolosa	1		missing	missing	missing	0
+17444	k4-s17444	10915	ERR16919681	Limosella africana	1	1							identical	identical	identical	0
+17445	k4-s17445	11291	ERR9230268	Lyperia tristis	1	1	s29725	2546	ERR9230268	Lyperia tristis	1		missing	missing	missing	0
+17446	k4-s17446	11290	SRR14192978	Lyperia antirrhinoides	0	0							outside	outside	outside	0
+17447	k4-s17447	18503	ERR16920986	Sutera foetida	1	1							identical	identical	identical	0
+17448	k4-s17448	3753	SRR14192983	Chaenostoma patrioticum	0	0							outside	outside	outside	0
+17449	k4-s17449	3754	ERR9230264	Chaenostoma revolutum	0	1	s29713	2534	ERR9230264	Chaenostoma revolutum	1		missing	missing	missing	0
+17450	k4-s17450	3752	SRR14192979	Chaenostoma glabratum	0	0							outside	outside	outside	0
+17451	k4-s17451	11579	SRR14192969	Manulea gariesiana	0	0							outside	outside	outside	0
+17452	k4-s17452	11578	ERR10978403	Manulea diandra	1	1	s29699	2547	ERR10978403	Manulea diandra	1		different	missing	missing	0
+17453	k4-s17453	11577	SRR14193008	Manulea annua	0	0							outside	outside	outside	0
+17454	k4-s17454	11580	SRR14192993	Manulea pusilla	0	0							outside	outside	outside	0
+17455	k4-s17455	19395	ERR16920840	Trieenea glutinosa	1	1							identical	identical	identical	0
+17456	k4-s17456	8759	ERR10978409	Hebenstretia dentata	1	1	s29715	2543	ERR10978409	Hebenstretia dentata	1		different	missing	missing	0
+17457	k4-s17457	6131	SRR14193014	Dischisma clandestinum	0	0							outside	outside	outside	0
+17458	k4-s17458	6130	ERR9230272	Dischisma ciliatum	0	1	s29743	2538	ERR9230272	Dischisma ciliatum	1		missing	missing	missing	0
+17459	k4-s17459	3893	ERR16920833	Chenopodiopsis retrorsa	1	1							identical	identical	identical	0
+17460	k4-s17460	3892	SRR14192972	Chenopodiopsis hirta	0	0							outside	outside	outside	0
+17461	k4-s17461	19396	SRR14192997	Trieenea taylorii	0	0							outside	outside	outside	0
+17462	k4-s17462	15744	ERR10978411	Pseudoselago serrata	1	1	s29729	2555	ERR10978411	Pseudoselago serrata	1		missing	identical	missing	0
+17463	k4-s17463	20360	ERR10978367	Zaluzianskya ovata	0	1	s29575	2562	ERR10978367	Zaluzianskya ovata	1		identical	missing	missing	0
+17464	k4-s17464	18401	ERR16920839	Strobilopsis wrightii	1	1							identical	identical	identical	0
+17465	k4-s17465	8165	SRR14192967	Glumicalyx nutans	0	0							outside	outside	outside	0
+17466	k4-s17466	11846	ERR16920837	Melanospermum transvaalense	1	1							identical	identical	identical	0
+17467	k4-s17467	18887	SRR14192998	Tetraselago natalensis	0	0							outside	outside	outside	0
+17468	k4-s17468	18888	ERR16921077	Tetraselago wilmsii	1	1							identical	identical	identical	0
+17469	k4-s17469	14698	SRR14193003	Phyllopodium cuneifolium	0	0							outside	outside	outside	0
+17470	k4-s17470	15270	ERR10978405	Polycarena aurea	1	1	s29705	2554	ERR10978405	Polycarena aurea	1		different	missing	missing	0
+17471	k4-s17471	15271	SRR14193002	Polycarena capensis	0	0							outside	outside	outside	0
+17472	k4-s17472	4949	ERR10978414	Cromidon varicalyx	1	1	s29737	2535	ERR10978414	Cromidon varicalyx	1		different	missing	missing	0
+17473	k4-s17473	4948	SRR14192954	Cromidon decumbens	0	0							outside	outside	outside	0
+17474	k4-s17474	17409	SRR14193000	Selago saxatilis	0	0							outside	outside	outside	0
+17475	k4-s17475	17408	ERR10978412	Selago glutinosa	1	1	s29733	2558	ERR10978412	Selago glutinosa	1		different	missing	missing	0
+17476	k4-s17476	8138	ERR16920835	Globulariopsis montana	1	1							identical	identical	identical	0
+17477	k4-s17477	12116	ERR9230267	Microdon orbicularis	1	1	s29721	2548	ERR9230267	Microdon orbicularis	1		missing	missing	missing	0
+17478	k4-s17478	8305	ERR16920836	Gosela eckloniana	1	1							identical	identical	identical	0
+17479	k4-s17479	12115	ERR16919662	Microdon dubius	1	1							identical	identical	identical	0
+17480	k4-s17480	19010	ERR4180068	Thomandersia hensii	0	1	s00834	2576	ERR4180068	Thomandersia hensii	1		different	missing	missing	0
+17481	k4-s17481	14843	SRR5053674	Pinguicula primuliflora	0	0							outside	outside	outside	0
+17482	k4-s17482	14842	ERR2040580	Pinguicula moranensis var. moranensis	0	0	s17551	2376	ERR2040580	Pinguicula moranensis	1		outside	outside	outside	0
+17483	k4-s17483	14841	SRR12034799	Pinguicula agnata	0	0						2375	outside	outside	outside	0
+17484	k4-s17484	7974	GCA_000441915.1	Genlisea aurea	0	0	s24555	2373	GCA_000441915.1	Genlisea aurea	0		outside	outside	outside	0
+17485	k4-s17485	7975	ERR299262	Genlisea hispidula	0	0	s25001	2374	ERR299262	Genlisea hispidula	0		outside	outside	outside	0
+17486	k4-s17486	19743	ERR3487364	Utricularia sp.	0	0	s17469	2378	ERR3487364	Utricularia sp.	1		outside	outside	outside	0
+17487	k4-s17487	19740	SRR10676751	Utricularia gibba	0	0	s31640	2377	SRR10676751	Utricularia gibba	0		outside	outside	outside	0
+17488	k4-s17488	19741	SRR5053676	Utricularia longifolia	0	0							outside	outside	outside	0
+17489	k4-s17489	19742	SRR12034781	Utricularia reniformis	0	0							outside	outside	outside	0
+17490	k4-s17490	17509	ERR16920828	Sesamothamnus benguellensis	1	1							identical	identical	identical	0
+17491	k4-s17491	17510	GCA_034509735.1	Sesamum alatum	0	0							outside	outside	outside	0
+17492	k4-s17492	17511	GCF_000512975.1	Sesamum indicum	0	0						2464	outside	outside	outside	0
+17493	k4-s17493	17513	GCA_040286145.1	Sesamum radiatum	0	0							outside	outside	outside	0
+17494	k4-s17494	17514	GCA_027475655.1	Sesamum schinzianum	0	0							outside	outside	outside	0
+17495	k4-s17495	17512	GCA_040286105.1	Sesamum latifolium	0	0							outside	outside	outside	0
+17496	k4-s17496	10924	ERR16920827	Linariopsis prostrata	1	1							identical	identical	identical	0
+17497	k4-s17497	19674	ERR2040593	Uncarina grandidieri	0	0	s18501	2465	ERR2040593	Uncarina grandidieri	1		outside	outside	outside	0
+17498	k4-s17498	19675	SRR12034805	Uncarina perrieri	0	0							outside	outside	outside	0
+17499	k4-s17499	9246	ERR16921001	Holubia saccata	1	1							identical	identical	identical	0
+17500	k4-s17500	5733	ERR16921887	Dewinteria petrophila	1	1							identical	identical	identical	0
+17501	k4-s17501	16579	ERR16920922	Rogeria adenophylla	1	1							identical	identical	identical	0
+17502	k4-s17502	8720	ERR16921000	Harpagophytum zeyheri	1	1							identical	identical	identical	0
+17503	k4-s17503	15855	ERR10978413	Pterodiscus luridus	0	1	s29735	2463	ERR10978413	Pterodiscus luridus	1		identical	missing	missing	0
+17504	k4-s17504	14169	ERR16921886	Pedalium murex	1	1							identical	identical	identical	0
+17505	k4-s17505	14168	ERR16922142	Pedaliodiscus macrocarpus	1	1							identical	identical	identical	0
+17506	k4-s17506	6666	SRR8756096	Elytraria caroliniensis	0	0	s20329	1974	SRR8756096	Elytraria caroliniensis	0		outside	outside	outside	0
+17507	k4-s17507	12787	ERR14013119	Nelsonia canescens	0	0							outside	outside	outside	0
+17508	k4-s17508	12788	ERR7618062	Nelsonia gracilis	1	1	s04013	2013	ERR7618062	Nelsonia gracilis	1		identical	missing	missing	0
+17509	k4-s17509	18153	ERR14013121	Staurogyne spatulata	0	0							outside	outside	outside	0
+17510	k4-s17510	18152	SAMN39988744	Staurogyne setigera	0	0							outside	outside	outside	0
+17511	k4-s17511	16836	ERR10978421	Saintpauliopsis lebrunii	1	1	s29793	2041	ERR10978421	Saintpauliopsis lebrunii	1		identical	identical	identical	0
+17512	k4-s17512	1162	ERR5033358	Anisosepalum alboviolaceum	1	1	s04014	1925	ERR5033358	Anisosepalum alboviolaceum	1		identical	missing	missing	0
+17513	k4-s17513	1163	ERR16922613	Anisosepalum humbertii	1	1							identical	identical	identical	0
+17514	k4-s17514	1967	SRR8312749	Avicennia germinans	0	0							outside	outside	outside	0
+17515	k4-s17515	1971	SRR7404988	Avicennia schaueriana	0	0							outside	outside	outside	0
+17516	k4-s17516	1969	GCA_042140295.1	Avicennia marina var. rumphiana	0	0							outside	outside	outside	0
+17517	k4-s17517	1970	SRR5412281	Avicennia officinalis	0	0	s31601	1936	SRR5412281	Avicennia officinalis	0		outside	outside	outside	0
+17518	k4-s17518	1968	GCA_019155195.1	Avicennia marina	0	0						1935	outside	outside	outside	0
+17519	k4-s17519	11917	SRR8749657	Mendoncia retusa	0	0	s28837	2009	SRR8749657	Mendoncia retusa	0		outside	outside	outside	0
+17520	k4-s17520	1199	ERR16920555	Anomacanthus congolanus	1	1							identical	identical	identical	0
+17521	k4-s17521	15657	ERR10978441	Pseudocalyx saccatus	1	1	s29873	2031	ERR10978441	Pseudocalyx saccatus	1		identical	identical	identical	0
+17522	k4-s17522	19040	SRR8752193	Thunbergia erecta	0	0							outside	outside	outside	0
+17523	k4-s17523	19039	ERR5033354	Thunbergia capensis	1	1	s04000	2063	ERR5033354	Thunbergia capensis	1		different	missing	missing	0
+17524	k4-s17524	19038	SRR11906421	Thunbergia alata	0	0	s31604	2062	SRR11906421	Thunbergia alata	0		outside	outside	outside	0
+17525	k4-s17525	14719	ERR5033356	Physacanthus batanganus	0	1	s04011	2025	ERR5033356	Physacanthus batanganus	1		identical	missing	missing	0
+17526	k4-s17526	18205	ERR5033351	Stenandriopsis guineensis	0	1	s03975	2051	ERR5033351	Stenandrium guineense	1		identical	missing	missing	0
+17527	k4-s17527	18204	ERR16917154_ERR7618546	Stenandriopsis decaryi	1	1	s05903	1919	ERR7618546	Achyrocalyx decaryi	1		identical	identical	identical	0
+17528	k4-s17528	18206	ERR16920848	Stenandrium pohlii	1	1							identical	identical	identical	0
+17529	k4-s17529	9237	ERR10978376	Holographis pueblensis	1	1	s29619	1987	ERR10978376	Holographis pueblensis	1		identical	identical	identical	0
+17530	k4-s17530	12963	ERR16922626	Neriacanthus purdieanus	1	1							identical	identical	identical	0
+17531	k4-s17531	16891	ERR16920598	Salpixantha coccinea	1	1							identical	identical	identical	0
+17532	k4-s17532	5326	ERR16920599	Cyphacanthus atopus	1	1							identical	identical	identical	0
+17533	k4-s17533	1325	ERR10978388	Aphanandrium grandiflorum	1	1	s29655	2014	ERR10978388	Neriacanthus grandiflorus	1		identical	identical	identical	0
+17534	k4-s17534	20230	ERR16921604	Xantheranthemum sp.	0	1							identical	missing	missing	0
+17535	k4-s17535	1338	ERR16917157	Aphelandra tenuiflora	0	1	s05909	1932	ERR5034799	Aphelandra tenuiflora	0		missing	missing	missing	0
+17536	k4-s17536	1336	SRR8782583	Aphelandra aurantiaca	0	0	s31600	1931	SRR8782583	Aphelandra aurantiaca	0		outside	outside	outside	0
+17537	k4-s17537	1337	SRR24424924	Aphelandra squarrosa	0	0							outside	outside	outside	0
+17538	k4-s17538	4956	ERR16920174	Crossandra infundibuliformis	1	1							identical	identical	identical	0
+17539	k4-s17539	4957	ERR16920563	Crossandra massaica	1	1							identical	identical	identical	0
+17540	k4-s17540	4958	ERR16922614	Crossandrella dusenii	1	1							identical	identical	identical	0
+17541	k4-s17541	18387	ERR7618048	Streptosiphon hirsutus	0	1	s03971	2055	ERR7618048	Streptosiphon hirsutus	1		identical	missing	missing	0
+17542	k4-s17542	17298	ERR7618576	Sclerochiton vogelii	0	1	s06045	2047	ERR7618576	Sclerochiton vogelii	1		identical	missing	missing	0
+17543	k4-s17543	82	ERR16917153_ERR7618545	Acanthopsis sp.	1	1	s05902	1917	ERR7618545	Acanthopsis sp.	1		identical	identical	identical	0
+17544	k4-s17544	2418	ERR5084280	Blepharis sp.	1	1	s05417	1940	ERR5084280	Blepharis sp.	1		identical	missing	missing	0
+17545	k4-s17545	2417	SRR7806559	Blepharis diversispina	0	0							outside	outside	outside	0
+17546	k4-s17546	93	ERR7618349	Acanthus polystachyus	1	1	s05414	1918	ERR7618349	Acanthus sp.	1		identical	missing	missing	0
+17547	k4-s17547	92	SRR12034766	Acanthus hungaricus	0	0							outside	outside	outside	0
+17548	k4-s17548	5251	ERR16922615	Cynarospermum asperrimum	1	1							identical	identical	identical	0
+17549	k4-s17549	91	SRR12396814	Acanthus ebracteatus	0	0							outside	outside	outside	0
+17550	k4-s17550	94	SRR12396813	Acanthus volubilis	0	0							outside	outside	outside	0
+17551	k4-s17551	12995	ERR5033352	Neuracanthus tephrophyllus	0	1	s03982	2015	ERR5033352	Neuracanthus tephrophyllus	1		identical	missing	missing	0
+17552	k4-s17552	10366	ERR5033353	Lankesteria elegans	0	1	s03989	1998	ERR5033353	Lankesteria elegans	1		different	missing	missing	0
+17553	k4-s17553	20147	SRR7806565	Whitfieldia elongata	0	0	s31605	2069	SRR7806565	Whitfieldia elongata	0		outside	outside	outside	0
+17554	k4-s17554	3962	ERR7618551	Chlamydacanthus lindavianus	1	1	s05917	1954	ERR7618551	Chlamydacanthus lindavianus	1		identical	identical	identical	0
+17555	k4-s17555	10479	ERR10977910	Leandriella valvata	1	1	s30133	2000	ERR10977910	Leandriella valvata	1		identical	identical	identical	0
+17556	k4-s17556	3141	ERR16917159_ERR7618550	Camarotea souiensis	1	1	s05915	1949	ERR7618550	Camarotea souiensis	1		identical	identical	identical	0
+17557	k4-s17557	20481	ERR16920587	Zygoruellia richardii	1	1							identical	identical	identical	0
+17558	k4-s17558	7682	ERR9229865	Forcipella longistaminea	1	1	s30123	1978	ERR9229865	Forcipella sp.	1		identical	identical	identical	0
+17559	k4-s17559	19985	ERR16920597	Vindasia virgata	1	1							identical	identical	identical	0
+17560	k4-s17560	14588	ERR16917170	Phlogacanthus vitellinus	1	1	s05943	2024	ERR5034801	Phlogacanthus vitellinus	1		identical	identical	identical	0
+17561	k4-s17561	9974	ERR10978339	Justicia griffithii	1	1							identical	identical	identical	0
+17562	k4-s17562	8342	ERR10978429	Graphandra procumbens	1	1	s29821	1980	ERR10978429	Graphandra procumbens	1		identical	identical	identical	0
+17563	k4-s17563	8527	ERR10978431	Gymnostachyum signatum	1	1	s29825	1982	ERR10978431	Gymnostachyum signatum	1		identical	identical	identical	0
+17564	k4-s17564	8685	ERR10978362	Haplanthodes tentaculata	1	1	s29543	1983	ERR10978362	Haplanthodes tentaculata	1		identical	identical	identical	0
+17565	k4-s17565	8686	ERR10978430	Haplanthus laxiflorus	1	1	s29823	1984	ERR10978430	Haplanthus laxiflorus	1		identical	identical	identical	0
+17566	k4-s17566	1049	SRR18210043	Andrographis alata	0	0							outside	outside	outside	0
+17567	k4-s17567	1050	GCF_009805555.1	Andrographis paniculata	0	0						1922	outside	outside	outside	0
+17568	k4-s17568	4820	ERR7618058	Crabbea nana	0	1	s04004	1961	ERR7618058	Crabbea nana	1		identical	missing	missing	0
+17569	k4-s17569	14335	ERR12712714	Pericalypta sp.	1	1	s30139	2020	ERR12712714	Pericalypta sp.	1		identical	identical	identical	0
+17570	k4-s17570	10415	ERR10977909	Lasiocladus anthospermifolius	1	1	s30131	1999	ERR10977909	Lasiocladus anthospermifolius	1		identical	identical	identical	0
+17571	k4-s17571	15196	ERR16917171_ERR7618561	Podorungia clandestina	1	1	s05944	2026	ERR7618561	Podorungia sp.	1		identical	identical	identical	0
+17572	k4-s17572	2611	ERR7618549	Boutonia cuspidata	1	1	s05913	1942	ERR7618549	Boutonia cuspidata	1		identical	identical	identical	0
+17573	k4-s17573	15679	ERR16920577	Pseudodicliptera humilis	1	1							identical	identical	identical	0
+17574	k4-s17574	15680	ERR16920578	Pseudodicliptera sulfureolilacina	1	1							identical	identical	identical	0
+17575	k4-s17575	2120	ERR5033669	Barleria ventricosa	0	1	s05416	1938	ERR5033669	Barleria ventricosa	1		identical	missing	missing	0
+17576	k4-s17576	2119	SRR7806560	Barleria stellatotomentosa	0	0							outside	outside	outside	0
+17577	k4-s17577	2117	SRR7806561	Barleria rotundifolia	0	0							outside	outside	outside	0
+17578	k4-s17578	2118	ERR16922589	Barleria senensis	1	1							identical	identical	identical	0
+17579	k4-s17579	17124	ERR16920582	Schaueriopsis variabilis	1	1							identical	identical	identical	0
+17580	k4-s17580	10599	ERR16922619	Lepidagathis montana	1	1							identical	identical	identical	0
+17581	k4-s17581	10600	ERR16922620	Lepidagathis nemorosa	1	1							identical	identical	identical	0
+17582	k4-s17582	9358	ERR7619429	Hulemacanthus novoguineensis	1	1	s07842	1988	ERR7619429	Hulemacanthus novoguineensis	1		identical	identical	identical	0
+17583	k4-s17583	2541	ERR10978394	Borneacanthus grandifolius	1	1	s29671	1941	ERR10978394	Borneacanthus grandifolius	1		identical	identical	identical	0
+17584	k4-s17584	4032	ERR16920600	Chroesthes lanceolata	1	1							identical	identical	identical	0
+17585	k4-s17585	10597	ERR7618059	Lepidagathis alopecuroidea	1	1	s04005	2001	ERR7618059	Lepidagathis alopecuroidea	1		identical	missing	missing	0
+17586	k4-s17586	10598	ERR5034664	Lepidagathis fischeri	0	1	s04006	2002	ERR5034664	Lepidagathis fischeri	1		identical	missing	missing	0
+17587	k4-s17587	10601	ERR16922621	Lepidagathis riedeliana	1	1							identical	identical	identical	0
+17588	k4-s17588	2121	ERR10978354	Barleriola solanifolia	1	1	s29503	1939	ERR10978354	Barleriola solanifolia	1		identical	identical	identical	0
+17589	k4-s17589	5795	ERR9230281	Diceratotheca bracteolata	1	1	s29817	1963	ERR9230281	Diceratotheca bracteolata	1		identical	identical	identical	0
+17590	k4-s17590	6493	ERR10978345	Echinacanthus lofuensis	1	1	s29469	1973	ERR10978345	Echinacanthus lofuensis	1		identical	identical	identical	0
+17591	k4-s17591	18247	ERR10978374	Stenothyrsus ridleyi	1	1	s29609	2054	ERR10978374	Stenothyrsus ridleyi	1		identical	identical	identical	0
+17592	k4-s17592	10200	ERR10978341	Kosmosiphon azureus	1	1	s29461	1997	ERR10978341	Kosmosiphon azureus	1		identical	identical	identical	0
+17593	k4-s17593	6866	ERR16917163_ERR7618555	Eranthemum wattii	0	1	s05924	1975	ERR7618555	Eranthemum wattii	0		identical	missing	missing	0
+17594	k4-s17594	14017	ERR16920576	Pararuellia sumatrensis	1	1							identical	identical	identical	0
+17595	k4-s17595	2794	ERR7599777	Brunoniella australis	1	1	s26453	1947	ERR7599777	Brunoniella australis	1		outside	outside	outside	0
+17596	k4-s17596	10714	ERR10978385	Leptosiphonium stricklandii	1	1	s29647	2003	ERR10978385	Leptosiphonium stricklandii	1		identical	identical	identical	0
+17597	k4-s17597	6133	ERR7618358	Dischistocalyx sp.	0	1	s05446	1968	ERR7618358	Dischistocalyx sp.	1		identical	missing	missing	0
+17598	k4-s17598	6134	ERR16922617	Dischistocalyx strobilinus	1	1							identical	identical	identical	0
+17599	k4-s17599	6132	ERR16922616	Dischistocalyx hirsutus	1	1							identical	identical	identical	0
+17600	k4-s17600	17044	ERR16922591	Satanocrater paradoxa	1	1							identical	identical	identical	0
+17601	k4-s17601	17045	ERR16922592	Satanocrater somalensis	1	1						2045	identical	identical	identical	0
+17602	k4-s17602	76	ERR16922588	Acanthopale laxiflora	1	1							identical	identical	identical	0
+17603	k4-s17603	75	ERR16922587	Acanthopale aethiogermanica	1	1							identical	identical	identical	0
+17604	k4-s17604	16730	ERR16917172_ERR7618562	Ruellia bignoniiflora	0	1	s05948	2036	ERR7618562	Ruellia bignoniiflora	0		identical	missing	missing	0
+17605	k4-s17605	16732	SRR7124536	Ruellia bourgaei	0	0							outside	outside	outside	0
+17606	k4-s17606	16736	ERR2040551	Ruellia simplex	0	0	s17047	2037	ERR2040551	Ruellia simplex	1		outside	outside	outside	0
+17607	k4-s17607	16737	ERR16910121	Ruellia tuberosa	0	1							outside	outside	outside	0
+17608	k4-s17608	15302	ERR16921599_ERR16921600	Polylychnis radicans	0	1							identical	missing	missing	0
+17609	k4-s17609	16731	ERR16910119	Ruellia blechum	1	1							outside	outside	outside	0
+17610	k4-s17610	16735	SRR7124533	Ruellia longepetiolata	0	0							outside	outside	outside	0
+17611	k4-s17611	16733	SRR7124537	Ruellia brevifolia	0	0							outside	outside	outside	0
+17612	k4-s17612	16734	ERR16910120	Ruellia coccinea	0	1							outside	outside	outside	0
+17613	k4-s17613	11160	ERR16922623	Louteridium costaricense	1	1							identical	identical	identical	0
+17614	k4-s17614	11161	ERR16920149	Louteridium donnell-smithii	1	1							identical	identical	identical	0
+17615	k4-s17615	2707	ERR10977903	Bravaisia integerrima	1	1	s30113	1945	ERR10977903	Bravaisia integerrima	1		identical	identical	identical	0
+17616	k4-s17616	19303	ERR16920584	Trichanthera gigantea	1	1							identical	identical	identical	0
+17617	k4-s17617	18486	ERR10978391	Suessenguthia trochilophila	1	1	s29661	2060	ERR10978391	Suessenguthia trochilophila	1		identical	identical	identical	0
+17618	k4-s17618	16935	ERR16917173	Sanchezia oblonga	0	1	s05951	2043	ERR5034802	Sanchezia oblonga	0		missing	missing	missing	0
+17619	k4-s17619	16936	ERR3487361	Sanchezia sp.	0	0	s17753	2044	ERR3487361	Sanchezia sp.	1		outside	outside	outside	0
+17620	k4-s17620	18399	SRR7842027	Strobilanthes crispa	0	0							outside	outside	outside	0
+17621	k4-s17621	8930	ERR16920849	Hemigraphis blumeana	1	1							identical	identical	identical	0
+17622	k4-s17622	18396	ERR16917166_ERR7618557	Strobilanthes alternata	0	1	s05929	2056	ERR7618557	Strobilanthes alternata	0		identical	missing	missing	0
+17623	k4-s17623	18397	ERR16917174_ERR5033814	Strobilanthes anisophylla	0	1	s05956	2057	ERR5033814	Strobilanthes anisophylla	0		missing	missing	missing	0
+17624	k4-s17624	18398	ERR2040550	Strobilanthes auriculata	0	0	s18285	2058	ERR2040550	Strobilanthes auriculata	1		outside	outside	outside	0
+17625	k4-s17625	6005	ERR10977907	Dinteracanthus marlothii	1	1	s30121	1967	ERR10977907	Dinteracanthus marlothii	1		identical	identical	identical	0
+17626	k4-s17626	9445	ERR14013117	Hygrophila angustifolia	0	0							outside	outside	outside	0
+17627	k4-s17627	9447	GCA_030278955.1	Hygrophila difformis	0	0							outside	outside	outside	0
+17628	k4-s17628	9446	ERR5033674	Hygrophila auriculata	0	1	s05447	1989	ERR5033674	Hygrophila auriculata	1		identical	missing	missing	0
+17629	k4-s17629	2737	ERR5034811	Brillantaisia cicatricosa	0	1	s06046	1946	ERR5034811	Brillantaisia cicatricosa	1		identical	missing	missing	0
+17630	k4-s17630	14406	ERR7618057	Petalidium oblongifolium	1	1	s03999	2021	ERR7618057	Petalidium oblongifolium	1		different	missing	missing	0
+17631	k4-s17631	6415	ERR16917162_ERR7618554	Duosperma kilimandscharicum	1	1	s05923	1969	ERR7618554	Duosperma kilimandscharicum	1		identical	identical	identical	0
+17632	k4-s17632	6450	ERR7618350	Dyschoriste radicans	1	1	s05419	1970	ERR7618350	Dyschoriste sp.	1		identical	missing	missing	0
+17633	k4-s17633	18400	ERR7618565	Strobilanthopsis linifolia	1	1	s05957	2059	ERR7618565	Strobilanthopsis linifolia	1		identical	identical	identical	0
+17634	k4-s17634	6492	ERR16920564	Echinacanthus attenuatus	1	1						1972	identical	identical	identical	0
+17635	k4-s17635	16738	ERR10977913	Ruelliopsis setosa	1	1	s30143	2038	ERR10977913	Ruelliopsis setosa	1		identical	identical	identical	0
+17636	k4-s17636	11742	ERR9230247	Mcdadea angolensis	1	1	s29389	2005	ERR9230247	Mcdadea angolensis	1		identical	identical	identical	0
+17637	k4-s17637	14520	ERR7618354	Phaulopsis angolana	1	1	s05424	2022	ERR7618354	Phaulopsis sp.	1		identical	missing	missing	0
+17638	k4-s17638	11892	ERR5033815	Mellera lobulata	0	1	s05961	2008	ERR5033815	Mellera lobulata	1		identical	missing	missing	0
+17639	k4-s17639	9042	ERR7618051	Heteradelphia paulojaegeria	0	1	s03981	1986	ERR7618051	Heteradelphia paulojaegeria	1		identical	missing	missing	0
+17640	k4-s17640	6894	ERR16917164_ERR5033813	Eremomastax speciosa	1	1	s05925	1976	ERR5033813	Eremomastax speciosa	1		identical	identical	missing	0
+17641	k4-s17641	12221	ERR7618353	Mimulopsis excellens	1	1	s05423	2010	ERR7618353	Mimulopsis sp.	1		identical	missing	missing	0
+17642	k4-s17642	12222	ERR16922625	Mimulopsis solmsii	1	1							identical	identical	identical	0
+17643	k4-s17643	12220	ERR16922624	Mimulopsis alpina	1	1							identical	identical	identical	0
+17644	k4-s17644	8347	ERR10977908	Graptophyllum glandulosum	1	1	s30125	1981	ERR10977908	Graptophyllum glandulosum	1		identical	identical	identical	0
+17645	k4-s17645	9784	ERR16920596	Isotheca alba	1	1							identical	identical	identical	0
+17646	k4-s17646	17943	ERR10978379	Spathacanthus parviflorus	1	1	s29627	2048	ERR10978379	Spathacanthus parviflorus	1		identical	identical	identical	0
+17647	k4-s17647	14542	ERR10978375	Phialacanthus major	1	1	s29611	2023	ERR10978375	Phialacanthus major	1		identical	identical	identical	0
+17648	k4-s17648	7608	ERR10978395	Filetia brookeae	1	1	s29673	1977	ERR10978395	Filetia brookeae	1		identical	identical	identical	0
+17649	k4-s17649	10923	ERR16920570	Linariantha bicolor	1	1							identical	identical	identical	0
+17650	k4-s17650	8152	ERR16917165_ERR7618556	Glossochilus burchellii	1	1	s05927	1979	ERR7618556	Glossochilus burchellii	1		identical	identical	identical	0
+17651	k4-s17651	1851	ERR16917158_ERR7618548	Asystasia natalensis	1	1	s05911	2042	ERR7618548	Salpinctium natalense	1		identical	identical	identical	0
+17652	k4-s17652	1850	ERR5034761	Asystasia leptostachya	0	1	s05415	1934	ERR5034761	Asystasia leptostachya	1		identical	missing	missing	0
+17653	k4-s17653	1849	ERR16910113	Asystasia gangetica	1	1							outside	outside	outside	0
+17654	k4-s17654	15471	ERR10978334	Pranceacanthus coccineus	1	1	s29433	2029	ERR10978334	Pranceacanthus coccineus	1		identical	identical	identical	0
+17655	k4-s17655	9008	ERR10978352	Herpetacanthus panamensis	1	1	s29497	1985	ERR10978352	Herpetacanthus panamensis	1		identical	identical	identical	0
+17656	k4-s17656	438	ERR16917155_ERR5034798	Afrofittonia silvestris	1	1	s05904	1920	ERR5034798	Afrofittonia silvestris	1		identical	identical	identical	0
+17657	k4-s17657	19080	ERR10978373	Thysanostigma odontites	1	1	s29607	2065	ERR10978373	Thysanostigma odontites	1		identical	identical	identical	0
+17658	k4-s17658	19081	ERR10978397	Thysanostigma siamense	1	1	s29679	2066	ERR10978397	Thysanostigma siamense	1		identical	identical	identical	0
+17659	k4-s17659	4763	ERR10978396	Cosmianthemum subglabrum	1	1	s29675	1960	ERR10978396	Cosmianthemum subglabrum	1		identical	identical	identical	0
+17660	k4-s17660	11362	ERR7618060	Mackaya bella	1	1	s04007	2004	ERR7618060	Mackaya bella	1		different	missing	missing	0
+17661	k4-s17661	4399	ERR16920562	Codonacanthus pauciflorus	1	1							identical	identical	identical	0
+17662	k4-s17662	15924	ERR16920580	Pulchranthus variegatus	1	1							identical	identical	identical	0
+17663	k4-s17663	13250	ERR10978437	Odontonema callistachyum	1	1	s29853	2016	ERR10978437	Odontonema callistachyum	1		identical	identical	identical	0
+17664	k4-s17664	3811	ERR10978353	Chamaeranthemum tonduzii	1	1	s29499	1952	ERR10978353	Chamaeranthemum tonduzii	1		identical	identical	identical	0
+17665	k4-s17665	3913	ERR16920559	Chileranthemum pyramidatum	1	1							identical	identical	identical	0
+17666	k4-s17666	13443	ERR16920579	Oplonia hutchisonii	1	1							identical	identical	identical	0
+17667	k4-s17667	13444	ERR16920574	Oplonia microphylla	1	1							identical	identical	identical	0
+17668	k4-s17668	13446	ERR16910118	Oplonia spinosa	1	1							outside	outside	outside	0
+17669	k4-s17669	16975	ERR16921602	Sapphoa rigidifolia	0	1							identical	missing	missing	0
+17670	k4-s17670	15638	ERR5034665	Pseuderanthemum hildebrandtii	1	1	s04008	2030	ERR5034665	Pseuderanthemum hildebrandtii	1		different	missing	missing	0
+17671	k4-s17671	20216	ERR16920585	Wuacanthus microdontus	1	1							identical	identical	identical	0
+17672	k4-s17672	8348	ERR14013523	Graptophyllum ilicifolium	0	0							outside	outside	outside	0
+17673	k4-s17673	15639	ERR14013120	Pseuderanthemum variabile	0	0							outside	outside	outside	0
+17674	k4-s17674	13445	ERR16920575	Oplonia minor var. vestita	1	1							identical	identical	identical	0
+17675	k4-s17675	13447	ERR12712713	Oplonia vincoides	1	1	s30137	2017	ERR12712713	Oplonia vincoides	1		identical	identical	identical	0
+17676	k4-s17676	16785	ERR16920581	Ruttya fruticosa	1	1							identical	identical	identical	0
+17677	k4-s17677	2072	ERR10977902	Ballochia atrovirgata	1	1	s30111	1937	ERR10977902	Ballochia atrovirgata	1		identical	identical	identical	0
+17678	k4-s17678	16786	ERR16920194	Ruttya ovata	1	1							identical	identical	identical	0
+17679	k4-s17679	16772	ERR7618053	Ruspolia hypocrateriformis	0	1	s03991	2040	ERR7618053	Ruspolia hypocrateriformis	1		identical	missing	missing	0
+17680	k4-s17680	9574	ERR9229866	Ichthyostoma thulinii	1	1	s30127	1991	ERR9229866	Ichthyostoma thulinii	1		identical	identical	identical	0
+17681	k4-s17681	3834	ERR10978340	Champluviera populifolia	1	1	s29459	1953	ERR10978340	Champluviera populifolia	1		identical	identical	identical	0
+17682	k4-s17682	12390	ERR5033675	Monothecium aristatum	0	1	s05448	2012	ERR5033675	Monothecium aristatum	1		identical	missing	missing	0
+17683	k4-s17683	841	ERR16917156_ERR7618547	Ambongia perrieri	1	1	s05905	1921	ERR7618547	Ambongia perrieri	1		identical	identical	identical	0
+17684	k4-s17684	3094	ERR10978386	Calycacanthus magnusianus	1	1	s29649	1948	ERR10978386	Calycacanthus magnusianus	1		identical	identical	identical	0
+17685	k4-s17685	9854	ERR16920150	Jadunia biroi	1	1							identical	identical	identical	0
+17686	k4-s17686	11606	ERR16920571	Marcania grandiflora	1	1							identical	identical	identical	0
+17687	k4-s17687	9979	ERR10978393	Justicia pulgarensis	1	1							identical	identical	identical	0
+17688	k4-s17688	15907	ERR10977912	Ptyssiglottis psychotriifolia	1	1	s30141	2032	ERR10977912	Ptyssiglottis psychotriifolia	1		identical	identical	identical	0
+17689	k4-s17689	9771	ERR7618575	Isoglossa grandiflora	0	1	s06044	1992	ERR7618575	Isoglossa grandiflora	1		identical	missing	missing	0
+17690	k4-s17690	17989	ERR7618063	Sphacanthus brillantaisia	1	1	s04015	2049	ERR7618063	Sphacanthus brillantaisia	1		identical	missing	missing	0
+17691	k4-s17691	4596	ERR10977906	Conocalyx laxus	1	1	s30119	1959	ERR10977906	Conocalyx laxus	1		identical	identical	identical	0
+17692	k4-s17692	11890	ERR7618065	Melittacanthus divaricatus	0	1	s04018	2007	ERR7618065	Melittacanthus divaricatus	1		identical	missing	missing	0
+17693	k4-s17693	3592	ERR16920557	Celerina seyrigii	1	1							identical	identical	identical	0
+17694	k4-s17694	9772	ERR5034763	Isoglossa vulcanicola	0	1	s05421	1993	ERR5034763	Isoglossa vulcanicola	1		identical	missing	missing	0
+17695	k4-s17695	18241	ERR10978350	Stenostephanus sanguineus	1	1	s29493	2052	ERR10978350	Stenostephanus sanguineus	1		identical	identical	identical	0
+17696	k4-s17696	2673	ERR7618357	Brachystephanus sp.	1	1	s05445	1944	ERR7618357	Brachystephanus sp.	1		identical	missing	missing	0
+17697	k4-s17697	2672	ERR7618054	Brachystephanus giganteus	0	1	s03994	1943	ERR7618054	Brachystephanus giganteus	1		identical	missing	missing	0
+17698	k4-s17698	18240	ERR16920160	Stenostephanus rostellatus	1	1							identical	identical	identical	0
+17699	k4-s17699	18242	ERR10978333	Stenostephanus tenellus	1	1	s29429	2053	ERR10978333	Stenostephanus tenellus	1		identical	identical	identical	0
+17700	k4-s17700	3963	ERR16917160_ERR7618552	Chlamydocardia buettneri	1	1	s05918	1955	ERR7618552	Chlamydocardia buettneri	1		identical	identical	identical	0
+17701	k4-s17701	10718	ERR16922622	Leptostachya wallichii	1	1							identical	identical	identical	0
+17702	k4-s17702	5165	ERR16920560	Cyclacanthus coccineus	1	1							identical	identical	identical	0
+17703	k4-s17703	4315	ERR9230259	Clinacanthus nutans	1	1	s29541	1957	ERR9230259	Clinacanthus nutans	1		identical	identical	identical	0
+17704	k4-s17704	4316	ERR10978324	Clinacanthus robinsoni	1	1	s29387	1958	ERR10978324	Clinacanthus robinsoni	1		identical	identical	identical	0
+17705	k4-s17705	18359	ERR16922245	Streblacanthus monospermus	1	1							identical	identical	identical	0
+17706	k4-s17706	3670	ERR10977904	Cephalophis lukei	1	1	s30115	1951	ERR10977904	Cephalophis lukei	1		identical	identical	identical	0
+17707	k4-s17707	4016	ERR10977905	Chorisochora transvaalensis	1	1	s30117	1956	ERR10977905	Chorisochora transvaalensis	1		identical	identical	identical	0
+17708	k4-s17708	1108	ERR10978493	Angkalanthus oligophylla	1	1	s30053	1923	ERR10978493	Angkalanthus oligophylla	1		identical	identical	identical	0
+17709	k4-s17709	15368	ERR10978372	Populina perrieri	1	1	s29589	2028	ERR10978372	Populina perrieri	1		identical	identical	identical	0
+17710	k4-s17710	6479	ERR7618050	Ecbolium amplexicaule	0	1	s03979	1971	ERR7618050	Ecbolium amplexicaule	1		identical	missing	missing	0
+17711	k4-s17711	19305	ERR10978420	Trichaulax mwasumbii	1	1	s29791	2067	ERR10978420	Trichaulax mwasumbii	1		identical	identical	identical	0
+17712	k4-s17712	11802	ERR10977911	Megalochlamys marlothii	1	1	s30135	2006	ERR10977911	Megalochlamys marlothii	1		identical	identical	identical	0
+17713	k4-s17713	12257	ERR9230263	Mirandea grisea	1	1	s29625	2011	ERR9230263	Mirandea grisea	1		identical	identical	identical	0
+17714	k4-s17714	9327	ERR16920568	Hoverdenia speciosa	1	1							identical	identical	identical	0
+17715	k4-s17715	1006	ERR16920588	Ancistranthus harpochiloides	1	1							identical	identical	identical	0
+17716	k4-s17716	8969	ERR16920567	Henrya insularis	1	1							identical	identical	identical	0
+17717	k4-s17717	1334	ERR16920556	Aphanosperma sinaloense	1	1							identical	identical	identical	0
+17718	k4-s17718	3780	ERR16920558	Chalarothyrsus amplexicaulis	1	1							identical	identical	identical	0
+17719	k4-s17719	8552	ERR16922590	Gypsacanthus nelsonii	1	1							identical	identical	identical	0
+17720	k4-s17720	1134	ERR2040552	Anisacanthus quadrifidus	0	0	s17873	1924	ERR2040552	Anisacanthus quadrifidus	1		outside	outside	outside	0
+17721	k4-s17721	12015	ERR16920573	Mexacanthus mcvaughii	1	1							identical	identical	identical	0
+17722	k4-s17722	18866	ERR7618566	Tetramerium nervosum	1	1	s05958	2061	ERR7618566	Tetramerium nervosum	1		identical	identical	identical	0
+17723	k4-s17723	3388	ERR10978377	Carlowrightia serpyllifolia	1	1	s29621	1950	ERR10978377	Carlowrightia serpyllifolia	1		identical	identical	identical	0
+17724	k4-s17724	19065	ERR10978338	Thyrsacanthus ramosissimus	1	1	s29443	2064	ERR10978338	Thyrsacanthus ramosissimus	1		identical	identical	identical	0
+17725	k4-s17725	20336	ERR16920586	Yeatesia mabryi	1	1							identical	identical	identical	0
+17726	k4-s17726	7636	ERR16920565	Fittonia albivenis	1	1							identical	identical	identical	0
+17727	k4-s17727	17123	ERR7618563	Schaueria calytricha	0	1	s05952	2046	ERR7618563	Schaueria calytricha	0		identical	missing	missing	0
+17728	k4-s17728	13795	SRR8755478	Pachystachys lutea	0	0	s31602	2018	SRR8755478	Pachystachys lutea	0		outside	outside	outside	0
+17729	k4-s17729	13796	ERR7618564	Pachystachys velutina	0	1	s05955	2019	ERR7618564	Pachystachys velutina	0		identical	missing	missing	0
+17730	k4-s17730	18358	ERR16922262	Streblacanthus amoenus	1	1							identical	identical	identical	0
+17731	k4-s17731	13794	ERR16920583	Pachystachys dubiosa	1	1							identical	identical	identical	0
+17732	k4-s17732	13793	ERR16922244	Pachystachys cordata	1	1							identical	identical	identical	0
+17733	k4-s17733	1710	ERR10977901	Ascotheca paucinervia	1	1	s30109	1933	ERR10977901	Ascotheca paucinervia	1		identical	identical	identical	0
+17734	k4-s17734	16758	ERR10978342	Rungia longifolia	1	1	s29463	2039	ERR10978342	Rungia longifolia	1		identical	identical	identical	0
+17735	k4-s17735	13024	ERR16920148	Nicoteba sp.	1	1							identical	identical	identical	0
+17736	k4-s17736	9978	ERR16917167_ERR7618559	Justicia pseudorungia	0	1	s05933	1995	ERR7618559	Justicia pseudorungia	0		identical	missing	missing	0
+17737	k4-s17737	9973	SRR7845054	Justicia gendarussa	0	0							outside	outside	outside	0
+17738	k4-s17738	1168	ERR16921013	Anisotes pubinervius	1	1							identical	identical	identical	0
+17739	k4-s17739	1167	ERR7618056	Anisotes longistrobus	0	1	s03998	1928	ERR7618056	Anisotes longistrobus	1		identical	missing	missing	0
+17740	k4-s17740	11998	ERR16921478	Metarungia galpinii	1	1							identical	identical	identical	0
+17741	k4-s17741	18547	ERR16921603	Symplectochilus formosissimus	1	1							identical	identical	identical	0
+17742	k4-s17742	1170	ERR9229864	Anisotes trisulcus	1	1	s30107	1930	ERR9229864	Anisotes trisulcus	1		identical	identical	identical	0
+17743	k4-s17743	9970	SRR19524218	Justicia adhatoda	0	0							outside	outside	outside	0
+17744	k4-s17744	1165	ERR16917169_ERR5034800	Anisostachya tenella	1	1	s05935	1927	ERR5034800	Anisostachya tenella	1		identical	identical	identical	0
+17745	k4-s17745	1169	ERR16917161_ERR7618553	Anisotes pulchellus	1	1	s05921	1929	ERR7618553	Anisotes pulchellus	1		identical	identical	identical	0
+17746	k4-s17746	1164	ERR10978368	Anisostachya bojeri	1	1	s29577	1926	ERR10978368	Anisostachya bojeri	1		identical	identical	identical	0
+17747	k4-s17747	9971	ERR9229867	Justicia anselliana	1	1	s30129	1994	ERR9229867	Justicia anselliana	1		identical	identical	identical	0
+17748	k4-s17748	16289	ERR7599807	Rhaphidospora cavernarum	1	1	s22123	2033	ERR7599807	Rhaphidospora cavernarum	1		outside	outside	outside	0
+17749	k4-s17749	9980	ERR16917168_ERR7618560	Justicia scandens	0	1							identical	missing	missing	0
+17750	k4-s17750	5753	ERR16910114	Dianthera sessilis	0	1							outside	outside	outside	0
+17751	k4-s17751	18620	ERR16922522	Tabascina lindenii	1	1							identical	different	different	1
+17752	k4-s17752	5815	ERR16922665	Dichazothece cylindracea	1	1							identical	identical	identical	0
+17753	k4-s17753	3654	ERR16922261	Cephalacanthus maculatus	1	1							identical	identical	identical	0
+17754	k4-s17754	8725	ERR16920566	Harpochilus neesianus	1	1							identical	identical	identical	0
+17755	k4-s17755	4330	ERR16920561	Clistax brasiliensis	1	1							identical	identical	identical	0
+17756	k4-s17756	5510	ERR16922323	Dasytropis fragilis	1	1							identical	identical	identical	0
+17757	k4-s17757	9976	SRR7806556	Justicia pacifica	0	0							outside	outside	outside	0
+17758	k4-s17758	9977	ERR16910117	Justicia periplocifolia	1	1							outside	outside	outside	0
+17759	k4-s17759	9972	ERR16910116	Justicia carthaginensis	0	1							outside	outside	outside	0
+17760	k4-s17760	5752	ERR10978382	Dianthera candicans	1	1	s29633	1962	ERR10978382	Dianthera candicans	1		identical	identical	identical	0
+17761	k4-s17761	16933	ERR16917636	Samuelssonia verrucosa	1	1							identical	identical	identical	0
+17762	k4-s17762	15232	ERR9230251	Poikilacanthus bahiensis	1	1	s29441	2027	ERR9230251	Poikilacanthus bahiensis	1		identical	identical	identical	0
+17763	k4-s17763	11804	ERR16920572	Megaskepasma erythrochlamys	1	1							identical	identical	identical	0
+17764	k4-s17764	9975	ERR7618352	Justicia ladanoides	1	1							identical	missing	missing	0
+17765	k4-s17765	11816	ERR16921783	Meiosperma monechmoides	1	1							identical	identical	identical	0
+17766	k4-s17766	16654	SRR13060773	Rostellularia procumbens	0	0							outside	outside	outside	0
+17767	k4-s17767	16653	ERR7599715	Rostellularia adscendens var. pogonanthera	1	1	s26489	2035	ERR7599715	Rostellularia adscendens	1		outside	outside	outside	0
+17768	k4-s17768	19311	ERR16920554	Trichocalyx orbiculatus	1	1							identical	identical	identical	0
+17769	k4-s17769	19310	ERR16920172	Trichocalyx obovatus	1	1							identical	identical	identical	0
+17770	k4-s17770	16320	ERR7618049	Rhinacanthus gracilis	0	1	s03976	2034	ERR7618049	Rhinacanthus gracilis	1		identical	missing	missing	0
+17771	k4-s17771	15224	ERR16922627	Pogonospermum depauperatum	1	1							identical	identical	identical	0
+17772	k4-s17772	15226	ERR7618055	Pogonospermum patulum	0	1	s03997	1996	ERR7618055	Justicia spartioides	1		identical	missing	missing	0
+17773	k4-s17773	15225	ERR16922628	Pogonospermum genistifolium	1	1							identical	identical	identical	0
+17774	k4-s17774	16321	ERR16922629	Rhinacanthus virens	1	1							identical	identical	identical	0
+17775	k4-s17775	9981	ERR16922618	Justicia tenuipes	1	1							identical	identical	identical	0
+17776	k4-s17776	10070	ERR16920569	Kenyacanthus ndorensis	1	1							identical	identical	identical	0
+17777	k4-s17777	19853	ERR10978369	Vavara breviflora	1	1	s29579	2068	ERR10978369	Vavara breviflora	1		identical	identical	identical	0
+17778	k4-s17778	9536	ERR14013118	Hypoestes floribunda	0	0							outside	outside	outside	0
+17779	k4-s17779	9537	ERR16916969_ERR7618351	Hypoestes sp.	1	1	s05420	1990	ERR7618351	Hypoestes sp.	1		identical	missing	missing	0
+17780	k4-s17780	15783	ERR16921601	Psiloesthes elongata	1	1							identical	identical	identical	0
+17781	k4-s17781	5839	ERR7599197	Dicladanthera forrestii	1	1	s26631	1964	ERR7599197	Dicladanthera forrestii	1		outside	outside	outside	0
+17782	k4-s17782	20290	ERR7599882	Xerothamnella parvifolia	1	1	s22479	2070	ERR7599882	Xerothamnella parvifolia	1		outside	outside	outside	0
+17783	k4-s17783	5843	ERR7618061	Dicliptera cernua	1	1	s04009	1965	ERR7618061	Dicliptera cernua	1		different	missing	missing	0
+17784	k4-s17784	5845	ERR16910115	Dicliptera sexangularis	1	1							outside	outside	outside	0
+17785	k4-s17785	5844	ERR5034762	Dicliptera laxata	0	1	s05418	1966	ERR5034762	Dicliptera laxata	1		identical	missing	missing	0
+17786	k4-s17786	5842	ERR14013116	Dicliptera armata	0	0							outside	outside	outside	0
+17787	k4-s17787	14427	GCA_026212405.1	Petrea volubilis	0	0						2587	outside	outside	outside	0
+17788	k4-s17788	14426	ERR16922535	Petrea asperifolia	1	1							identical	different	different	1
+17789	k4-s17789	6425	SRR11994207	Duranta erecta	0	0	s20311	2581	SRR11994207	Duranta erecta	0		outside	outside	outside	0
+17790	k4-s17790	16191	ERR16919691	Recordia boliviana	1	1							identical	identical	identical	0
+17791	k4-s17791	4184	ERR16920002	Citharexylum oleinum	1	1							identical	identical	identical	0
+17792	k4-s17792	2589	ERR16919686	Bouchea notabilis	1	1							identical	identical	identical	0
+17793	k4-s17793	3845	ERR16919999	Chascanum latifolium	1	1							identical	identical	identical	0
+17794	k4-s17794	18116	ERR16910130	Stachytarpheta strigosa	1	1							outside	outside	outside	0
+17795	k4-s17795	18114	ERR16910129	Stachytarpheta jamaicensis	1	1							outside	outside	outside	0
+17796	k4-s17796	18113	ERR16920604	Stachytarpheta elegans	1	1							identical	identical	identical	0
+17797	k4-s17797	18115	ERR10978378	Stachytarpheta sp.	0	1	s29623	2591	ERR10978378	Stachytarpheta sp.	1		identical	missing	missing	0
+17798	k4-s17798	14076	ERR16919690	Parodianthus capillaris	1	1							identical	identical	identical	0
+17799	k4-s17799	3456	ERR16919689	Casselia chamaedryfolia	1	1							identical	identical	identical	0
+17800	k4-s17800	18685	ERR16921745	Tamonea curassavica	1	1							identical	identical	identical	0
+17801	k4-s17801	16196	ERR16922352	Rehdera penninervia	1	1						2590	identical	identical	identical	0
+17802	k4-s17802	4185	ERR9230282	Citharexylum spinosum	1	1	s29849	2579	ERR9230282	Citharexylum spinosum	1		identical	missing	missing	0
+17803	k4-s17803	4186	ERR16920605	Citharexylum tetramerum	1	1							identical	identical	identical	0
+17804	k4-s17804	16294	ERR16919730	Rhaphithamnus spinosus	0	1							missing	missing	missing	0
+17805	k4-s17805	16295	ERR16919693	Rhaphithamnus venustus	1	1							identical	identical	identical	0
+17806	k4-s17806	14930	ERR16919729	Pitraea cuneato-ovata	0	1							missing	missing	missing	0
+17807	k4-s17807	15539	ERR16919695	Priva domingensis	1	1							identical	identical	identical	0
+17808	k4-s17808	15538	ERR10978415	Priva cordifolia	1	1	s29739	2589	ERR10978415	Priva cordifolia	1		identical	missing	missing	0
+17809	k4-s17809	12916	ERR10978328	Neosparton patagonicum	0	1	s29397	2586	ERR10978328	Neosparton patagonicum	1		identical	missing	missing	0
+17810	k4-s17810	10343	ERR16919694	Lampayo officinalis	1	1							identical	identical	identical	0
+17811	k4-s17811	12915	ERR16919823	Neosparton aphyllum	1	1							identical	identical	identical	0
+17812	k4-s17812	6043	ERR10978329	Diostea juncea	0	1	s29399	2580	ERR10978329	Diostea juncea	1		identical	missing	missing	0
+17813	k4-s17813	12518	SRR7632720	Mulguraea tridens	0	0						2585	outside	outside	outside	0
+17814	k4-s17814	6115	ERR16921476	Dipyrena glaberrima	1	1							identical	identical	identical	0
+17815	k4-s17815	9962	ERR16919718	Junellia digitata var. integerrima	0	1							missing	missing	missing	0
+17816	k4-s17816	8108	ERR16920000	Glandularia gynobasis	1	1							identical	identical	identical	0
+17817	k4-s17817	9963	ERR16920001	Junellia lavandulifolia	1	1							identical	identical	identical	0
+17818	k4-s17818	8109	SRR11994236	Glandularia polyantha	0	0							outside	outside	outside	0
+17819	k4-s17819	19886	SRR11921641	Verbena bonariensis	0	0							outside	outside	outside	0
+17820	k4-s17820	19887	ERR14013198	Verbena halei	0	0							outside	outside	outside	0
+17821	k4-s17821	19889	GCA_958496215.1	Verbena officinalis	0	0							outside	outside	outside	0
+17822	k4-s17822	19888	ERR2040611	Verbena hastata	0	0	s17375	2592	ERR2040611	Verbena hastata	1		outside	outside	outside	0
+17823	k4-s17823	4417	ERR16919692	Coelocarpum socotranum	1	1							identical	identical	identical	0
+17824	k4-s17824	757	SRR13316957	Aloysia deserticola	0	0							outside	outside	outside	0
+17825	k4-s17825	758	ERR10978460	Aloysia scorodonioides	0	1	s29947	2578	ERR10978460	Aloysia scorodonioides	1		identical	missing	missing	0
+17826	k4-s17826	19572	ERR10978327	Troncosoa seriphioides	0	1	s29395	2577	ERR10978327	Acantholippia seriphioides	1		identical	missing	missing	0
+17827	k4-s17827	10989	ERR16919685	Lippia appendiculata	1	1							identical	identical	identical	0
+17828	k4-s17828	16860	ERR16919696	Salimenaea integrifolia	1	1							identical	identical	identical	0
+17829	k4-s17829	14648	ERR7599935	Phyla nodiflora	1	1	s26677	2588	ERR7599935	Phyla nodiflora	1		outside	outside	outside	0
+17830	k4-s17830	10990	MQIV	Lippia dulcis	0	0	s17723	2584	ERR2040612	Lippia dulcis	1		outside	outside	outside	0
+17831	k4-s17831	10991	ERR16910128	Lippia micromera	0	1							outside	outside	outside	0
+17832	k4-s17832	12732	ERR16919688	Nashia inaguensis	1	1							identical	identical	identical	0
+17833	k4-s17833	6048	ERR16919684	Diphyllocalyx myrtifolius	1	1							identical	identical	identical	0
+17834	k4-s17834	6049	ERR16919822	Diphyllocalyx nipensis	1	1							identical	identical	identical	0
+17835	k4-s17835	9759	ERR16919687	Isidroa spinifera	1	1							identical	identical	identical	0
+17836	k4-s17836	10371	GCA_037501455.1	Lantana camara	0	0						2582	outside	outside	outside	0
+17837	k4-s17837	10988	SRR15367630	Lippia alba	0	0	s31661	2583	SRR15367630	Lippia alba	0		outside	outside	outside	0
+17838	k4-s17838	8052	ERR10978449	Gibsoniothamnus mirificus	1	1	s29911	2525	ERR10978449	Gibsoniothamnus mirificus	1		identical	identical	identical	0
+17839	k4-s17839	8051	ERR10978351	Gibsoniothamnus cornutus	1	1	s29495	2524	ERR10978351	Gibsoniothamnus cornutus	1		identical	identical	identical	0
+17840	k4-s17840	18559	ERR9230284	Synapsis ilicifolia	1	1	s29885	2528	ERR9230284	Synapsis ilicifolia	1		identical	identical	identical	0
+17841	k4-s17841	7432	ERR10978356	Exarata chocoensis	1	1	s29507	2523	ERR10978356	Exarata chocoensis	1		identical	identical	identical	0
+17842	k4-s17842	17211	ERR2040604	Schlegelia parasitica	0	0						2526	outside	outside	outside	0
+17843	k4-s17843	17212	ERR2040603	Schlegelia violacea	0	0	s17273	2527	ERR2040603	Schlegelia violacea	0		outside	outside	outside	0
+17844	k4-s17844	9569	SRR12034800	Ibicella lutea	0	0	s20509	2400	SRR12034800	Ibicella lutea	0		outside	outside	outside	0
+17845	k4-s17845	11659	SRR16214160	Martynia annua	0	0	s31644	2401	SRR16214160	Martynia annua	0		outside	outside	outside	0
+17846	k4-s17846	15541	SRR12034801	Proboscidea louisianica	0	0						2402	outside	outside	outside	0
+17847	k4-s17847	9830	ERR16920595	Jacaranda laurifolia	1	1							identical	identical	identical	0
+17848	k4-s17848	9829	GCA_014898725.1	Jacaranda copaia	0	0	s24567	2096	GCA_014898725.1	Jacaranda copaia	0		outside	outside	outside	0
+17849	k4-s17849	9831	GCA_018894105.1	Jacaranda mimosifolia	0	0						2097	outside	outside	outside	0
+17850	k4-s17850	19207	ERR16920915	Tourrettia lappacea	1	1							identical	identical	identical	0
+17851	k4-s17851	6484	ERR5034358	Eccremocarpus scaber	1	1	s08485	2089	ERR5034358	Eccremocarpus scaber	1		identical	identical	missing	0
+17852	k4-s17852	6483	ERR16922598	Eccremocarpus huianaccapac	1	1							identical	identical	identical	0
+17853	k4-s17853	6485	ERR16922599	Eccremocarpus viridis	1	1							identical	identical	identical	0
+17854	k4-s17854	1780	ERR16920907	Astianthus viminalis	1	1							identical	identical	identical	0
+17855	k4-s17855	3198	SRR8298307	Campsis radicans	0	0	s23745	2078	SRR8298307	Campsis radicans	0		outside	outside	outside	0
+17856	k4-s17856	3197	SRR8298306	Campsis grandiflora	0	0	s20099	2077	SRR8298306	Campsis grandiflora	0		outside	outside	outside	0
+17857	k4-s17857	18756	ERR16922651	Tecoma beckii	1	1							identical	identical	identical	0
+17858	k4-s17858	18757	SRR7121699	Tecoma stans	0	0						2114	outside	outside	outside	0
+17859	k4-s17859	9635	SRR9110564	Incarvillea younghusbandii	0	0	s20519	2095	SRR9110564	Incarvillea younghusbandii	0		outside	outside	outside	0
+17860	k4-s17860	9634	ERR16922638	Incarvillea sinensis	1	1							identical	identical	identical	0
+17861	k4-s17861	15200	SRR22580879	Podranea ricasoliana	0	0							outside	outside	outside	0
+17862	k4-s17862	15199	ERR16920912	Podranea brycei	1	1							identical	identical	identical	0
+17863	k4-s17863	18762	ERR16922654	Tecomaria nyassae	1	1							identical	identical	identical	0
+17864	k4-s17864	18761	ERR16920914	Tecomaria capensis	1	1							identical	identical	identical	0
+17865	k4-s17865	10335	ERR16920909	Lamiodendron magnificum	1	1							identical	identical	identical	0
+17866	k4-s17866	5679	ERR7619430	Deplanchea tetraphylla	1	1	s07876	2086	ERR7619430	Deplanchea tetraphylla	1		identical	identical	identical	0
+17867	k4-s17867	5678	ERR16922593	Deplanchea glabra	1	1							identical	identical	identical	0
+17868	k4-s17868	3196	ERR16919708	Campsidium valdivianum	0	1							missing	missing	missing	0
+17869	k4-s17869	12912	ERR12716457	Neosepicaea jucunda	1	1	s22075	2102	ERS18373740	Neosepicaea jucunda	1		outside	outside	outside	0
+17870	k4-s17870	12913	ERR16922604	Neosepicaea viticoides	1	1							identical	identical	identical	0
+17871	k4-s17871	13883	ERR16922642	Pandorea floribunda	1	1							identical	identical	identical	0
+17872	k4-s17872	13884	ERR7599417	Pandorea pandorana	1	1	s28043	2103	ERR7599417	Pandorea pandorana	1		outside	outside	outside	0
+17873	k4-s17873	18758	ERR7776841	Tecomanthe burungu	1	1	s22595	2115	ERR7776841	Tecomanthe sp.	1		outside	outside	outside	0
+17874	k4-s17874	18760	ERR16922652	Tecomanthe sp.	1	1						2115	identical	identical	identical	0
+17875	k4-s17875	18759	ERR16922653	Tecomanthe dendrophila	1	1							identical	identical	identical	0
+17876	k4-s17876	1532	ERR16920615	Argylia potentillifolia	1	1							identical	identical	identical	0
+17877	k4-s17877	1533	ERR5034951	Argylia radiata	1	1	s08466	2075	ERR5034951	Argylia radiata	1		identical	identical	identical	0
+17878	k4-s17878	16595	ERR16920593	Romeroa verticillata	1	1							identical	identical	identical	0
+17879	k4-s17879	5595	ERR16920908	Delostoma integrifolium	1	1							identical	identical	identical	0
+17880	k4-s17880	5596	ERR16922634	Delostoma lobbii	1	1							identical	identical	identical	0
+17881	k4-s17881	3926	ERR5034398	Chilopsis linearis	1	1	s08656	2082	ERR5034398	Chilopsis linearis	1		identical	missing	missing	0
+17882	k4-s17882	3506	SRR28678638	Catalpa bignonioides	0	0						2079	outside	outside	outside	0
+17883	k4-s17883	3507	SRR2057897	Catalpa bungei	0	0	s24873	2080	SRR2057897	Catalpa bungei	0		outside	outside	outside	0
+17884	k4-s17884	13587	ERR16922605	Oroxylum indicum	1	1							identical	identical	identical	0
+17885	k4-s17885	12206	ERR16922603	Millingtonia hortensis	1	1							identical	identical	identical	0
+17886	k4-s17886	13163	ERR16920910	Nyctocalos cuspidatum	1	1							identical	identical	identical	0
+17887	k4-s17887	9135	ERR16922602	Hieris curtisii	1	1						2094	identical	identical	identical	0
+17888	k4-s17888	14331	ERR16920617	Perianthomega vellozoi	1	1							identical	identical	identical	0
+17889	k4-s17889	3020	ERR16920653	Callichlamys latifolia	1	1							identical	identical	identical	0
+17890	k4-s17890	2353	SRR22580880	Bignonia capreolata	0	0						2076	outside	outside	outside	0
+17891	k4-s17891	2354	SRR23225397	Bignonia magnifica	0	0							outside	outside	outside	0
+17892	k4-s17892	925	ERR16922630	Amphilophium elongatum	1	1							identical	identical	identical	0
+17893	k4-s17893	926	SRR22580902	Amphilophium paniculatum	0	0						2072	outside	outside	outside	0
+17894	k4-s17894	15999	SRR22580878	Pyrostegia venusta	0	0							outside	outside	outside	0
+17895	k4-s17895	1086	SRR22580891	Anemopaegma arvense	0	0						2074	outside	outside	outside	0
+17896	k4-s17896	11571	ERR2040554	Mansoa alliacea	0	0	s18129	2099	ERR2040554	Mansoa alliacea	1		outside	outside	outside	0
+17897	k4-s17897	11572	SRR22580887	Mansoa hirsuta	0	0							outside	outside	outside	0
+17898	k4-s17898	11656	SRR22580886	Martinella obovata	0	0						2101	outside	outside	outside	0
+17899	k4-s17899	11655	ERR16922640	Martinella insignis	1	1							identical	identical	identical	0
+17900	k4-s17900	300	SRR22719916	Adenocalymma racemosum	0	0							outside	outside	outside	0
+17901	k4-s17901	296	ERR5034355	Adenocalymma acutissimum	1	1	s08467	2071	ERR5034355	Adenocalymma acutissimum	1		identical	identical	missing	0
+17902	k4-s17902	299	SRR22719941	Adenocalymma flavum	0	0							outside	outside	outside	0
+17903	k4-s17903	298	SRR22719954	Adenocalymma cauliflorum	0	0							outside	outside	outside	0
+17904	k4-s17904	297	SRR22719900	Adenocalymma apetiolatum	0	0							outside	outside	outside	0
+17905	k4-s17905	13787	SRR22580884	Pachyptera incarnata	0	0							outside	outside	outside	0
+17906	k4-s17906	13788	ERR16922641	Pachyptera kerere	1	1							identical	identical	identical	0
+17907	k4-s17907	13789	ERR16920614	Pachyptera linearis	1	1							identical	identical	identical	0
+17908	k4-s17908	13786	ERR16922350	Pachyptera aromatica	1	1							identical	identical	identical	0
+17909	k4-s17909	18334	ERR16922650	Stizophyllum inaequilaterum	1	1							identical	identical	identical	0
+17910	k4-s17910	18335	SRR22580877	Stizophyllum perforatum	0	0							outside	outside	outside	0
+17911	k4-s17911	11541	ERR16920616	Manaosella cordifolia	1	1							identical	identical	identical	0
+17912	k4-s17912	6216	SRR22580867	Dolichandra chodatii	0	0							outside	outside	outside	0
+17913	k4-s17913	6218	SRR22580899	Dolichandra quadrivalvis	0	0							outside	outside	outside	0
+17914	k4-s17914	6219	SRR22580898	Dolichandra uncata	0	0							outside	outside	outside	0
+17915	k4-s17915	6220	ERR16910122	Dolichandra unguis-cati	0	1							outside	outside	outside	0
+17916	k4-s17916	6217	SRR22580900	Dolichandra hispida	0	0							outside	outside	outside	0
+17917	k4-s17917	15076	ERR16920666	Pleonotoma melioides	1	1							identical	identical	identical	0
+17918	k4-s17918	15075	SRR22580881	Pleonotoma jasminifolia	0	0							outside	outside	outside	0
+17919	k4-s17919	18695	ERR16920913	Tanaecium tetragonolobum	1	1							identical	identical	identical	0
+17920	k4-s17920	18694	SRR22580875	Tanaecium jaroba	0	0							outside	outside	outside	0
+17921	k4-s17921	11221	ERR16920661	Lundia corymbifera	1	1							identical	identical	identical	0
+17922	k4-s17922	11222	SRR22580889	Lundia longa	0	0							outside	outside	outside	0
+17923	k4-s17923	20312	SRR22580872	Xylophragma myrianthum	0	0							outside	outside	outside	0
+17924	k4-s17924	7744	ERR5034357	Fridericia speciosa	1	1	s08480	2091	ERR5034357	Fridericia speciosa	1		identical	identical	missing	0
+17925	k4-s17925	7743	ERR16922636	Fridericia platyphylla	1	1							identical	identical	identical	0
+17926	k4-s17926	7745	ERR16922637	Fridericia triplinervia	1	1							identical	identical	identical	0
+17927	k4-s17927	19630	SRR22580873	Tynanthus polyanthus	0	0							outside	outside	outside	0
+17928	k4-s17928	19631	ERR16920668	Tynanthus schumannianus	1	1							identical	identical	identical	0
+17929	k4-s17929	5112	SRR22580869	Cuspidaria convoluta	0	0							outside	outside	outside	0
+17930	k4-s17930	5113	ERR16920656	Cuspidaria inaequalis	1	1							identical	identical	identical	0
+17931	k4-s17931	5114	ERR16919821	Cuspidaria sp.	1	1							identical	identical	identical	0
+17932	k4-s17932	17930	ERR7619501	Sparattosperma leucanthum	1	1	s08488	2109	ERR7619501	Sparattosperma leucanthum	1		identical	identical	identical	0
+17933	k4-s17933	20414	ERR16922655	Zeyheria tuberculosa	1	1							identical	identical	identical	0
+17934	k4-s17934	20413	ERR7619626	Zeyheria montana	1	1	s08654	2117	ERR7619626	Zeyheria montana	1		identical	identical	identical	0
+17935	k4-s17935	5163	ERR7619625	Cybistax antisyphilitica	1	1	s08652	2085	ERR7619625	Cybistax antisyphilitica	1		identical	identical	identical	0
+17936	k4-s17936	8207	SRR22580893	Godmania aesculifolia	0	0							outside	outside	outside	0
+17937	k4-s17937	8208	ERR16922600	Godmania dardanoi	1	1							identical	identical	identical	0
+17938	k4-s17938	14032	ERR16920665	Paratecoma peroba	1	1							identical	identical	identical	0
+17939	k4-s17939	6566	ERR16922635	Ekmanianthe actinophylla	1	1							identical	identical	identical	0
+17940	k4-s17940	6567	ERR16921784	Ekmanianthe longiflora	1	1							identical	identical	identical	0
+17941	k4-s17941	16643	ERR16920618	Roseodendron chryseum	1	1							identical	identical	identical	0
+17942	k4-s17942	16644	ERR16920594	Roseodendron donnell-smithii	1	1							identical	identical	identical	0
+17943	k4-s17943	18622	ERR7619507	Tabebuia cassinoides	1	1	s08484	2113	ERR7619507	Tabebuia cassinoides	1		identical	identical	identical	0
+17944	k4-s17944	18623	ERR16910123	Tabebuia lepidota	0	1							outside	outside	outside	0
+17945	k4-s17945	18621	SRR11142292	Tabebuia aurea	0	0	s31607	2112	SRR11142292	Tabebuia aurea	0		outside	outside	outside	0
+17946	k4-s17946	18624	SRR22580876	Tabebuia roseoalba	0	0							outside	outside	outside	0
+17947	k4-s17947	8666	SRR11144393	Handroanthus serratifolius	0	0							outside	outside	outside	0
+17948	k4-s17948	8664	GCA_002762385.1	Handroanthus impetiginosus	0	0							outside	outside	outside	0
+17949	k4-s17949	8665	SRR11143992	Handroanthus ochraceus	0	0							outside	outside	outside	0
+17950	k4-s17950	8667	ERR2040553	Handroanthus umbellatus	0	0	s18193	2093	ERR2040553	Handroanthus umbellatus	1		outside	outside	outside	0
+17951	k4-s17951	8663	SRR12009687	Handroanthus chrysanthus	0	0	s31608	2092	SRR12009687	Handroanthus chrysanthus	0		outside	outside	outside	0
+17952	k4-s17952	18066	ERR16922608	Spirotecoma spiralis	1	1							identical	identical	identical	0
+17953	k4-s17953	14067	ERR16922643	Parmentiera macrophylla	1	1							identical	identical	identical	0
+17954	k4-s17954	14066	ERR10978465	Parmentiera cereifera	1	1	s29967	2105	ERR10978465	Parmentiera cereifera	1		identical	identical	identical	0
+17955	k4-s17955	14065	SRR6326829	Parmentiera aculeata	0	0	s31610	2104	SRR6326829	Parmentiera aculeata	0		outside	outside	outside	0
+17956	k4-s17956	4913	ERR16922633	Crescentia alata	1	1							identical	identical	identical	0
+17957	k4-s17957	4914	SRR22580870	Crescentia cujete	0	0							outside	outside	outside	0
+17958	k4-s17958	935	ERR10978463	Amphitecna macrophylla	1	1	s29959	2073	ERR10978463	Amphitecna macrophylla	1		identical	identical	identical	0
+17959	k4-s17959	934	ERR16922631	Amphitecna apiculata	1	1							identical	identical	identical	0
+17960	k4-s17960	18763	ERR7619504	Tecomella undulata	1	1	s08531	2116	ERR7619504	Tecomella undulata	1		identical	identical	identical	0
+17961	k4-s17961	16096	ERR10978464	Radermachera sinica	1	1	s29965	2107	ERR10978464	Radermachera sinica	0		missing	identical	missing	0
+17962	k4-s17962	16095	ERR16922646	Radermachera glandulosa	1	1							identical	identical	identical	0
+17963	k4-s17963	13833	ERR16922606	Pajanelia longifolia	1	1							identical	identical	identical	0
+17964	k4-s17964	9066	ERR16922601	Heterophragma quadriloculare	1	1							identical	identical	identical	0
+17965	k4-s17965	16963	ERR16921785	Santisukia pagetii	1	1							identical	identical	identical	0
+17966	k4-s17966	16962	ERR16922607	Santisukia kerrii	1	1							identical	identical	identical	0
+17967	k4-s17967	14338	ERR16921044	Perichlaena richardii	1	1							identical	identical	identical	0
+17968	k4-s17968	17956	SRR12009686	Spathodea campanulata	0	0						2110	outside	outside	outside	0
+17969	k4-s17969	3530	ERR7619622	Catophractes alexandri	1	1	s08648	2081	ERR7619622	Catophractes alexandri	1		identical	identical	identical	0
+17970	k4-s17970	16319	ERR16922647	Rhigozum virgatum	1	1							identical	identical	identical	0
+17971	k4-s17971	16318	ERR12712715	Rhigozum obovatum	1	1	s29963	2108	ERR12712715	Rhigozum obovatum	1		identical	identical	identical	0
+17972	k4-s17972	16358	ERR16921045	Rhodocolea involucrata	1	1							identical	identical	identical	0
+17973	k4-s17973	16359	ERR16922648	Rhodocolea racemosa	1	1							identical	identical	identical	0
+17974	k4-s17974	4451	ERR5034359	Colea floribunda	1	1	s08482	2084	ERR5034359	Colea floribunda	1		identical	identical	missing	0
+17975	k4-s17975	4452	ERR16922632	Colea nana	1	1							identical	identical	identical	0
+17976	k4-s17976	14681	ERR16922644	Phyllarthron subumbellatum	1	1							identical	identical	identical	0
+17977	k4-s17977	14680	ERR7620230	Phyllarthron bernierianum	0	1	s11027	2106	ERR7620230	Phyllarthron bernierianum	1		identical	missing	missing	0
+17978	k4-s17978	14687	ERR16922645	Phylloctenium decaryanum	1	1							identical	identical	identical	0
+17979	k4-s17979	14686	ERR16920911	Phylloctenium bernieri	1	1							identical	identical	identical	0
+17980	k4-s17980	10109	ERR2040555	Kigelia africana	0	0						2098	outside	outside	outside	0
+17981	k4-s17981	18277	ERR12712716	Stereospermum nematocarpum	1	1	s29585	2111	ERR12712716	Stereospermum nematocarpum	1		identical	identical	identical	0
+17982	k4-s17982	18276	ERR16922649	Stereospermum euphorioides	1	1							identical	identical	identical	0
+17983	k4-s17983	5999	ERR16922594	Dinklageodoxa scandens	1	1							missing	missing	missing	0
+17984	k4-s17984	13014	ERR16921041	Newbouldia laevis	1	1							identical	identical	identical	0
+17985	k4-s17985	7552	ERR7619503	Fernandoa ferdinandi	1	1	s08486	2090	ERR7619503	Fernandoa ferdinandi	1		identical	identical	identical	0
+17986	k4-s17986	7551	ERR16921091	Fernandoa adenophylla	1	1							identical	identical	identical	0
+17987	k4-s17987	11638	ERR7619623	Markhamia zanzibarica	1	1	s08649	2100	ERR7619623	Markhamia zanzibarica	1		identical	identical	identical	0
+17988	k4-s17988	11637	ERR16922639	Markhamia tomentosa	1	1							identical	identical	identical	0
+17989	k4-s17989	6221	ERR16922595	Dolichandrone alba	1	1							identical	identical	identical	0
+17990	k4-s17990	6224	ERR7619502	Dolichandrone spathacea	1	1	s08489	2088	ERR7619502	Dolichandrone spathacea	1		identical	identical	identical	0
+17991	k4-s17991	6222	ERR16922596	Dolichandrone filiformis	1	1							identical	identical	identical	0
+17992	k4-s17992	6223	ERR16922597	Dolichandrone heterophylla	1	1							identical	identical	identical	0
+17993	k4-s17993	11741	SRR11994232	Mazus pumilus	0	0						2404	outside	outside	outside	0
+17994	k4-s17994	11740	ERR14013408	Mazus pumilio	0	0							outside	outside	outside	0
+17995	k4-s17995	10354	SRR5150723	Lancea tibetica	0	0	s20559	2403	SRR5150723	Lancea tibetica	0		outside	outside	outside	0
+17996	k4-s17996	6204	ERR16922310	Dodartia orientalis	1	1							identical	identical	identical	0
+17997	k4-s17997	5359	ERR16922168	Cyrtandromoea grandiflora	1	1							identical	identical	identical	0
+17998	k4-s17998	5360	ERR16922355	Cyrtandromoea subsessilis	1	1							identical	identical	identical	0
+17999	k4-s17999	12223	SRR16847895	Mimulus alatus	0	0							outside	outside	outside	0
+18000	k4-s18000	12225	SRR16847896	Mimulus ringens	0	0							outside	outside	outside	0
+18001	k4-s18001	19061	ERR7599795	Thyridia repens	1	1	s26647	2478	ERR7599795	Thyridia repens	1		outside	outside	outside	0
+18002	k4-s18002	12224	ERR7599755	Mimulus gracilis	1	1	s26373	2475	ERR7599755	Mimulus gracilis	1		outside	outside	outside	0
+18003	k4-s18003	14305	ERR7599794	Peplidium maritimum	1	1	s26513	2476	ERR7599794	Peplidium maritimum	1		outside	outside	outside	0
+18004	k4-s18004	19753	ERR7599796	Uvedalia linearis	1	1	s26497	2479	ERR7599796	Uvedalia linearis	1		outside	outside	outside	0
+18005	k4-s18005	12089	ERR7599792	Microcarpaea minima	1	1	s26523	2474	ERR7599792	Microcarpaea minima	1		outside	outside	outside	0
+18006	k4-s18006	8158	ERR7599793	Glossostigma diandrum	1	1	s26655	2471	ERR7599793	Glossostigma diandrum	1		outside	outside	outside	0
+18007	k4-s18007	6571	ERR7599791	Elacholoma hornii	1	1	s26505	2469	ERR7599791	Elacholoma hornii	1		outside	outside	outside	0
+18008	k4-s18008	14637	SRR8298320	Phryma nana	0	0							outside	outside	outside	0
+18009	k4-s18009	14636	SRR9611034	Phryma leptostachya	0	0						2477	outside	outside	outside	0
+18010	k4-s18010	10772	ERR10978448	Leucocarpus perfoliatus	1	1	s29893	2473	ERR10978448	Leucocarpus perfoliatus	1		identical	identical	identical	0
+18011	k4-s18011	7067	SRR16847898	Erythranthe bicolor	0	0							outside	outside	outside	0
+18012	k4-s18012	7068	SRR16847897	Erythranthe glaucescens	0	0							outside	outside	outside	0
+18013	k4-s18013	7069	GCF_000504015.1	Erythranthe guttata	0	0						2470	outside	outside	outside	0
+18014	k4-s18014	7071	GCA_040113135.1	Erythranthe nasuta	0	0							outside	outside	outside	0
+18015	k4-s18015	7070	GCA_040207155.1	Erythranthe laciniata	0	0							outside	outside	outside	0
+18016	k4-s18016	8924	SRR11994237	Hemichaena fruticosa	0	0	s20461	2472	SRR11994237	Hemichaena fruticosa	0		outside	outside	outside	0
+18017	k4-s18017	12212	ERR16920146	Mimetanthe pilosa	1	1							identical	identical	identical	0
+18018	k4-s18018	6056	SRR16847902	Diplacus layneae	0	0							outside	outside	outside	0
+18019	k4-s18019	6055	SRR16847901	Diplacus bolanderi	0	0							outside	outside	outside	0
+18020	k4-s18020	6057	SRR9309785	Diplacus longiflorus	0	0	s20289	2468	SRR9309785	Diplacus longiflorus	0		outside	outside	outside	0
+18021	k4-s18021	6054	ERR2013744	Diplacus aurantiacus	0	0						2467	outside	outside	outside	0
+18022	k4-s18022	6058	SRR27130540	Diplacus puniceus	0	0							outside	outside	outside	0
+18023	k4-s18023	20159	ERR10978456	Wightia borneensis	1	1	s29933	2593	ERR10978456	Wightia borneensis	1		identical	identical	identical	0
+18024	k4-s18024	14142	GCA_965263725.1	Paulownia tomentosa	0	0							outside	outside	outside	0
+18025	k4-s18025	14140	ERR2040592	Paulownia fargesii	0	0	s18179	2462	ERR2040592	Paulownia fargesii	1		outside	outside	outside	0
+18026	k4-s18026	14139	SRR10162472	Paulownia catalpifolia	0	0	s31653	2461	SRR10162472	Paulownia catalpifolia	0		outside	outside	outside	0
+18027	k4-s18027	14141	GCA_040144305.1	Paulownia fortunei	0	0							outside	outside	outside	0
+18028	k4-s18028	16201	GCA_016081115.2	Rehmannia glutinosa	0	0						2454	outside	outside	outside	0
+18029	k4-s18029	16200	SRR12009685	Rehmannia chingii	0	0	s31651	2453	SRR12009685	Rehmannia chingii	0		outside	outside	outside	0
+18030	k4-s18030	10935	ERR2040586	Lindenbergia philippensis	0	0						2441	outside	outside	outside	0
+18031	k4-s18031	10934	SRR11934227	Lindenbergia muraria	0	0	s31649	2440	SRR11934227	Lindenbergia muraria	0		outside	outside	outside	0
+18032	k4-s18032	10933	SRR32316318	Lindenbergia indica	0	0							outside	outside	outside	0
+18033	k4-s18033	2562	SRR22207286	Boschniakia rossica	0	0							outside	outside	outside	0
+18034	k4-s18034	20300	SRR22207285	Xylanche himalaica	0	0							outside	outside	outside	0
+18035	k4-s18035	4602	ERR2040585	Conopholis americana	0	0	s17317	2434	ERR2040585	Conopholis americana	0		outside	outside	outside	0
+18036	k4-s18036	6807	ERR2040591	Epifagus virginiana	0	0						2436	outside	outside	outside	0
+18037	k4-s18037	6878	ERR16920592	Eremitilla mexicana	1	1							identical	identical	identical	0
+18038	k4-s18038	10189	ERR16922167	Kopsiopsis strobilacea	1	1							identical	identical	identical	0
+18039	k4-s18039	4176	SRR28962437	Cistanche deserticola	0	0						2433	outside	outside	outside	0
+18040	k4-s18040	4177	SRR32316320	Cistanche sinensis	0	0							outside	outside	outside	0
+18041	k4-s18041	13571	SRR4099897	Orobanche californica	0	0	s30819	2446	SRR4099897	Orobanche californica	0		outside	outside	outside	0
+18042	k4-s18042	13574	ERR2040589	Orobanche fasciculata	0	0						2448	outside	outside	outside	0
+18043	k4-s18043	13570	SRR32699310	Orobanche aegyptiaca	0	0							outside	outside	outside	0
+18044	k4-s18044	13578	SRR4099899	Orobanche ramosa	0	0							outside	outside	outside	0
+18045	k4-s18045	11564	ERR16920591	Mannagettaea hummelii	1	1							identical	identical	identical	0
+18046	k4-s18046	8114	SRR32316319	Gleadovia mupinensis	0	0							outside	outside	outside	0
+18047	k4-s18047	14536	ERR16919781	Phelypaea tournefortii	1	1							identical	identical	identical	0
+18048	k4-s18048	13572	ERR14013033	Orobanche cernua	0	0						2447	outside	outside	outside	0
+18049	k4-s18049	13573	GCA_033398695.1	Orobanche coerulescens	0	0							outside	outside	outside	0
+18050	k4-s18050	13575	GCA_050575165.1	Orobanche gracilis	0	0							outside	outside	outside	0
+18051	k4-s18051	13576	GCA_050575145.1	Orobanche hederae	0	0							outside	outside	outside	0
+18052	k4-s18052	13577	DRR241430	Orobanche minor	0	0							outside	outside	outside	0
+18053	k4-s18053	1713	ERR16919763	Asepalum eriantherum	1	1							identical	identical	identical	0
+18054	k4-s18054	5181	ERR16922411	Cyclocheilon somaliense	1	1							identical	identical	identical	0
+18055	k4-s18055	5180	ERR16922166	Cyclocheilon kelleri	1	1							identical	identical	identical	0
+18056	k4-s18056	10803	ERR16919761	Leucosalpa madagascariensis	1	1							identical	identical	identical	0
+18057	k4-s18057	16089	ERR16919762	Radamaea montana	1	1							identical	identical	identical	0
+18058	k4-s18058	12983	ERR10978423	Nesogenes africanus	0	1	s29801	2444	ERR10978423	Nesogenes africanus	1		identical	missing	missing	0
+18059	k4-s18059	2110	ERR16922246	Bardotia ankaranensis	1	1							identical	identical	identical	0
+18060	k4-s18060	8046	ERR16919770	Ghikaea speciosa	1	1							identical	identical	identical	0
+18061	k4-s18061	16280	ERR7599790	Rhamphicarpa australiensis	1	1	s26517	2455	ERR7599790	Rhamphicarpa australiensis	1		outside	outside	outside	0
+18062	k4-s18062	15749	ERR16919771	Pseudosopubia hildebrandtii	1	1							identical	identical	identical	0
+18063	k4-s18063	20304	ERR16919777	Xylocalyx carterae	1	1							identical	identical	identical	0
+18064	k4-s18064	5197	ERR16919772_ERR16919773	Cycnium adonense	1	1							identical	identical	identical	0
+18065	k4-s18065	2811	ERR7599789	Buchnera gracilis	1	1	s26515	2428	ERR7599789	Buchnera gracilis	1		outside	outside	outside	0
+18066	k4-s18066	5196	ERR16919793	Cycniopsis humifusa	1	1							identical	identical	identical	0
+18067	k4-s18067	18391	DRR175773	Striga asiatica	0	0						2456	outside	outside	outside	0
+18068	k4-s18068	18392	ERR7599747	Striga curviflora	1	1	s26447	2457	ERR7599747	Striga curviflora	1		outside	outside	outside	0
+18069	k4-s18069	18394	SRR25244069	Striga hermonthica	0	0							outside	outside	outside	0
+18070	k4-s18070	18393	SRR4099900	Striga gesnerioides	0	0							outside	outside	outside	0
+18071	k4-s18071	9136	ERR16919759	Hiernia angolensis	1	1							identical	identical	identical	0
+18072	k4-s18072	17895	ERR16919784	Sopubia trifida	1	1							identical	identical	identical	0
+18073	k4-s18073	2896	ERR10978417	Buttonia superba	1	1	s29751	2429	ERR10978417	Buttonia natalensis	1		different	missing	missing	0
+18074	k4-s18074	1136	ERR16919785	Anisantherina hispidula	1	1							identical	identical	identical	0
+18075	k4-s18075	8022	ERR16919779	Gerardiina angolensis	1	1							identical	identical	identical	0
+18076	k4-s18076	19041	ERR16919774	Thunbergianthus ruwenzoriensis	1	1							identical	identical	identical	0
+18077	k4-s18077	8740	ERR9230269	Harveya capensis	0	1	s29727	2438	ERR9230269	Harveya capensis	1		identical	missing	missing	0
+18078	k4-s18078	4030	SRR17332967	Christisonia kwangtungensis	0	0							outside	outside	outside	0
+18079	k4-s18079	367	DRR082659	Aeginetia indica	0	0	s25065	2424	DRR082659	Aeginetia indica	0		outside	outside	outside	0
+18080	k4-s18080	368	SRR32316325	Aeginetia sinensis	0	0							outside	outside	outside	0
+18081	k4-s18081	3632	SRR9903028	Centranthera grandiflora	0	0						2432	outside	outside	outside	0
+18082	k4-s18082	3631	ERR7599746	Centranthera cochinchinensis	1	1	s26549	2431	ERR7599746	Centranthera cochinchinensis	1		outside	outside	outside	0
+18083	k4-s18083	632	SRR4099896	Alectra vogelii	0	0	s19959	2425	SRR4099896	Alectra vogelii	0		outside	outside	outside	0
+18084	k4-s18084	11852	ERR16919776	Melasma scabrum	1	1							identical	identical	identical	0
+18085	k4-s18085	7117	SRR17677186	Escobedia grandiflora	0	0							outside	outside	outside	0
+18086	k4-s18086	13106	ERR16920664	Nothochilus coccineus	1	1							identical	identical	identical	0
+18087	k4-s18087	19863	ERR16919769	Vellosiella spathacea	1	1							identical	identical	identical	0
+18088	k4-s18088	17709	ERR16919765	Siphonostegia chinensis	1	1							identical	identical	identical	0
+18089	k4-s18089	17266	ERR16919782	Schwalbea americana	1	1							identical	identical	identical	0
+18090	k4-s18090	12363	SRR10875084	Monochasma savatieri	0	0	s23639	2443	SRR10875084	Monochasma savatieri	0		outside	outside	outside	0
+18091	k4-s18091	2845	ERR16919792	Bungea trifida	1	1							identical	identical	identical	0
+18092	k4-s18092	5216	SRR11994217	Cymbaria mongolica	0	0	s20239	2435	SRR11994217	Cymbaria mongolica	0		outside	outside	outside	0
+18093	k4-s18093	19862	ERR16919780	Vellosiella dracocephaloides	1	1							identical	identical	identical	0
+18094	k4-s18094	15884	ERR16919783	Pterygiella nigrescens	1	1							identical	identical	identical	0
+18095	k4-s18095	11833	DRR082664	Melampyrum roseum	0	0							outside	outside	outside	0
+18096	k4-s18096	11832	ERR14981124	Melampyrum cristatum	1	1							outside	outside	outside	0
+18097	k4-s18097	11831	ERR10978360	Melampyrum arvense	0	1	s29529	2442	ERR10978360	Melampyrum arvense	1		identical	missing	missing	0
+18098	k4-s18098	11834	GCA_965112295.1	Melampyrum sylvaticum	0	0							outside	outside	outside	0
+18099	k4-s18099	16452	ERR16919768	Rhynchocorys elephas	1	1							identical	identical	identical	0
+18100	k4-s18100	16323	GCA_964270735.1	Rhinanthus minor	0	0							outside	outside	outside	0
+18101	k4-s18101	16322	ERR14980589	Rhinanthus alectorolophus	1	1							outside	outside	outside	0
+18102	k4-s18102	16324	ERR16917637	Rhinanthus rumelicus	1	1							identical	identical	identical	0
+18103	k4-s18103	10445	ERR16922367	Lathraea squamaria	1	1							identical	identical	identical	0
+18104	k4-s18104	10444	ERR16922365_ERR16922366	Lathraea rhodopea	1	1							identical	identical	identical	0
+18105	k4-s18105	10441	ERR9230295	Lathraea clandestina	0	1	s29979	2439	ERR9230295	Lathraea clandestina	1		identical	missing	missing	0
+18106	k4-s18106	10442	ERR16922362_ERR16922363	Lathraea japonica	1	1							identical	identical	identical	0
+18107	k4-s18107	2142	ERR9230250	Bartsia alpina	0	1	s29423	2427	ERR9230250	Bartsia alpina	1		identical	missing	missing	0
+18108	k4-s18108	13347	ERR16919766	Omphalotrix longipes	1	1							identical	identical	identical	0
+18109	k4-s18109	7338	ERR14929507	Euphrasia officinalis subsp. pratensis	1	1							outside	outside	outside	0
+18110	k4-s18110	7337	GCA_954870475.1	Euphrasia confusa	0	0							outside	outside	outside	0
+18111	k4-s18111	7336	GCA_014843705.1	Euphrasia arctica	0	0	s24543	2437	GCA_014843705.1	Euphrasia arctica	0		outside	outside	outside	0
+18112	k4-s18112	7339	GCA_965276645.1	Euphrasia tetraquetra	0	0							outside	outside	outside	0
+18113	k4-s18113	19221	ERR10978332	Tozzia alpina	0	1	s29421	2458	ERR10978332	Tozzia alpina	1		identical	missing	missing	0
+18114	k4-s18114	8768	ERR16919767	Hedbergia abyssinica	1	1							identical	identical	identical	0
+18115	k4-s18115	2223	ERR16921707	Bellardia trixago	0	1							identical	missing	missing	0
+18116	k4-s18116	14040	ERR13317821	Parentucellia viscosa	0	0							outside	outside	outside	0
+18117	k4-s18117	12827	SRR2045585	Neobartsia pedicularoides	0	0							outside	outside	outside	0
+18118	k4-s18118	14039	ERR9230248	Parentucellia latifolia	1	1	s29409	2449	ERR9230248	Parentucellia latifolia	1		identical	identical	identical	0
+18119	k4-s18119	13245	ERR10978357	Odontites vulgaris	1	1	s29511	2445	ERR10978357	Odontites vulgaris	1		identical	identical	identical	0
+18120	k4-s18120	13244	ERR16921705_ERR16921706	Odontitella virgata	0	1							identical	missing	missing	0
+18121	k4-s18121	13103	ERR16922311_ERR16922312	Nothobartsia spicata	1	1							identical	identical	identical	0
+18122	k4-s18122	13102	ERR16908755	Nothobartsia asperrima	1	1							outside	outside	outside	0
+18123	k4-s18123	2686	ERR16921708	Brandisia hancei	0	1							identical	missing	missing	0
+18124	k4-s18124	10705	ERR16919778	Leptorhabdos parviflora	1	1							identical	identical	identical	0
+18125	k4-s18125	14175	SRR22141597	Pedicularis kansuensis	0	0							outside	outside	outside	0
+18126	k4-s18126	10443	ERR16922364	Lathraea purpurea	1	1							identical	identical	identical	0
+18127	k4-s18127	14176	DRR082660	Pedicularis keiskei	0	0							outside	outside	outside	0
+18128	k4-s18128	14177	SRR3407095	Pedicularis przewalskii	0	0	s20773	2451	SRR3407095	Pedicularis przewalskii	0		outside	outside	outside	0
+18129	k4-s18129	14180	SRR3407096	Pedicularis streptorhyncha	0	0							outside	outside	outside	0
+18130	k4-s18130	14179	SRR3407087	Pedicularis rex subsp. lipskyana	0	0							outside	outside	outside	0
+18131	k4-s18131	14178	SRR3407093	Pedicularis rex	0	0							outside	outside	outside	0
+18132	k4-s18132	14174	SRR3407086	Pedicularis cyathophylloides	0	0	s25067	2450	SRR3407086	Pedicularis cyathophylloides	0		outside	outside	outside	0
+18133	k4-s18133	14173	SRR3424066	Pedicularis cyathophylla	0	0							outside	outside	outside	0
+18134	k4-s18134	14181	SRR3407088	Pedicularis superba	0	0							outside	outside	outside	0
+18135	k4-s18135	14639	GCA_014905375.1	Phtheirospermum japonicum	0	0	s24619	2452	GCA_014905375.1	Phtheirospermum japonicum	0		outside	outside	outside	0
+18136	k4-s18136	10341	ERR16919760	Lamourouxia multifida	1	1							identical	identical	identical	0
+18137	k4-s18137	457	ERR16919786	Agalinis purpurea	1	1							identical	identical	identical	0
+18138	k4-s18138	456	ERR16920258	Agalinis linarioides	1	1							identical	identical	identical	0
+18139	k4-s18139	7134	ERR16922531	Esterhazya macrodonta	1	1							identical	different	different	1
+18140	k4-s18140	17641	ERR16922532	Silviella prostrata	1	1							identical	different	different	1
+18141	k4-s18141	17542	ERR16919775	Seymeria cassioides	1	1							identical	identical	identical	0
+18142	k4-s18142	1923	SRR5150740	Aureolaria pectinata	0	0	s20033	2426	SRR5150740	Aureolaria pectinata	0		outside	outside	outside	0
+18143	k4-s18143	5495	ERR16921704	Dasistoma macrophylla	1	1							identical	identical	identical	0
+18144	k4-s18144	11385	ERR16919764	Macranthera flammea	1	1							identical	identical	identical	0
+18145	k4-s18145	4664	ERR16919787	Cordylanthus rigidus subsp. setiger	1	1							identical	identical	identical	0
+18146	k4-s18146	13598	ERR16921710_ERR16921711	Orthocarpus luteus	1	1							identical	identical	identical	0
+18147	k4-s18147	14476	ERR16920147	Phacellanthus tubiflorus	1	1							identical	identical	identical	0
+18148	k4-s18148	5859	ERR16922530	Dicranostegia orcuttiana	1	1							identical	different	different	1
+18149	k4-s18149	3989	ERR16921709	Chloropyron maritimum subsp. canescens	1	1							identical	identical	identical	0
+18150	k4-s18150	19461	SRR4099901	Triphysaria eriantha	0	0	s31652	2459	SRR4099901	Triphysaria eriantha	0		outside	outside	outside	0
+18151	k4-s18151	19462	SRR4099902	Triphysaria pusilla	0	0	s21061	2460	SRR4099902	Triphysaria pusilla	0		outside	outside	outside	0
+18152	k4-s18152	3489	GCA_046119335.1	Castilleja foliolosa	0	0							outside	outside	outside	0
+18153	k4-s18153	3492	SRR11994222	Castilleja miniata	0	0	s20127	2430	SRR11994222	Castilleja miniata	0		outside	outside	outside	0
+18154	k4-s18154	3490	SRR14138437	Castilleja indivisa	0	0							outside	outside	outside	0
+18155	k4-s18155	3488	SRR14138381	Castilleja citrina	0	0							outside	outside	outside	0
+18156	k4-s18156	3491	SRR14138424	Castilleja lindheimeri	0	0							outside	outside	outside	0
+18157	k4-s18157	3493	SRR14138386	Castilleja sessiliflora	0	0							outside	outside	outside	0
+18158	k4-s18158	3016	GCA_049355005.1	Callicarpa nudiflora	0	0							outside	outside	outside	0
+18159	k4-s18159	3012	SRR23939911	Callicarpa acuminata	0	0							outside	outside	outside	0
+18160	k4-s18160	3013	SRR8927023	Callicarpa americana	0	0	s20093	2240	SRR8927023	Callicarpa americana	0		outside	outside	outside	0
+18161	k4-s18161	3014	SRR11921644	Callicarpa bodinieri	0	0							outside	outside	outside	0
+18162	k4-s18162	3015	SRR23939912	Callicarpa japonica	0	0							outside	outside	outside	0
+18163	k4-s18163	3017	DRR128263	Callicarpa subpubescens	0	0							outside	outside	outside	0
+18164	k4-s18164	15560	SRR5150720	Prostanthera lasianthos	0	0	s23697	2337	SRR5150720	Prostanthera lasianthos	0		outside	outside	outside	0
+18165	k4-s18165	15561	SRR12034809	Prostanthera ovalifolia	0	0							outside	outside	outside	0
+18166	k4-s18166	8929	ERR7599499	Hemigenia purpurea	1	1	s26743	2275	ERR7599499	Hemigenia purpurea	1		outside	outside	outside	0
+18167	k4-s18167	12108	ERR7599502	Microcorys purpurea	1	1	s26607	2307	ERR7599502	Microcorys purpurea	1		outside	outside	outside	0
+18168	k4-s18168	20138	ERR7599583	Westringia senifolia	1	1	s28151	2371	ERR7599583	Westringia senifolia	1		outside	outside	outside	0
+18169	k4-s18169	20137	SRR5150694	Westringia fruticosa	0	0	s21087	2370	SRR5150694	Westringia fruticosa	0		outside	outside	outside	0
+18170	k4-s18170	2668	ERR7599493	Brachysola halganiacea	1	1	s26603	2239	ERR7599493	Brachysola halganiacea	1		outside	outside	outside	0
+18171	k4-s18171	5132	ERR16920852	Cyanostegia angustifolia	1	1							identical	identical	identical	0
+18172	k4-s18172	14740	ERR10978331	Physopsis chrysophylla	0	1	s29413	2327	ERR10978331	Physopsis chrysophylla	1		identical	missing	missing	0
+18173	k4-s18173	14741	ERR7599505	Physopsis spicata	1	1	s26609	2328	ERR7599505	Physopsis spicata	1		outside	outside	outside	0
+18174	k4-s18174	10267	ERR7599501	Lachnostachys ferruginea	1	1	s26801	2287	ERR7599501	Lachnostachys ferruginea	1		outside	outside	outside	0
+18175	k4-s18175	13015	ERR16920144	Newcastelia cladotricha	1	1							identical	identical	identical	0
+18176	k4-s18176	1317	ERR16922147	Apatelantha lachnostachya	1	1							identical	identical	identical	0
+18177	k4-s18177	16081	ERR7619473	Quoya cuneata	1	1	s07668	2343	ERR7619473	Quoya cuneata	1		identical	identical	identical	0
+18178	k4-s18178	14942	ERR7599506	Pityrodia salviifolia	1	1	s26769	2330	ERR7599506	Pityrodia salviifolia	1		outside	outside	outside	0
+18179	k4-s18179	5503	ERR16920985	Dasymalla glutinosa	1	1							identical	identical	identical	0
+18180	k4-s18180	5502	ERR16920984	Dasymalla chorisepala	1	1							identical	identical	identical	0
+18181	k4-s18181	5863	ERR16920853	Dicrastylis exsuccosa	1	1							identical	identical	identical	0
+18182	k4-s18182	12523	ERR7619472	Muniria lanceolata	1	1	s07659	2311	ERR7619472	Muniria lanceolata	1		identical	identical	identical	0
+18183	k4-s18183	8934	ERR7599500	Hemiphora elderi	1	1	s26803	2276	ERR7599500	Hemiphora elderi	1		outside	outside	outside	0
+18184	k4-s18184	3966	ERR7599494	Chloanthes stoechadis	1	1	s26941	2245	ERR7599494	Chloanthes stoechadis	1		outside	outside	outside	0
+18185	k4-s18185	18767	SRR24751699	Tectona grandis	0	0						2359	outside	outside	outside	0
+18186	k4-s18186	4694	SRR5150712	Cornutia pyramidata	0	0	s20211	2256	SRR5150712	Cornutia pyramidata	0		outside	outside	outside	0
+18187	k4-s18187	15481	SRR18449579	Premna serratifolia	0	0							outside	outside	outside	0
+18188	k4-s18188	15480	SRR5150707	Premna microphylla	0	0	s23695	2336	SRR5150707	Premna microphylla	0		outside	outside	outside	0
+18189	k4-s18189	8191	ERR7599497	Gmelina leichhardtii	1	1	s26943	2269	ERR7599497	Gmelina leichhardtii	1		outside	outside	outside	0
+18190	k4-s18190	8192	SRR5150697	Gmelina philippensis	0	0	s23707	2270	SRR5150697	Gmelina philippensis	0		outside	outside	outside	0
+18191	k4-s18191	8190	SRR7121883	Gmelina arborea	0	0							outside	outside	outside	0
+18192	k4-s18192	4582	SRR5150703	Congea tomentosa	0	0	s20199	2255	SRR5150703	Congea tomentosa	0		outside	outside	outside	0
+18193	k4-s18193	18531	ERR16920875	Symphorema luzonicum	1	1							identical	identical	identical	0
+18194	k4-s18194	18017	ERR5034946	Sphenodesme pentandra	1	1	s07651	2356	ERR5034946	Sphenodesme pentandra	1		identical	identical	identical	0
+18195	k4-s18195	14421	ERR16921011	Petitia domingensis	1	1							identical	identical	identical	0
+18196	k4-s18196	20018	ERR2040567	Vitex agnus-castus	0	0	s17229	2368	ERR2040567	Vitex agnus-castus	1		outside	outside	outside	0
+18197	k4-s18197	20019	SRR7868439	Vitex negundo	0	0							outside	outside	outside	0
+18198	k4-s18198	20020	ERR14013237	Vitex queenslandica	0	0							outside	outside	outside	0
+18199	k4-s18199	15660	ERR10978435	Pseudocarpidium wrightii	1	1	s29845	2339	ERR10978435	Pseudocarpidium wrightii	1		identical	identical	identical	0
+18200	k4-s18200	18774	ERR7618771	Teijsmanniodendron bogoriense	0	1						2360	identical	missing	missing	0
+18201	k4-s18201	18775	ERR7619431	Teijsmanniodendron holophyllum	1	1	s07777	2361	ERR7619431	Teijsmanniodendron holophyllum	1		identical	identical	identical	0
+18202	k4-s18202	14371	ERR12712719	Peronema canescens	0	1	s29551	2322	ERR12712719	Peronema canescens	1		identical	missing	missing	0
+18203	k4-s18203	9230	SRR5150716	Holmskioldia sanguinea	0	0	s23731	2277	SRR5150716	Holmskioldia sanguinea	0		outside	outside	outside	0
+18204	k4-s18204	16229	ERR16920854	Renschia heterotypica	1	1							identical	identical	identical	0
+18205	k4-s18205	19130	ERR9230280	Tinnea zambesiaca	0	1	s29799	2367	ERR9230280	Tinnea zambesiaca	1		identical	missing	missing	0
+18206	k4-s18206	17353	ERR14981125	Scutellaria altissima	1	1							outside	outside	outside	0
+18207	k4-s18207	17354	GCA_005771605.1	Scutellaria baicalensis	0	0							outside	outside	outside	0
+18208	k4-s18208	17359	SRR6424086	Scutellaria viscidula	0	0							outside	outside	outside	0
+18209	k4-s18209	17355	GCA_028654395.1	Scutellaria barbata	0	0							outside	outside	outside	0
+18210	k4-s18210	17358	ERR2040562	Scutellaria montana	0	0	s17025	2353	ERR2040562	Scutellaria montana	0		outside	outside	outside	0
+18211	k4-s18211	17356	GCA_946896805.1	Scutellaria galericulata	0	0							outside	outside	outside	0
+18212	k4-s18212	17357	GCA_954870855.1	Scutellaria minor	0	0							outside	outside	outside	0
+18213	k4-s18213	14425	SRR5150715	Petraeovitex bambusetorum	0	0	s20789	2323	SRR5150715	Petraeovitex bambusetorum	0		outside	outside	outside	0
+18214	k4-s18214	8151	ERR7599496	Glossocarya hemiderma	1	1	s26615	2268	ERR7599496	Glossocarya hemiderma	1		outside	outside	outside	0
+18215	k4-s18215	6147	ERR16922161	Discretitheca nepalensis	1	1							identical	identical	identical	0
+18216	k4-s18216	16663	SRR11216584	Rotheca sp.	0	0							outside	outside	outside	0
+18217	k4-s18217	16662	SRR5150705	Rotheca myricoides	0	0	s20907	2346	SRR5150705	Rotheca myricoides	0		outside	outside	outside	0
+18218	k4-s18218	10030	ERR12712718	Karomia speciosa	1	1	s29741	2286	ERR12712718	Karomia speciosa	1		identical	missing	missing	0
+18219	k4-s18219	9312	ERR16920850	Hosea lobbii	1	1							identical	identical	identical	0
+18220	k4-s18220	13717	ERR2040576	Oxera pulchella	0	0	s18019	2319	ERR2040576	Oxera pulchella	0		outside	outside	outside	0
+18221	k4-s18221	13716	ERR2040578	Oxera neriifolia	0	0	s17407	2318	ERR2040578	Oxera neriifolia	1		outside	outside	outside	0
+18222	k4-s18222	10000	ERR16920590	Kalaharia schaijesii	1	1							identical	identical	identical	0
+18223	k4-s18223	10001	ERR16920143	Kalaharia uncinata	1	1							identical	identical	identical	0
+18224	k4-s18224	4297	ERR14013165	Clerodendrum floribundum	0	0							outside	outside	outside	0
+18225	k4-s18225	4296	SRR5150725	Clerodendrum bungei	0	0							outside	outside	outside	0
+18226	k4-s18226	4298	SRR7454823	Clerodendrum trichotomum	0	0						2246	outside	outside	outside	0
+18227	k4-s18227	20042	ERR16910127	Volkameria aculeata	1	1							outside	outside	outside	0
+18228	k4-s18228	20043	SRR8203780	Volkameria inermis	0	0	s31638	2369	SRR8203780	Volkameria inermis	0		outside	outside	outside	0
+18229	k4-s18229	20044	ERR14013234	Volkameria linifolia	0	0							outside	outside	outside	0
+18230	k4-s18230	12364	ERR16920663	Monochilus gloxinifolius	1	1							identical	identical	identical	0
+18231	k4-s18231	830	ERR16920608	Amasonia campestris	1	1							identical	identical	identical	0
+18232	k4-s18232	829	ERR16920652	Amasonia arborea	1	1							identical	identical	identical	0
+18233	k4-s18233	13708	ERR16920607	Ovieda spinosa	1	1							identical	identical	identical	0
+18234	k4-s18234	18847	ERR16921481	Tetraclea coulteri	1	1							identical	identical	identical	0
+18235	k4-s18235	369	ERR16920606	Aegiphila multiflora	1	1							identical	identical	identical	0
+18236	k4-s18236	370	ERR16920651	Aegiphila vitelliniflora	1	1							identical	identical	identical	0
+18237	k4-s18237	19375	ERR16921093	Trichostema lanceolatum	1	1							identical	identical	identical	0
+18238	k4-s18238	15662	SRR7121884	Pseudocaryopteris foetida	0	0							outside	outside	outside	0
+18239	k4-s18239	19487	ERR16920879	Tripora divaricata	1	1							identical	identical	identical	0
+18240	k4-s18240	581	GCA_958295605.1	Ajuga chamaepitys	0	0							outside	outside	outside	0
+18241	k4-s18241	8918	ERR7599498	Hemiandra pungens	1	1							outside	outside	outside	0
+18242	k4-s18242	584	GCA_965250425.1	Ajuga reptans	0	0						2234	outside	outside	outside	0
+18243	k4-s18243	582	SRR11216583	Ajuga ciliata	0	0							outside	outside	outside	0
+18244	k4-s18244	583	DRR172072	Ajuga pygmaea	0	0							outside	outside	outside	0
+18245	k4-s18245	580	DRR172067	Ajuga boninsimae	0	0	s31626	2233	DRR172067	Ajuga boninsimae	0		outside	outside	outside	0
+18246	k4-s18246	16694	ERR16920851	Rubiteucris palmata	1	1							identical	identical	identical	0
+18247	k4-s18247	17220	SRR10679081	Schnabelia oligophylla	0	0	s20941	2352	SRR10679081	Schnabelia oligophylla	0		outside	outside	outside	0
+18248	k4-s18248	18907	ERR14013167	Teucrium racemosum	0	0							outside	outside	outside	0
+18249	k4-s18249	18901	ERR14013235	Teucrium betchei	0	0							outside	outside	outside	0
+18250	k4-s18250	18908	GCA_965213385.1	Teucrium scorodonia	0	0							outside	outside	outside	0
+18251	k4-s18251	18903	SRR5150734	Teucrium canadense	0	0							outside	outside	outside	0
+18252	k4-s18252	18906	ERR14981196	Teucrium montanum	1	1							outside	outside	outside	0
+18253	k4-s18253	18902	ERR13802711	Teucrium botrys	0	0							outside	outside	outside	0
+18254	k4-s18254	18904	ERR2040569	Teucrium chamaedrys	0	0	s17681	2363	ERR2040569	Teucrium chamaedrys	1		outside	outside	outside	0
+18255	k4-s18255	18905	SRR27980818	Teucrium marum	0	0							outside	outside	outside	0
+18256	k4-s18256	16588	ERR16922526	Rokohia siamensis	1	1							identical	different	different	1
+18257	k4-s18257	9484	ERR12712717	Hymenopyramis brachiata	0	1	s29831	2279	ERR12712717	Hymenopyramis brachiata	1		identical	missing	missing	0
+18258	k4-s18258	5213	ERR7599886	Cymaria dichotoma	1	1	s22275	2258	ERR7599886	Cymaria dichotoma	1		outside	outside	outside	0
+18259	k4-s18259	9233	ERR16920876	Holocheila longipedunculata	1	1							identical	identical	identical	0
+18260	k4-s18260	135	ERR16920855	Achyrospermum carvalhoi	1	1							identical	identical	identical	0
+18261	k4-s18261	7382	ERR10978433	Eurysolen gracilis	0	1	s29829	2266	ERR10978433	Eurysolen gracilis	1		identical	missing	missing	0
+18262	k4-s18262	10804	ERR16920918	Leucosceptrum canum	1	1							identical	identical	identical	0
+18263	k4-s18263	15681	ERR9230290	Pseudodictamnus acetabulosus	0	1	s29953	2340	ERR9230290	Pseudodictamnus acetabulosus	1		missing	missing	missing	0
+18264	k4-s18264	4455	SRR7121958	Colebrookea oppositifolia	0	0							outside	outside	outside	0
+18265	k4-s18265	12176	ERR16920860	Microtoena insuavis	1	1							identical	identical	identical	0
+18266	k4-s18266	1150	ERR16920916	Anisomeles salviifolia	1	1							identical	identical	identical	0
+18267	k4-s18267	15227	GCA_023678885.1	Pogostemon cablin	0	0						2333	outside	outside	outside	0
+18268	k4-s18268	16657	ERR10978347	Rostrinucula dependens	0	1	s29473	2345	ERR10978347	Rostrinucula dependens	1		identical	missing	missing	0
+18269	k4-s18269	15228	ERR3487363	Pogostemon sp.	0	0	s17385	2334	ERR3487363	Pogostemon sp.	1		outside	outside	outside	0
+18270	k4-s18270	3886	ERR10978348	Chelonopsis forrestii	0	1	s29477	2244	ERR10978348	Chelonopsis forrestii	1		missing	missing	missing	0
+18271	k4-s18271	4498	ERR9230289	Colquhounia coccinea	0	1	s29945	2252	ERR9230289	Colquhounia coccinea	1		missing	missing	missing	0
+18272	k4-s18272	8227	ERR10978434	Gomphostemma strobilinum	0	1	s29833	2271	ERR10978434	Gomphostemma strobilinum	1		identical	missing	missing	0
+18273	k4-s18273	18554	ERR16920859	Synandra hispidula	1	1							identical	identical	identical	0
+18274	k4-s18274	11348	ERR16920856	Macbridea alba	1	1							identical	identical	identical	0
+18275	k4-s18275	14746	ERR7619474	Physostegia virginiana	1	1	s07670	2329	ERR7619474	Physostegia virginiana	1		identical	identical	identical	0
+18276	k4-s18276	20097	ERR16920921	Warnockia scutellarioides	1	1							identical	identical	identical	0
+18277	k4-s18277	2321	SRR5150714	Betonica officinalis	0	0	s23737	2238	SRR5150714	Betonica officinalis	0		outside	outside	outside	0
+18278	k4-s18278	7837	GCA_963675135.2	Galeopsis tetrahit	0	0							outside	outside	outside	0
+18279	k4-s18279	7835	ERR14929455	Galeopsis angustifolia	1	1							outside	outside	outside	0
+18280	k4-s18280	11891	GCA_965112285.1	Melittis melissophyllum	0	0							outside	outside	outside	0
+18281	k4-s18281	18110	ERR5970524	Stachys sylvatica	1	1	s07665	2357	ERR5970524	Stachys sylvatica	1		identical	identical	identical	0
+18282	k4-s18282	10594	ERR10978381	Lepechinia sp.	0	1	s29631	2294	ERR10978381	Lepechinia sp.	1		identical	missing	missing	0
+18283	k4-s18283	18109	ERR14929513	Stachys palustris	1	1							outside	outside	outside	0
+18284	k4-s18284	18223	GCA_037126765.1	Stenogyne calaminthoides	0	0							outside	outside	outside	0
+18285	k4-s18285	14708	ERR7619471	Phyllostegia stachyoides	1	1	s07655	2325	ERR7619471	Phyllostegia stachyoides	1		identical	identical	identical	0
+18286	k4-s18286	18224	ERR16920151	Stenogyne kaalae	1	1							identical	identical	identical	0
+18287	k4-s18287	18225	ERR16920167	Stenogyne rugosa	1	1							identical	identical	identical	0
+18288	k4-s18288	18106	GCA_965217345.1	Stachys alpina	0	0							outside	outside	outside	0
+18289	k4-s18289	17602	GCA_041430265.1	Sideritis scardica	0	0							outside	outside	outside	0
+18290	k4-s18290	17601	ERR10978359	Sideritis endressii	0	1	s29527	2354	ERR10978359	Sideritis endressii	1		identical	missing	missing	0
+18291	k4-s18291	15474	ERR16920861	Prasium majus	1	1							identical	identical	identical	0
+18292	k4-s18292	18107	ERR14929237	Stachys annua	1	1							outside	outside	outside	0
+18293	k4-s18293	14590	ERR16920877	Phlomidoschema parviflorum	1	1							identical	identical	identical	0
+18294	k4-s18294	9538	ERR16920858	Hypogomphia turkestana	1	1							identical	identical	identical	0
+18295	k4-s18295	18111	ERR16920857	Stachys thuspeinantha	1	1							identical	identical	identical	0
+18296	k4-s18296	14591	SRR5150698	Phlomis fruticosa	0	0	s20803	2324	SRR5150698	Phlomis fruticosa	0		outside	outside	outside	0
+18297	k4-s18297	14592	SRR1920172	Phlomis purpurea	0	0							outside	outside	outside	0
+18298	k4-s18298	14593	SRR24084476	Phlomoides molucelloides	0	0							outside	outside	outside	0
+18299	k4-s18299	14594	SRR27976370	Phlomoides rotata	0	0							outside	outside	outside	0
+18300	k4-s18300	14003	ERR16920920	Paraphlomis chinensis	1	1							identical	identical	identical	0
+18301	k4-s18301	14004	ERR5034315	Paraphlomis javanica	1	1	s07650	2320	ERR5034315	Paraphlomis javanica	1		identical	identical	missing	0
+18302	k4-s18302	10581	GCA_030762865.1	Leonurus japonicus	0	0						2293	outside	outside	outside	0
+18303	k4-s18303	10323	SRR14328332	Lagopsis supina	0	0	s28819	2288	SRR14328332	Lagopsis supina	0		outside	outside	outside	0
+18304	k4-s18304	10320	ERR16921040	Lagochilus occultiflorus	1	1							identical	identical	identical	0
+18305	k4-s18305	10580	SRR5150692	Leonurus cardiaca	0	0	s31630	2292	SRR5150692	Leonurus cardiaca	0		outside	outside	outside	0
+18306	k4-s18306	3779	ERR16921073	Chaiturus marrubiastrum	1	1							identical	identical	identical	0
+18307	k4-s18307	11165	ERR16920919	Loxocalyx ambiguus	1	1							identical	identical	identical	0
+18308	k4-s18308	6997	ERR9230254	Eriophyton wallichii	0	1	s29475	2265	ERR9230254	Eriophyton wallichii	1		identical	missing	missing	0
+18309	k4-s18309	10338	SRR24424943	Lamium galeobdolon	0	0							outside	outside	outside	0
+18310	k4-s18310	10339	SRR24424933	Lamium orvala	0	0							outside	outside	outside	0
+18311	k4-s18311	10336	SRR15672767	Lamium album	0	0						2289	outside	outside	outside	0
+18312	k4-s18312	10337	GCA_964059565.1	Lamium amplexicaule	0	0							outside	outside	outside	0
+18313	k4-s18313	10340	GCA_964659665.1	Lamium purpureum	0	0							outside	outside	outside	0
+18314	k4-s18314	7836	ERR16917850	Galeopsis sp.	1	1							identical	identical	identical	0
+18315	k4-s18315	81	ERR16921686	Acanthoprasium frutescens	0	1							identical	missing	missing	0
+18316	k4-s18316	16685	ERR7619470	Roylea cinerea	1	1	s07654	2347	ERR7619470	Roylea cinerea	1		identical	identical	identical	0
+18317	k4-s18317	12336	ERR16921037_ERR16921038	Moluccella laevis	1	1							identical	identical	identical	0
+18318	k4-s18318	2073	GCA_947034835.1	Ballota nigra	0	0							outside	outside	outside	0
+18319	k4-s18319	11644	ERR2040573	Marrubium vulgare	0	0	s17259	2298	ERR2040573	Marrubium vulgare	1		outside	outside	outside	0
+18320	k4-s18320	15682	SRR5150728	Pseudodictamnus mediterraneus	0	0	s23665	2341	SRR5150728	Pseudodictamnus mediterraneus	0		outside	outside	outside	0
+18321	k4-s18321	16790	ERR16920190	Rydingia integrifolia	1	1							identical	identical	identical	0
+18322	k4-s18322	10767	SRR11610449	Leucas cephalotes	0	0							outside	outside	outside	0
+18323	k4-s18323	13690	ERR16921071	Otostegia fruticosa	1	1							identical	identical	identical	0
+18324	k4-s18324	9775	ERR16920863	Isoleucas somala	1	1							identical	identical	identical	0
+18325	k4-s18325	231	ERR16920864	Acrotome angustifolia	1	1							identical	identical	identical	0
+18326	k4-s18326	15583	GCA_026898435.1	Prunella vulgaris	0	0						2338	outside	outside	outside	0
+18327	k4-s18327	4515	ERR9230288	Comanthosphace japonica	0	1	s29943	2253	ERR9230288	Comanthosphace japonica	1		missing	missing	missing	0
+18328	k4-s18328	14348	ERR16920865	Perillula reptans	1	1							identical	identical	identical	0
+18329	k4-s18329	13335	ERR16922330	Ombrocharis dulcis	0	1							identical	missing	missing	0
+18330	k4-s18330	6656	SRR9858636	Elsholtzia splendens	0	0	s31855	2261	SRR9858636	Elsholtzia splendens	0		outside	outside	outside	0
+18331	k4-s18331	6654	SRR12095842	Elsholtzia blanda	0	0							outside	outside	outside	0
+18332	k4-s18332	6655	SRR25346811	Elsholtzia cyprianii	0	0							outside	outside	outside	0
+18333	k4-s18333	4484	SRR5150696	Collinsonia canadensis	0	0	s23595	2251	SRR5150696	Collinsonia canadensis	0		outside	outside	outside	0
+18334	k4-s18334	12479	ERR10978346	Mosla chinensis	0	1	s29471	2310	ERR10978346	Mosla chinensis	1		identical	missing	missing	0
+18335	k4-s18335	14346	SRR13977990	Perilla frutescens var. crispa	0	0							outside	outside	outside	0
+18336	k4-s18336	14347	GCA_019512045.2	Perilla frutescens var. hirtella	0	0							outside	outside	outside	0
+18337	k4-s18337	14345	GCA_026008535.1	Perilla frutescens	0	0						2321	outside	outside	outside	0
+18338	k4-s18338	17701	ERR5034316	Siphocranion macranthum	1	1	s07666	2355	ERR5034316	Siphocranion macranthum	1		identical	identical	missing	0
+18339	k4-s18339	17700	SRR31865607	Siphocranion flavidum	0	0							outside	outside	outside	0
+18340	k4-s18340	17702	SRR31865634	Siphocranion nudipes	0	0							outside	outside	outside	0
+18341	k4-s18341	10468	SRR23285926	Lavandula angustifolia	0	0						2290	outside	outside	outside	0
+18342	k4-s18342	10469	SRR31865694	Lavandula dentata	0	0							outside	outside	outside	0
+18343	k4-s18343	8659	SRR31865676	Hanceola suffruticosa	0	0							outside	outside	outside	0
+18344	k4-s18344	9769	SRR13089681	Isodon lophanthoides	0	0						2285	outside	outside	outside	0
+18345	k4-s18345	9768	SRR6043765	Isodon amethystoides	0	0	s20533	2284	SRR6043765	Isodon amethystoides	0		outside	outside	outside	0
+18346	k4-s18346	9770	SRR31865570	Isodon wardii	0	0							outside	outside	outside	0
+18347	k4-s18347	6853	ERR16920191	Equilabium glandulosum	1	1							identical	identical	identical	0
+18348	k4-s18348	380	ERR9230262	Aeollanthus buchnerianus	1	1	s29601	2230	ERR9230262	Aeollanthus buchnerianus	1		identical	missing	missing	0
+18349	k4-s18349	18851	ERR9230261	Tetradenia nervosa	0	1	s29583	2362	ERR9230261	Tetradenia nervosa	1		identical	missing	missing	0
+18350	k4-s18350	19021	ERR9230271	Thorncroftia media	0	1	s29731	2364	ERR9230271	Thorncroftia media	1		identical	missing	missing	0
+18351	k4-s18351	3272	ERR10978371	Capitanopsis brevilabra	1	1	s29587	2259	ERR10978371	Dauphinea brevilabra	1		identical	identical	identical	0
+18352	k4-s18352	3271	ERR10978370	Capitanopsis albida	0	1	s29581	2242	ERR10978370	Capitanopsis albida	1		identical	missing	missing	0
+18353	k4-s18353	13190	ERR10978349	Obtegomeria caerulescens	1	1	s29491	2313	ERR10978349	Obtegomeria caerulescens	1		identical	missing	missing	0
+18354	k4-s18354	799	ERR10978422	Alvesia clerodendroides	0	1	s29797	2235	ERR10978422	Alvesia clerodendroides	1		identical	missing	missing	0
+18355	k4-s18355	4468	ERR9230279	Coleus articulatus	0	1							identical	missing	missing	0
+18356	k4-s18356	4470	ERR10978407	Coleus livingstonei	0	1	s29709	2248	ERR10978407	Coleus livingstonei	1		identical	missing	missing	0
+18357	k4-s18357	4471	ERR10978425	Coleus pallidus	0	1	s29811	2249	ERR10978425	Coleus pallidus	1		identical	missing	missing	0
+18358	k4-s18358	4469	SRR5150721	Coleus barbatus	0	0							outside	outside	outside	0
+18359	k4-s18359	4472	ERR2040566	Coleus scutellarioides	0	0						2250	outside	outside	outside	0
+18360	k4-s18360	15047	ERR16921025	Plectranthus sp.	1	1							identical	identical	identical	0
+18361	k4-s18361	8746	ERR10978440	Haumaniastrum timpermanii	0	1	s29869	2273	ERR10978440	Haumaniastrum timpermanii	1		identical	missing	missing	0
+18362	k4-s18362	14999	ERR5034317	Platostoma coloratum	1	1	s07674	2331	ERR5034317	Platostoma coloratum	1		identical	identical	missing	0
+18363	k4-s18363	15000	SRR30409366	Platostoma palustre	0	0							outside	outside	outside	0
+18364	k4-s18364	14998	SRR31865677	Platostoma calcaratum	0	0							outside	outside	outside	0
+18365	k4-s18365	3528	ERR9230294	Catoferia chiapensis	0	1	s29971	2243	ERR9230294	Catoferia chiapensis	1		identical	missing	missing	0
+18366	k4-s18366	6721	ERR10978358	Endostemon tereticaulis	0	1	s29523	2262	ERR10978358	Endostemon tereticaulis	1		identical	missing	missing	0
+18367	k4-s18367	7769	ERR16920874	Fuerstia africana	1	1							identical	identical	identical	0
+18368	k4-s18368	9313	ERR9230274	Hoslundia opposita	0	1	s29749	2278	ERR9230274	Hoslundia opposita	1		missing	missing	missing	0
+18369	k4-s18369	2148	ERR7599492	Basilicum polystachyon	1	1	s26679	2237	ERR7599492	Basilicum polystachyon	1		outside	outside	outside	0
+18370	k4-s18370	2243	ERR16920917	Benguellia lanceolata	1	1							identical	identical	identical	0
+18371	k4-s18371	18570	ERR10978404	Syncolostemon rotundifolius	1	1	s29703	2358	ERR10978404	Syncolostemon rotundifolius	1		different	missing	missing	0
+18372	k4-s18372	10766	ERR10978416	Leucas capensis	0	1	s29747	2296	ERR10978416	Leucas capensis	1		missing	missing	missing	0
+18373	k4-s18373	13216	GCA_001748785.1	Ocimum tenuiflorum	0	0	s24605	2314	GCA_001748785.1	Ocimum tenuiflorum	0		outside	outside	outside	0
+18374	k4-s18374	13612	ERR7599504	Orthosiphon aristatus	1	1	s26937	2317	ERR7599504	Orthosiphon aristatus	1		outside	outside	outside	0
+18375	k4-s18375	13212	SRR2029849	Ocimum americanum	0	0							outside	outside	outside	0
+18376	k4-s18376	13215	SRR2954843	Ocimum sp.	0	0							outside	outside	outside	0
+18377	k4-s18377	13213	GCA_046254565.1	Ocimum basilicum	0	0							outside	outside	outside	0
+18378	k4-s18378	13394	ERR16920166	Oocephalus hagei	1	1							identical	identical	identical	0
+18379	k4-s18379	10691	ERR7621570	Leptohyptis siphonantha	1	1	s16675	2295	ERR7621570	Leptohyptis siphonantha	1		identical	identical	identical	0
+18380	k4-s18380	1769	ERR7621565	Asterohyptis stellulata	1	1	s16665	2236	ERR7621565	Asterohyptis stellulata	1		identical	identical	identical	0
+18381	k4-s18381	11650	ERR7621571	Marsypianthes chamaedrys	1	1	s16677	2299	ERR7621571	Marsypianthes chamaedrys	1		identical	identical	identical	0
+18382	k4-s18382	3261	ERR7621559	Cantinoa americana	1	1	s16651	2241	ERR7621559	Cantinoa americana	1		identical	identical	identical	0
+18383	k4-s18383	9552	ERR16910125	Hyptis capitata	1	1							outside	outside	outside	0
+18384	k4-s18384	9553	ERR9230252	Hyptis sinuata	0	1	s29445	2282	ERR9230252	Hyptis sinuata	1		identical	missing	missing	0
+18385	k4-s18385	8495	ERR7621564	Gymneia sp.	0	1	s16663	2272	ERR7621564	Gymneia sp.	1		identical	missing	missing	0
+18386	k4-s18386	5129	ERR7621560	Cyanocephalus pedalipes	0	1	s16653	2257	ERR7621560	Cyanocephalus pedalipes	1		identical	missing	missing	0
+18387	k4-s18387	6852	ERR7621566	Eplingiella fruticosa	1	1	s16667	2263	ERR7621566	Eplingiella fruticosa	1		identical	identical	identical	0
+18388	k4-s18388	11788	ERR7621563	Medusantha crinita	0	1	s16661	2301	ERR7621563	Medusantha crinita	1		identical	missing	missing	0
+18389	k4-s18389	11653	ERR7621561	Martianthus leucocephalus	1	1	s16657	2300	ERR7621561	Martianthus leucocephalus	1		identical	identical	identical	0
+18390	k4-s18390	16291	ERR7621568	Rhaphiodon echinus	1	1	s16671	2344	ERR7621568	Rhaphiodon echinus	1		identical	identical	identical	0
+18391	k4-s18391	4578	ERR16910124	Condea verticillata	0	0							outside	outside	outside	0
+18392	k4-s18392	4577	ERR7621557	Condea tafallae	1	1	s16647	2254	ERR7621557	Condea tafallae	1		identical	identical	identical	0
+18393	k4-s18393	9551	ERR7621558	Hyptidendron canum	0	1	s16649	2281	ERR7621558	Hyptidendron canum	1		identical	missing	missing	0
+18394	k4-s18394	11982	ERR16910126	Mesosphaerum pectinatum	1	1							outside	outside	outside	0
+18395	k4-s18395	11984	ERR9230253	Mesosphaerum urticoides	0	1	s29447	2306	ERR9230253	Mesosphaerum urticoides	1		identical	missing	missing	0
+18396	k4-s18396	11983	SRR5150727	Mesosphaerum suaveolens	0	0						2305	outside	outside	outside	0
+18397	k4-s18397	13214	SRR12326493	Ocimum gratissimum	0	0							outside	outside	outside	0
+18398	k4-s18398	14738	ERR7621567	Physominthe vitifolia	1	1	s16669	2326	ERR7621567	Physominthe vitifolia	1		identical	identical	identical	0
+18399	k4-s18399	9503	ERR7621562	Hypenia salzmannii	1	1	s16659	2280	ERR7621562	Hypenia salzmannii	1		identical	identical	identical	0
+18400	k4-s18400	6990	ERR7621569	Eriope crassipes	1	1	s16673	2264	ERR7621569	Eriope crassipes	1		identical	identical	identical	0
+18401	k4-s18401	6998	ERR10978003	Eriopidion strictum	0	1							identical	missing	missing	0
+18402	k4-s18402	11889	ERR2040574	Melissa officinalis	0	0	s18107	2303	ERR2040574	Melissa officinalis	1		outside	outside	outside	0
+18403	k4-s18403	16911	SRR24128462	Salvia plebeia	0	0							outside	outside	outside	0
+18404	k4-s18404	16905	SRR17999709	Salvia castanea	0	0							outside	outside	outside	0
+18405	k4-s18405	16909	GCF_028751815.1	Salvia miltiorrhiza	0	0							outside	outside	outside	0
+18406	k4-s18406	16904	ERR7619476	Salvia aegyptiaca	1	1	s07676	2348	ERR7619476	Salvia aegyptiaca	1		identical	identical	identical	0
+18407	k4-s18407	16906	GCA_041381175.1	Salvia divinorum	0	0							outside	outside	outside	0
+18408	k4-s18408	16907	GCA_028566235.1	Salvia elegans	0	0							outside	outside	outside	0
+18409	k4-s18409	16908	GCF_023119035.1	Salvia hispanica	0	0							outside	outside	outside	0
+18410	k4-s18410	16917	SRR16508318	Salvia yangii	0	0							outside	outside	outside	0
+18411	k4-s18411	16903	SRR16508316	Salvia abrotanoides	0	0							outside	outside	outside	0
+18412	k4-s18412	16913	GCA_036937905.1	Salvia rosmarinus	0	0						2349	outside	outside	outside	0
+18413	k4-s18413	16916	SRR12785803	Salvia summa	0	0							outside	outside	outside	0
+18414	k4-s18414	16910	GCA_047404455.1	Salvia officinalis	0	0							outside	outside	outside	0
+18415	k4-s18415	16915	ERR3487362	Salvia sp.	0	0	s17293	2350	ERR3487362	Salvia sp.	1		outside	outside	outside	0
+18416	k4-s18416	16914	GCA_041430365.1	Salvia sclarea	0	0							outside	outside	outside	0
+18417	k4-s18417	16912	SRR13241089	Salvia pratensis	0	0							outside	outside	outside	0
+18418	k4-s18418	11267	SRR5150693	Lycopus americanus	0	0	s20603	2297	SRR5150693	Lycopus americanus	0		outside	outside	outside	0
+18419	k4-s18419	11268	ERR6688665	Lycopus europaeus	0	0							outside	outside	outside	0
+18420	k4-s18420	9294	ERR16921086	Horminum pyrenaicum	1	1							identical	identical	identical	0
+18421	k4-s18421	4292	ERR16921069	Cleonia lusitanica	1	1							identical	identical	identical	0
+18422	k4-s18422	10570	GCA_026898415.1	Leonotis leonurus	0	0						2291	outside	outside	outside	0
+18423	k4-s18423	15582	ERR14929460	Prunella grandiflora	1	1							outside	outside	outside	0
+18424	k4-s18424	3583	ERR16920873	Cedronella canariensis	1	1							identical	identical	identical	0
+18425	k4-s18425	12944	ERR2040571	Nepeta cataria	0	0	s17347	2312	ERR2040571	Nepeta cataria	1		outside	outside	outside	0
+18426	k4-s18426	6326	GCA_040764665.1	Drepanocaryum sewerzowii	0	0							outside	outside	outside	0
+18427	k4-s18427	10223	ERR16920871	Kudrjaschevia korshinskyi	1	1							identical	identical	identical	0
+18428	k4-s18428	12943	ERR16921479	Nepeta bituminosa	1	1							identical	identical	identical	0
+18429	k4-s18429	11114	ERR16920872	Lophanthus tibeticus	1	1							identical	identical	identical	0
+18430	k4-s18430	12945	GCA_040764675.1	Nepeta complanata	0	0							outside	outside	outside	0
+18431	k4-s18431	474	SRR28335671	Agastache pallidiflora	0	0							outside	outside	outside	0
+18432	k4-s18432	475	GCA_031470985.1	Agastache rugosa	0	0						2232	outside	outside	outside	0
+18433	k4-s18433	473	SRR5150711	Agastache foeniculum	0	0	s31625	2231	SRR5150711	Agastache foeniculum	0		outside	outside	outside	0
+18434	k4-s18434	8118	GCA_965282405.1	Glechoma hederacea	0	0						2267	outside	outside	outside	0
+18435	k4-s18435	11793	SRR8298319	Meehania fargesii var. radicans	0	0							outside	outside	outside	0
+18436	k4-s18436	11792	SRR8298318	Meehania cordata	0	0	s20627	2302	SRR8298318	Meehania cordata	0		outside	outside	outside	0
+18437	k4-s18437	12946	GCA_029490685.1	Nepeta tenuifolia	0	0							outside	outside	outside	0
+18438	k4-s18438	18108	ERR16920862	Stachys ilicifolius	1	1							identical	identical	identical	0
+18439	k4-s18439	6295	ERR16921032	Dracocephalum ibericum	1	1							identical	identical	identical	0
+18440	k4-s18440	6298	GCA_040181865.1	Dracocephalum rupestre	0	0							outside	outside	outside	0
+18441	k4-s18441	6299	SRR2919252	Dracocephalum tanguticum	0	0	s20305	2260	SRR2919252	Dracocephalum tanguticum	0		outside	outside	outside	0
+18442	k4-s18442	6296	SRR10810963	Dracocephalum kotschyi	0	0							outside	outside	outside	0
+18443	k4-s18443	6297	SRR8931114	Dracocephalum officinale	0	0	s20507	2283	SRR8931114	Hyssopus officinalis	0		outside	outside	outside	0
+18444	k4-s18444	17047	ERR9230258	Satureja thymbra	0	1	s29535	2351	ERR9230258	Satureja thymbra	1		identical	missing	missing	0
+18445	k4-s18445	8277	ERR16920878	Gontscharovia popovii	1	1							identical	identical	identical	0
+18446	k4-s18446	12141	ERR11484057	Micromeria graeca	0	0	s30645	2308	ERR11484057	Micromeria graeca	1		outside	outside	outside	0
+18447	k4-s18447	14283	ERR16920866	Pentapleura subulifera	1	1							identical	identical	identical	0
+18448	k4-s18448	19046	ERR11484065	Thymbra capitata	0	0	s30661	2365	ERR11484065	Thymbra capitata	1		outside	outside	outside	0
+18449	k4-s18449	13529	GCA_046118315.1	Origanum compactum	0	0							outside	outside	outside	0
+18450	k4-s18450	13531	SRR5150691	Origanum vulgare	0	0	s31633	2316	SRR5150691	Origanum vulgare	0		outside	outside	outside	0
+18451	k4-s18451	13532	SRR16944734	Origanum vulgare subsp. hirtum	0	0							outside	outside	outside	0
+18452	k4-s18452	13530	SRR5150690	Origanum majorana	0	0	s20729	2315	SRR5150690	Origanum majorana	0		outside	outside	outside	0
+18453	k4-s18453	16818	ERR16920867	Saccocalyx saturejoides	1	1							identical	identical	identical	0
+18454	k4-s18454	19055	SRR7548442	Thymus persicus	0	0							outside	outside	outside	0
+18455	k4-s18455	19052	SRR7548440	Thymus daenensis subsp. lancifolius	0	0							outside	outside	outside	0
+18456	k4-s18456	19059	GCA_048321215.1	Thymus vulgaris	0	0						2366	outside	outside	outside	0
+18457	k4-s18457	19056	ERR14929127	Thymus praecox subsp. praecox	1	1							outside	outside	outside	0
+18458	k4-s18458	19057	ERR14980703	Thymus pulegioides subsp. pulegioides	1	1							outside	outside	outside	0
+18459	k4-s18459	19054	SRR27364524	Thymus mongolicus	0	0							outside	outside	outside	0
+18460	k4-s18460	19058	GCA_024222315.1	Thymus quinquecostatus	0	0							outside	outside	outside	0
+18461	k4-s18461	19053	GCA_029379335.1	Thymus mandschuricus	0	0							outside	outside	outside	0
+18462	k4-s18462	10112	ERR16920589	Killickia lutea	1	1							identical	identical	identical	0
+18463	k4-s18463	10111	ERR16920192	Killickia compacta	1	1							identical	identical	identical	0
+18464	k4-s18464	11929	ERR14980891	Mentha arvensis	1	1							outside	outside	outside	0
+18465	k4-s18465	11928	GCA_965615935.1	Mentha aquatica	0	0							outside	outside	outside	0
+18466	k4-s18466	11930	GCA_001642375.2	Mentha longifolia	0	0	s24591	2304	GCA_001642375.1	Mentha longifolia	0		outside	outside	outside	0
+18467	k4-s18467	11931	GCA_041501505.1	Mentha suaveolens	0	0							outside	outside	outside	0
+18468	k4-s18468	5192	ERR16922163	Cyclotrichium glabrescens	1	1							identical	identical	identical	0
+18469	k4-s18469	5193	ERR16922162	Cyclotrichium longiflorum	1	1							identical	identical	identical	0
+18470	k4-s18470	5194	ERR16922188	Cyclotrichium niveum	0	1							identical	missing	missing	0
+18471	k4-s18471	5195	ERR16922146	Cyclotrichium origanifolium	1	1							identical	identical	identical	0
+18472	k4-s18472	4322	ERR16921688	Clinopodium dalmaticum	0	1							identical	missing	missing	0
+18473	k4-s18473	4321	GCA_049354955.1	Clinopodium barosmum	0	0							outside	outside	outside	0
+18474	k4-s18474	4319	ERR14980791	Clinopodium acinos	1	1							outside	outside	outside	0
+18475	k4-s18475	4320	ERR14929366	Clinopodium alpinum	1	1							outside	outside	outside	0
+18476	k4-s18476	20434	SRR10352304	Ziziphora clinopodioides	0	0						2372	outside	outside	outside	0
+18477	k4-s18477	20435	SRR10352306	Ziziphora clinopodioides subsp. bungeana	0	0							outside	outside	outside	0
+18478	k4-s18478	2901	ERR16920868	Bystropogon canariensis	1	1							identical	identical	identical	0
+18479	k4-s18479	4326	ERR2040570	Clinopodium serpyllifolium subsp. fruticosum	0	0							outside	outside	outside	0
+18480	k4-s18480	4325	WHNV	Clinopodium serpyllifolium	0	0						2247	outside	outside	outside	0
+18481	k4-s18481	4323	ERR14929111	Clinopodium menthifolium	1	1							outside	outside	outside	0
+18482	k4-s18482	4324	ERR14929180	Clinopodium menthifolium subsp. ascendens	1	1							outside	outside	outside	0
+18483	k4-s18483	15253	ERR2040577	Poliomintha bustamanta	0	0	s18367	2335	ERR2040577	Poliomintha bustamanta	1		outside	outside	outside	0
+18484	k4-s18484	10234	ERR16920244	Kurzamra pulchella	1	1							identical	identical	identical	0
+18485	k4-s18485	12235	ERR16920610	Minthostachys setosa	1	1							identical	identical	identical	0
+18486	k4-s18486	5069	ERR16921687	Cuminia eriantha var. fernandezia	1	1							identical	identical	identical	0
+18487	k4-s18487	12234	ERR16920662	Minthostachys acutifolia	1	1							identical	identical	identical	0
+18488	k4-s18488	8769	SRR12785840	Hedeoma costata	0	0						2274	outside	outside	outside	0
+18489	k4-s18489	5075	ERR16920601	Cunila incisa	1	1							identical	identical	identical	0
+18490	k4-s18490	8119	ERR16920657	Glechon ciliata	1	1							identical	identical	identical	0
+18491	k4-s18491	16262	ERR16922528	Rhabdocaulon gracile	1	1							identical	different	different	1
+18492	k4-s18492	9203	ERR16920659	Hoehnea epilobioides	1	1							identical	identical	identical	0
+18493	k4-s18493	5074	ERR16920655	Cunila galioides	1	1							identical	identical	identical	0
+18494	k4-s18494	9036	ERR16920658	Hesperozygis kleinii	1	1							identical	identical	identical	0
+18495	k4-s18495	9037	ERR16920602	Hesperozygis myrtoides	1	1							identical	identical	identical	0
+18496	k4-s18496	12350	ERR16920609	Monardella sheltonii	1	1							identical	identical	identical	0
+18497	k4-s18497	12348	SRR22703693	Monarda citriodora	0	0							outside	outside	outside	0
+18498	k4-s18498	12349	SRR5150726	Monarda didyma	0	0	s20655	2309	SRR5150726	Monarda didyma	0		outside	outside	outside	0
+18499	k4-s18499	2423	ERR16920870	Blephilia subnuda	1	1							identical	identical	identical	0
+18500	k4-s18500	15962	ERR16920165	Pycnanthemum muticum	1	1							identical	identical	identical	0
+18501	k4-s18501	5076	ERR16920612	Cunila origanoides	1	1							identical	identical	identical	0
+18502	k4-s18502	15210	ERR7619469	Pogogyne douglasii	1	1	s07653	2332	ERR7619469	Pogogyne douglasii	1		identical	identical	identical	0
+18503	k4-s18503	16420	ERR16920869	Rhododon ciliatus	1	1							identical	identical	identical	0
+18504	k4-s18504	74	ERR16921475	Acanthomintha ilicifolia	1	1							identical	identical	identical	0
+18505	k4-s18505	5791	ERR16920613	Dicerandra linearifolia	1	1							identical	identical	identical	0
+18506	k4-s18506	18102	ERR16920145	Stachydeoma graveolens	1	1							identical	identical	identical	0
+18507	k4-s18507	14802	ERR16922527	Piloblephis rigida	1	1							identical	different	different	1
+18508	k4-s18508	4611	ERR16920611	Conradina canescens	1	1							identical	identical	identical	0
+19405	k4-s19405	3380	ERR5033616	Carissa macrocarpa	0	1	s05221	1450	ERR5033616	Carissa macrocarpa	1		identical	missing	missing	0
+19406	k4-s19406	8257	ERR7622312	Goniostemma acuminatum	1	1	s25379	1491	ERR7622312	Goniostemma acuminatum	1		identical	identical	identical	0
+19407	k4-s19407	3381	ERR7622340	Carissa spinarum	1	1	s25443	1451	ERR7622340	Carissa spinarum	1		identical	identical	identical	0
+19408	k4-s19408	182	ERR16917603_ERR7622339	Acokanthera oblongifolia	1	1	s25441	1420	ERR7622339	Acokanthera oblongifolia	1		identical	identical	identical	0
+19409	k4-s19409	183	ERR10978526	Acokanthera schimperi	0	1							identical	missing	missing	0
+20091	k4-s20091	9756	ERR5033640	Isertia hypoleuca	0	1	s05257	1776	ERR5033640	Isertia hypoleuca	1		identical	missing	missing	0
+20092	k4-s20092	10078	ERR7622006	Kerianthera preclara	0	1	s21375	1783	ERR7622006	Kerianthera preclara	1		identical	missing	missing	0

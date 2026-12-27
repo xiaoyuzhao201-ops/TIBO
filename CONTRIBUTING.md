@@ -12,6 +12,8 @@
 标准库可从公开提交核对分支、登记关系和网页投影。
 
 ```sh
+python3 -B -m tibo.benchmark --verify
+python3 -IB tools/g24_table.py
 python3 -B -m tibo.challenge --verify
 python3 -IB tools/g11_compare.py
 python3 -IB tools/check_portal.py

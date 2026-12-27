@@ -1,0 +1,51 @@
+{
+  "g22_main_cells": 14120,
+  "g22_main_usable": 5620,
+  "g23_links": 170,
+  "layers": {
+    "all": {
+      "both": 6,
+      "g10_on_f": 41,
+      "g22": 20,
+      "g23": 160,
+      "neither": 161,
+      "neither_regions": 152,
+      "pairs": 950,
+      "queries": 335,
+      "regions": 326
+    },
+    "strict": {
+      "both": 2,
+      "g10_on_f": 5,
+      "g22": 10,
+      "g23": 2,
+      "neither": 30,
+      "neither_regions": 30,
+      "pairs": 20,
+      "queries": 40,
+      "regions": 40
+    },
+    "working": {
+      "both": 4,
+      "g10_on_f": 39,
+      "g22": 16,
+      "g23": 10,
+      "neither": 129,
+      "neither_regions": 120,
+      "pairs": 673,
+      "queries": 151,
+      "regions": 142
+    }
+  },
+  "relabeled_cells": 19062,
+  "relabeled_usable": 3810,
+  "strict_g11_and_halves": [
+    "i10-n06073",
+    "i10-n12370",
+    "i10-n14780",
+    "i10-n29304"
+  ],
+  "strict_no_other_query": [
+    "i10-n06073"
+  ]
+}

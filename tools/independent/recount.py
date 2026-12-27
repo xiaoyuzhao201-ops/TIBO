@@ -36,7 +36,9 @@ def trial_data(trial, cells, topos, links, queries):
     ids = trial["tests"]
     check(list(queries) == ids, "test order")
     ids_locus = trial["loci"]
-    peer = {"nuclear": "z24-loci", "onekp": "onekp-loci", "chen": "chen-loci"}[trial["peer"]]
+    peer = {"kew4": "loci", "nuclear": "z24-loci", "onekp": "onekp-loci", "chen": "chen-loci"}[
+        trial["peer"]
+    ]
     side = trial["side"]
     check(side == "pair" if peer == "z24-loci" else side in {"left", "right"}, "trial side")
     modes = {"main": [peer, None], "raw_mask": ["z24-raw", peer], "raw": ["z24-raw", None]}
@@ -82,10 +84,10 @@ def trial_data(trial, cells, topos, links, queries):
 def run(args):
     root = args.root
     topo_names = ["loci", "z24-loci", "z24-raw", "chen-loci", "onekp-loci"]
-    files = {n: root / "data" / n / "topologies.tsv.gz" for n in topo_names}
+    files = {n: (args.trees or root / "data") / n / "topologies.tsv.gz" for n in topo_names}
     tr = json.loads((args.trials / "trials.json").read_text())
     check({k: digest(v) for k, v in files.items()} == tr["panels"], "panel digest")
-    source = root / "study/g23/inputs"
+    source = root / "study" / args.study / "inputs"
     check(digest(source / "manifest.json") == tr["inputs"], "input ledger digest")
     links = defaultdict(dict)
     for r in readrows(source / "matching.tsv.gz"):
@@ -108,7 +110,7 @@ def run(args):
         (p, q, m, s)
         for p, q in queries
         for m in (["main", "raw_mask", "raw"] if p == "nuclear" else ["main"])
-        for s in (["pair"] if p == "nuclear" else ["left", "right"])
+        for s in (["pair"] if p == "nuclear" else ["left"] if p == "kew4" else ["left", "right"])
     }
     with tempfile.TemporaryDirectory(dir=args.build) as tmp:
         exe = Path(tmp) / "recount"
@@ -143,6 +145,8 @@ def run(args):
 if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("--root", type=Path, default=Path.cwd())
+    a.add_argument("--trees", type=Path, help="directory with published numeric panels")
+    a.add_argument("--study", choices=["g23", "g24"], default="g23")
     a.add_argument("--build", type=Path, required=True)
     a.add_argument("--trials", type=Path, required=True)
     run(a.parse_args())

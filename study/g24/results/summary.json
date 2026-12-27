@@ -1,0 +1,92 @@
+{
+  "version": "g20261227.24",
+  "universe": 20475,
+  "scope": {
+    "shared": 11778,
+    "crossed": 185,
+    "outside": 8510
+  },
+  "full_pairs": 950,
+  "published_alternatives": 427,
+  "projections": {
+    "full": 950,
+    "unit": 212,
+    "runs": 198,
+    "chen": 0,
+    "onekp": 0
+  },
+  "queries": {
+    "full": {
+      "supports": 569,
+      "counter": 204,
+      "unresolved": 177
+    },
+    "unit": {
+      "supports": 63,
+      "counter": 82,
+      "unresolved": 27,
+      "insufficient": 1
+    },
+    "runs": {
+      "supports": 54,
+      "counter": 84,
+      "unresolved": 23,
+      "insufficient": 1
+    },
+    "chen": {},
+    "onekp": {}
+  },
+  "repeated": 160,
+  "by_crossing": {
+    "unavailable": 600,
+    "supports": 84,
+    "counter": 237,
+    "open": 28,
+    "insufficient": 1
+  },
+  "by_candidate": {
+    "unavailable": 101,
+    "supports": 11,
+    "counter": 65,
+    "open": 8
+  },
+  "reasons": {
+    "shared": 11686,
+    "projection_gap": 100,
+    "all_supported": 11,
+    "outside": 8510,
+    "previous_counter": 114,
+    "kew_challenge_counter": 44,
+    "inconclusive": 8
+  },
+  "treatments": {
+    "working": {
+      "nonroot": 11805,
+      "kew_cross": 119,
+      "other_cross": 204,
+      "both": 12,
+      "root_fan": 2,
+      "largest_fan": 280
+    },
+    "strict": {
+      "nonroot": 2800,
+      "kew_cross": 8,
+      "other_cross": 30,
+      "both": 1,
+      "root_fan": 18,
+      "largest_fan": 1062
+    }
+  },
+  "total_panel_loci": 1044880,
+  "usable_panel_loci": 327578,
+  "coverage": {
+    "no_projected_rivals": 135,
+    "partial": 10,
+    "all_projected": 40,
+    "all_full_support": 68,
+    "strict_runs": 8,
+    "strict_halves": 6,
+    "strict_g11": 5,
+    "strict_both": 4
+  }
+}

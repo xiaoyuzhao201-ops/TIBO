@@ -11,10 +11,12 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 | Board of Trustees of the Royal Botanic Gardens, Kew · Plant and Fungal Trees of Life · [Baker et al. 2022, Systematic Biology 71, 301–319](https://doi.org/10.1093/sysbio/syab035) | [Kew Tree of Life Explorer 4.0](https://sftp.kew.org/pub/paftol/releases/4.0/kew_tree_of_life_release_notes_4.0.txt) · [数据目录](https://sftp.kew.org/pub/paftol/releases/4.0/tree/gene/) | 取样、数字化位点拓扑和再估计。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Zuntini, Carruthers et al. 2024 | [Nature](https://doi.org/10.1038/s41586-024-07324-0) · [作者数据](https://doi.org/10.5281/zenodo.10778207) | 对照发表树、位点拓扑和材料。归档数据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Chen et al. 2022 | [Molecular Biology and Evolution](https://doi.org/10.1093/molbev/msac079) · [Figshare v9](https://doi.org/10.6084/m9.figshare.16967767.v9) | 泽泻目比较及时间树。归档数据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原论文单独适用其许可 |
-| One Thousand Plant Transcriptomes Initiative 2019 | [Nature](https://doi.org/10.1038/s41586-019-1693-2) · [CyVerse](https://doi.org/10.25739/8m7t-4e85) | 位点拓扑、材料和复制假说。CyVerse 数据 [PDDL 1.0](https://opendatacommons.org/licenses/pddl/1-0/)，论文另计 |
+| One Thousand Plant Transcriptomes Initiative 2019 | [Nature](https://doi.org/10.1038/s41586-019-1693-2) · [CyVerse](https://doi.org/10.25739/8m7t-4e85) | 位点拓扑、材料和复制假说。CyVerse 数据 [ODC PDDL](https://opendatacommons.org/licenses/pddl/1-0/)，论文另计 |
 | Govaerts R. (ed.), Royal Botanic Gardens, Kew · WCVP v16 | [World Checklist of Vascular Plants](https://doi.org/10.34885/egs6-cp24) | 学名、异名及名称核查。2026-06-04 版本，选取并重排名称，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | Angiosperm Phylogeny Group | [APG V](https://doi.org/10.1111/jse.70096) | 参考科目名与检索范围，建树后比较 |
 | ENA 与 NCBI | [ENA reports](https://ena-docs.readthedocs.io/en/latest/retrieval/programmatic-access/file-reports.html) · [NCBI Datasets](https://www.ncbi.nlm.nih.gov/datasets/) | 登记标识用于核验复用的材料。未转授原始数据库权利 |
+
+数字树使用上述四项研究的材料顺序，去掉枝长、注释并用整数标识末端。个别面板还按指定条件收缩或删叶。[各版本的原件、处理与摘要](study/topologies/README.md)附重算命令。材料核验另据 [Dong 等 2019](https://doi.org/10.7554/eLife.45199)、[Colli-Silva 等的作者附件 v3](https://doi.org/10.6084/m9.figshare.27220920.v3)等。只保留来源定位、核验事实和项目重算值，详见[材料记录](study/material/README.md)。
 
 ## 主页的资料
 

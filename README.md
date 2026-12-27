@@ -6,7 +6,7 @@
 
 TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追到材料和证据的无等级分类。学名、科和目用于索引与事后检验。遇到与已发表系统树不同的分组，可以直接比较两种解释涉及的材料，并保留不确定性。
 
-[G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
+[G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
 
 ## 从一份材料开始
 
@@ -16,13 +16,17 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 
 ## 按遗传证据检查竞争分支
 
+[G24 工作树](study/g24/results/working.nwk)另对 Kew 4.0 原树逐项复核，保留 11,805 个分支。[严格树](study/g24/results/strict.nwk)的 2,800 个分支中有 8 组与 Kew 的发表分组交叉。原树的分组提供待检验的对手，原有分支不会因不同意发表树自动出局。查看[全部 185 组](study/g24/disputed.tsv)及[复用情形](study/audits/g24_strict_reuse.tsv)。
+
 [G23 工作树](study/g23/results/working.nwk)覆盖 20,475 份 Kew 取样，保留 11,849 个非根分支。其中 208 个与其他发表树交叉。[更严格的复核](study/g23/results/challenged.nwk)要求原四侧有跨研究位点支持，遇到交叉时所有直接比较也须支持。通过该层条件的 2,833 个分支中仍有 31 个存在发表树异议。
 
 [另行复核](study/audits/README.md)表明，这 31 组均与 Zuntini 等的核树有分歧。29 组在 Kew 4.0 原树已有相同成员，包括通过交替分半及 G11 位点复核的全部 16 组。各研究间可能复用材料。直接比较中还有 141 项与既往检验完全相同。
 
-在项目根目录复算三棵公开树和对照结果，或逐条查看实测分支。以下命令仅需 Python 标准库。
+在项目根目录核验 G23 与 G24 五棵树和对照结果，或逐条查看实测分支。以下命令仅需 Python 标准库。
 
 ```sh
+python3 -m tibo.benchmark --verify
+python3 -m tibo.benchmark i10-n12370
 python3 -m tibo.challenge --verify
 python3 -m tibo.challenge i10-n01605
 python3 -IB tools/g23_controls.py

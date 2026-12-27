@@ -69,7 +69,7 @@ python3 -m tibo.challenge --verify --cells TIBO-G23-quartets
 
 `trials.json` 记录对应树文件摘要、试验顺序及各压缩表解压后的字节摘要。每个表先按 loci 再按 tests 排列。pair 交替存左、右，left 或 right 只存相应一面。每记录小端 `<4H4Q` 共 40 字节，依次为 X、Z、Y、D 的数量和 xz、xy、yz、未解四叶数。共有 8,428,960 条位点面板记录，其中 3,840,682 条四区均可观测。记录相互重叠。
 
-第三级使用已核对版本的本地数字位点树重计四叶，需要 C++17。输入目录分别为 `loci`、`z24-loci`、`z24-raw`、`chen-loci`、`onekp-loci` 下的 `topologies.tsv.gz`，列为 `locus`、`tree`。各面板的数字叶序、去枝和来源条件见提取程序和 [NOTICE](../../NOTICE.md)。正式归档含计算结果，没有另发上游完整原始资料。
+第三级从[可下载的数字树面板](../topologies/README.md)或同版本本地树重计四叶，需要 C++17。输入目录分别为 `loci`、`z24-loci`、`z24-raw`、`chen-loci`、`onekp-loci` 下的 `topologies.tsv.gz`，列为 `locus`、`tree`。各面板的数字叶序、去枝和来源条件见提取程序和 [NOTICE](../../NOTICE.md)。正式归档含计算结果，没有另发上游完整原始资料。
 
 ```sh
 python3 -IB tools/g23_replay.py --trees data --output .work/new-trials
