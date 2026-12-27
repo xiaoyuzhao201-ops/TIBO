@@ -6,7 +6,7 @@
 
 TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追到材料和证据的无等级分类。学名、科和目用于索引与事后检验。遇到与已发表系统树不同的分组，可以直接比较两种解释涉及的材料，并保留不确定性。
 
-[G29 海生转变](study/g29/README.md) · [G28 跨树成员](study/g28/README.md) · [G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
+[G30 无患子科](study/g30/README.md) · [G29 海生转变](study/g29/README.md) · [G28 跨树成员](study/g28/README.md) · [G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
 
 ## 从一份材料开始
 
@@ -25,6 +25,8 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 
 [另行复核](study/audits/README.md)表明，这 31 组均与 Zuntini 等的核树有分歧。29 组在 Kew 4.0 原树已有相同成员，包括通过交替分半及 G11 位点复核的全部 16 组。各研究间可能复用材料。直接比较中还有 141 项与既往检验完全相同。
 
+[G30](study/g30/README.md)用 Buerki 等归档的逐基因树再查无患子科两组分歧。四项局部主比较的行等权 XZ 为 62.20% 至 69.30%，任撤一行仍过半。四项共享同一批 25 行，撤去关键材料 10990 后都无法比较。[逐行证据](study/g30/independent/README.md) · [数据包](https://github.com/xiaoyuzhao201-ops/TIBO/releases/tag/g20261227.30)
+
 [G29](study/g29/README.md)比较 39 个树和取样视图。以狭义海生、根为非海生、双向等价为例，G27 工作树的每棵二叉细化都需要至少四次改变，方向有三种并列解释。G28 严格树的各细化最优值从 2 到 17。这些结论都限于诱导树和指定标签。[取样依据](study/ruppia/README.md) · [最优历史及证明](study/g29/refinements/README.md) · [19 棵见证树](study/g29/witness/README.md) · [数据包](https://github.com/xiaoyuzhao201-ops/TIBO/releases/tag/g20261227.29)
 
 [G28](study/g28/README.md)要求在 18 棵历史条件树上都能放入**完全相同的成员**。22,005 个登记单位中，[工作树](study/g28/results/working.nwk)显示 6,266 个成员唯一的分支，[严格树](study/g28/results/strict.nwk)显示 1,093 个。工作层另有 5,393 个多解、123 个无解。严格层 31 组发表树异议中有 8 组完整成员唯一，22 组多解，1 组无解。[最后一组的取样](study/g28/samples/README.md)保留了同一条码的两种鉴定记录。
@@ -33,9 +35,11 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 
 [G26](study/g26/README.md)检查每个锚点分组在 18 棵全材料树中能有哪些表达。以 22,006 个单位的联合树为条件，[工作层](study/g26/results/expanded_joint.working.nwk)保留 7,574 个旧组，增加 82 个成员唯一的新组。另有 4,228 个未显示的锚点分组存在多解，可以按编号查询范围。[严格层](study/g26/results/expanded_joint.strict.nwk)保留 2,155 个旧组，增加 8 组。全材料位置依赖旧条件。
 
-在项目根目录核验 G23 至 G29 的公开树和对照结果，或逐条查看实测分支。以下命令仅需 Python 标准库。G29 的完整性状复算还需[作者附件](study/marine_inputs/README.md)。
+在项目根目录核验 G23 至 G30 的公开树和对照结果，或逐条查看实测分支。以下命令仅需 Python 标准库。G29 的完整性状复算还需[作者附件](study/marine_inputs/README.md)。
 
 ```sh
+python3 -m tibo.sapindaceae i10-n12952 --quartet 10960 10990 10945 11045
+python3 -m tibo.sapindaceae --verify
 python3 -m tibo.sea g27_working --rate 9
 python3 -m tibo.sea --verify
 python3 -m tibo.shared i10-n40515 --layer strict

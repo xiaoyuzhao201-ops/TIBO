@@ -1,0 +1,78 @@
+{
+  "source_files": {
+    "sapPMC1.xlsx": "7c1900435ee3a6365b94126c5cb28b1ed12f9491de016215f695a6b0a9f77092",
+    "2_Sapindaceae_gene_trees.nwk": "25e88eaeef7e41e6798c91aff42f2d349f16a169aebc810a5f1a8012676acb2e",
+    "3_Sapindaceae_astral_species_tree.nwk": "e8deabf82a0744503134170794547932b410c22256b7dd4fb6a1395f0727de5f",
+    "4_Sapindaceae_RAxML_species_tree.nwk": "30ab4e366577e51753c85787a16435828e46dce5ce715d4f3e4006ab2c1f50a4",
+    "PRJEB38536.tsv": "3ea40925dee2c53c7201626c33fc8c8cd09550a8e03cf2576762eb49b6ff9e8a",
+    "PRJEB42150.tsv": "e95532d543a619f585f13ca063326907d7b4a2ed7df189a0823cd2567b683a30",
+    "PRJEB42299.tsv": "a4f6b600aaaa53a6f622e53f5fac50b513f5ba84091ff0864831041e02000451",
+    "PRJEB42302.tsv": "097c10004c53c311bf01f09c04c04a5094a11b4706a1192b45f402fcca5ff361",
+    "PRJEB42436.tsv": "8bc0e763397225ba4378415c77ef1eb01ec616ca13e47196acf6dac8467572fe",
+    "PRJEB42856.tsv": "b6051e2f0ade34702660a89f2e3208e383df1d85c30f4fd74891b39ab60aeb2b",
+    "PRJEB45283.tsv": "ff90fa194e85aeaf38cf9bae4d85efc6857fab91ddd637f4d1a2b9daf3e6d7ef",
+    "PRJEB49212.tsv": "6d20b6218fdd1487d043ab823e236658646801d6e1c0023389bd52430c3fdbd0",
+    "PRJEB49293.tsv": "3159f447c104bc484a8e0b59291fdb7f249c87e7e96c9c917f2757063c4e0f32",
+    "PRJEB49297.tsv": "fbe626ca1eb737105af2fe29ca9d653d2ed54006f84fe10813de68f8149f1e21",
+    "PRJEB49299.tsv": "8e13d709fff0f192823ed0a9a32d341fdfa82b4e79af6b80a94e99f233c25075",
+    "PRJEB60482.tsv": "293b0f5c2aa3e02be8cc3e9c1404efe28e6e959824fd637ee7a6694435b591ac"
+  },
+  "kew_sequence_manifest": "972b0fa4c4bd1ee3206167565ec697a3e765971a53014bd4208e2b249eaa7eb5",
+  "ena_rows": 9146,
+  "assigned": 114,
+  "excluded": 23,
+  "reasons": {
+    "no_unique_kew_single_run": 12,
+    "no_unique_s1_experiment": 11,
+    "matched": 114
+  },
+  "archive": {
+    "raw": {
+      "lines": 343,
+      "terminal_range": [
+        49,
+        136
+      ],
+      "internal_edges": 33861,
+      "missing_support": 0,
+      "min_support": "10",
+      "max_support": "100",
+      "equal_10": 399,
+      "below_10": 0,
+      "root_missing": 115,
+      "root_below_10": 41
+    },
+    "astral": {
+      "lines": 1,
+      "terminal_range": [
+        137,
+        137
+      ],
+      "internal_edges": 135,
+      "missing_support": 1,
+      "min_support": "0.38",
+      "max_support": "1",
+      "equal_10": null,
+      "below_10": null,
+      "root_missing": 1,
+      "root_below_10": null
+    },
+    "raxml": {
+      "lines": 1,
+      "terminal_range": [
+        137,
+        137
+      ],
+      "internal_edges": 135,
+      "missing_support": 1,
+      "min_support": "3",
+      "max_support": "100",
+      "equal_10": null,
+      "below_10": null,
+      "root_missing": 1,
+      "root_below_10": null
+    }
+  },
+  "version": "g20261227.30",
+  "matched": 112
+}

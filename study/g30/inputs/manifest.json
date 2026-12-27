@@ -1,0 +1,14 @@
+{
+  "bindings.tsv": {
+    "sha256": "67fd9e79c3b5b7d70a7e2d4a01f398c5ca22d19a8d4489f5e63a17da46152b05",
+    "bytes": 14719
+  },
+  "trees.tsv.gz": {
+    "sha256": "3d55980febb6843ae33dd4983eeca101dee7e1eed515cc8ef300994161c6713a",
+    "bytes": 1143914
+  },
+  "summary.json": {
+    "sha256": "098464b992f1a666c9774f5e0489f9d604a9d133159700d171ad60d25dcfd781",
+    "bytes": 2788
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "counts.tsv.gz": {
+    "sha256": "013976ab4f94ea02c4d36517aa00f2a63119060edfa244ffa19f856d34338e36",
+    "bytes": 1948115
+  },
+  "weights.tsv.gz": {
+    "sha256": "0378f79601125ef35b0a1e92a646c5a80402bfa45fbb090b477da1b9ee3125c4",
+    "bytes": 39608
+  },
+  "quartets.tsv.gz": {
+    "sha256": "051ad2cc0822eb625bf1bbde945cc684a8ddf9e2ef2d92d525a3aa507b77e91e",
+    "bytes": 65209089
+  },
+  "plan.tsv": {
+    "sha256": "dc4810372fddd0c812f23d0157c3362a84dcbf515f49da63c1218483257b3369",
+    "bytes": 5865
+  },
+  "regions.tsv": {
+    "sha256": "7dcef393a36535d362e739933eb7b76bcaa75790924fe53d82202b657bc34931",
+    "bytes": 7787
+  },
+  "coverage.tsv": {
+    "sha256": "a429d1eacc5848f1cdfc14e329defd81367480b9b567bf4f2a636ab608db0bc1",
+    "bytes": 15541
+  },
+  "main.tsv": {
+    "sha256": "86573f59327c36da89695ad969966acdfea4cc719edac9237c9834fadd1d373a",
+    "bytes": 1692
+  },
+  "withdrawals.tsv": {
+    "sha256": "a47f2e821fd945304eea36ac9c619e0489e4ba5c94cd13584a2d201f18252397",
+    "bytes": 20397
+  },
+  "impact.tsv": {
+    "sha256": "d73313ebd5a7996fee464b1bae43181b1d5a398f78b85187569d53c42f9c4dc3",
+    "bytes": 231
+  },
+  "summary.json": {
+    "sha256": "c55ef2ddb7d84179075ce207e0f3dda5a6804d9edd5bdc0fa3de10e84d15441a",
+    "bytes": 5610
+  },
+  "working.nwk": {
+    "sha256": "89649031e1e8036695a87756d5370100dd060b394ddc4275f0ca73abc96db0b6",
+    "bytes": 499326
+  },
+  "strict.nwk": {
+    "sha256": "143bcd17922373dec3198155a7a7b55d79b016f86cf51656999e862c26018e17",
+    "bytes": 274651
+  }
+}
