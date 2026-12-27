@@ -6,7 +6,7 @@
 
 TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追到材料和证据的无等级分类。学名、科和目用于索引与事后检验。遇到与已发表系统树不同的分组，可以直接比较两种解释涉及的材料，并保留不确定性。
 
-[G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
+[G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
 
 ## 从一份材料开始
 
@@ -25,9 +25,13 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 
 [另行复核](study/audits/README.md)表明，这 31 组均与 Zuntini 等的核树有分歧。29 组在 Kew 4.0 原树已有相同成员，包括通过交替分半及 G11 位点复核的全部 16 组。各研究间可能复用材料。直接比较中还有 141 项与既往检验完全相同。
 
-在项目根目录核验 G23 至 G25 的七棵树和对照结果，或逐条查看实测分支。以下命令仅需 Python 标准库。
+[G26](study/g26/README.md)检查每个锚点分组在 18 棵全材料树中能有哪些表达。以 22,006 个单位的联合树为条件，[工作层](study/g26/results/expanded_joint.working.nwk)保留 7,574 个旧组，增加 82 个成员唯一的新组。另有 4,228 个未显示的锚点分组存在多解，可以按编号查询范围。[严格层](study/g26/results/expanded_joint.strict.nwk)保留 2,155 个旧组，增加 8 组。全材料位置依赖旧条件。
+
+在项目根目录核验 G23 至 G26 的树和对照结果，或逐条查看实测分支。以下命令仅需 Python 标准库。
 
 ```sh
+python3 -m tibo.bridge --verify
+python3 -m tibo.bridge i10-n14108 --layer strict --members
 python3 -m tibo.exterior --verify
 python3 -m tibo.exterior i10-n28351 --branch z24-10eaced933a7658d --policy literal_runs
 python3 -m tibo.benchmark --verify

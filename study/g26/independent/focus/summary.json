@@ -1,0 +1,46 @@
+{
+  "all_contexts_of_targets": 299,
+  "all_distinct_contexts": 297,
+  "changed_partition": 10,
+  "components_by_inner_record": 8,
+  "components_by_opposing_branch": 8,
+  "direct_contexts": 100,
+  "direct_panel_summaries": 102,
+  "distinct_near_queries": 138,
+  "expanded_no_added_units": 17,
+  "extent_groups": 28,
+  "full_base": {
+    "supports": 94,
+    "unresolved": 4
+  },
+  "full_base_and_near_both_halves": 91,
+  "full_near": {
+    "supports": 98
+  },
+  "full_near_both_halves": 94,
+  "full_near_common": {
+    "supports": 98
+  },
+  "full_shape": {
+    "disjoint": 7,
+    "nested": 31,
+    "same": 60
+  },
+  "only_kew_records": 2,
+  "paired_g23_same_near": 2,
+  "paired_near": {
+    "open": 2
+  },
+  "previous_no_added_units": 8,
+  "raw_pairs_in_both_versions": 98,
+  "targets": 27,
+  "targets_g23_strict": 7,
+  "targets_g24": {
+    "inconclusive": 1,
+    "projection_gap": 26
+  },
+  "targets_g25": {
+    "open": 6,
+    "supports": 21
+  }
+}

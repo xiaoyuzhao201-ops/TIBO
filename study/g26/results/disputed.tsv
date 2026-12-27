@@ -1,0 +1,470 @@
+id	node	kew_cross	other_cross	main	halves	g11_pass	working_status	working_branches	working_ways	working_minimum	working_maximum	working_low	working_high	strict_status	strict_branches	strict_ways	strict_minimum	strict_maximum	strict_low	strict_high
+tbc19a72f486520e26d5afa	i10-n00004	1	0	supports	1	0	historical_ambiguous	tbg81c41ba6c7acdafa6b81	512	0	9	tbg483bbc216eaa4a0f5988	tbg81c41ba6c7acdafa6b81	outside_layer						
+tbc249ad301f6af7275b1ea	i10-n00005	1	0	supports	1	0	partial_only		512	0	9	tbge4a28f09fdb864bdceac	tbgf9ac9315ea7610314319	outside_layer						
+tbcffb859d163c9dea8f22b	i10-n00006	1	0	unavailable	0	0	partial_only		512	0	9	tbg5a7746894e6accf37c28	tbgec06a7da10fc0a011e6c	outside_layer						
+tbc5c5aaa2992247dc5f462	i10-n00037	1	0	supports	1	0	historical_ambiguous	tbg3dcf9afa23eff91186b4	324518553658426726783156020576256	1411	1519	tbg6487db14dfcd2760c1b1	tbg3dcf9afa23eff91186b4	outside_layer						
+tbc66983d43f8a28059ddbe	i10-n00057	1	0	open	0		partial_only		324518553658426726783156020576256	1410	1518	tbg2135e93b0f32237f8aaf	tbg3e8261f3151469a95904	outside_layer						
+tbc3fdf3491ca88d913f764	i10-n00155	0	1	counter	0	0	outside_layer							outside_layer						
+tbc3b227328dae88b23cd13	i10-n00162	0	1	counter	0	0	outside_layer							outside_layer						
+tbc5352f636ed9d0adf33e2	i10-n00164	0	1	counter	0	0	outside_layer							outside_layer						
+tbc654901fed3e518767a01	i10-n00168	0	1	counter	0	0	outside_layer							outside_layer						
+tbc5d18553381ed8c585974	i10-n00291	0	1	open	0	0	partial_only		274877906944	0	38	tbga909c4415b953f9def44	tbg6e57b9dc58146614b980	outside_layer						
+tbc12a07ccc06510ad13ded	i10-n00334	0	1	counter	0	0	outside_layer							outside_layer						
+tbc2c28f3991e2b66852334	i10-n00337	0	1	counter	0	0	outside_layer							outside_layer						
+tbcd6df2d9989b1708402d0	i10-n00930	0	1	counter	0	1	outside_layer							outside_layer						
+tbcdb637f2640bb1add7613	i10-n00934	0	1	counter	0	1	outside_layer							outside_layer						
+tbcdd5a83d4e41752992d1b	i10-n00938	0	1	counter	0	1	outside_layer							outside_layer						
+tbcb458706a1453059834bd	i10-n00942	0	1	counter	0	1	outside_layer							outside_layer						
+tbc077eb15e05df7b7bc69b	i10-n00948	0	1	counter	0	1	outside_layer							outside_layer						
+tbc57e2c371252b28b01105	i10-n01029	0	1	counter	0	1	outside_layer							outside_layer						
+tbc768173b4682eaef20365	i10-n01032	0	1	counter	0	1	outside_layer							outside_layer						
+tbcfdeb8dbd984f8795261b	i10-n01063	0	1	counter	0	1	outside_layer							outside_layer						
+tbc4c7b4af69e4e85f4bf52	i10-n01064	0	1	counter	0	1	outside_layer							outside_layer						
+tbc81993d574e43bbaf2c71	i10-n01065	0	1	counter	0	1	outside_layer							outside_layer						
+tbc42878e5eb85137a6352a	i10-n01067	0	1	counter	0	1	outside_layer							outside_layer						
+tbc6d43a6a7bc9e6975eb81	i10-n01079	0	1	counter	0	1	outside_layer							outside_layer						
+tbc5deb3df52c80d6f86d0c	i10-n01081	0	1	counter	0	1	outside_layer							outside_layer						
+tbc0bda8140c8b9d3b436a9	i10-n01082	0	1	counter	0	1	outside_layer							outside_layer						
+tbc463c021553656bb12238	i10-n01088	0	1	counter	0	1	outside_layer							outside_layer						
+tbc0a0f22e73a8b7bd410a1	i10-n01092	0	1	counter	0	1	outside_layer							outside_layer						
+tbc524e9585bce2b0a568ff	i10-n01103	0	1	counter	0	1	outside_layer							outside_layer						
+tbc9a35e72763d32f6fcb29	i10-n01111	0	1	counter	0	1	outside_layer							outside_layer						
+tbccb38865faf0747f627f5	i10-n01114	0	1	counter	0	1	outside_layer							outside_layer						
+tbc2ebb3f8cc66d083ab4a5	i10-n01116	0	1	counter	0	1	outside_layer							outside_layer						
+tbc664b41167719a174d9fd	i10-n01283	0	1	supports	0	1	partial_only		2	0	1	tbg034d0e81e600e07ee244	tbg219d7aaf3d04da2b5223	partial_only		2	0	1	tbg034d0e81e600e07ee244	tbg219d7aaf3d04da2b5223
+tbc45a861514b4dfd6f60cf	i10-n01348	0	1	supports	0	0	unique_new	tbgedcfd65b4f16cdc7c613	1	1	1	tbgedcfd65b4f16cdc7c613	tbgedcfd65b4f16cdc7c613	outside_layer						
+tbce6dcde73bef4a8d49d08	i10-n01364	0	1	open	0	1	unique_new	tbg12160fd430e0007314b1	1	1	1	tbg12160fd430e0007314b1	tbg12160fd430e0007314b1	outside_layer						
+tbc49531ffcba02a1072ca7	i10-n01466	0	1	supports	0	1	unique_new	tbg9cba9e7ecef1546479d0	1	10	10	tbg9cba9e7ecef1546479d0	tbg9cba9e7ecef1546479d0	outside_layer						
+tbc84461fb24335a964fe92	i10-n01602	0	1	supports	1	1	partial_only		4	0	2	tbgeba8aec43bf91798be5b	tbg5910c6998264bc694119	outside_layer						
+tbced5653dbfa5c86eeb318	i10-n01605	0	1	supports	1	1	partial_only		4	0	2	tbg48d0fcbd5670c756deee	tbg4868a1f1f68ff89acecd	partial_only		256	0	8	tbg48d0fcbd5670c756deee	tbg1d668b9d78ce67e012f0
+tbc41e240e5ebad7cba8940	i10-n01608	0	1	supports	1	1	partial_only		4	0	2	tbg794889899b43e6ece246	tbge78cd6bb031101435754	outside_layer						
+tbc177edf45efc94807931b	i10-n01614	0	1	supports	1	1	partial_only		4	0	2	tbg22dfdf727be4c19a0e7f	tbg3465b98a7c349628d4d9	outside_layer						
+tbca0784fdf9e9fc6da1972	i10-n01618	0	1	supports	1	1	partial_only		4	0	2	tbg18419f77fa6262da3f0f	tbg71cc6e11902533bdab5d	outside_layer						
+tbcf82305fea18b132d9f32	i10-n01621	0	1	supports	1	1	unique_new	tbgc5b38a85c1eee6febe7c	1	3	3	tbgc5b38a85c1eee6febe7c	tbgc5b38a85c1eee6febe7c	outside_layer						
+tbcba477fc6a7d5825b97d1	i10-n01622	0	1	supports	1	1	unique_new	tbg881de2ead9e77635ac23	1	1	1	tbg881de2ead9e77635ac23	tbg881de2ead9e77635ac23	outside_layer						
+tbcb80507c9dca9e8dd4ea5	i10-n01624	0	1	supports	1	1	unique_new	tbgb1c8473ea08847f5bfbf	1	1	1	tbgb1c8473ea08847f5bfbf	tbgb1c8473ea08847f5bfbf	outside_layer						
+tbcf9f74fe31d076a6ea8a2	i10-n01625	0	1	open	0	0	unique_new	tbge86b2421fb0917941db2	1	0	0	tbge86b2421fb0917941db2	tbge86b2421fb0917941db2	outside_layer						
+tbc5d392a39e12f07904284	i10-n01658	0	1	supports	1	1	unique_new	tbgc61cc01fa997ccecb8f4	1	1	1	tbgc61cc01fa997ccecb8f4	tbgc61cc01fa997ccecb8f4	partial_only		256	0	8	tbg15c3565d01da215f8858	tbg28c778b11c07082ece5d
+tbc11a7d65407ff5e8c1bc5	i10-n01666	0	1	open	0	1	unique_new	tbg5e6b69ee68987770cec6	1	1	1	tbg5e6b69ee68987770cec6	tbg5e6b69ee68987770cec6	outside_layer						
+tbc71842333df9f6666c96d	i10-n01673	0	1	open	0	1	unique_new	tbg6079ef487897c3e501c1	1	0	0	tbg6079ef487897c3e501c1	tbg6079ef487897c3e501c1	outside_layer						
+tbc92442cbadfeb2e005d6b	i10-n01909	1	0	counter	0		outside_layer							outside_layer						
+tbc32ff4da2e891e58e0f84	i10-n01910	1	0	counter	0		outside_layer							outside_layer						
+tbc8c16e6968b22f9d18193	i10-n01912	1	0	counter	0		outside_layer							outside_layer						
+tbca95e20e43e9a7ec6f15b	i10-n01918	1	0	counter	0		outside_layer							outside_layer						
+tbcb12c282cfb5b871f95bf	i10-n01936	1	0	counter	0	0	outside_layer							outside_layer						
+tbc22fc00af2f33a97120a9	i10-n01937	1	0	counter	0	0	outside_layer							outside_layer						
+tbc6dfcda1b048b863a74e5	i10-n02007	0	1	supports	1	1	partial_only		2	1	2	tbg7b8122688a4e0c4d43f3	tbg2d973feb5f52f617fd48	outside_layer						
+tbc365f52c3261727e1b27e	i10-n02016	0	1	supports	0	1	partial_only		2	1	2	tbg5fe4c4f3db617f588ab7	tbgec4eeb5f0cd62d0c32b5	outside_layer						
+tbc8814d6afd332e2feae8d	i10-n02017	1	1	supports	0	1	partial_only		2	1	2	tbgea0043be99e293daba65	tbg0faef7d2ad9da61572cd	outside_layer						
+tbcdeaf78adccdbfed9118e	i10-n02083	1	1	counter	0	0	outside_layer							outside_layer						
+tbc2d437fe2a339acb15f92	i10-n02137	1	1	counter	0	0	outside_layer							outside_layer						
+tbc414ecf9f42ff9a956f82	i10-n02139	1	1	counter	0	0	outside_layer							outside_layer						
+tbc551372b787bbde6c7764	i10-n02149	1	1	counter	0	0	outside_layer							outside_layer						
+tbc78c3782cacae1e043366	i10-n02157	1	1	counter	0	0	outside_layer							outside_layer						
+tbc07d1a403ce2e5f1aa18a	i10-n02161	1	1	counter	0	0	outside_layer							outside_layer						
+tbc81be77c73ee4a887e284	i10-n02256	1	0	supports	0		historical_unique	tbg81be77c73ee4a887e284	1	0	0	tbg81be77c73ee4a887e284	tbg81be77c73ee4a887e284	outside_layer						
+tbcfa96fbc820c18c86dd60	i10-n02278	1	0	counter	0		outside_layer							outside_layer						
+tbcef9f038f5e62289974c3	i10-n02280	1	0	counter	0		outside_layer							outside_layer						
+tbcc5b7c22aa0a9c357789e	i10-n02286	1	0	counter	0		outside_layer							outside_layer						
+tbc82c4ca3dcbe766941dbe	i10-n02295	1	0	open	0		historical_unique	tbg4c33f4ebfe3221131c2a	1	0	0	tbg4c33f4ebfe3221131c2a	tbg4c33f4ebfe3221131c2a	outside_layer						
+tbcf21af42daa5a27bae907	i10-n02402	0	1	open	0	1	partial_only		324518553658426726783156020576256	0	108	tbg90090d9030b4e6ec8a70	tbg917707d3fe0337214676	outside_layer						
+tbc5d094857060c74c3b05c	i10-n02521	1	0	counter	0		outside_layer							outside_layer						
+tbc7da0904d2b041c87fd07	i10-n02527	1	0	counter	0		outside_layer							outside_layer						
+tbc505808066699bbab2c47	i10-n02546	1	0	counter	0	1	outside_layer							outside_layer						
+tbc88043927dcfb0267f315	i10-n02609	1	0	open	0	0	partial_only		324518553658426726783156020576256	0	108	tbg1eb051848251a7e6a9a8	tbgd2824c8b2bc8fc8016cc	outside_layer						
+tbc955f563c7d570595c904	i10-n02904	1	1	counter	0		outside_layer							outside_layer						
+tbca3c043d98f2bee5f8156	i10-n02906	0	1	supports	1	1	partial_only		324518553658426726783156020576256	0	108	tbgcca6eee8e0e1b0c1dda5	tbga8535847ffc48864b29e	partial_only		23384026197294446691258957323460528314494920687616	0	164	tbgcca6eee8e0e1b0c1dda5	tbgf5705e827d218b286c18
+tbc58f9d940058df9fde994	i10-n02923	0	1	open	0	0	partial_only		324518553658426726783156020576256	0	108	tbga1bd86ba460c5dd88d8d	tbg4c47e82acb58e6b94b92	outside_layer						
+tbcb2f5422830714900c85e	i10-n02939	0	1	supports	0	1	partial_only		324518553658426726783156020576256	0	108	tbg7eddb6f1a77f95654b77	tbg4094d53b336da23895fa	outside_layer						
+tbc805852795edba1ae3ed7	i10-n02994	1	0	counter	0	0	outside_layer							outside_layer						
+tbc10267914d3dcfef72a47	i10-n02998	1	0	open	0	0	partial_only		324518553658426726783156020576256	0	108	tbga51451a7fab0e64436fd	tbg8c392d38f49c70464ae6	outside_layer						
+tbcc296dbbd4e626f5c5ba2	i10-n03720	0	1	open	0	0	partial_only		324518553658426726783156020576256	0	108	tbg41b72a265c777b50915c	tbg0a507f465fbf0021ca47	outside_layer						
+tbc0c7a2a8ef6ab135b1a98	i10-n03813	0	1	open	0	0	partial_only		324518553658426726783156020576256	0	108	tbg36f432136be4fa2c1960	tbg64d6fcfb0d786f29292e	outside_layer						
+tbc377937305fea0186c920	i10-n04173	0	1	open	0	0	unique_new	tbgf2b9628236b0e1b21307	1	0	0	tbgf2b9628236b0e1b21307	tbgf2b9628236b0e1b21307	outside_layer						
+tbc2024f5f3d24fcc39b945	i10-n04332	0	1	counter	0		outside_layer							outside_layer						
+tbc9feae32671fbaeb91c50	i10-n04405	0	1	supports	1	1	partial_only		2	1	2	tbg8b778da0f3cea640a121	tbg64815ac86e9f4a04516f	outside_layer						
+tbc6f56b762f40168a6ab72	i10-n04418	0	1	open	0	1	outside_layer							outside_layer						
+tbc996535e4776a229a37db	i10-n04428	0	1	open	0	1	partial_only		2	0	1	tbg2318daaa259f6a4cf423	tbg8737ceecdc18c8b81657	outside_layer						
+tbcd11c910d48b9a042e9ee	i10-n04429	0	1	open	0	1	partial_only		2	0	1	tbg78bc8310d8071b8c43a1	tbgcbd809b7c98f8a29f479	outside_layer						
+tbc519ee185927a642c4303	i10-n04430	0	1	open	0	1	partial_only		2	0	1	tbg62b99878aa292dc819c8	tbgaf9209d85da91b64f312	outside_layer						
+tbc160803b26bc3b15bf34c	i10-n04482	0	1	open	0	1	partial_only		8	0	3	tbga9eaeffa612936d99e87	tbgff11dd27c5f2c2b4b78a	outside_layer						
+tbc4eb344e9a44834266420	i10-n04493	0	1	open	0	0	partial_only		8	0	3	tbg24360af9f9e56753337a	tbgeb3a3e01b3bb40a8cf7c	outside_layer						
+tbcdd3d225d53ae55f455f2	i10-n04610	0	1	open	0	1	unique_new	tbg288765e019ffcb596494	1	0	0	tbg288765e019ffcb596494	tbg288765e019ffcb596494	outside_layer						
+tbcb41766de2d1112c41e12	i10-n04637	0	1	open	0	1	unique_new	tbg25c83a00d63bee85e1d1	1	0	0	tbg25c83a00d63bee85e1d1	tbg25c83a00d63bee85e1d1	outside_layer						
+tbc190e2725a15ef62d4741	i10-n04810	1	0	unavailable	0		historical_ambiguous	tbgccd6e757716905a4dffd	2	0	1	tbgccd6e757716905a4dffd	tbg68ca1484953bec8c6c2d	outside_layer						
+tbccc54015f5bac0becd591	i10-n04881	1	0	counter	0		outside_layer							outside_layer						
+tbc8202a425d98260d31269	i10-n04893	1	0	counter	0		outside_layer							outside_layer						
+tbc55de042342f33a1a453c	i10-n04895	1	0	counter	0		outside_layer							outside_layer						
+tbcbececc998a94bc9885cd	i10-n04938	1	1	counter	0		outside_layer							outside_layer						
+tbc480e2db48735714463f8	i10-n04982	0	1	open	0	1	partial_only		512	0	9	tbga132d4c4cdc8d2637201	tbg9ec99ed4e3e5a795a5e9	outside_layer						
+tbc85f73daa580ff7c11d3e	i10-n04993	0	1	open	0	1	partial_only		512	0	9	tbg0cc88d56f55cc6e91e74	tbgb73f3cbb477f67161699	outside_layer						
+tbc0a91e254d6e7bd7bbd7e	i10-n05386	1	1	counter	0		outside_layer							outside_layer						
+tbc07dedcb4617985070f69	i10-n05395	1	1	counter	0		outside_layer							outside_layer						
+tbc703954e340868a910038	i10-n05396	1	1	counter	0		outside_layer							outside_layer						
+tbc64b222c86659a3a4f80e	i10-n05402	0	1	counter	0	0	outside_layer							outside_layer						
+tbca1de9e17e9d7363fb5dc	i10-n05431	0	1	counter	0	0	outside_layer							outside_layer						
+tbcb6c52fd9ec280dc61797	i10-n05572	1	0	supports	1	1	partial_only		18014398509481984	4	58	tbg7ab242ca730268489012	tbgaf7e425ba66a44175adc	outside_layer						
+tbcdc45c9a1a33df1fe0661	i10-n05702	0	1	open	0	0	outside_layer							outside_layer						
+tbcc4d24be34267a5ee4dd6	i10-n05743	0	1	supports	0	1	partial_only		18014398509481984	0	54	tbg3c6cc84d62d66e00e488	tbg7ee9928fa2b0f375b73a	outside_layer						
+tbca3e48031d9ca560080b0	i10-n05756	0	1	supports	0	1	partial_only		18014398509481984	0	54	tbgfd4a1066ef3626bdb743	tbg40164a2148d74d028b75	outside_layer						
+tbc87a2ff96c4a42ba12ea3	i10-n05937	0	1	open	0	1	partial_only		18014398509481984	0	54	tbg08eefe33feaf6c6173f5	tbge09b256c616ed5773504	outside_layer						
+tbc38195938f45bc1514072	i10-n05958	1	1	unavailable	0		partial_only		18014398509481984	0	54	tbgc01033fada00645954b6	tbgb538c1f10b9928caf5ad	outside_layer						
+tbcbd729209b072a97f05b0	i10-n06054	1	0	open	0		partial_only		18014398509481984	4	58	tbgd7487f20bb77571830cb	tbg24208d99a730aa4ef952	outside_layer						
+tbc98cca8faadf488283fe9	i10-n06073	1	0	unavailable	0	1	partial_only		18014398509481984	4	58	tbgcff7b5fe2e9879ee4536	tbg3b1812bfd0210da86ed7	outside_layer						
+tbc37bab7f47fa358e4ffeb	i10-n06124	0	1	open	0	1	partial_only		18014398509481984	0	54	tbg6177a7eab429c575b8d4	tbgd52a00eb60c84f034a7e	outside_layer						
+tbc62601bc74334f62f3869	i10-n06125	0	1	open	0	0	partial_only		18014398509481984	0	54	tbg7b170fcc7ab371527eb3	tbg7154b455cdc0a6379baa	outside_layer						
+tbcea9247bd36621b2b55bf	i10-n06138	0	1	supports	0	1	partial_only		18014398509481984	0	54	tbgb1e70ba2f921f33ff608	tbg49f0cb399d936f7f4313	outside_layer						
+tbcba8b92de8df33a0f6793	i10-n06239	1	0	open	0		historical_ambiguous	tbg9cbe6c21f3064f732248	18014398509481984	0	54	tbg9cbe6c21f3064f732248	tbg37db9d27ee5450b424a9	outside_layer						
+tbc9f0d6a0cc5b17a241009	i10-n06282	0	1	counter	0	0	outside_layer							outside_layer						
+tbc34604869d3414c378622	i10-n06313	1	0	open	0	0	historical_ambiguous	tbgba455910f17fcc81a698	18014398509481984	0	54	tbgba455910f17fcc81a698	tbgceb06b2238ce10953f8c	outside_layer						
+tbcb74a279a627ef5283a05	i10-n06326	0	1	supports	0	0	partial_only		18014398509481984	0	54	tbg125efea669c5ea014732	tbg26d6b3f5589e91dba91d	outside_layer						
+tbc27bbb2395e0ed19d08bb	i10-n06371	0	1	open	0	1	unique_new	tbgcc9727bbed168cf7a98d	1	0	0	tbgcc9727bbed168cf7a98d	tbgcc9727bbed168cf7a98d	outside_layer						
+tbc3364455f40e43788cf9f	i10-n06671	0	1	supports	1	1	partial_only		8589934592	0	33	tbg873626675a8cdb064a8d	tbg722b554a2e19764e8295	partial_only		34359738368	0	35	tbg873626675a8cdb064a8d	tbg261a40b6d96c1116f910
+tbc0c4285de280c5daae7b1	i10-n06683	0	1	supports	0	0	partial_only		8589934592	0	33	tbg56fbe9e962c583ce5c39	tbg63bf4bb0ddf2e97bd593	outside_layer						
+tbcd3470df3ddeaf15b607d	i10-n06823	0	1	open	0	1	partial_only		8589934592	0	33	tbg91414080df93559bb892	tbg48c13b14d3e137e8ee54	outside_layer						
+tbc168aa97c943249cded96	i10-n06871	0	1	open	0	1	partial_only		8589934592	0	33	tbg1b54bcbcfa8e60ae8f7f	tbgd304690306d586365f9c	outside_layer						
+tbc9850553b5e5dbe9a9e18	i10-n06895	0	1	open	0	0	partial_only		8589934592	0	33	tbgc50a983567ccd73470a3	tbg954bbc2b69dc91b4867b	outside_layer						
+tbc0c6e33388ae2127c747c	i10-n07043	1	1	counter	0		outside_layer							outside_layer						
+tbce5dc66f550d8d9e039d9	i10-n07056	1	1	counter	0		outside_layer							outside_layer						
+tbc254dad3c3dc38f3d9140	i10-n07057	1	0	open	0		partial_only		8589934592	0	33	tbg12b23ab61a9fc24b001b	tbg93a11de24ef1400b990c	outside_layer						
+tbc8b47c2c3386f4f5fc843	i10-n07074	0	1	open	0	0	partial_only		8589934592	0	33	tbg8bacadf0bad864232c6c	tbgeef840524ed5e30b2196	outside_layer						
+tbc085547d15d680cd92041	i10-n07351	1	1	open	0		partial_only		2	2	3	tbg73a63bffd59a943abb7e	tbg81e88b848ae612d4af51	outside_layer						
+tbc9e8a8f6098fa999d78f8	i10-n07361	0	1	open	0	1	partial_only		2	2	3	tbg040dcc3412a3f093bf5f	tbgc39dd4e87831deabfef1	outside_layer						
+tbc5c8fe87c04329667294a	i10-n07741	0	1	supports	1	1	partial_only		2048	0	11	tbg392365529ce4bc0234fc	tbg68c6d8e6ad79afb4d51d	outside_layer						
+tbcc9bfe150338f0dab7293	i10-n07747	0	1	supports	1	1	partial_only		2048	0	11	tbg1afa9b9cd28d05089121	tbg89c4131866cad51d90a3	outside_layer						
+tbc5146fa5b362bfb98521a	i10-n07750	0	1	supports	1	1	partial_only		2048	0	11	tbg5911abf36146e3c23a05	tbgc70cd5950c2d2f6da65f	partial_only		2048	0	11	tbg5911abf36146e3c23a05	tbgc70cd5950c2d2f6da65f
+tbc3240f931e4210f742317	i10-n07875	0	1	supports	0	1	partial_only		2048	0	11	tbg74711154cb5d1a1b9e09	tbg402d617f76b43eb9e518	outside_layer						
+tbc527e0647dab848c2048f	i10-n08176	0	1	open	0	0	partial_only		324518553658426726783156020576256	0	108	tbgcd3c59db6a4b7aca24bf	tbg2b69659c5a0c7a795b02	outside_layer						
+tbcb2a3c6d83dcf199b7213	i10-n08207	0	1	open	0	0	outside_layer							outside_layer						
+tbc19b85253898b9e7a3242	i10-n08240	0	1	supports	1	1	partial_only		324518553658426726783156020576256	0	108	tbge455b4c66966a8d355b4	tbg2b9be867b8689f302f6f	outside_layer						
+tbceffa0ce4b02753bb97bb	i10-n08243	0	1	supports	0	1	partial_only		324518553658426726783156020576256	0	108	tbg8c7834580f610c1040d7	tbg20f06e876c3937a23b3e	outside_layer						
+tbc8a33ee404db0b747455d	i10-n08254	0	1	open	0	1	partial_only		324518553658426726783156020576256	0	108	tbg9c435112915b5d63c9cc	tbgb339164d779b1c66c8c5	outside_layer						
+tbc370ad4863f8674c86d06	i10-n08258	0	1	supports	0	1	partial_only		324518553658426726783156020576256	0	108	tbg45de6f1517e7ffbdc895	tbg9eb2da8a3d94ad3e6b23	outside_layer						
+tbcf47f37564fefc93dcd2b	i10-n08318	0	1	supports	0	0	outside_layer							outside_layer						
+tbcbabf59ad40c184a52c1d	i10-n08351	0	1	open	0	0	partial_only		324518553658426726783156020576256	0	108	tbgca53fd89b497f692c52d	tbgbacaf3f715d5ac3f1122	outside_layer						
+tbc72932d55437ea1b530d4	i10-n08415	0	1	open	0	1	partial_only		324518553658426726783156020576256	0	108	tbg154e482fe453cc8464d7	tbg2585bfb2347014bf3297	outside_layer						
+tbc60be7d8f9bd0e138cd27	i10-n08705	1	0	counter	0	0	outside_layer							outside_layer						
+tbccab3bc01f4111a81c673	i10-n08715	1	0	counter	0	0	outside_layer							outside_layer						
+tbc4d5c442ad2f18500e49a	i10-n09173	0	1	supports	0	1	partial_only		32	2	7	tbg777bf7e052bc04bec9a7	tbg04b5db388ea1152136ec	partial_only		64	2	8	tbg777bf7e052bc04bec9a7	tbg0f328fcdfef4c031767b
+tbc0b658db2233069768a53	i10-n09228	0	1	supports	0	0	unique_new	tbg11bcbd1c32bb828abfdd	1	0	0	tbg11bcbd1c32bb828abfdd	tbg11bcbd1c32bb828abfdd	outside_layer						
+tbc0cf67043abad92744436	i10-n09232	0	1	open	0	0	unique_new	tbga2ea28ed805823d7c234	1	0	0	tbga2ea28ed805823d7c234	tbga2ea28ed805823d7c234	outside_layer						
+tbc6dd70c07c6d57cb063dc	i10-n09237	0	1	open	0	1	unique_new	tbg37df6a1f82c6ea9b64ae	1	0	0	tbg37df6a1f82c6ea9b64ae	tbg37df6a1f82c6ea9b64ae	outside_layer						
+tbc4bbae75c38c5dfbf996a	i10-n09361	0	1	supports	0	1	unique_new	tbga0c318a4d5876bd23b2f	1	0	0	tbga0c318a4d5876bd23b2f	tbga0c318a4d5876bd23b2f	unique_new	tbga0c318a4d5876bd23b2f	1	0	0	tbga0c318a4d5876bd23b2f	tbga0c318a4d5876bd23b2f
+tbc3e76fb1f28b1acb75f98	i10-n09383	0	1	supports	1	1	unique_new	tbg625e5d354c8edda89063	1	0	0	tbg625e5d354c8edda89063	tbg625e5d354c8edda89063	unique_new	tbg625e5d354c8edda89063	1	0	0	tbg625e5d354c8edda89063	tbg625e5d354c8edda89063
+tbcb72c2e671491ee5c5991	i10-n09385	0	1	supports	1	1	unique_new	tbg7b320db56bae63a42751	1	0	0	tbg7b320db56bae63a42751	tbg7b320db56bae63a42751	unique_new	tbg7b320db56bae63a42751	1	0	0	tbg7b320db56bae63a42751	tbg7b320db56bae63a42751
+tbcbed789c99a07a26d2328	i10-n09421	1	0	supports	1		historical_ambiguous	tbgbed789c99a07a26d2328	324518553658426726783156020576256	0	108	tbgbed789c99a07a26d2328	tbgd445ad33cda52bcc5f6c	outside_layer						
+tbca0b5707307dd23f1bc42	i10-n09422	1	0	supports	1		historical_unique	tbga0b5707307dd23f1bc42	1	0	0	tbga0b5707307dd23f1bc42	tbga0b5707307dd23f1bc42	outside_layer						
+tbc7282387290e63ecf9b90	i10-n09432	1	0	unavailable	0	0	historical_ambiguous	tbgce17889271ecff43cacd	324518553658426726783156020576256	0	108	tbgce17889271ecff43cacd	tbg85c9374a869e15418311	outside_layer						
+tbc09fdeb5786972a85d9ef	i10-n09433	1	0	unavailable	0	0	historical_unique	tbg1749ce91116056824250	1	0	0	tbg1749ce91116056824250	tbg1749ce91116056824250	outside_layer						
+tbc45f314be00665d8d5ac9	i10-n10291	0	1	open	0	0	outside_layer							outside_layer						
+tbcc140d1942360620ef602	i10-n10301	1	0	supports	0		historical_ambiguous	tbgdd46f6520b8e95fc4622	1073741825	0	31	tbg3de3ee15e1b431843914	tbg9a80e64f4a3709c6dee9	outside_layer						
+tbcaf1b343e92a3b0a29222	i10-n10302	1	0	supports	0		partial_only		2	0	1	tbgaf1b343e92a3b0a29222	tbgb17dbdeac53a24546151	outside_layer						
+tbcccf2e6aabeabce72951a	i10-n10308	1	1	counter	0		outside_layer							outside_layer						
+tbc35929a2cf69542740d75	i10-n10309	1	1	counter	0		outside_layer							outside_layer						
+tbcc72b3e133b1d641f95b9	i10-n10311	1	1	counter	0		outside_layer							outside_layer						
+tbc0876db7a7d6cc6ea99b8	i10-n10363	1	0	open	0		historical_ambiguous	tbgc70e1fc54ea726215f8f	1073741824	12	42	tbgc70e1fc54ea726215f8f	tbg0dac13c1a4ac2ec358c4	outside_layer						
+tbcc84f2a2e43661f7b0593	i10-n10364	1	0	open	0		historical_ambiguous	tbg62dd5e456b4970c05c7f	16	7	11	tbg5d86dafbad17eca580f9	tbg62dd5e456b4970c05c7f	outside_layer						
+tbc79c0404c3c62d04b97b5	i10-n10365	1	0	open	0		historical_ambiguous	tbg3fe9c8d911c91771e3f9	16	7	11	tbg3fe9c8d911c91771e3f9	tbg028170d75cbdc97fdbe8	outside_layer						
+tbc030ee6da475b8cc53243	i10-n10366	1	0	open	0		historical_unique	tbg2af6d61593cce60306f4	1	7	7	tbg2af6d61593cce60306f4	tbg2af6d61593cce60306f4	outside_layer						
+tbcddbd37c2b7ac581ea691	i10-n10367	1	0	open	0		historical_unique	tbgd9a4888313d345d58e21	1	0	0	tbgd9a4888313d345d58e21	tbgd9a4888313d345d58e21	outside_layer						
+tbc6560a40abdf2345658f5	i10-n10368	1	0	counter	0		outside_layer							outside_layer						
+tbc7911014f7bc9b586e1ae	i10-n10463	1	0	open	0		historical_ambiguous	tbgedf204edf83c87bba4b6	1073741824	0	30	tbgedf204edf83c87bba4b6	tbgf6f9c43ec973f6bdefb5	outside_layer						
+tbc414ea3ee2445eedf47a1	i10-n10480	0	1	open	0	0	partial_only		1073741824	0	30	tbg711c8d0ebb24e527a706	tbg2deabbce8bc679c3281f	outside_layer						
+tbc114faa74b70160ac847a	i10-n10502	0	1	open	0	0	partial_only		1073741824	0	30	tbge1f0cc83ad9ff75d1e8f	tbgcc56c42dfb3452c105c2	outside_layer						
+tbc10d7b031dec98b079f8a	i10-n10507	0	1	supports	1	0	partial_only		1073741824	0	30	tbg0cadb3cd3f64c3fad533	tbg503e576c7cbc01cd718d	outside_layer						
+tbcd51a36f27173a2936950	i10-n10551	1	0	supports	1		historical_ambiguous	tbg112f5b26ad84464d3c99	1073741824	0	30	tbg112f5b26ad84464d3c99	tbgba0fc30f2cfd7eb79c9e	outside_layer						
+tbc47c7f2d67f16eb5c3f41	i10-n10559	1	0	supports	1	1	historical_unique	tbg5efc1e3b68fb47f03ef4	1	0	0	tbg5efc1e3b68fb47f03ef4	tbg5efc1e3b68fb47f03ef4	outside_layer						
+tbc4e42cae2dc5438ce84df	i10-n10579	1	0	supports	1	1	historical_unique	tbg30138dab145a912adf08	1	0	0	tbg30138dab145a912adf08	tbg30138dab145a912adf08	outside_layer						
+tbc553478076b3623401e72	i10-n10583	1	0	supports	1	0	historical_unique	tbgab176a2df1e2e1961ade	1	0	0	tbgab176a2df1e2e1961ade	tbgab176a2df1e2e1961ade	outside_layer						
+tbc51734409453eb71edfb0	i10-n10585	1	0	supports	1	1	historical_unique	tbg95fdc931a68ab1f8d9e8	1	0	0	tbg95fdc931a68ab1f8d9e8	tbg95fdc931a68ab1f8d9e8	outside_layer						
+tbcd0e255c7b1d71fdba315	i10-n10587	1	0	supports	1	1	historical_unique	tbgcb06dfa90a4b7d6eea49	1	0	0	tbgcb06dfa90a4b7d6eea49	tbgcb06dfa90a4b7d6eea49	outside_layer						
+tbcff601d3f1a4f7d38df19	i10-n10595	1	0	supports	1	1	historical_unique	tbg86195155ff2af8f673a3	1	0	0	tbg86195155ff2af8f673a3	tbg86195155ff2af8f673a3	outside_layer						
+tbc3c493339ec410bf0fa2b	i10-n10609	1	0	supports	1	1	historical_unique	tbgd5da950ca0d8b89158dc	1	0	0	tbgd5da950ca0d8b89158dc	tbgd5da950ca0d8b89158dc	outside_layer						
+tbc5f41c2e3f0c098bae390	i10-n10611	1	0	supports	0	0	historical_unique	tbg06e8d0403a62789d3c2f	1	0	0	tbg06e8d0403a62789d3c2f	tbg06e8d0403a62789d3c2f	outside_layer						
+tbc0ffb4d69ff9b4a226d18	i10-n10660	0	1	open	0	0	unique_new	tbg0dcdce27c33349ed838a	1	0	0	tbg0dcdce27c33349ed838a	tbg0dcdce27c33349ed838a	outside_layer						
+tbca2582691f1dbcd3fe09c	i10-n10690	1	1	supports	0	1	unique_new	tbga08cca627a1e77654b94	1	0	0	tbga08cca627a1e77654b94	tbga08cca627a1e77654b94	outside_layer						
+tbc127dca729c033f1d1c3e	i10-n10698	1	0	supports	1	1	historical_unique	tbg127dca729c033f1d1c3e	1	0	0	tbg127dca729c033f1d1c3e	tbg127dca729c033f1d1c3e	outside_layer						
+tbc32fbbaed013763bd8ddc	i10-n10754	1	0	supports	1	0	historical_ambiguous	tbgf1f270a2dc15bdc8461c	1073741824	0	30	tbgf1f270a2dc15bdc8461c	tbg9e9498597cac92324a05	outside_layer						
+tbcf27da2fb43d97a1a4eb8	i10-n10756	1	0	supports	1	0	historical_unique	tbgf27da2fb43d97a1a4eb8	1	0	0	tbgf27da2fb43d97a1a4eb8	tbgf27da2fb43d97a1a4eb8	outside_layer						
+tbc7864b8ef6aeee1658a05	i10-n10778	1	0	supports	1	0	historical_ambiguous	tbg27c5e3583be51fa0a061	1073741824	0	30	tbg27c5e3583be51fa0a061	tbg7c72260054aca5b41976	outside_layer						
+tbcc1ec16ff11dcae1eeed9	i10-n10795	1	0	open	0		historical_ambiguous	tbg006961d3babf58ddea69	1073741887	7	43	tbgcfa2f93fbae97c5bf484	tbg19c8393799c2230488fb	outside_layer						
+tbc08e6a525237e666d022c	i10-n10827	1	0	open	0	1	outside_layer							outside_layer						
+tbcb2a5d7bedb324d3e8c72	i10-n10988	0	1	open	0	1	partial_only		64	0	6	tbgc2f8b616571f4f9dd088	tbg278d637f9becca4d1229	outside_layer						
+tbce6ee381b76ca0a0c01ca	i10-n10998	0	1	counter	0	1	outside_layer							outside_layer						
+tbc43e81872c6dafb8de0f1	i10-n10999	0	1	counter	0	1	outside_layer							outside_layer						
+tbcf89e9ecc0fe86db39db3	i10-n11003	0	1	counter	0	1	outside_layer							outside_layer						
+tbcac77aed9292064b6f204	i10-n11004	0	1	counter	0	1	outside_layer							outside_layer						
+tbc73bbb69e821d359d85ad	i10-n11020	0	1	open	0	1	partial_only		64	0	6	tbge41c66490be0a58b1aba	tbg7781fe4dc78b8d7310a0	outside_layer						
+tbc1f5d011e7b8759171f86	i10-n11387	1	0	counter	0	0	outside_layer							outside_layer						
+tbc743460618b48d9e4bfc4	i10-n11565	0	1	counter	0	0	outside_layer							outside_layer						
+tbcac04ee1ad9e25ba22b96	i10-n11568	0	1	open	0	1	partial_only		1073741824	0	30	tbg9d4cd652240c51f35a0c	tbgc9b047ca36fb2a1d63ec	outside_layer						
+tbca9ac3941a343ff03ffaf	i10-n11580	0	1	open	0	0	partial_only		1073741824	0	30	tbgaea1b8fda09366a0a6b7	tbg4824a9d1c59e8286a9fd	outside_layer						
+tbcf4d185552e4dd3e16795	i10-n11587	0	1	counter	0	0	outside_layer							outside_layer						
+tbc83ca3b846056c1918a27	i10-n11609	0	1	counter	0	0	outside_layer							outside_layer						
+tbc4ebe3a49834499f939b5	i10-n11611	0	1	counter	0	0	outside_layer							outside_layer						
+tbc2594b92f2d8a60fc4c20	i10-n11651	0	1	counter	0	1	outside_layer							outside_layer						
+tbcfc6f384fd2bead934dd1	i10-n11658	0	1	supports	0	1	partial_only		1073741824	0	30	tbg6e645ebe7237b3d6da58	tbg9a4b3d180a50d0385c26	partial_only		140737488355328	0	47	tbg6e645ebe7237b3d6da58	tbg6b7d2eae9c1fbb76c849
+tbc3bde3e4c4528e72683ce	i10-n11691	0	1	supports	1	1	partial_only		1073741824	0	30	tbg42e2b086943be969a5f0	tbga8b6691392897d798d8a	outside_layer						
+tbcfc6d6562cb48f102f973	i10-n11693	0	1	supports	1	1	partial_only		1073741824	0	30	tbge77cb6b6747e6e6a86c0	tbg45484651c530e3070c53	outside_layer						
+tbcf104b5cbe9e9dac718ad	i10-n11720	0	1	counter	0	1	outside_layer							outside_layer						
+tbc6f68b6ce30fc577c0d7a	i10-n11722	0	1	counter	0	1	outside_layer							outside_layer						
+tbc789fc669518e6adb09c8	i10-n12007	0	1	supports	1	1	unique_new	tbgde1d6ff82a67895b6a35	1	0	0	tbgde1d6ff82a67895b6a35	tbgde1d6ff82a67895b6a35	outside_layer						
+tbcfc9159325063a0be580e	i10-n12063	0	1	supports	0	1	unique_new	tbg6c676d18c806cbb5b627	1	0	0	tbg6c676d18c806cbb5b627	tbg6c676d18c806cbb5b627	outside_layer						
+tbcd3cd443b2ce1d163e040	i10-n12135	0	1	open	0	0	outside_layer							outside_layer						
+tbc43a1410e42eeb9cd6339	i10-n12344	0	1	open	0	1	partial_only		64	0	6	tbgb9a09016704cfccdb3f7	tbgbb59e4a1984f89dd1978	outside_layer						
+tbc907456a153d68477a78d	i10-n12370	1	0	supports	1	1	partial_only		64	0	6	tbg3058652e33817b795420	tbg04c1c065fdc31c4267b2	partial_only		64	0	6	tbg3058652e33817b795420	tbg04c1c065fdc31c4267b2
+tbcfc578831e17032f35c64	i10-n12685	1	0	open	0	0	partial_only		4	0	2	tbg96218f4afd8fa4104e5b	tbg0da6520578e150976595	outside_layer						
+tbce43bd7a0442ac2c63315	i10-n12716	0	1	open	0	0	partial_only		4	0	2	tbg4b4a5fb46b0d49eaab60	tbged1a41f72ec1546a174f	outside_layer						
+tbc5f668dd5cc445d362cbd	i10-n12803	0	1	supports	0	1	unique_new	tbgd995fa5d6f8369e12f1c	1	0	0	tbgd995fa5d6f8369e12f1c	tbgd995fa5d6f8369e12f1c	outside_layer						
+tbcdb659513848623c350cf	i10-n12809	0	1	open	0	0	unique_new	tbg2d53d3f5d9fbf00a5285	1	0	0	tbg2d53d3f5d9fbf00a5285	tbg2d53d3f5d9fbf00a5285	outside_layer						
+tbc78727315e20daf30da45	i10-n12952	0	1	supports	1	1	unique_new	tbga8160d23f8a342c7ffda	1	1	1	tbga8160d23f8a342c7ffda	tbga8160d23f8a342c7ffda	unique_new	tbga8160d23f8a342c7ffda	1	1	1	tbga8160d23f8a342c7ffda	tbga8160d23f8a342c7ffda
+tbc304cb2046c4af7d83504	i10-n12966	0	1	supports	1	1	unique_new	tbg347609609180719895e6	1	1	1	tbg347609609180719895e6	tbg347609609180719895e6	outside_layer						
+tbc9e61670f4c80a1e18414	i10-n12972	0	1	supports	1	1	unique_new	tbgfa00ca59649f5fc2bd2c	1	1	1	tbgfa00ca59649f5fc2bd2c	tbgfa00ca59649f5fc2bd2c	unique_new	tbgfa00ca59649f5fc2bd2c	1	1	1	tbgfa00ca59649f5fc2bd2c	tbgfa00ca59649f5fc2bd2c
+tbcf75b281f9a49b490de23	i10-n13019	0	1	supports	0	1	unique_new	tbg388a89b4102bef813d39	1	0	0	tbg388a89b4102bef813d39	tbg388a89b4102bef813d39	outside_layer						
+tbc497b75a93743d508947c	i10-n13055	1	1	counter	0	0	outside_layer							outside_layer						
+tbc6a2737e5edef38c7b15f	i10-n13061	1	1	open	0	0	unique_new	tbg424faa4ed7b18d5ed34d	1	0	0	tbg424faa4ed7b18d5ed34d	tbg424faa4ed7b18d5ed34d	outside_layer						
+tbc174c08752b56c1945e29	i10-n13069	0	1	supports	0	0	unique_new	tbg2e90f9e767b4037f2373	1	0	0	tbg2e90f9e767b4037f2373	tbg2e90f9e767b4037f2373	outside_layer						
+tbca1e1006571e12a7e4ac7	i10-n13075	0	1	open	0	1	unique_new	tbga9fa34235abb39f09425	1	0	0	tbga9fa34235abb39f09425	tbga9fa34235abb39f09425	outside_layer						
+tbc94cc5d8c6ba0712f6c87	i10-n13398	0	1	open	0	1	unique_new	tbg440f661ea3704af7cd2a	1	0	0	tbg440f661ea3704af7cd2a	tbg440f661ea3704af7cd2a	outside_layer						
+tbcf927ac4a5380018b252f	i10-n13451	0	1	open	0	0	unique_new	tbgfa959f40c12cf309f6e2	1	2	2	tbgfa959f40c12cf309f6e2	tbgfa959f40c12cf309f6e2	outside_layer						
+tbcc854d10166f2b2f2cf64	i10-n13452	0	1	supports	0	0	unique_new	tbg8d69fb5d6cda4c9d2af2	1	0	0	tbg8d69fb5d6cda4c9d2af2	tbg8d69fb5d6cda4c9d2af2	outside_layer						
+tbc5ca9e8f30dcba4515bea	i10-n13454	0	1	supports	0	0	unique_new	tbg355a357cc87b9067495e	1	0	0	tbg355a357cc87b9067495e	tbg355a357cc87b9067495e	outside_layer						
+tbc2aae0ab0b341cda41151	i10-n13582	1	0	supports	1		partial_only		512	0	9	tbg6e4d7422a5bbefb08857	tbgc8caa288a071afd9b34f	outside_layer						
+tbc5c06c5edc77ca95dbc32	i10-n13589	1	0	counter	0		outside_layer							outside_layer						
+tbc5c4105c3d1017b14a8a6	i10-n13592	0	1	counter	0	0	outside_layer							outside_layer						
+tbc2ea3f2fb66edb5d3db99	i10-n13802	0	1	counter	0	1	outside_layer							outside_layer						
+tbcf1ccc1c46fb6bd18e1e6	i10-n14042	0	1	open	0	0	unique_new	tbg142a6fbb9aa0591bf4c4	1	0	0	tbg142a6fbb9aa0591bf4c4	tbg142a6fbb9aa0591bf4c4	outside_layer						
+tbc2cdac3aca1bc2a1df5a5	i10-n14108	1	1	supports	1		unique_new	tbg33f90c62b89ecbba6efb	1	0	0	tbg33f90c62b89ecbba6efb	tbg33f90c62b89ecbba6efb	partial_only		2	0	1	tbg33f90c62b89ecbba6efb	tbg164f6a74f034cf9dcf3b
+tbc9dac7ac40f108e0258a2	i10-n14652	0	1	open	0	1	unique_new	tbg0bfba787b0feb7c9052e	1	1	1	tbg0bfba787b0feb7c9052e	tbg0bfba787b0feb7c9052e	outside_layer						
+tbc7fd8250da7a11262223a	i10-n14765	0	1	open	0	0	unique_new	tbgc7418589abf29293d421	1	5	5	tbgc7418589abf29293d421	tbgc7418589abf29293d421	outside_layer						
+tbc1b0a0d87389557c202a1	i10-n14780	1	0	supports	1	1	historical_unique	tbg7d20f22164ffb140c461	1	0	0	tbg7d20f22164ffb140c461	tbg7d20f22164ffb140c461	historical_ambiguous	tbg7d20f22164ffb140c461	4	0	2	tbg7d20f22164ffb140c461	tbg53457ed3607829b4f1cc
+tbc85b8b0b853a3b354c4e7	i10-n15123	0	1	supports	0	1	unique_new	tbgb351738cb80e2f37fb2c	1	1	1	tbgb351738cb80e2f37fb2c	tbgb351738cb80e2f37fb2c	outside_layer						
+tbc4cbd6eb356a07f785e26	i10-n15127	0	1	supports	0	1	unique_new	tbg6391b7d0a3a575223761	1	1	1	tbg6391b7d0a3a575223761	tbg6391b7d0a3a575223761	outside_layer						
+tbc73197b270e8153b27d51	i10-n15129	0	1	supports	0	1	unique_new	tbg4e0c0efad25c35d4d422	1	1	1	tbg4e0c0efad25c35d4d422	tbg4e0c0efad25c35d4d422	outside_layer						
+tbc79b06ac604809087278f	i10-n15456	1	0	supports	1		partial_only		549755813888	0	39	tbg58fbe283fbfd96c4f8fc	tbg124c4f1dec9a8b6a5e18	outside_layer						
+tbca5f8a96efae838c0297c	i10-n15938	0	1	open	0	1	partial_only		549755813888	0	39	tbgeda71a275bfe0897ecb3	tbg126331213cd5df79ca82	outside_layer						
+tbc2d44d6650eba079fd4de	i10-n15942	0	1	open	0	1	partial_only		549755813888	0	39	tbgc7648edfbf8a19645660	tbg7feddfbd0ba4b4aa71d8	outside_layer						
+tbc88c618c9f24efe88bc11	i10-n15953	0	1	counter	0	0	outside_layer							outside_layer						
+tbc2888a2b885b1d2557db3	i10-n16011	0	1	counter	0	1	outside_layer							outside_layer						
+tbc4fe816cb85490422289f	i10-n16013	0	1	counter	0	1	outside_layer							outside_layer						
+tbcf99ef23a4187d115ea46	i10-n16075	0	1	supports	1	1	partial_only		549755813888	0	39	tbgb5a0a340f5ac6a2aba3d	tbg9f3cd97ea5e77afc79a5	partial_only		549755813888	0	39	tbgb5a0a340f5ac6a2aba3d	tbg9f3cd97ea5e77afc79a5
+tbce30aa86ed25a160fabff	i10-n16096	0	1	counter	0	0	outside_layer							outside_layer						
+tbcfe0ce0772212c1428ef8	i10-n16099	0	1	counter	0	1	outside_layer							outside_layer						
+tbcad6bad522e561ac90864	i10-n16103	0	1	counter	0	1	outside_layer							outside_layer						
+tbc4e16c9a3b2285cd4ff96	i10-n16105	0	1	counter	0	1	outside_layer							outside_layer						
+tbcddf7eb3eaa6966dcddae	i10-n16107	0	1	counter	0	1	outside_layer							outside_layer						
+tbcf14a9341c19dbcca9db0	i10-n16360	1	0	supports	1		historical_unique	tbga2868817a2aaac6a7997	1	2	2	tbga2868817a2aaac6a7997	tbga2868817a2aaac6a7997	outside_layer						
+tbce42e6b54ed1f2e87adca	i10-n16372	1	0	supports	1		historical_unique	tbg08751138fa9fbc7376fe	1	1	1	tbg08751138fa9fbc7376fe	tbg08751138fa9fbc7376fe	outside_layer						
+tbca03c29fdce3dfc836fc5	i10-n16378	1	0	supports	1		historical_ambiguous	tbgf28cfc6a30cb3168f37b	2	0	1	tbgac573ee9997f811a2962	tbgf28cfc6a30cb3168f37b	outside_layer						
+tbc72b3d48ec6112afdcd81	i10-n16382	1	0	supports	1		partial_only		2	0	1	tbg72b3d48ec6112afdcd81	tbg258ec2770990ced398e9	outside_layer						
+tbc06ecfe8adfcb6c3e9f02	i10-n16386	1	0	supports	1		partial_only		2	0	1	tbg06ecfe8adfcb6c3e9f02	tbgee6ea032a08ebad6a904	outside_layer						
+tbc33b827f5a38f5732f36a	i10-n16388	1	0	supports	0		partial_only		2	0	1	tbg33b827f5a38f5732f36a	tbgd8162fbf49843f030307	outside_layer						
+tbc1efda789676012c50b55	i10-n16522	1	0	counter	0		outside_layer							outside_layer						
+tbca0f98591f092c4d3ab5d	i10-n16524	1	0	counter	0		outside_layer							outside_layer						
+tbc392adedecf300295e1d0	i10-n16542	0	1	supports	0	1	unique_new	tbg1035f4ff1a651a0a3260	1	0	0	tbg1035f4ff1a651a0a3260	tbg1035f4ff1a651a0a3260	outside_layer						
+tbc5321a9ab4c55cc5be3a6	i10-n16764	1	0	supports	1	1	historical_unique	tbg6519e3e09d97dced897a	1	0	0	tbg6519e3e09d97dced897a	tbg6519e3e09d97dced897a	outside_layer						
+tbc3a3b7a000c0288f2f910	i10-n17127	1	1	unavailable	0		partial_only		64	0	6	tbg1923dc6b25a0dbcc0be8	tbg6b03389123ede49ce9d0	outside_layer						
+tbc3b1e9558d30270f7d137	i10-n17131	1	1	unavailable	0		partial_only		64	0	6	tbgce38e7b6f644053b55e9	tbgd2f8137d9a7605016f1b	outside_layer						
+tbc32c4fd781ce74c3d3d7b	i10-n17187	1	0	open	0	0	partial_only		64	0	6	tbg87f32f3b6ba628fe5f8f	tbg73af6014ff8ea998d3ff	outside_layer						
+tbc315d4f1c77379879dc29	i10-n17211	0	1	supports	1	1	partial_only		64	0	6	tbg8699d9c7cd7a00bb0fcd	tbgf5652d2354d85426018c	partial_only		128	0	7	tbg8699d9c7cd7a00bb0fcd	tbg3da20a82d9d43cb5343d
+tbc0628eb34e0cf1402ad89	i10-n17252	0	1	supports	0	1	unique_new	tbg8e6142a9dc0440afc25b	1	3	3	tbg8e6142a9dc0440afc25b	tbg8e6142a9dc0440afc25b	outside_layer						
+tbcda15331897566fd37040	i10-n17579	0	1	open	0	1	unique_new	tbg8e3fcd98419937385da0	1	1	1	tbg8e3fcd98419937385da0	tbg8e3fcd98419937385da0	outside_layer						
+tbc54ee6a182c7e438b461c	i10-n18236	1	0	counter	0	0	outside_layer							outside_layer						
+tbcf7340766905abbb426a3	i10-n18353	1	0	open	0	1	historical_unique	tbg7983002f43f8680bde02	1	0	0	tbg7983002f43f8680bde02	tbg7983002f43f8680bde02	outside_layer						
+tbc57f72653f125dead894e	i10-n18816	1	0	counter	0		outside_layer							outside_layer						
+tbcdf26c2354665b11c76f6	i10-n18832	1	0	counter	0		outside_layer							outside_layer						
+tbc8702016ad8a52a2dc3bb	i10-n18873	0	1	counter	0	0	outside_layer							outside_layer						
+tbcc540eee01c1a8a24960b	i10-n19005	1	1	counter	0		outside_layer							outside_layer						
+tbc63ee83664b5fdc8833fb	i10-n19175	1	0	open	0	0	historical_unique	tbg533783d2983cf592cde6	1	0	0	tbg533783d2983cf592cde6	tbg533783d2983cf592cde6	outside_layer						
+tbc2ac0e7c28a252675a765	i10-n19191	1	0	counter	0	0	outside_layer							outside_layer						
+tbc804cad6f05ca8227ae57	i10-n19279	1	0	counter	0	0	outside_layer							outside_layer						
+tbcfa4b34895b801f7769c4	i10-n19408	1	0	supports	1	1	historical_unique	tbg6bf232ce6f018d47f990	1	0	0	tbg6bf232ce6f018d47f990	tbg6bf232ce6f018d47f990	outside_layer						
+tbc75104bea9f26fcc4c8a7	i10-n19671	1	0	counter	0	0	outside_layer							outside_layer						
+tbce5a38069e096ef6fb936	i10-n19689	1	0	counter	0	0	outside_layer							outside_layer						
+tbcaeb7faac3535370c343b	i10-n19841	1	0	supports	1		historical_ambiguous	tbg476d5344826b04819da6	2	0	1	tbg476d5344826b04819da6	tbgfb524eee2ab854f71f7c	outside_layer						
+tbc857ebb1a50a73b0bb1ee	i10-n19867	0	1	open	0	1	unique_new	tbg6073c02c05d3b8366b10	1	0	0	tbg6073c02c05d3b8366b10	tbg6073c02c05d3b8366b10	outside_layer						
+tbc5cec055ec01afbb6e650	i10-n20204	1	0	counter	0		outside_layer							outside_layer						
+tbc3b585ca8ce6ef6c16f57	i10-n20268	1	0	counter	0		outside_layer							outside_layer						
+tbc4fc3778ca67c944fbb5a	i10-n20276	1	0	counter	0		outside_layer							outside_layer						
+tbcd250b29c10096964bce0	i10-n20320	1	0	counter	0		outside_layer							outside_layer						
+tbca413b0dc312bc21f7174	i10-n20338	1	0	counter	0		outside_layer							outside_layer						
+tbce98aba346927907a5190	i10-n20340	1	0	counter	0		outside_layer							outside_layer						
+tbc3acab6c3d22169c29e5d	i10-n20384	1	0	counter	0		outside_layer							outside_layer						
+tbc936ea9fc0fc7aa2d801d	i10-n20390	1	0	counter	0		outside_layer							outside_layer						
+tbc2354bb8d1d758348e6b1	i10-n20631	1	1	counter	0		outside_layer							outside_layer						
+tbc400e165b2859b59964d8	i10-n20721	0	1	open	0	0	unique_new	tbge6cde48fb9a24c487727	1	0	0	tbge6cde48fb9a24c487727	tbge6cde48fb9a24c487727	outside_layer						
+tbc7c3a8950f53aae5a6e5d	i10-n20907	1	1	counter	0		outside_layer							outside_layer						
+tbc80ed689af97bb43db878	i10-n20908	1	1	counter	0		outside_layer							outside_layer						
+tbcb7f5f198b6ca45a6c562	i10-n20928	1	1	counter	0		outside_layer							outside_layer						
+tbc770986bd52da4b5f947c	i10-n21038	0	1	supports	1	0	unique_new	tbg10e3d22a4ee7a49bc596	1	0	0	tbg10e3d22a4ee7a49bc596	tbg10e3d22a4ee7a49bc596	unique_new	tbg10e3d22a4ee7a49bc596	1	0	0	tbg10e3d22a4ee7a49bc596	tbg10e3d22a4ee7a49bc596
+tbca36364d33c859cd662a6	i10-n21211	0	1	supports	1	0	unique_new	tbgd67d1b169534cdf00d5d	1	0	0	tbgd67d1b169534cdf00d5d	tbgd67d1b169534cdf00d5d	unique_new	tbgd67d1b169534cdf00d5d	1	0	0	tbgd67d1b169534cdf00d5d	tbgd67d1b169534cdf00d5d
+tbcba4f0a5c59a54e9a740e	i10-n21215	0	1	supports	1	0	unique_new	tbg10a6e9f1d9ba760eeb6e	1	0	0	tbg10a6e9f1d9ba760eeb6e	tbg10a6e9f1d9ba760eeb6e	outside_layer						
+tbc7659f7278244d9b266f1	i10-n21339	1	0	supports	1		historical_ambiguous	tbg39dbca1b2c47f1f012d5	4	0	2	tbg39dbca1b2c47f1f012d5	tbg8c45d7a7bacd8abc62ef	outside_layer						
+tbc8cdc2b66c2347ffb0ac6	i10-n21508	1	0	supports	1	0	partial_only		4096	0	12	tbg58b5bfd2a2606f7dd0ba	tbg0624bed65757608e8d2f	outside_layer						
+tbcb3e01bf20af6fdf104e5	i10-n21509	1	0	supports	0	0	partial_only		4096	0	12	tbg0ec7625ceacac07ca6de	tbg34fe0bc6af5935c33ba6	outside_layer						
+tbcd87a2921b0f7cf2acc97	i10-n21510	1	0	supports	1	0	partial_only		4096	0	12	tbg24e559c339b9f3043311	tbgbe31b42193590ffd2e42	partial_only		4096	0	12	tbg24e559c339b9f3043311	tbgbe31b42193590ffd2e42
+tbc6d560bb2c4b42a63a84f	i10-n22018	0	1	supports	0	1	partial_only		4096	0	12	tbg49a00fee600ce02613e5	tbg41cc169da606574c2159	outside_layer						
+tbc8b818b07dd2d91c98c22	i10-n22073	0	1	supports	0	0	partial_only		4096	0	12	tbg9afe6cedefd6328a8aaa	tbg6007e4b56b91ee04554f	outside_layer						
+tbcb0b8171bdac03c13c178	i10-n22077	0	1	open	0	1	partial_only		4096	0	12	tbg032c762685dd5b4eb747	tbg518524e180b32652bda6	outside_layer						
+tbcdf8a98f987fef521f3aa	i10-n22079	0	1	open	0	0	outside_layer							outside_layer						
+tbca08a3a9875fcb945cf34	i10-n22913	0	1	open	0	1	unique_new	tbg7924d8cbd29a05e016de	1	0	0	tbg7924d8cbd29a05e016de	tbg7924d8cbd29a05e016de	outside_layer						
+tbc21e754c1dcbf869b1e65	i10-n23169	1	0	supports	1	1	historical_unique	tbg360a8f711ec6f6b3ec27	1	0	0	tbg360a8f711ec6f6b3ec27	tbg360a8f711ec6f6b3ec27	outside_layer						
+tbc46268497f6620d198f33	i10-n23231	0	1	open	0	1	partial_only		4	0	2	tbgd41d6cbf1db600d64417	tbg03508742292228bea023	outside_layer						
+tbc8bc8bc44f4e4d0a819ef	i10-n23705	0	1	supports	0	1	unique_new	tbgfade273a49652725ea3f	1	0	0	tbgfade273a49652725ea3f	tbgfade273a49652725ea3f	outside_layer						
+tbc2acaee0583ffce26f1a2	i10-n24180	0	1	open	0	1	unique_new	tbg9a2fc0f0f8ac420c8a3c	1	0	0	tbg9a2fc0f0f8ac420c8a3c	tbg9a2fc0f0f8ac420c8a3c	outside_layer						
+tbc0617885652203178fecf	i10-n24262	0	1	open	0	1	unique_new	tbged8e0b56e370b71a443c	1	0	0	tbged8e0b56e370b71a443c	tbged8e0b56e370b71a443c	outside_layer						
+tbc935fa1902bc97bedeea1	i10-n24368	0	1	open	0	1	unique_new	tbg3ae99d3ca5c5cc2668bd	1	0	0	tbg3ae99d3ca5c5cc2668bd	tbg3ae99d3ca5c5cc2668bd	outside_layer						
+tbc82f172b0853df01dc0ff	i10-n24687	1	0	open	0	0	historical_unique	tbg8b5a64f98ef143985f0e	1	0	0	tbg8b5a64f98ef143985f0e	tbg8b5a64f98ef143985f0e	outside_layer						
+tbca0076fbb21abd89423e0	i10-n24693	1	0	open	0	0	historical_unique	tbg1f7c52a2d299d7ce3fa7	1	0	0	tbg1f7c52a2d299d7ce3fa7	tbg1f7c52a2d299d7ce3fa7	outside_layer						
+tbc4620861362d06b499e4b	i10-n24843	0	1	open	0	1	unique_new	tbg68863dc8bf54f0ceb3db	1	0	0	tbg68863dc8bf54f0ceb3db	tbg68863dc8bf54f0ceb3db	outside_layer						
+tbc00985c20421f8cbe1080	i10-n24915	0	1	supports	0	1	unique_new	tbg0730aa367ee45e75f9dd	1	0	0	tbg0730aa367ee45e75f9dd	tbg0730aa367ee45e75f9dd	outside_layer						
+tbc13f34ed3c8be592cdbe8	i10-n24937	0	1	supports	0	1	unique_new	tbg6d70f532346cb9168e52	1	0	0	tbg6d70f532346cb9168e52	tbg6d70f532346cb9168e52	outside_layer						
+tbc176db6dc826677ff268e	i10-n25528	1	0	open	0	0	historical_ambiguous	tbgb639274cd682ea0c86f3	64	3	9	tbg91353e33d7d0c1cd0660	tbgb639274cd682ea0c86f3	outside_layer						
+tbcfdeaa793ed8ff5e09e30	i10-n25529	1	0	counter	0	0	outside_layer							outside_layer						
+tbc4332e45e32ea90f2e157	i10-n25539	1	0	counter	0		outside_layer							outside_layer						
+tbcfdadb4a2dfa8ecb8b6e1	i10-n25549	1	0	open	0		partial_only		64	0	6	tbgfdadb4a2dfa8ecb8b6e1	tbg094ec09dc766f0409cfc	outside_layer						
+tbcdfc9dd51455b997a8f63	i10-n25607	1	0	counter	0		outside_layer							outside_layer						
+tbcab31f2b5c563d506ad48	i10-n25887	1	0	supports	1		historical_unique	tbgab31f2b5c563d506ad48	1	0	0	tbgab31f2b5c563d506ad48	tbgab31f2b5c563d506ad48	outside_layer						
+tbc7afa9bbc6fdb891d689d	i10-n26391	1	0	supports	0		historical_unique	tbg9447e47aeed96712e9af	1	0	0	tbg9447e47aeed96712e9af	tbg9447e47aeed96712e9af	outside_layer						
+tbc978f83c1e36101885696	i10-n26404	1	0	counter	0	0	outside_layer							outside_layer						
+tbcbfb94457ed74cd6b6e9f	i10-n26410	1	0	open	0	0	historical_ambiguous	tbga73c3e2bfde87efb2185	8	1	4	tbga73c3e2bfde87efb2185	tbg51938b7e2157dcdb2cbd	outside_layer						
+tbc6cfaf3df46acf54071a8	i10-n26458	1	0	supports	1	1	historical_ambiguous	tbg1236cd8bc1245863dd27	4	0	2	tbg1236cd8bc1245863dd27	tbg756a164480fdd88b31eb	outside_layer						
+tbca345a4d7f69efa49d4c2	i10-n26459	1	0	supports	1	1	historical_unique	tbgc8a84fb55eee44e6e09b	1	0	0	tbgc8a84fb55eee44e6e09b	tbgc8a84fb55eee44e6e09b	outside_layer						
+tbc57f382bf2db232063e9f	i10-n26460	1	0	supports	1	1	historical_unique	tbg57f382bf2db232063e9f	1	0	0	tbg57f382bf2db232063e9f	tbg57f382bf2db232063e9f	outside_layer						
+tbc4ab874be81e31a2eb01e	i10-n26630	0	1	open	0	0	unique_new	tbgd4989e2e1ced49a4eff5	1	0	0	tbgd4989e2e1ced49a4eff5	tbgd4989e2e1ced49a4eff5	outside_layer						
+tbc59fa7670f653689ebcfa	i10-n26795	1	0	supports	1		partial_only		4	0	2	tbg59fa7670f653689ebcfa	tbgd8bfb6d5fda5deefbfef	outside_layer						
+tbcaac9697ec218c95c202b	i10-n26911	0	1	supports	0	1	unique_new	tbg3875a5c78b6cc9587970	1	0	0	tbg3875a5c78b6cc9587970	tbg3875a5c78b6cc9587970	unique_new	tbg3875a5c78b6cc9587970	1	0	0	tbg3875a5c78b6cc9587970	tbg3875a5c78b6cc9587970
+tbcce969242bfacd9dfd9b7	i10-n26917	0	1	supports	0	0	outside_layer							outside_layer						
+tbceb95b3f83dd2b945f925	i10-n27122	0	1	supports	1	1	unique_new	tbgc9296fdaeefbee321c5b	1	0	0	tbgc9296fdaeefbee321c5b	tbgc9296fdaeefbee321c5b	partial_only		8	0	3	tbgc9296fdaeefbee321c5b	tbg56ba3951a10391eb748a
+tbc4ce75c31833d5ab45561	i10-n27123	0	1	supports	0	0	unique_new	tbg884a30f76aa2abe108ee	1	0	0	tbg884a30f76aa2abe108ee	tbg884a30f76aa2abe108ee	outside_layer						
+tbc3d5c54df09a735c60d05	i10-n27328	0	1	open	0	0	partial_only		2	0	1	tbg8cefe63c3914faaf5167	tbgf40f782626a7aacdc0ba	outside_layer						
+tbc9e7b7a70f423e80ff7a5	i10-n27334	0	1	supports	1	0	partial_only		2	0	1	tbgfc20e2f0501dad6b8ff4	tbg19bfc7848190667530de	outside_layer						
+tbcfa1097cbc62bfe0ec800	i10-n27359	1	0	open	0	0	historical_ambiguous	tbg4d5d0edc4279b8c59c65	2	15	16	tbg10e59b4f4a5e977589d1	tbg4d5d0edc4279b8c59c65	outside_layer						
+tbc42283eb79cd3473b5ba2	i10-n27386	1	1	supports	0	0	partial_only		2	0	1	tbg7e906a4f2abbc4862244	tbgcca9e9f2ce09e1c9a34f	outside_layer						
+tbc1b608fe4029471aeb26f	i10-n27387	1	0	supports	1	0	historical_ambiguous	tbg2a0b2e257076fa21bb39	2	0	1	tbg2a0b2e257076fa21bb39	tbg429ce6dd6e39fc105dd0	outside_layer						
+tbcc709c3de0415d1864d06	i10-n27400	1	0	open	0		historical_ambiguous	tbg41ee7ec5584cdf4aa64c	2	0	1	tbg41ee7ec5584cdf4aa64c	tbgf713b1ef4ce67a5bddb2	outside_layer						
+tbc7d3d5169b65e8b763f60	i10-n27444	0	1	open	0	0	partial_only		8	0	3	tbg0e0db5d5fcdc34acd0d5	tbgcfde1c893a26dca8ebfc	outside_layer						
+tbc9a5577c6b2184df0fb47	i10-n27639	1	0	counter	0		outside_layer							outside_layer						
+tbce223bda95d06559e2876	i10-n27775	0	1	open	0	0	unique_new	tbgd5fd40560f8ac50df86f	1	192	192	tbgd5fd40560f8ac50df86f	tbgd5fd40560f8ac50df86f	outside_layer						
+tbcb02099cbcba05c1b8e0d	i10-n28126	0	1	open	0	0	unique_new	tbg1fbd4e92b2125697cb78	1	182	182	tbg1fbd4e92b2125697cb78	tbg1fbd4e92b2125697cb78	outside_layer						
+tbc65ad2d0bfbaadd7db85c	i10-n28305	0	1	open	0	1	partial_only		2	172	173	tbg856b8e59031aac039023	tbg130096b7a611d98e6f21	outside_layer						
+tbc86b5eed4268031731ba8	i10-n28323	0	1	open	0	1	unique_new	tbge346432bad3c3f3f0a68	1	0	0	tbge346432bad3c3f3f0a68	tbge346432bad3c3f3f0a68	outside_layer						
+tbcb698e9033cc1583307d9	i10-n28330	0	1	open	0	1	outside_layer							outside_layer						
+tbcb960c04457bf8f6bdaab	i10-n28351	0	1	counter	0	0	outside_layer							outside_layer						
+tbcf1c9494042bca9de8b91	i10-n28433	0	1	open	0	1	partial_only		83076749736557242056487941267521536	0	116	tbge03edeb296e2c730d5a7	tbgd3af8ca8cdbae1e7ebaa	outside_layer						
+tbc74156f54db00f4db92ff	i10-n28534	0	1	open	0	1	partial_only		83076749736557242056487941267521536	0	116	tbg996097fd3f707f5caf07	tbgfa9ec9799b5c0b4223ec	outside_layer						
+tbcdef7f30eb2f24f6a7807	i10-n28548	0	1	supports	0	1	partial_only		83076749736557242056487941267521536	0	116	tbg8f6eb17bf91f12bafe8c	tbg0fa95b16c0fc9c72d385	outside_layer						
+tbcd54d1954848f554a18e6	i10-n28635	0	1	counter	0	1	outside_layer							outside_layer						
+tbc1a0a2f9f3c82b94ffe7c	i10-n28687	0	1	counter	0	1	outside_layer							outside_layer						
+tbcf5f855e5023474b46be8	i10-n28706	0	1	open	0	1	unique_new	tbg3fce08f47d04f18c0037	1	0	0	tbg3fce08f47d04f18c0037	tbg3fce08f47d04f18c0037	outside_layer						
+tbcedb88513e9105d1b4647	i10-n28713	1	0	supports	0	0	historical_unique	tbg3a91216659a0003112f2	1	0	0	tbg3a91216659a0003112f2	tbg3a91216659a0003112f2	outside_layer						
+tbc7a8a7f968bfb2317adac	i10-n28727	0	1	counter	0	1	outside_layer							outside_layer						
+tbcf0c1789bc78b3a8c28dd	i10-n28735	0	1	counter	0	1	outside_layer							outside_layer						
+tbc7a216f3863c449eafda9	i10-n28757	0	1	counter	0	1	outside_layer							outside_layer						
+tbcd7437f47e3b6dce9765e	i10-n28997	0	1	counter	0	1	outside_layer							outside_layer						
+tbc85607952e4bfe3cf7d15	i10-n29001	0	1	counter	0	1	outside_layer							outside_layer						
+tbcb87e93d5f73617ffe1e5	i10-n29007	0	1	counter	0	1	outside_layer							outside_layer						
+tbc3e760177463764b0f17e	i10-n29045	0	1	counter	0	1	outside_layer							outside_layer						
+tbc588974397e470e6b6570	i10-n29146	0	1	counter	0	1	outside_layer							outside_layer						
+tbc9788fd2c9c0d99905201	i10-n29166	0	1	counter	0	1	outside_layer							outside_layer						
+tbce8a6c3b523c49580ac2e	i10-n29167	0	1	counter	0	1	outside_layer							outside_layer						
+tbcc1372c874ca974d40cb9	i10-n29169	0	1	counter	0	1	outside_layer							outside_layer						
+tbc0699887a7d024c70f3a3	i10-n29194	0	1	counter	0	1	outside_layer							outside_layer						
+tbc18252b2a069a4c0e4f30	i10-n29213	0	1	counter	0	1	outside_layer							outside_layer						
+tbc137b223d1a7a057f06d6	i10-n29304	1	0	supports	1	1	historical_ambiguous	tbgce191c81479dcd0c535a	83076749736557242056487941267521536	0	116	tbgce191c81479dcd0c535a	tbgd8166da2bed9c8896bbc	historical_ambiguous	tbgce191c81479dcd0c535a	87112285931760246646623899502532662132736	0	136	tbgce191c81479dcd0c535a	tbga4b0dd17912484ab015a
+tbcd4f444ca6374c306ac1b	i10-n29305	1	0	open	0	1	historical_unique	tbgb7cfde8aeea083c33e03	1	0	0	tbgb7cfde8aeea083c33e03	tbgb7cfde8aeea083c33e03	outside_layer						
+tbc9cfe7233f4d3b2f542e8	i10-n29311	0	1	counter	0	1	outside_layer							outside_layer						
+tbc593f986071955f90d3f1	i10-n29403	0	1	counter	0	1	outside_layer							outside_layer						
+tbc65278e038f71e658dd3a	i10-n29421	0	1	counter	0	1	outside_layer							outside_layer						
+tbc01032c38e61df541944b	i10-n29447	0	1	counter	0	1	outside_layer							outside_layer						
+tbca2600e7e517c957cfacb	i10-n29452	0	1	counter	0	1	outside_layer							outside_layer						
+tbc3342d3338d9be75c7262	i10-n29511	0	1	open	0	1	partial_only		83076749736557242056487941267521536	0	116	tbgbbe62ba15201a4e8d963	tbg71e93200d8e63bd506f3	outside_layer						
+tbc6cec7e11e64a137bb3d8	i10-n30471	1	0	counter	0		outside_layer							outside_layer						
+tbcb57a58d3f8351c850e2d	i10-n30689	0	1	open	0	0	partial_only		83076749736557242056487941267521536	15	131	tbg3819499ae2178adf320b	tbgbfc93f9c07e7d4a0c445	outside_layer						
+tbcd5a1a61ae94cdf106da2	i10-n30722	0	1	open	0	0	partial_only		8	1	4	tbgff82aa3e561432b18d96	tbg6de643d70bd3e32895ef	outside_layer						
+tbc7ccb809fd2c2f07fb6c0	i10-n30737	0	1	counter	0	0	outside_layer							outside_layer						
+tbc9b0d4f877c88ca779533	i10-n30999	1	0	open	0		historical_ambiguous	tbg41340595698b9306bc31	83076749736557242056487941267521539	0	118	tbg0ecf357b994bbce0cefb	tbg790bee7047f3091f3ca6	outside_layer						
+tbc8f7981e0f804925e5c60	i10-n31055	1	0	open	0	0	historical_ambiguous	tbg11503d4bb2ce008bf09a	4	0	2	tbg11503d4bb2ce008bf09a	tbgc95c1211c43c3dd6bf81	outside_layer						
+tbc35acef5b6a3bc0abd1f4	i10-n31080	0	1	supports	0	1	partial_only		83076749736557242056487941267521536	0	116	tbgc8eee7ffdeceafc9f03a	tbgfb51971d8e6ee64cb80a	partial_only		87112285931760246646623899502532662132736	0	136	tbgc8eee7ffdeceafc9f03a	tbg0ff7f2630713d82c5729
+tbc30f138795de122a661cb	i10-n31082	0	1	open	0	1	partial_only		83076749736557242056487941267521536	0	116	tbgd7c6110630cb49cd20d4	tbg0229bc0ec33fc06c266f	outside_layer						
+tbc0ca4671efadb73669dec	i10-n31181	0	1	counter	0	1	outside_layer							outside_layer						
+tbc20ff94d8e42ef533e394	i10-n31182	0	1	open	0	0	partial_only		83076749736557242056487941267521536	0	116	tbgd26632e46ca7af0c0525	tbge2d7db4429a4f13111fa	outside_layer						
+tbc06b84a9ab9231d8defe7	i10-n31188	0	1	counter	0	0	outside_layer							outside_layer						
+tbc87cae3262c3041b21c79	i10-n31266	0	1	counter	0	0	outside_layer							outside_layer						
+tbc3bb747459555038769fb	i10-n31290	1	0	open	0		historical_ambiguous	tbg993ff665d51efab850ff	83076749736557242056487941267521536	0	116	tbg993ff665d51efab850ff	tbg1fa73f69e76c73939b1e	outside_layer						
+tbc230c4a1f9c3ad51dd953	i10-n31425	1	0	open	0	1	historical_ambiguous	tbg230c4a1f9c3ad51dd953	83076749736557242056487941267521536	0	116	tbg230c4a1f9c3ad51dd953	tbgd6989d263d1b78103d53	outside_layer						
+tbc2e0a3752b512e740a45d	i10-n31435	1	0	open	0		historical_ambiguous	tbg2e0a3752b512e740a45d	83076749736557242056487941267521536	0	116	tbg2e0a3752b512e740a45d	tbg65e8012e4771e4cc68f0	outside_layer						
+tbcefbea53495eccdc40e93	i10-n32460	1	0	open	0		historical_unique	tbgcdbfdcbe68650a245352	1	0	0	tbgcdbfdcbe68650a245352	tbgcdbfdcbe68650a245352	outside_layer						
+tbc949751c080ac96f200ba	i10-n32470	1	0	counter	0		outside_layer							outside_layer						
+tbcea612cd9b12248736b6f	i10-n32805	1	1	open	0	1	partial_only		324518553658426726783156020576256	0	108	tbg5b396a004a0174b7f9cb	tbge651bc0a4a849e7a64ed	outside_layer						
+tbc052b47a474490ef2c145	i10-n32830	1	0	counter	0		outside_layer							outside_layer						
+tbce2920e7a7ed38e55cf20	i10-n32832	1	0	counter	0		outside_layer							outside_layer						
+tbc72bfebef30a0e5f4d413	i10-n32874	1	0	counter	0		outside_layer							outside_layer						
+tbc4cc3bf48721811aa0bbc	i10-n32950	1	0	counter	0		outside_layer							outside_layer						
+tbccc52c1741bd8e54b1ea3	i10-n32970	1	0	open	0	0	historical_ambiguous	tbg0107a59ba195db90d91e	324518553658426726783156020576256	1	109	tbg0107a59ba195db90d91e	tbgdc311e492d467bf10acd	outside_layer						
+tbce5fe1f19378e8f1aefb9	i10-n33204	0	1	supports	0	1	partial_only		324518553658426726783156020576256	0	108	tbg478c8e6c909064186a51	tbg81b42512db12ac58e9ea	outside_layer						
+tbcdd3b27be98e55cf6869d	i10-n33324	0	1	open	0	0	partial_only		324518553658426726783156020576256	65	173	tbg4659316cc0cd49b6e1f7	tbg4b4181b1cd83647b0a83	outside_layer						
+tbc8052979874622a1008ce	i10-n33620	0	1	open	0	1	partial_only		324518553658426726783156020576256	57	165	tbg7ced340752c93b408a6c	tbg3390960975be0db3d229	outside_layer						
+tbca2b2a2f30b10bd7c8460	i10-n33621	1	1	counter	0		outside_layer							outside_layer						
+tbcfeef767cdb569a01d8cd	i10-n33704	0	1	open	0	1	partial_only		324518553658426726783156020576256	52	160	tbgb17cd3a6c8caf959e04d	tbg9a2c7c948f6fcf3307f4	outside_layer						
+tbc10255861c1263cd513a0	i10-n33708	0	1	open	0	0	partial_only		324518553658426726783156020576256	16	124	tbg4a84fca3b4fe2dca6449	tbg14b1689419371cb985a9	outside_layer						
+tbc68cf3c300d7d34077662	i10-n33886	0	1	open	0	0	unique_new	tbgb193d302061e2c98d1b2	1	10	10	tbgb193d302061e2c98d1b2	tbgb193d302061e2c98d1b2	outside_layer						
+tbc4eeeadcc1024df3cbb69	i10-n34108	0	1	open	0	1	unique_new	tbge6bcbf3847346fe57cdd	1	1	1	tbge6bcbf3847346fe57cdd	tbge6bcbf3847346fe57cdd	outside_layer						
+tbcf2fd46d7286894c4fb27	i10-n34382	1	0	counter	0		outside_layer							outside_layer						
+tbc12d885eb2219806b0fbb	i10-n34396	1	0	counter	0		outside_layer							outside_layer						
+tbcded37464caf0e6599600	i10-n34400	1	0	open	0		historical_ambiguous	tbg7d9a4314e8dfc06fcf66	3	0	2	tbg377a6633d678d4b16d7c	tbg2f6034011a0b8cdfab35	outside_layer						
+tbcee156e7e153692437548	i10-n35151	0	1	supports	1	1	partial_only		324518553658426726783156020576256	0	108	tbg748cd37a7f00f367db12	tbgd150fe12a78a66f0891b	partial_only		23384026197294446691258957323460528314494920687616	0	164	tbg748cd37a7f00f367db12	tbgf7b9653075ccaba5e795
+tbcb5c55f91fe3b7905d716	i10-n35157	0	1	supports	1	1	partial_only		324518553658426726783156020576256	0	108	tbg9a70cf1fff14d2fb00e4	tbg5163c31a0f88f4f6fda5	partial_only		23384026197294446691258957323460528314494920687616	0	164	tbg9a70cf1fff14d2fb00e4	tbg10331a15ccfc11f60652
+tbc6cc87fc3aa9abad1b086	i10-n35158	0	1	supports	1	1	partial_only		324518553658426726783156020576256	0	108	tbg4a281f7acf1e184d58a4	tbg1031043abc37c8682de8	partial_only		23384026197294446691258957323460528314494920687616	0	164	tbg4a281f7acf1e184d58a4	tbg1a69007d1cba4be6f357
+tbc49fb661ebaf79755dea9	i10-n35426	0	1	open	0	1	unique_new	tbg3f2936bb472ee1ea78dc	1	0	0	tbg3f2936bb472ee1ea78dc	tbg3f2936bb472ee1ea78dc	outside_layer						
+tbc4586f8e34cccce683b83	i10-n35504	0	1	open	0	0	unique_new	tbgc2ecea9beb2596c56e20	1	0	0	tbgc2ecea9beb2596c56e20	tbgc2ecea9beb2596c56e20	outside_layer						
+tbc326cc39cf5cb4f67b28b	i10-n35761	1	1	counter	0		outside_layer							outside_layer						
+tbcba01ec0eb8fbc505633a	i10-n35801	1	1	counter	0		outside_layer							outside_layer						
+tbc828cc9234baf8e52c84a	i10-n35815	0	1	counter	0	0	outside_layer							outside_layer						
+tbce4a40eccd99d34eb3352	i10-n35817	0	1	counter	0	1	outside_layer							outside_layer						
+tbc4cefd2c09e9af90c4875	i10-n35821	0	1	counter	0	1	outside_layer							outside_layer						
+tbc6e6a1bcc6a80bdd2a4fb	i10-n36380	0	1	supports	0	0	unique_new	tbgdb3bba11ccf037c5a1fa	1	0	0	tbgdb3bba11ccf037c5a1fa	tbgdb3bba11ccf037c5a1fa	outside_layer						
+tbcbec31e6a4c1b24dddbc3	i10-n36752	0	1	open	0	1	partial_only		4096	1	13	tbg52e18fdad35d323e47e9	tbg65241acc4b3fb23fd3cb	outside_layer						
+tbcd44ae7981bd4bb0ff83c	i10-n36844	0	1	open	0	0	unique_new	tbg9bd08fe0addb7f0bcc68	1	0	0	tbg9bd08fe0addb7f0bcc68	tbg9bd08fe0addb7f0bcc68	outside_layer						
+tbc18c5be3db8b19a1c6f9d	i10-n37076	0	1	counter	0	1	outside_layer							outside_layer						
+tbc2a0f8ab244c2d88ed7e0	i10-n37077	0	1	counter	0	1	outside_layer							outside_layer						
+tbca2cf985ba733e2c142fb	i10-n37186	1	0	counter	0		outside_layer							outside_layer						
+tbc339ecd3f09ccbf318a31	i10-n37251	0	1	counter	0	1	outside_layer							outside_layer						
+tbce5873e7e878834c76994	i10-n37284	0	1	counter	0	1	outside_layer							outside_layer						
+tbc6c05244a46480b5612b1	i10-n37307	0	1	counter	0	1	outside_layer							outside_layer						
+tbcdc9bdee5c10d7d642456	i10-n37309	0	1	counter	0	1	outside_layer							outside_layer						
+tbca8a621ea2064aa7c910b	i10-n37320	0	1	counter	0	1	outside_layer							outside_layer						
+tbc8ffab88ffe603357b9c8	i10-n37361	0	1	counter	0	1	outside_layer							outside_layer						
+tbc0d2baf0870c2e5b9fec0	i10-n37369	0	1	open	0	1	partial_only		16	0	4	tbgddb37f519c298e88c348	tbgfbec7287d91b055e253f	outside_layer						
+tbc53fa6e119f8f758500eb	i10-n37483	1	0	counter	0		outside_layer							outside_layer						
+tbc5a8355b9e720b15e0e37	i10-n37751	0	1	open	0	0	partial_only		4	0	2	tbg6008ee8f0ae1ef6e780c	tbg5b3f84df8aaa4598c13e	outside_layer						
+tbc09707742bb270640b562	i10-n37843	0	1	open	0	0	outside_layer							outside_layer						
+tbc268b2876f3ad60d2a9de	i10-n37845	0	1	supports	1	0	partial_only		4	0	2	tbge103ed55e2a3b2d51919	tbg7dd31fcced9160811e0d	partial_only		16	0	4	tbge103ed55e2a3b2d51919	tbg78693145e460359bbed2
+tbc3f3c97b3eff7d63afe2a	i10-n37848	0	1	open	0	0	partial_only		4	0	2	tbg9aebda5b10743c5cc076	tbg2dbf56b0719417e16033	outside_layer						
+tbc6506307a0d64fbc4f3ef	i10-n38167	1	0	open	0	0	historical_ambiguous	tbg0770013d30bffe8265b5	2	1	2	tbg0770013d30bffe8265b5	tbg34bbd8066e4407cb0981	outside_layer						
+tbc732fa137e0346b872bf8	i10-n39210	0	1	supports	0	0	partial_only		8	0	3	tbg6e714960997d0111ea56	tbgeeac863026c6c7385c4c	partial_only		8	0	3	tbg6e714960997d0111ea56	tbgeeac863026c6c7385c4c
+tbcae94e54ecd7f45d06b29	i10-n39287	0	1	supports	0	1	partial_only		8	0	3	tbgb221895a236e23f74b3c	tbg394cf712e68bcbb88781	outside_layer						
+tbcf90c2be09bbe82de40ca	i10-n39289	0	1	supports	0	1	partial_only		8	0	3	tbg17b21750d9bf5c9ac32d	tbgff44c4ac43c49b137e83	outside_layer						
+tbce7184011fefe07e65e3d	i10-n39291	0	1	supports	0	1	partial_only		8	0	3	tbge646a8ff5f00824d9025	tbg8aa380715f4eb51530fe	outside_layer						
+tbcb432aa79f15fbd8e115b	i10-n39292	0	1	supports	0	1	partial_only		8	0	3	tbgad8aa1cfbed4794d39f2	tbg870816c11bb5776f8d09	outside_layer						
+tbccfc4399c836f47fa644d	i10-n39466	0	1	open	0	1	unique_new	tbgb010bbb04f951e70c4c0	1	0	0	tbgb010bbb04f951e70c4c0	tbgb010bbb04f951e70c4c0	outside_layer						
+tbcef42ee0d983e6495a453	i10-n39576	1	0	supports	1		historical_ambiguous	tbgdf14a65a969283f1d840	8	0	3	tbgdf14a65a969283f1d840	tbge56f651ffcaf02ffca24	outside_layer						
+tbc643b35b62273c4878d47	i10-n39612	0	1	open	0	1	unique_new	tbg690c43ed71d48e1d5f41	1	0	0	tbg690c43ed71d48e1d5f41	tbg690c43ed71d48e1d5f41	outside_layer						
+tbc22d0790945ec0001866b	i10-n39637	0	1	open	0	1	unique_new	tbg63e0b5c2232b97da0e76	1	0	0	tbg63e0b5c2232b97da0e76	tbg63e0b5c2232b97da0e76	outside_layer						
+tbc0e2853bc7bcc199fd6ac	i10-n39642	0	1	open	0	0	unique_new	tbg4500a819f50b3227fe1f	1	0	0	tbg4500a819f50b3227fe1f	tbg4500a819f50b3227fe1f	outside_layer						
+tbc19317a9edd0171aee2b0	i10-n39765	0	1	open	0	0	unique_new	tbg38d03298a8d1628157d1	1	0	0	tbg38d03298a8d1628157d1	tbg38d03298a8d1628157d1	outside_layer						
+tbc88c9889c5b63576ddcdd	i10-n40043	0	1	open	0	1	partial_only		2	2	3	tbg02a13860faf4afa37ba5	tbg7d3d62d9a894f4aa5c32	outside_layer						
+tbcd0fa3b9fa140eef12e00	i10-n40256	1	0	counter	0		outside_layer							outside_layer						
+tbcf06a0577056845d566f5	i10-n40278	1	1	counter	0		outside_layer							outside_layer						
+tbc83fa881161a118fa533c	i10-n40360	1	1	counter	0		outside_layer							outside_layer						
+tbc7a28ecce87911a0b6246	i10-n40362	1	0	counter	0		outside_layer							outside_layer						
+tbc00b58ad70cb878b0ba99	i10-n40368	1	1	open	0		partial_only		2	0	1	tbg42f05d17f03bc51e841d	tbg4a256269aeef8855da42	outside_layer						
+tbca6218eb4287ce41f6337	i10-n40370	0	1	open	0	0	partial_only		2	0	1	tbgd91670d3d7fc643909a8	tbg243735d5ba05ecc3eb7c	outside_layer						
+tbca6e51571817c91001a55	i10-n40396	0	1	open	0	1	partial_only		2	1	2	tbg2ea0afe8ebe21cb91215	tbgb124daa700fb1d0009e6	outside_layer						
+tbc5de2cfc6a5ff96b8cb24	i10-n40397	0	1	open	0	1	partial_only		2	0	1	tbg17e42f479708d1e74f04	tbgb3f1954df9ad60f8f954	outside_layer						
+tbc040d0d9e163256a17e9c	i10-n40422	0	1	supports	0	1	partial_only		2	0	1	tbge73b5268534cb82b98a5	tbg6d0107e64c3fce32a0eb	outside_layer						
+tbcb9faadab4d8667fedcc4	i10-n40424	0	1	supports	0	0	partial_only		2	0	1	tbga109c8b604466b445d16	tbg1822a63066f2da6b2fbc	outside_layer						
+tbc27106c6ae226a7f52134	i10-n40444	0	1	open	0	0	partial_only		2	1	2	tbg875ab05c129e2b46b282	tbg2b24a65ecd7546a731e6	outside_layer						
+tbcfca2f68a74e715923e6d	i10-n40509	0	1	open	0	1	unique_new	tbg5c6766060d46245b9ac7	1	0	0	tbg5c6766060d46245b9ac7	tbg5c6766060d46245b9ac7	outside_layer						
+tbc9538d8eae813a1756073	i10-n40515	0	1	supports	1	1	unique_new	tbg042af7ad4a3894b644a3	1	0	0	tbg042af7ad4a3894b644a3	tbg042af7ad4a3894b644a3	partial_only		2	0	1	tbg042af7ad4a3894b644a3	tbgdc6cb113e88df3ce8a22
+tbc299542f0fb6252c3a60d	i10-n40539	0	1	open	0	0	unique_new	tbge6f9cbb283e9c4a9d286	1	0	0	tbge6f9cbb283e9c4a9d286	tbge6f9cbb283e9c4a9d286	outside_layer						

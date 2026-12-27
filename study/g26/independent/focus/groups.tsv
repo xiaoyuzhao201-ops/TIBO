@@ -1,0 +1,28 @@
+node	target	anchors	extent_pairs	branch_component	inner_component	direct_contexts	g22_both	g23_strict	g24_reason	g25_contexts	g25_main	g25_halves	g11_pass	g25_working	g25_strict
+i10-n02256	tbc81be77c73ee4a887e284	2	5	i10-n02256	i10-n02256	5	0	0	projection_gap	7	supports	0		1	0
+i10-n10301	tbcc140d1942360620ef602	4	1	i10-n10301	i10-n10301	1	0	0	projection_gap	6	supports	0		1	0
+i10-n10302	tbcaf1b343e92a3b0a29222	2	1	i10-n10301	i10-n10301	1	0	0	projection_gap	7	supports	0		1	0
+i10-n10363	tbc0876db7a7d6cc6ea99b8	47	2	i10-n10363	i10-n10363	2	1	1	projection_gap	10	open	0		1	0
+i10-n10364	tbcc84f2a2e43661f7b0593	26	3	i10-n10363	i10-n10363	3	0	0	projection_gap	11	open	0		1	0
+i10-n10365	tbc79c0404c3c62d04b97b5	22	4	i10-n10363	i10-n10363	4	0	0	projection_gap	12	open	0		1	0
+i10-n10366	tbc030ee6da475b8cc53243	21	5	i10-n10363	i10-n10363	5	1	1	projection_gap	13	open	0		1	0
+i10-n10367	tbcddbd37c2b7ac581ea691	7	6	i10-n10363	i10-n10363	6	1	1	projection_gap	14	open	0		1	0
+i10-n10559	tbc47c7f2d67f16eb5c3f41	75	1	i10-n10559	i10-n10559	1	1	1	projection_gap	9	supports	1	1	1	0
+i10-n10579	tbc4e42cae2dc5438ce84df	65	2	i10-n10559	i10-n10559	2	1	1	projection_gap	10	supports	1	1	1	0
+i10-n10583	tbc553478076b3623401e72	63	3	i10-n10559	i10-n10559	3	0	0	projection_gap	11	supports	1	0	1	0
+i10-n10585	tbc51734409453eb71edfb0	62	4	i10-n10559	i10-n10559	4	0	0	projection_gap	12	supports	1	1	1	0
+i10-n10587	tbcd0e255c7b1d71fdba315	61	5	i10-n10559	i10-n10559	5	1	1	projection_gap	13	supports	1	1	1	0
+i10-n10595	tbcff601d3f1a4f7d38df19	57	6	i10-n10559	i10-n10559	6	0	0	projection_gap	14	supports	1	1	1	0
+i10-n10609	tbc3c493339ec410bf0fa2b	50	7	i10-n10559	i10-n10559	7	0	0	projection_gap	15	supports	1	1	1	0
+i10-n10611	tbc5f41c2e3f0c098bae390	49	8	i10-n10559	i10-n10559	8	0	0	projection_gap	16	supports	0	0	1	0
+i10-n10690	tbca2582691f1dbcd3fe09c	8	9	i10-n10559	i10-n10559	9	0	0	projection_gap	32	supports	0	1	1	0
+i10-n10698	tbc127dca729c033f1d1c3e	2	9	i10-n10559	i10-n10559	9	0	0	projection_gap	26	supports	1	1	1	0
+i10-n16372	tbce42e6b54ed1f2e87adca	10	1	i10-n16372	i10-n16372	1	1	1	projection_gap	3	supports	1		1	0
+i10-n16378	tbca03c29fdce3dfc836fc5	7	2	i10-n16372	i10-n16372	2	0	0	projection_gap	4	supports	1		1	0
+i10-n16382	tbc72b3d48ec6112afdcd81	5	3	i10-n16372	i10-n16372	3	0	0	projection_gap	5	supports	1		1	0
+i10-n16386	tbc06ecfe8adfcb6c3e9f02	3	3	i10-n16372	i10-n16372	3	0	0	projection_gap	6	supports	1		1	0
+i10-n16388	tbc33b827f5a38f5732f36a	2	3	i10-n16372	i10-n16372	3	0	0	projection_gap	7	supports	0		1	0
+i10-n26391	tbc7afa9bbc6fdb891d689d	2	1	i10-n26391	i10-n26391	1	0	0	projection_gap	7	supports	0		1	0
+i10-n26459	tbca345a4d7f69efa49d4c2	7	1	i10-n26459	i10-n26459	1	0	0	projection_gap	3	supports	1	1	1	0
+i10-n26460	tbc57f382bf2db232063e9f	2	2	i10-n26459	i10-n26459	2	0	0	projection_gap	4	supports	1	1	1	0
+i10-n32805	tbcea612cd9b12248736b6f	2	1	i10-n32805	i10-n32805	3	0	0	inconclusive	22	open	0	1	1	0
