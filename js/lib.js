@@ -78,9 +78,10 @@ export function link(page, params={}) {
 export function route() {
   const [page, query] = location.hash.slice(1).split("?");
   const p = Object.fromEntries(new URLSearchParams(query));
-  return {page: ["tree","cases","events","about"].includes(page) ? page : "tree", p};
+  return {page: ["tree","review","cases","events","about"].includes(page) ? page : "tree", p};
 }
 export const treeLink = (view, id, extra={}) => link("tree", {view, id, ...extra});
+export const reviewLink = (id, branch, policy) => link("review",{id,branch,policy});
 export const caseLink = (id, test) => link("cases", {id, test});
 export const eventLink = (id) => link("events", {id});
 export function unavailable(page, id, params = {}) {

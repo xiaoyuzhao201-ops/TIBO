@@ -88,7 +88,7 @@ export async function versions(app) {
   const items=app.comparing.map(id=>tree.get(id));
   const common=mrca(items);
   const choices=tree.study?["ma07","ma10","ch18","pa14","h0","h1","h2","pa70"]:
-    ["working","challenged","published","g11loci","kew4","nuclear","joint","stable","dates"];
+    ["g25work","g25strict","g24work","g24strict","working","challenged","published","g11loci","kew4","nuclear","joint","stable","dates"];
   target.innerHTML = `<div class="review-rows"></div><p class="muted">${t(
     "对照整个共同祖先范围。跨研究时按严格登记的取样单位对应。覆盖不足时不能确认同一分支。TEL 案例只按原有分类单元编号对应。",
     "The whole source MRCA is projected. Studies are matched using registered units. Partial coverage cannot confirm a clade. TEL trees use their original taxon IDs.")}</p>`;

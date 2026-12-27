@@ -3,19 +3,23 @@ import {t, tx, unique, fold, file, keyed, addTo, count, lang, studyName} from ".
 export const firstTip = "tbm014968";
 export const firstRoot = "tbc969295fc8d3a1400f181";
 export const firstOrder = "tbc9d3184c08f1ec0cb2caf";
-export const mainViews = ["working","replicated","challenged","local","published","genetic","both","candidate"];
+export const recentViews = ["g25work","g25strict","g24work","g24strict"];
+export const mainViews = [...recentViews,"working","replicated","challenged","local","published","genetic","both","candidate"];
 export const allViews = ["joint","stable","tested"];
 export const g11Views = ["g11loci","g11original"];
 export const papers = ["ma07","ma10","pa14","ch18","pa70","h0","h1","h2"];
 export const originals = ["kew4","nuclear","chen","onekp","dates"];
 export const timeViews = ["ch18","dates","pa70"];
 export const families = {
+  g25:recentViews.slice(0,2), g24:recentViews.slice(2),
   g23:["working","challenged","replicated"],
   g22:["published","genetic","both","local","candidate"],
   g11:g11Views, joint:allViews, source:originals.slice(0,4),
   time:timeViews, tel:["ma07","ma10","pa14","figure","li23","h0","h1","h2"]
 };
 export const familyName = id => ({
+  g25:t("G25 · 近邻检验","G25 · Nearest exterior"),
+  g24:t("G24 · 对照 Kew 原树","G24 · Kew comparison"),
   g23:t("G23 · 直接比较", "G23 · Direct challenges"),
   g22:t("G10–22 · 原筛选", "G10–22 · Previous filters"),
   g11:t("G11 · 稳健性试验", "G11 · Robustness study"),
@@ -25,6 +29,10 @@ export const familyName = id => ({
   tel:t("TEL · 文献案例", "TEL · Study trees")
 }[id]);
 export const viewName = key => ({
+  g25work:t("G25 · 工作树","G25 · Working tree"),
+  g25strict:t("G25 · 严格复核","G25 · Strict review"),
+  g24work:t("G24 · 工作树","G24 · Working tree"),
+  g24strict:t("G24 · 严格复核","G24 · Strict review"),
   working:t("G23 · 工作树","G23 · Working tree"),
   replicated:t("G23 · 跨研究同向","G23 · Replicated"),
   challenged:t("G23 · 严格复核","G23 · Strict review"),
@@ -58,9 +66,19 @@ export const isView = key => Object.values(families).some(v => v.includes(key));
 
 export class Library {
   async load() {
-    const [catalog, anchor, papersData, chinese, wd] = await Promise.all([
-      file("catalog"), file("g23"), file("papers"), file("vernacular",true), file("wikidata",true)
+    const [catalog, original, papersData, chinese, wd, update] = await Promise.all([
+      file("catalog"), file("g23"), file("papers"), file("vernacular",true), file("wikidata",true), file("atlas25")
     ]);
+    let at=0;
+    const anchor={...original,views:original.views.concat(update.views),
+      counts:{...original.counts,...update.counts},nodes:original.nodes.map(raw=>{
+        if (raw.length===3) return raw;
+        const row=raw.slice();
+        row[3] |= parseInt(update.masks[at++],16) << original.views.length;
+        return row;
+      })};
+    if (at!==update.masks.length) throw new Error("Incompatible topology index");
+    this.reviews=new Map(update.branches.map(c=>[c.node,c]));
     Object.assign(this, {catalog, anchor, papers: papersData});
     this.chinese = new Map(chinese.map(([name, ...rest]) => [name, rest]));
     this.hints = new Map(wd.map(([name, ...rest]) => [name, rest]));
@@ -179,6 +197,9 @@ export class Tree {
     this.lib = lib;
     this.key = key;
     this.anchor = mainViews.includes(key);
+    this.latest = recentViews.includes(key) || key==="candidate";
+    const strict = key.startsWith("g24")?"g24strict":this.latest?"g25strict":"challenged";
+    this.strongMask = 1 << lib.anchor.views.indexOf(strict);
     this.joint = allViews.includes(key);
     this.g11 = g11Views.includes(key);
     this.dated = timeViews.includes(key);
@@ -221,7 +242,7 @@ export class Tree {
       }
       const code = gcode(i);
       const values = ordinal ? {records:[this.lib.records.get(id)],ordinal} :
-        {flags,gate:gates[gate],loci,q1,gcf,min,pooled,forced,starts,outside,case:this.lib.cases.get(code)};
+        {flags,gate:gates[gate],loci,q1,gcf,min,pooled,forced,starts,outside,case:this.lib.cases.get(code),review:this.lib.reviews.get(code)};
       idx.push(this.insert(parent,id,{code,...values}));
     });
   }
@@ -282,7 +303,8 @@ export class Tree {
       n.leaf = n.children.length === 0;
       n.events = lib.exactEvents.get(n.id) || [];
       n.eventCount = n.events.length;
-      n.caseCount = n.case ? 1 : 0;
+      n.conflict = this.latest ? n.review : n.case;
+      n.caseCount = n.conflict ? 1 : 0;
       if (n.leaf) {
         this.leaves.push(n);
         n.name ||= unique(n.records.map(r=>r.name)).join(" / ") || tx(n.data?.label) || n.id;

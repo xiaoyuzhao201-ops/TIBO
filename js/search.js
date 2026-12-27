@@ -1,4 +1,4 @@
-import {t,tx,h,fold,s,lang,studyName,count,treeLink,eventLink,caseLink,$,addTo,unique,toast} from "./lib.js";
+import {t,tx,h,fold,s,lang,studyName,count,treeLink,eventLink,reviewLink,caseLink,$,addTo,unique,toast} from "./lib.js";
 import {firstTip,viewName,mrca,firstOrder} from "./models.js";
 
 export function searchBox() {
@@ -169,6 +169,9 @@ export class Search {
       const m = Math.min(quality(fold(row.id),q),quality(fold(row.title.zh),q),quality(fold(row.title.en),q));
       if (m<10) matches.push({main:tx(row.title),info:row.id,kind:"TEL",score:m+.6,href:eventLink(row.id)});
     }
+    const recent=lib.reviews.get(lib.anchors.get(key) || key);
+    if (recent) matches.push({main:t("近邻检验","Nearest exterior")+" · "+recent.node,
+      info:recent.contexts+t(" 项比较"," comparisons"),kind:"G25",score:-4.9,href:reviewLink(recent.node)});
     if (lib.cases.has(key)) matches.push({main:t("直接比较","Direct comparisons")+" · "+key,
       info:verdict(lib.cases.get(key)),kind:"G23",score:-5,href:caseLink(key)});
     for (const n of tree.study ? tree.nodes : []) {

@@ -1,7 +1,8 @@
-import {t,tx,h,s,repo,paper,commons,textLink,treeLink,eventLink,caseLink,$,fold} from "./lib.js";
+import {t,tx,h,s,repo,paper,commons,textLink,treeLink,eventLink,caseLink,$,fold,reviewLink} from "./lib.js";
+import {viewName} from "./models.js";
 
 const raw=repo.replace("github.com","raw.githubusercontent.com")+"/main/study/g23/results/";
-const release=repo+"/releases/tag/g20261227.23";
+const release=repo+"/releases/tag/g20261227.";
 function section(i,title,inner) {
   return `<section class="chapter"><div class="chapter-name"><span>${i}</span><h2>${title}</h2></div><div class="chapter-content">${inner}</div></section>`;
 }
@@ -22,6 +23,10 @@ export function render(lib,p,signal) {
     ["C. A. M. Lindman · Bilder ur Nordens Flora · Pl. 491 · Kilom691",commons,"Public domain"]
   ];
   const views=[
+    ["g25work","11,782","288",t("在 G24 工作树上，两棵树各选一组最近的外部取样。出现稳健反证即收缩。","From the G24 working tree, remove clades with robust contrary votes under either near exterior.")],
+    ["g25strict","2,794","31",t("G24 严格层中，要求所有适用的近邻检验均支持候选。","The G24 strict layer with all applicable near tests supporting the candidate.")],
+    ["g24work","11,805","311",t("另检验与 Kew 4.0 原树交叉的分组。","G23 working clades tested against the Kew 4.0 source topology.")],
+    ["g24strict","2,800","37",t("每个 Kew 对手至少有一项可比投影，可比检验均支持候选。","All comparable tests support the candidate, with at least one projection per Kew rival.")],
     ["working","11,849","208",t("通过局部与删一检验，未遇到稳健反证。包括尚无外部材料的分支。","Passes local and deletion checks with no robust contrary vote. Some clades lack external coverage.")],
     ["replicated","2,846","44",t("另要求至少一项其他研究在指定处理下都支持原四侧。","At least one additional panel supports the original neighbourhood across its treatments.")],
     ["challenged","2,833","31",t("遇到发表树交叉时，每项直接比较的两边也必须稳健支持候选。","For published conflicts, both panels must support the candidate in every direct test.")]
@@ -33,8 +38,8 @@ export function render(lib,p,signal) {
     ${section("01",t("这棵树的范围","What is classified"),`
       <p>${t("TIBO 研究被子植物取样之间的演化关系。每个末端是一份研究记录或按登记号对应的取样单位。按名录附上的学名、科名和目名只用于查询与建树后比较。",
         "TIBO studies evolutionary relationships between sampled flowering plants. Tips represent study records or units linked by registration. Names, families and orders are attached for lookup and retrospective comparison.")}</p>
-      <p>${t("G23 以 Kew 4.0 的 20,475 个被子植物末端和 353 棵核基因树为基础。另有 10 份外部材料。G10 在有限候选集中重新搜索。原有基因树仍可能受选样、同源判定和引导树影响。",
-        "G23 starts from 20,475 Kew 4.0 angiosperm tips and 353 nuclear gene trees, with 10 exterior records. G10 searches a finite candidate set. Sampling, homology calls and guide trees can still influence the inputs.")}</p>
+      <p>${t("G23 至 G25 以 Kew 4.0 的 20,475 个被子植物末端和 353 棵核基因树为基础。另有 10 份外部材料。G10 在有限候选集中重新搜索。原有基因树仍可能受选样、同源判定和引导树影响。",
+        "G23–25 start from 20,475 Kew 4.0 angiosperm tips and 353 nuclear gene trees, with 10 exterior records. G10 searches a finite candidate set. Sampling, homology calls and guide trees can still influence the inputs.")}</p>
       <p>${t("四项研究共有 30,770 条来源记录。G20 的扩展登记对应 22,006 个单位，G21 的联合拟合含 1,531 个无 Kew 记录的补充单位。相同学名可以对应多份独立记录。",
         "Four nuclear studies contribute 30,770 records. G20 resolves 22,006 units. The G21 joint fit includes 1,531 units without a Kew record. A name can label more than one record.")}</p>
       <a class="more" href="${treeLink("joint")}">${t("浏览全材料树","Explore all units")} ${s("arrow",15)}</a>`)}
@@ -42,8 +47,14 @@ export function render(lib,p,signal) {
       <p>${t("分支号对应实际后代记录集合。折叠表示没有通过该视图的保留条件，既不补画分叉，也不假设各支同时出现。表中不计根和末端。",
         "Clade IDs refer to exact descendant sets. Contracted relationships remain unresolved. Counts exclude roots and tips.")}</p>
       <table class="method-table"><thead><tr><th>${t("树","Tree")}</th><th>${t("分支","Clades")}</th><th>${t("有分歧","Conflicts")}</th><th>${t("保留条件","Filter")}</th></tr></thead>
-        <tbody>${views.map(([v,n,d,label],i)=>`<tr><td><a href="${treeLink(v)}">${[t("工作树","Working"),t("位点同向","Replicated"),t("严格复核","Strict")][i]}</a></td>
+        <tbody>${views.map(([v,n,d,label])=>`<tr><td><a href="${treeLink(v)}">${viewName(v)}</a></td>
           <td>${n}</td><td>${d}</td><td>${label}</td></tr>`).join("")}</tbody></table>
+      <p>${t("G23 分歧只计其他研究，G24、G25 加入 Kew 原树。G25 的 31 个严格分歧组中，5 个与 Kew 原树交叉、27 个与其他研究交叉，重合 1 个。移除的 6 组中有 4 组位于根部的同一条路径或其下方，严格树根下直接分支从 18 增至 1,199。这表示大量关系尚未分清。",
+        "G23 excludes Kew from the conflict count. G24 and G25 include it. Five strict G25 clades cross Kew and 27 cross other studies, with one overlap. Four contractions near the root take the number of immediate children from 18 to 1,199. This records unresolved relationships.")}</p>
+      <div class="paper-links"><a href="${reviewLink("i10-n28351","z24-10eaced933a7658d","literal_runs")}">${t("同位点反向案例","Reversal at fixed loci")} ${s("arrow",14)}</a>
+      <a href="${reviewLink("i10-n06073")}">${t("近邻缺失","Missing exterior")} ${s("arrow",14)}</a>
+      ${textLink(repo+"/tree/main/study/g25",t("G25 研究与数据","G25 study and data"))}
+      ${textLink(repo+"/tree/main/study/kew-sources",t("原研究材料核对","Source comparison"))}</div>
       <p>${t("G23 对 322 个交叉分支逐一检验。在原四侧已有跨研究支持的 94 个候选中，31 个通过全部直接比较，13 个未分清，50 个遇到反证。后 50 个之中，仅 14 个有一场比较的双方都支持发表方向。",
         "Of 322 conflicting clades, 94 also had cross-study support in their original neighbourhoods. Of these, 31 passed every challenge, 13 were open and 50 met counterevidence. Only 14 of the 50 had a test where both panels supported the published split.")}</p>
       <p>${t("31 个分支中，20 个经交替分半仍稳健，24 个通过 G11 另行拟合至位点复核阶段，16 个同时通过。这些检验复用了位点。按共享的非 D 区材料连边，31 个分支只分布在 13 个连通分量内。",
@@ -80,13 +91,19 @@ export function render(lib,p,signal) {
     ${section("05",t("下载与复算","Downloads"),`
       <p>${t("打开下列 Newick 文件可取得以稳定编号为标记的树。在系统树的显示菜单中还可导出当前子树和末端对照表。",
         "Newick trees use stable IDs. The display menu also exports the current subtree and a tip mapping.")}</p>
-      <div class="paper-links">${views.map(([key])=>textLink(raw+key+".nwk",key+".nwk")).join("")}</div>
+      <div class="paper-links">${views.map(([key])=>{
+        const ed=key.startsWith("g2")?key.slice(0,3):"g23";
+        const name=ed==="g23"?key:key.endsWith("work")?"working":"strict";
+        return textLink(raw.replace("/g23/","/"+ed+"/")+name+".nwk",ed.toUpperCase()+" · "+name+".nwk");
+      }).join("")}</div>
       <pre>git clone https://github.com/xiaoyuzhao201-ops/TIBO.git
 cd TIBO
+python3 -m tibo.exterior --verify
+python3 -m tibo.benchmark --verify
 python3 -m tibo.challenge --verify
 python3 -IB tools/g11_compare.py
 python3 -m http.server 8000 --directory site</pre>
-      <div class="paper-links">${textLink(release,t("逐位点四叶计数 · ZIP","Locus counts · ZIP"))}
+      <div class="paper-links">${[25,24,23].map(i=>textLink(release+i,"G"+i+" · "+t("逐位点四叶计数","Locus counts"))).join("")}
       ${textLink(repo+"/tree/main/site/data",t("网页数据与摘要","Portal data and hashes"))}
       ${textLink(repo+"/issues",t("报告问题","Report an issue"))}</div>`)}
     ${section("06",t("来源与许可","Credits and reuse"),`
@@ -101,7 +118,7 @@ python3 -m http.server 8000 --directory site</pre>
       <details class="plain-details bibliography"><summary>${t("TEL 外部来源索引","External TEL sources")} · ${citations.length} ${s("down",15)}</summary>
       ${citations.map(r=>`<p><strong>${h(r.id)} · ${r.year}</strong><br>${textLink(r.url,r.title)}
         <br><small>${h(r.authors)} · ${h(r.license)}</small></p>`).join("")}</details>
-      <p class="method-note">${t("研究资料版 r20261226.20 与 G23 补充分析。项目使用 AI 辅助整理和计算，结论仍待独立复审。",
-        "Research edition r20261226.20 with the G23 supplement. AI-assisted extraction and analysis await independent review.")}</p>`)}
+      <p class="method-note">${t("研究资料版 r20261226.20 与 G23 至 G25 补充分析。项目使用 AI 辅助整理和计算，结论仍待独立复审。",
+        "Research edition r20261226.20 with G23–25 supplements. AI-assisted extraction and analysis await independent review.")}</p>`)}
     </section>`;
 }

@@ -4,7 +4,7 @@ import {Explorer} from "./explorer.js";
 
 let library, current;
 const pages = () => ({
-  tree:t("系统树","Tree"), cases:t("争议分支","Conflicts"),
+  tree:t("系统树","Tree"), review:t("争议分支","Conflicts"),
   events:t("演化事件","Events"), about:t("研究方法","Methods")
 });
 
@@ -17,7 +17,7 @@ function shell(page) {
       <span class="brand-sub">${t("演化分类系统","Tree of Innovations<br>and Biological Origins")}</span>
     </a>
     <nav aria-label="${t("主导航","Main navigation")}">
-      ${Object.entries(names).map(([id,name])=>`<a href="${link(id)}" ${id===page?'aria-current="page"':""}>${name}</a>`).join("")}
+      ${Object.entries(names).map(([id,name])=>`<a href="${link(id)}" ${id===(page==="cases"?"review":page)?'aria-current="page"':""}>${name}</a>`).join("")}
     </nav>
     <div class="top-links">
       <button id="language" lang="${t("en","zh-Hans")}" aria-label="${t("Switch to English","切换至简体中文")}">
@@ -33,8 +33,8 @@ function shell(page) {
   $("#skip").textContent=t("跳至正文","Skip to content");
   $("#footer").innerHTML=`<div class="shell foot">
     <span>TIBO <i></i> Tree of Innovations and Biological Origins</span>
-    <span>G23 · TEL 0.15　<a href="${link("about")}">${t("资料与许可","Data and licenses")}</a>　${textLink(repo+"/issues",t("反馈","Feedback"))}</span></div>`;
-  document.title=names[page]+" · TIBO";
+    <span>G25 · TEL 0.15　<a href="${link("about")}">${t("资料与许可","Data and licenses")}</a>　${textLink(repo+"/issues",t("反馈","Feedback"))}</span></div>`;
+  document.title=(names[page] || names.review)+" · TIBO";
 }
 async function showPage() {
   current?.abort();
@@ -51,10 +51,11 @@ async function showPage() {
     if (signal.aborted) return;
     if (page==="tree") {
       if (p.view && !isView(p.view)) return unavailable("tree",p.view);
-      const tree=await lib.tree(p.view || "working");
+      const tree=await lib.tree(p.view || "g25work");
       if (!signal.aborted) new Explorer(lib,tree,p,signal).setup();
     } else {
-      const module = page==="cases" ? await import("./cases.js") :
+      const module = page==="review" ? await import("./review.js") :
+        page==="cases" ? await import("./cases.js") :
         page==="events" ? await import("./events.js") : await import("./about.js");
       if (!signal.aborted) await module.render(lib,p,signal);
     }
