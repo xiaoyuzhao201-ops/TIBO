@@ -1,0 +1,68 @@
+{
+  "version": "g20261227.25",
+  "terminals": 20475,
+  "contexts": 3580,
+  "unique_scopes": 3321,
+  "queries": 9294,
+  "records": 5614135,
+  "usable": 2074807,
+  "directions": {
+    "open": 745,
+    "counter": 1394,
+    "supports": 1344,
+    "insufficient": 10,
+    "unavailable": 87
+  },
+  "by_clade": {
+    "supports": 140,
+    "unavailable": 8,
+    "open": 151,
+    "counter": 170
+  },
+  "treatments": {
+    "working": {
+      "nonroot": 11782,
+      "kew_cross": 102,
+      "other_cross": 197,
+      "both": 11,
+      "direct": 288,
+      "root_fan": 2,
+      "largest_fan": 281
+    },
+    "strict": {
+      "nonroot": 2794,
+      "kew_cross": 5,
+      "other_cross": 27,
+      "both": 1,
+      "direct": 31,
+      "root_fan": 1199,
+      "largest_fan": 1199
+    }
+  },
+  "cohorts": {
+    "g23": {
+      "n": 31,
+      "working": 31,
+      "strict": 27,
+      "strict_halves": 20,
+      "strict_g11_halves": 16,
+      "main": {
+        "supports": 27,
+        "unavailable": 1,
+        "open": 3
+      }
+    },
+    "g24": {
+      "n": 8,
+      "working": 8,
+      "strict": 5,
+      "strict_halves": 5,
+      "strict_g11_halves": 3,
+      "main": {
+        "open": 2,
+        "unavailable": 1,
+        "supports": 5
+      }
+    }
+  }
+}

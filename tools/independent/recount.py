@@ -1,4 +1,4 @@
-"""Independently recount G23 trial cells using numeric Newick inputs.
+"""Independently recount G23, G24 or G25 trial cells using numeric Newick inputs.
 
 From the repository root run
   python3 -IB tools/independent/recount.py --trials TIBO-G23-quartets --build scratch
@@ -12,6 +12,7 @@ import hashlib
 import json
 import subprocess
 import tempfile
+from array import array
 from collections import Counter, defaultdict
 from contextlib import ExitStack
 from pathlib import Path
@@ -36,19 +37,30 @@ def trial_data(trial, cells, topos, links, queries):
     ids = trial["tests"]
     check(list(queries) == ids, "test order")
     ids_locus = trial["loci"]
-    peer = {"kew4": "loci", "nuclear": "z24-loci", "onekp": "onekp-loci", "chen": "chen-loci"}[
-        trial["peer"]
-    ]
+    peer = {
+        "kew4": "loci",
+        "nuclear": "z24-loci",
+        "onekp": "onekp-loci",
+        "chen": "chen-loci",
+    }[trial["peer"]]
     side = trial["side"]
-    check(side == "pair" if peer == "z24-loci" else side in {"left", "right"}, "trial side")
-    modes = {"main": [peer, None], "raw_mask": ["z24-raw", peer], "raw": ["z24-raw", None]}
+    check(
+        side == "pair" if peer == "z24-loci" else side in {"left", "right"},
+        "trial side",
+    )
+    modes = {
+        "main": [peer, None],
+        "raw_mask": ["z24-raw", peer],
+        "raw": ["z24-raw", None],
+    }
     sources = [
         None if side == "right" else "loci",
         *([None, None] if side == "left" else modes[trial["profile"]]),
     ]
     yield f"{len(order)} {len(queries)} {len(ids_locus)}\n".encode()
     yield "".join(f"{x} {y}\n" for x, y in links.items()).encode()
-    for arms in queries.values():
+    for mode, arms in queries.values():
+        yield b"1\n" if mode == "include" else b"0\n"
         yield "".join(f"{len(v)} " + " ".join(str(order[i]) for i in v) + "\n" for v in arms).encode()
     with ExitStack() as stack:
         streams = [stack.enter_context(gzip.open(topos[k], "rb")) if k else None for k in sources]
@@ -77,7 +89,8 @@ def trial_data(trial, cells, topos, links, queries):
             yield b" ".join(trees) + b"\n" + block
         check(all(not f or not f.read(1) for f in streams), "missing locus")
         check(
-            not archived.read(1) and sha.hexdigest() == trial["sha256"], "transcript digest or length"
+            not archived.read(1) and sha.hexdigest() == trial["sha256"],
+            "transcript digest or length",
         )
 
 
@@ -98,9 +111,18 @@ def run(args):
     check(all(len(s) == len(set(s.values())) for s in links.values()), "multiple links")
     matrices = {}
     for r in readrows(source / "matrix.tsv.gz"):
-        parts = [list(map(int, r[k].split(","))) if r[k] else [] for k in ("x", "z", "y", "exclude")]
-        check(len(set().union(*parts)) == sum(map(len, parts)) and r["test"] not in matrices, "colours")
-        matrices[r["test"]] = parts
+        mode = r.get("mode", "exclude")
+        check(
+            mode in {"include", "exclude"} and (args.study == "g25") == ("mode" in r),
+            "D mode",
+        )
+        fields = ("x", "z", "y", "d" if args.study == "g25" else "exclude")
+        parts = [array("H", map(int, r[k].split(","))) if r[k] else [] for k in fields]
+        check(
+            len(set().union(*parts)) == sum(map(len, parts)) and r["test"] not in matrices,
+            "colours",
+        )
+        matrices[r["test"]] = mode, parts
     queries = defaultdict(dict)
     for r in readrows(source / "comparisons.tsv.gz"):
         queries[r["peer"], r["policy"]][r["test"]] = matrices.pop(r["test"])
@@ -109,7 +131,7 @@ def run(args):
     expected = {
         (p, q, m, s)
         for p, q in queries
-        for m in (["main", "raw_mask", "raw"] if p == "nuclear" else ["main"])
+        for m in (["main", "raw_mask", "raw"] if p == "nuclear" and args.study != "g25" else ["main"])
         for s in (["pair"] if p == "nuclear" else ["left"] if p == "kew4" else ["left", "right"])
     }
     with tempfile.TemporaryDirectory(dir=args.build) as tmp:
@@ -146,7 +168,7 @@ if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("--root", type=Path, default=Path.cwd())
     a.add_argument("--trees", type=Path, help="directory with published numeric panels")
-    a.add_argument("--study", choices=["g23", "g24"], default="g23")
+    a.add_argument("--study", choices=["g23", "g24", "g25"], default="g23")
     a.add_argument("--build", type=Path, required=True)
     a.add_argument("--trials", type=Path, required=True)
     run(a.parse_args())

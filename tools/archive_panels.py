@@ -106,6 +106,12 @@ def transcript(edition, cells, out):
         from tibo.benchmark import build
 
         build(meta, cells, True)
+    elif edition == "g25":
+        from tibo.exterior import edition as check_edition
+
+        check_edition(meta, cells)
+    else:
+        raise ValueError("unknown study")
     pack(paths, out, "TIBO-" + edition.upper() + "-quartets")
 
 
@@ -114,11 +120,12 @@ if __name__ == "__main__":
     a = p.add_mutually_exclusive_group(required=True)
     a.add_argument("--verify", type=Path, metavar="PANELS")
     a.add_argument("--g24", type=Path, metavar="TRANSCRIPTS")
+    a.add_argument("--g25", type=Path, metavar="TRANSCRIPTS")
     p.add_argument("--out", type=Path, help="write a ZIP and .sha256 in this directory")
     args = p.parse_args()
-    if args.g24:
+    if args.g24 or args.g25:
         ensure(args.out, "provide --out")
-        transcript("g24", args.g24, args.out)
+        transcript("g24" if args.g24 else "g25", args.g24 or args.g25, args.out)
     else:
         files = panels(args.verify)
         if args.out:

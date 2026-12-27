@@ -1,4 +1,4 @@
-"""Independent brute-force quartet tests for the G23 counter."""
+"""Independent brute-force quartet tests for the G23 and G25 counter."""
 from itertools import product
 from pathlib import Path
 import random
@@ -73,7 +73,19 @@ class FourWay(unittest.TestCase):
                 if k < 4:
                     arms[k].append(v)
             query.append(("toy",arms))
+        # The same masks written as complements and as selected sets must
+        # agree. Include empty and full D explicitly, then alternate modes.
+        query.extend([("empty",[[1],[2],[3],list(range(4,n+1))]),
+                      ("full",[[1],[2],[3],[]])])
         buf = list(header(n,n,list(m.items()),query))
+        explicit = []
+        modes = {}
+        for idx, (_, arms) in enumerate(query):
+            included = sorted(set(m).difference(*arms))
+            modes[idx] = idx%2 == 1 or idx >= 45
+            explicit.append((idx,arms[:3]+[included] if modes[idx] else arms))
+        extra = list(header(n,n,list(m.items()),explicit,modes))
+        offset = len(buf)
         target = []
         for i in range(31):
             full = sorted(m)
@@ -95,11 +107,19 @@ class FourWay(unittest.TestCase):
                     target.append(exact(pb,eligible,groups,m))
         run = subprocess.run([self.bin],input="".join(buf).encode(),stdout=subprocess.PIPE,check=True)
         self.assertEqual(list(CELL.iter_unpack(run.stdout)),target)
+        run = subprocess.run([self.bin,"--d-lists"],
+                             input="".join(extra+buf[offset:]).encode(),
+                             stdout=subprocess.PIPE,check=True)
+        self.assertEqual(list(CELL.iter_unpack(run.stdout)),target)
         self.assertTrue(any(r[-1] for r in target))
         self.assertTrue(all(any(r[j] for r in target) for j in range(4,7)))
 
     def test_rejects_invalid_inputs(self):
         correct = "5 5 5 1\n1 1 2 2 3 3 4 4 5 5\n1 1 1 2 1 3 0\n((1,2),3,4,5); - -\n"
+        for flag in ("-1","2","invalid"):
+            bad = correct.replace("\n1 1 1 2",f"\n{flag} 1 1 1 2")
+            run = subprocess.run([self.bin,"--d-lists"],input=bad.encode(),capture_output=True)
+            self.assertNotEqual(run.returncode,0)
         for bad in (correct.replace("2 2","2 1",1),correct.replace("1 3 0","1 2 0"),
                     correct.replace("2),3","3),3"),correct.replace("4,5","4,6"),
                     correct.replace("5); - -","5); (1,2,3,4); (1,2,5);")):

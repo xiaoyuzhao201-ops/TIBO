@@ -1,0 +1,21 @@
+node	side	K	K_name	K_run	unit	Z	Z_name	same_runs	backbone
+i10-n00057	y	k4-s04756	Trithuria filamentosa	ERR4180047	tbu57f7885eefa9424f3966	s07034	Trithuria filamentosa	1	1
+i10-n00057	x	k4-s04757	Ceratophyllum submersum	ERR16922351	tbue22a5d03e621916b0f7d			0	
+i10-n00057	x	k4-s04758	Ceratophyllum demersum	SRR9651191	tbu604164e69a2d82b57e51	s29309	Ceratophyllum demersum	1	1
+i10-n00057	x	k4-s04759	Ceratophyllum demersum var. quadrispinum	SRR6374676	tbudb99927f9b4b56d781a0			0	
+i10-n06073	z	k4-s03355	Dupontiopsis hayachinensis	ERR7621075	tbu6b8ef6c9a007e6aa07dc	s14281	Dupontiopsis hayachinensis	1	0
+i10-n12370	A	k4-s09674	Stackhousia spathulata	ERR3487348	tbu97e250213f8a321a8996	s17707	Stackhousia spathulata	1	0
+i10-n12370	A	k4-s09680	Stackhousia minima	ERR7619745	tbu6009a1b40ac95e8fd63d	s08547	Stackhousia minima	1	0
+i10-n14108	A	k4-s11525	Muntingia calabura	ERR2040459	tbu637b25c2ceb8f1a0792d	s17023	Muntingia calabura	1	1
+i10-n14108	A	k4-s11584	Cytinus sanguineus	ERR4180156	tbu8a4cbb2ec9ecacc7bc08	s01306	Cytinus sanguineus	1	1
+i10-n14780	A	k4-s11862	Camptostemon schultzii	ERR7618700	tbubd5236475093abe7e926	s06456	Camptostemon schultzii	1	0
+i10-n14780	A	k4-s11863	Howittia trilocularis	ERR7599587	tbu9574aa2bcf2f3020dd0d	s28159	Howittia trilocularis	1	0
+i10-n14780	A	k4-s11864	Lagunaria patersonia	ERR7599585	tbuab24269c8ff273aa585f	s28155	Lagunaria patersonia	1	0
+i10-n18353	A	k4-s08488	Daniellia ogea	ERR4180118	tbuf5e039300c4a9b6e83ca	s00264	Daniellia ogea	1	0
+i10-n18353	A	k4-s08489	Neoapaloxylon tuberosum	ERR5034569	tbua3045c670fe9f03a35ea	s14607	Neoapaloxylon tuberosum	1	0
+i10-n18353	A	k4-s08490	Brandzeia filicifolia	ERR5084321	tbu7d9ad25a4c241957d253	s14585	Brandzeia sp.	1	0
+i10-n21510	A	k4-s07227	Kjellbergiodendron sp.	ERR5084303	tbu07f5e0b5efba429472c1	s07110	Kjellbergiodendron sp.	1	0
+i10-n21510	A	k4-s07283	Whiteodendron moultonianum	ERR5034278	tbu3158ab0f033124d5d64c	s07857	Whiteodendron moultonianum	1	0
+i10-n29304	A	k4-s15148	Corymbium cymosum	SRR6072274	tbue505e854f2c44f278850	s24347	Corymbium cymosum	1	0
+i10-n29304	A	k4-s15820	Corymbium glabrum	SRR6072271	tbu610afb176b03e9eb3665	s24405	Corymbium glabrum	1	0
+i10-n29304	A	k4-s15821	Corymbium villosum	SRR6072272	tbua75232e1ce71ab0e5b67	s21173	Corymbium villosum	1	0

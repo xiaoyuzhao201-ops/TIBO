@@ -1,0 +1,305 @@
+node	branch	side	K	K_name	K_id	Z	Z_id	same_runs	backbone
+i10-n00057	k4-n09512	x	k4-s04757	Ceratophyllum submersum	ERR16922351			0	
+i10-n00057	k4-n09512	x	k4-s04758	Ceratophyllum demersum	SRR9651191	s29309	SRR9651191	1	1
+i10-n00057	k4-n09512	x	k4-s04759	Ceratophyllum demersum var. quadrispinum	SRR6374676			0	
+i10-n00057	k4-n09512	y	k4-s04756	Trithuria filamentosa	ERR4180047	s07034	ERR4180047	1	1
+i10-n00057	k4-n09512	d	k4-s00001	Amborella trichopoda	GCF_000471905.2			0	
+i10-n00057	k4-n09512	d	k4-s00002	Trithuria austinensis	ERR16916968, ERR4179984	s05408	ERR4179984	0	1
+i10-n00057	k4-n09512	d	k4-s00003	Trithuria bibracteata	SRR12832745			0	
+i10-n00057	k4-n09512	d	k4-s00004	Cabomba caroliniana	SRR6374696			0	
+i10-n00057	k4-n09512	d	k4-s00005	Brasenia schreberi	GCA_030142015.1			0	
+i10-n00057	k4-n09512	d	k4-s00006	Nuphar lutea	SRR10158662			0	
+i10-n00057	k4-n09512	d	k4-s00007	Nuphar advena	WTKZ	s18323	ERR364330	0	1
+i10-n00057	k4-n09512	d	k4-s00008	Barclaya longifolia	SRR19978296			0	
+i10-n00057	k4-n09512	d	k4-s00009	Euryale ferox	ERR7618328	s05285	ERR7618328	1	1
+i10-n00057	k4-n09512	d	k4-s00010	Victoria amazonica	ERR5034381	s08508	ERR5034381	1	0
+i10-n00057	k4-n09512	d	k4-s00011	Victoria cruziana	GCA_965616825.1			0	
+i10-n00057	k4-n09512	d	k4-s00012	Victoria boliviana	ERR7618574	s06036	ERR7618574	1	0
+i10-n00057	k4-n09512	d	k4-s00013	Nymphaea mexicana	ERR7618252, ERR9229834			0	
+i10-n00057	k4-n09512	d	k4-s00014	Nymphaea lukei	ERR7618259			0	
+i10-n00057	k4-n09512	d	k4-s00015	Nymphaea nouchali var. zanzibariensis	GCF_008831285.2			0	
+i10-n00057	k4-n09512	d	k4-s00016	Nymphaea dimorpha	ERR7618253			0	
+i10-n00057	k4-n09512	d	k4-s00017	Nymphaea thermarum	GCA_011799765.1			0	
+i10-n00057	k4-n09512	d	k4-s00018	Austrobaileya scandens	ERR2040119	s17365	ERR2040119	1	1
+i10-n00057	k4-n09512	d	k4-s00019	Trimenia moorei	SRR7451108			0	
+i10-n00057	k4-n09512	d	k4-s00020	Illicium floridanum	ERR2040118	s18271	ERR2040118	1	1
+i10-n00057	k4-n09512	d	k4-s00021	Illicium henryi	SRR6374704			0	
+i10-n00057	k4-n09512	d	k4-s00022	Illicium difengpi	SRR25608428			0	
+i10-n00057	k4-n09512	d	k4-s00023	Kadsura heteroclita	SRR11747022			0	
+i10-n00057	k4-n09512	d	k4-s00024	Kadsura coccinea	SRR19631928			0	
+i10-n00057	k4-n09512	d	k4-s00025	Schisandra rubriflora	ERR4180153	s01006	ERR4180153	1	1
+i10-n00057	k4-n09512	d	k4-s00026	Schisandra sp.	SRR11195962			0	
+i10-n00057	k4-n09512	d	k4-s00027	Schisandra chinensis	SRR26404306			0	
+i10-n06073	k4-n06713	x	k4-s03420	Parapholis incurva	ERR7620760	s13095	ERR7620760	1	0
+i10-n06073	k4-n06713	x	k4-s03421	Antinoria insularis	ERR16921763			0	
+i10-n06073	k4-n06713	x	k4-s03422	Antinoria agrostidea	ERR16921721			0	
+i10-n06073	k4-n06713	x	k4-s03423	Deschampsia antarctica	SRR29547010			0	
+i10-n06073	k4-n06713	x	k4-s03424	Deschampsia sp.	SRR16483030			0	
+i10-n06073	k4-n06713	x	k4-s03425	Deschampsia cespitosa	SRR16483023			0	
+i10-n06073	k4-n06713	x	k4-s03426	Saxipoa saxicola	ERR7620768	s13111	ERR7620768	1	0
+i10-n06073	k4-n06713	x	k4-s03427	Milium effusum	SRR16483047			0	
+i10-n06073	k4-n06713	x	k4-s03428	Hyalopoa pontica	ERR7621077	s14285	ERR7621077	1	0
+i10-n06073	k4-n06713	x	k4-s03429	Hyalopodium araraticum	ERR16922169			0	
+i10-n06073	k4-n06713	x	k4-s03430	Paracolpodium wallichii	ERR7621080	s14291	ERR7621080	1	0
+i10-n06073	k4-n06713	x	k4-s03431	Catabrosella variegata	ERR7620281	s11197	ERR7620281	1	0
+i10-n06073	k4-n06713	x	k4-s03432	Colpodium hedbergii	ERR7621073	s14277	ERR7621073	1	0
+i10-n06073	k4-n06713	x	k4-s03433	Catabrosa aquatica	SRR16483021			0	
+i10-n06073	k4-n06713	x	k4-s03434	Phippsia algida	ERR7620763	s13101	ERR7620763	1	0
+i10-n06073	k4-n06713	x	k4-s03435	Coleanthus subtilis	ERR7620877			0	
+i10-n06073	k4-n06713	x	k4-s03436	Sclerochloa dura	ERR16919992			0	
+i10-n06073	k4-n06713	x	k4-s03437	Puccinellia perlaxa	ERR7599672	s28529	ERR7599672	1	0
+i10-n06073	k4-n06713	x	k4-s03438	Puccinellia multiflora	SRR16483092			0	
+i10-n06073	k4-n06713	x	k4-s03439	Puccinellia himalaica	SRR16483093			0	
+i10-n06073	k4-n06713	x	k4-s03440	Puccinellia tenuiflora	GCA_012064385.1	s24631	GCA_012064385.1	0	0
+i10-n06073	k4-n06713	x	k4-s03441	Puccinellia chinampoensis	SRR16483046			0	
+i10-n06073	k4-n06713	x	k4-s03442	Nicoraepoa subenervis	ERR7620759	s13093	ERR7620759	1	0
+i10-n06073	k4-n06713	x	k4-s03443	Sylvipoa queenslandica	ERR7620770	s13115	ERR7620770	1	0
+i10-n06073	k4-n06713	x	k4-s03444	Dupontia fisheri	ERR7620289	s11213	ERR7620289	1	0
+i10-n06073	k4-n06713	x	k4-s03445	Hookerochloa hookeriana	ERR7620294	s11223	ERR7620294	1	0
+i10-n06073	k4-n06713	x	k4-s03446	Avenula pubescens	ERR16921720			0	
+i10-n06073	k4-n06713	x	k4-s03447	Arctopoa eminens	ERR7620277	s11187	ERR7620277	1	0
+i10-n06073	k4-n06713	x	k4-s03448	Dupontia fulva	ERR7620276	s11185	ERR7620276	1	0
+i10-n06073	k4-n06713	x	k4-s03449	Phleum phleoides	ERR14929393			0	
+i10-n06073	k4-n06713	x	k4-s03450	Phleum paniculatum	SRR16234950			0	
+i10-n06073	k4-n06713	x	k4-s03451	Pseudophleum gibbum	ERR16922192			0	
+i10-n06073	k4-n06713	x	k4-s03452	Phleum bertolonii	ERR14929440			0	
+i10-n06073	k4-n06713	x	k4-s03453	Phleum sp.	SRR16234945			0	
+i10-n06073	k4-n06713	x	k4-s03454	Phleum pratense	ERR12448354			0	
+i10-n06073	k4-n06713	x	k4-s03455	Poa supina	GCA_040143895.1			0	
+i10-n06073	k4-n06713	x	k4-s03456	Poa annua	GCA_026929855.1			0	
+i10-n06073	k4-n06713	x	k4-s03457	Poa infirma	SRR1634028			0	
+i10-n06073	k4-n06713	x	k4-s03458	Poa trivialis	SRR22796154			0	
+i10-n06073	k4-n06713	x	k4-s03459	Poa anceps	SRR14165689			0	
+i10-n06073	k4-n06713	x	k4-s03460	Poa attenuata	SRR16234963			0	
+i10-n06073	k4-n06713	x	k4-s03461	Poa palustris	ERR14929380			0	
+i10-n06073	k4-n06713	x	k4-s03462	Cutandia stenostachya	ERR7621429			0	
+i10-n06073	k4-n06713	x	k4-s03463	Agrostopoa woodii	ERR7621071	s14271	ERR7621071	1	0
+i10-n06073	k4-n06713	x	k4-s03464	Poa labillardierei	ERR7599671	s28527	ERR7599671	1	0
+i10-n06073	k4-n06713	x	k4-s03465	Poa pratensis	GCA_947311845.1			0	
+i10-n06073	k4-n06713	x	k4-s03466	Oreopoa anatolica	ERR16922191			0	
+i10-n06073	k4-n06713	x	k4-s03467	Poa chaixii	GCA_964215705.1			0	
+i10-n06073	k4-n06713	x	k4-s03468	Aniselytron treutleri	ERR16921762			0	
+i10-n06073	k4-n06713	x	k4-s03469	Cinna latifolia	SRR16483051			0	
+i10-n06073	k4-n06713	x	k4-s03470	Cinna arundinacea	SRR16483052			0	
+i10-n06073	k4-n06713	x	k4-s03471	Cyathopus sikkimensis	ERR7621074	s14279	ERR7621074	1	0
+i10-n06073	k4-n06713	x	k4-s03472	Simplicia laxa	ERR16920035			0	
+i10-n06073	k4-n06713	x	k4-s03473	Cinnastrum poiforme	ERR16921539			0	
+i10-n06073	k4-n06713	x	k4-s03474	Pholiurus pannonicus	ERR7621083	s14297	ERR7621083	1	0
+i10-n06073	k4-n06713	x	k4-s03475	Beckmannia syzigachne	SRR29845012			0	
+i10-n06073	k4-n06713	x	k4-s03476	Rhizocephalus orientalis	ERR7621084	s14299	ERR7621084	1	0
+i10-n06073	k4-n06713	x	k4-s03477	Briza humilis	ERR7621072	s14275	ERR7621072	1	0
+i10-n06073	k4-n06713	x	k4-s03478	Limnas veresczaginii	ERR7621078	s14287	ERR7621078	1	0
+i10-n06073	k4-n06713	x	k4-s03479	Alopecurus cucullatus	ERR7620284	s11203	ERR7620284	1	0
+i10-n06073	k4-n06713	x	k4-s03480	Alopecurus geniculatus	ERR13623231			0	
+i10-n06073	k4-n06713	x	k4-s03481	Alopecurus aequalis	GCA_964340505.1			0	
+i10-n06073	k4-n06713	x	k4-s03482	Alopecurus myosuroides	GCA_028641055.1			0	
+i10-n06073	k4-n06713	x	k4-s03483	Alopecurus japonicus	SRR16483042			0	
+i10-n06073	k4-n06713	x	k4-s03484	Ventenata macra	ERR7620292	s11219	ERR7620292	1	0
+i10-n06073	k4-n06713	x	k4-s03485	Parvotrisetum myrianthum	ERR7621081			0	
+i10-n06073	k4-n06713	x	k4-s03486	Ventenata dubia	ERR7620772	s13119	ERR7620772	1	0
+i10-n06073	k4-n06713	x	k4-s03487	Bellardiochloa variegata	ERR16921533			0	
+i10-n06073	k4-n06713	x	k4-s03488	Nephelochloa orientalis	ERR16922190			0	
+i10-n06073	k4-n06713	x	k4-s03489	Apera spica-venti	ERR7622368	s25531	ERR7622368	1	0
+i10-n06073	k4-n06713	x	k4-s03490	Apera interrupta	SRR16483059			0	
+i10-n06073	k4-n06713	x	k4-s03491	Kengyilia kokonorica	ERR7620939			0	
+i10-n06073	k4-n06713	x	k4-s03492	Avenella flexuosa	SRR16483055			0	
+i10-n06073	k4-n06713	x	k4-s03493	Corynephorus fasciculatus	ERR7620285	s11205	ERR7620285	1	0
+i10-n06073	k4-n06713	x	k4-s03494	Mibora minima	ERR16921771			0	
+i10-n06073	k4-n06713	x	k4-s03495	Aira praecox	ERR16917876, ERR16917877			0	
+i10-n06073	k4-n06713	x	k4-s03496	Aira caryophyllea	SRR16483062			0	
+i10-n06073	k4-n06713	x	k4-s03497	Helictochloa marginata	ERR16921548			0	
+i10-n06073	k4-n06713	x	k4-s03498	Molineriella minuta	ERR7621079	s14289	ERR7621079	1	0
+i10-n06073	k4-n06713	x	k4-s03499	Danthoniastrum brevidentatum	ERR7621416			0	
+i10-n06073	k4-n06713	x	k4-s03500	Ammochloa palaestina	ERR16919978			0	
+i10-n06073	k4-n06713	x	k4-s03501	Lamarckia aurea	ERR16919984			0	
+i10-n06073	k4-n06713	x	k4-s03502	Dactylis glomerata	SRR30575255			0	
+i10-n06073	k4-n06713	x	k4-s03503	Falona echinata	SRR16234954			0	
+i10-n06073	k4-n06713	x	k4-s03504	Cynosurus cristatus	SRR22796174			0	
+i10-n06073	k4-n06713	x	k4-s03505	Sphenopus divaricatus	ERR7621085	s14301	ERR7621085	1	0
+i10-n06073	k4-n06713	x	k4-s03506	Agropyropsis lolium	ERR7621428	s15969	ERR7621428	1	0
+i10-n06073	k4-n06713	x	k4-s03507	Parapholis cylindrica	ERR7621076	s14283	ERR7621076	1	0
+i10-n06073	k4-n06713	x	k4-s03508	Parapholis strigosa	SRR16483060			0	
+i10-n06073	k4-n06713	x	k4-s03509	Vulpiella stipoides	ERR7621087	s14305	ERR7621087	1	0
+i10-n06073	k4-n06713	x	k4-s03510	Catapodium rigidum	SRR16483061			0	
+i10-n06073	k4-n06713	x	k4-s03511	Catapodium marinum	SRR16483065			0	
+i10-n06073	k4-n06713	x	k4-s03512	Festuca muelleri	ERR7599659	s28317	ERR7599659	1	0
+i10-n06073	k4-n06713	x	k4-s03513	Castellia tuberculosa	ERR16921766			0	
+i10-n06073	k4-n06713	x	k4-s03514	Lolium arundinaceum	SRR29024338			0	
+i10-n06073	k4-n06713	x	k4-s03515	Lolium rigidum	GCF_022539505.1			0	
+i10-n06073	k4-n06713	x	k4-s03516	Lolium perenne	GCA_001735685.1	s24583	GCA_001735685.1	0	0
+i10-n06073	k4-n06713	x	k4-s03517	Lolium sp.	SRR10723354			0	
+i10-n06073	k4-n06713	x	k4-s03518	Lolium multiflorum	GCA_030979885.1			0	
+i10-n06073	k4-n06713	x	k4-s03519	Festuca sinensis	SRR16234974			0	
+i10-n06073	k4-n06713	x	k4-s03520	Cinnagrostis cabrerae	SRR13316952			0	
+i10-n06073	k4-n06713	x	k4-s03521	Cinnagrostis crispa	SRR13316951			0	
+i10-n06073	k4-n06713	x	k4-s03522	Pseudobromus ambilobensis	ERR7621065	s14259	ERR7621065	1	0
+i10-n06073	k4-n06713	x	k4-s03523	Megalachne berteroniana	ERR16921770			0	
+i10-n06073	k4-n06713	x	k4-s03524	Festuca masafuerana	ERR16919980			0	
+i10-n06073	k4-n06713	x	k4-s03525	Festuca rubra	SRR16234975			0	
+i10-n06073	k4-n06713	x	k4-s03526	Festuca myuros	SRR16483043			0	
+i10-n06073	k4-n06713	x	k4-s03527	Wangenheimia lima	ERR16919997			0	
+i10-n06073	k4-n06713	x	k4-s03528	Festuca valesiaca	SRR10997224			0	
+i10-n06073	k4-n06713	x	k4-s03529	Festuca ovina	SRR8858721	s20379	SRR8858721	1	0
+i10-n06073	k4-n06713	x	k4-s03530	Scolochloa festucacea	ERR7621066	s14261	ERR7621066	1	0
+i10-n06073	k4-n06713	x	k4-s03531	Dryopoa dives	ERR7620288	s11211	ERR7620288	1	0
+i10-n06073	k4-n06713	x	k4-s03532	Ancistragrostis uncinioides	ERR7621427	s15965	ERR7621427	1	0
+i10-n06073	k4-n06713	x	k4-s03533	Vahlodea atropurpurea	ERR7620771	s13117	ERR7620771	1	0
+i10-n06073	k4-n06713	x	k4-s03534	Holcus rigidus	GCA_051253295.1			0	
+i10-n06073	k4-n06713	x	k4-s03535	Holcus mollis	ERR13248989			0	
+i10-n06073	k4-n06713	x	k4-s03536	Holcus lanatus	ERR294030	s24171	ERR294030	1	0
+i10-n06073	k4-n06713	x	k4-s03537	Oreochloa elegans	ERR7621061	s14251	ERR7621061	1	0
+i10-n06073	k4-n06713	x	k4-s03538	Sesleriella sphaerocephala	ERR7621067	s14263	ERR7621067	1	0
+i10-n06073	k4-n06713	x	k4-s03539	Echinaria capitata	ERR7621057	s14243	ERR7621057	1	0
+i10-n06073	k4-n06713	x	k4-s03540	Psilathera ovata	ERR16921726			0	
+i10-n06073	k4-n06713	x	k4-s03541	Sesleria caerulea	ERR16917885			0	
+i10-n06073	k4-n06713	x	k4-s03542	Sesleria autumnalis	SRR16483077			0	
+i10-n06073	k4-n06713	x	k4-s03543	Sesleria albicans	SRR16483037			0	
+i10-n06073	k4-n06713	x	k4-s03544	Helictotrichon filifolium	ERR11484053	s30633	ERR11484053	1	0
+i10-n06073	k4-n06713	x	k4-s03545	Helictotrichon tibeticum	SRR16483099			0	
+i10-n06073	k4-n06713	x	k4-s03546	Tricholemma jahandiezii	ERR7621086	s14303	ERR7621086	1	0
+i10-n06073	k4-n06713	x	k4-s03547	Avena eriantha	GCA_910589775.1			0	
+i10-n06073	k4-n06713	x	k4-s03548	Avena clauda	SRR14760586			0	
+i10-n06073	k4-n06713	x	k4-s03549	Avena nuda	SRR17497159			0	
+i10-n06073	k4-n06713	x	k4-s03550	Avena atlantica	GCA_910589765.1			0	
+i10-n06073	k4-n06713	x	k4-s03551	Avena longiglumis	GCA_030063025.1			0	
+i10-n06073	k4-n06713	x	k4-s03552	Graphephorum melicoides	ERR7620293			0	
+i10-n06073	k4-n06713	x	k4-s03553	Cinnagrostis nitidula	ERR7620286	s11207	ERR7620286	1	0
+i10-n06073	k4-n06713	x	k4-s03554	Peyritschia virletii	ERR16920034			0	
+i10-n06073	k4-n06713	x	k4-s03555	Tzveleviochloa burmanica	ERR7621069	s14267	ERR7621069	1	0
+i10-n06073	k4-n06713	x	k4-s03556	Trisetopsis longifolia	ERR16921568			0	
+i10-n06073	k4-n06713	x	k4-s03557	Sibirotrisetum sibiricum	ERR16921563			0	
+i10-n06073	k4-n06713	x	k4-s03558	Sibirotrisetum bifidum	SRR16483106			0	
+i10-n06073	k4-n06713	x	k4-s03559	Limnodea arkansana	ERR16921550			0	
+i10-n06073	k4-n06713	x	k4-s03560	Sphenopholis obtusata	SRR16483075			0	
+i10-n06073	k4-n06713	x	k4-s03561	Lagurus ovatus	ERR16917900			0	
+i10-n06073	k4-n06713	x	k4-s03562	Trisetum clarkei	ERR16921569			0	
+i10-n06073	k4-n06713	x	k4-s03563	Acrospelion distichophyllum	ERR7621070	s14269	ERR7621070	1	0
+i10-n06073	k4-n06713	x	k4-s03564	Acrospelion argenteum	ERR16921782			0	
+i10-n06073	k4-n06713	x	k4-s03565	Koeleria spicata subsp. spicata	ERR16921034			0	
+i10-n06073	k4-n06713	x	k4-s03566	Koeleria macrantha	SRR22796167			0	
+i10-n06073	k4-n06713	x	k4-s03567	Koeleria glauca	SRR16234949	s31369	SRR16234949	1	0
+i10-n06073	k4-n06713	x	k4-s03568	Trisetum flavescens	ERR14980927			0	
+i10-n06073	k4-n06713	x	k4-s03569	Avellinia festucoides	ERR7620278	s11189	ERR7620278	1	0
+i10-n06073	k4-n06713	x	k4-s03570	Gaudinia fragilis	ERR7620291	s11217	ERR7620291	1	0
+i10-n06073	k4-n06713	x	k4-s03571	Rostraria azorica	GCA_047404555.1			0	
+i10-n06073	k4-n06713	x	k4-s03572	Koeleria argentea	SRR16483035			0	
+i10-n06073	k4-n06713	x	k4-s03573	Trisetaria chaudharyana	ERR7621068	s14265	ERR7621068	1	0
+i10-n06073	k4-n06713	x	k4-s03574	Rostraria cristata	ERR14929209			0	
+i10-n06073	k4-n06713	x	k4-s03575	Anthoxanthum redolens	ERR14013318			0	
+i10-n06073	k4-n06713	x	k4-s03576	Anthoxanthum odoratum	SRR16483079			0	
+i10-n06073	k4-n06713	x	k4-s03577	Anthoxanthum occidentale	SRR16483069			0	
+i10-n06073	k4-n06713	x	k4-s03578	Anthoxanthum glabrum	SRR16483107			0	
+i10-n06073	k4-n06713	x	k4-s03579	Anthoxanthum nitens	GCA_965212095.1			0	
+i10-n06073	k4-n06713	x	k4-s03580	Hypseochloa cameroonensis	ERR7621426	s15963	ERR7621426	1	0
+i10-n06073	k4-n06713	x	k4-s03581	Torreyochloa pallida	SRR16483053			0	
+i10-n06073	k4-n06713	x	k4-s03582	Amphibromus neesii	ERR7599645	s28285	ERR7599645	1	0
+i10-n06073	k4-n06713	x	k4-s03583	Phalaris arundinacea	SRR16483082			0	
+i10-n06073	k4-n06713	x	k4-s03584	Phalaris coerulescens	SRR22796157			0	
+i10-n06073	k4-n06713	x	k4-s03585	Phalaris sp.	SRR1536308			0	
+i10-n06073	k4-n06713	x	k4-s03586	Phalaris minor	SRR16483084			0	
+i10-n06073	k4-n06713	x	k4-s03587	Phalaris aquatica	SRR16483083			0	
+i10-n06073	k4-n06713	x	k4-s03588	Relchela panicoides	ERR7620764	s13103	ERR7620764	1	0
+i10-n06073	k4-n06713	x	k4-s03589	Briza maxima	SRR16483073			0	
+i10-n06073	k4-n06713	x	k4-s03590	Briza media	SRR22796180			0	
+i10-n06073	k4-n06713	x	k4-s03591	Echinopogon ovatus	ERR7620290	s11215	ERR7620290	1	0
+i10-n06073	k4-n06713	x	k4-s03592	Pentapogon quadrifidus	ERR7620761	s13097	ERR7620761	1	0
+i10-n06073	k4-n06713	x	k4-s03593	Pentapogon frigidus	ERR14013310			0	
+i10-n06073	k4-n06713	x	k4-s03594	Peyritschia deyeuxioides	ERR7620762	s13099	ERR7620762	1	0
+i10-n06073	k4-n06713	x	k4-s03595	Greeneochloa coarctata	ERR16921718			0	
+i10-n06073	k4-n06713	x	k4-s03596	Pentapogon crinitus	SRR16483028			0	
+i10-n06073	k4-n06713	x	k4-s03597	Airopsis tenella	ERR16921531			0	
+i10-n06073	k4-n06713	x	k4-s03598	Erianthecium bulbosum	ERR16921767, ERR16921768			0	
+i10-n06073	k4-n06713	x	k4-s03599	Lombardochloa rufa	ERR16921551			0	
+i10-n06073	k4-n06713	x	k4-s03600	Chascolytrum subaristatum	ERR16920265			0	
+i10-n06073	k4-n06713	x	k4-s03601	Poidium calotheca	ERR16920723			0	
+i10-n06073	k4-n06713	x	k4-s03602	Rhombolytrum monandrum	ERR16921773			0	
+i10-n06073	k4-n06713	x	k4-s03603	Microbriza poomorpha	ERR16921772			0	
+i10-n06073	k4-n06713	x	k4-s03604	Rosengurttia monandra	ERR16921561			0	
+i10-n06073	k4-n06713	x	k4-s03605	Calamagrostis tripilifera	SRR16234973	s31870	SRR16234973	1	0
+i10-n06073	k4-n06713	x	k4-s03606	Calamagrostis angustifolia	SRR1581120	s20085	SRR1581120	1	0
+i10-n06073	k4-n06713	x	k4-s03607	Calamagrostis kokonorica	SRR16234969			0	
+i10-n06073	k4-n06713	x	k4-s03608	Calamagrostis arundinacea	SRR16234938			0	
+i10-n06073	k4-n06713	x	k4-s03609	Calamagrostis pseudophragmites	SRR16234941			0	
+i10-n06073	k4-n06713	x	k4-s03610	Agrostula truncatula	ERR16921723			0	
+i10-n06073	k4-n06713	x	k4-s03611	Podagrostis aequivalvis	ERR10977940	s13339	ERR10977940	1	0
+i10-n06073	k4-n06713	x	k4-s03612	Gastridium phleoides	ERR16920043			0	
+i10-n06073	k4-n06713	x	k4-s03613	Triplachne nitens	ERR16920033			0	
+i10-n06073	k4-n06713	x	k4-s03614	Alpagrostis alpina	ERR16921722			0	
+i10-n06073	k4-n06713	x	k4-s03615	Polypogon chilensis	ERR7621425	s15961	ERR7621425	1	0
+i10-n06073	k4-n06713	x	k4-s03616	Lachnagrostis aemula	ERR7620295	s11225	ERR7620295	1	0
+i10-n06073	k4-n06713	x	k4-s03617	Polypogon tenellus	ERR7599769	s28683	ERR7599769	1	0
+i10-n06073	k4-n06713	x	k4-s03618	Polypogon tenellus	ERR7620878	s13333	ERR7620878	1	0
+i10-n06073	k4-n06713	x	k4-s03619	Polypogon fugax	SRR16234955			0	
+i10-n06073	k4-n06713	x	k4-s03620	Polypogon viridis	GCA_964234905.1			0	
+i10-n06073	k4-n06713	x	k4-s03621	Agrostis stolonifera	SRR22442659			0	
+i10-n06073	k4-n06713	x	k4-s03622	Agrostis castellana	GCA_050573615.1			0	
+i10-n06073	k4-n06713	x	k4-s03623	Agrostis congestiflora	GCA_050573515.1			0	
+i10-n06073	k4-n06713	x	k4-s03624	Agrostis hygrometrica	ERR7621424	s15959	ERR7621424	1	0
+i10-n06073	k4-n06713	x	k4-s03625	Agrostis canina	ERR14981365			0	
+i10-n06073	k4-n06713	x	k4-s03626	Agrostis nervosa	SRR16234962			0	
+i10-n06073	k4-n06713	x	k4-s03627	Agrostis sinorupestris	SRR16483117			0	
+i10-n06073	k4-n06713	z	k4-s03355	Dupontiopsis hayachinensis	ERR7621075	s14281	ERR7621075	1	0
+i10-n06073	k4-n06713	y	k4-s03356	Littledalea przevalskyi	SRR16234947	s31375	SRR16234947	1	0
+i10-n06073	k4-n06713	y	k4-s03357	Littledalea racemosa	SRR16483118			0	
+i10-n06073	k4-n06713	y	k4-s03358	Bromus catharticus	DRR124545			0	
+i10-n06073	k4-n06713	y	k4-s03359	Heteranthelium piliferum	ERR7620940	s13949	ERR7620940	1	0
+i10-n06073	k4-n06713	y	k4-s03360	Bromus rubens	ERR7599649			0	
+i10-n06073	k4-n06713	y	k4-s03361	Bromus madritensis	SRR16483048			0	
+i10-n06073	k4-n06713	y	k4-s03362	Bromus tectorum	GCA_042919945.1			0	
+i10-n06073	k4-n06713	y	k4-s03363	Bromus sterilis	GCA_950022295.1			0	
+i10-n06073	k4-n06713	y	k4-s03364	Hordelymus europaeus	ERR16917884			0	
+i10-n06073	k4-n06713	y	k4-s03365	Leymus chinensis	SRR25056824			0	
+i10-n06073	k4-n06713	y	k4-s03366	Leymus paboanus	SRR3087718			0	
+i10-n06073	k4-n06713	y	k4-s03367	Leymus mollis	SRR5690807			0	
+i10-n06073	k4-n06713	y	k4-s03368	Leymus arenarius	SRR1812885	s20581	SRR1812885	1	0
+i10-n06073	k4-n06713	y	k4-s03369	Leymus secalinus	SRR16690733			0	
+i10-n06073	k4-n06713	y	k4-s03370	Psathyrostachys juncea	SRR30199446			0	
+i10-n06073	k4-n06713	y	k4-s03371	Psathyrostachys sp.	SRR8441810			0	
+i10-n06073	k4-n06713	y	k4-s03372	Psathyrostachys huashanica	SRR23580806			0	
+i10-n06073	k4-n06713	y	k4-s03373	Elymus smithii	ERR7620781	s13139	ERR7620781	1	0
+i10-n06073	k4-n06713	y	k4-s03374	Festucopsis serpentini	ERR7620941	s13951	ERR7620941	1	0
+i10-n06073	k4-n06713	y	k4-s03375	Pseudoroegneria cognata	SRR16483087			0	
+i10-n06073	k4-n06713	y	k4-s03376	Stenostachys laevis	ERR7620938	s13945	ERR7620938	1	0
+i10-n06073	k4-n06713	y	k4-s03377	Elymus repens	SRR16234942			0	
+i10-n06073	k4-n06713	y	k4-s03378	Campeiostachys dahurica	SRR3087655			0	
+i10-n06073	k4-n06713	y	k4-s03379	Campeiostachys nutans	SRR23435344			0	
+i10-n06073	k4-n06713	y	k4-s03380	Hordeum murinum	SRR16483109			0	
+i10-n06073	k4-n06713	y	k4-s03381	Hordeum bulbosum	GCA_900070015.1			0	
+i10-n06073	k4-n06713	y	k4-s03382	Hordeum vulgare	GCA_901482405.1			0	
+i10-n06073	k4-n06713	y	k4-s03383	Elymus sibiricus	SRR1344836	s20327	SRR1344836	1	0
+i10-n06073	k4-n06713	y	k4-s03384	Elymus hystrix	SRR16483080			0	
+i10-n06073	k4-n06713	y	k4-s03385	Hordeum marinum	GCA_022496015.1			0	
+i10-n06073	k4-n06713	y	k4-s03386	Hordeum pubiflorum	GCA_000582825.1			0	
+i10-n06073	k4-n06713	y	k4-s03387	Arrhenatherum elatius	SRR16483040			0	
+i10-n06073	k4-n06713	y	k4-s03388	Anthosachne scabra	ERR7599767	s28681	ERR7599767	1	0
+i10-n06073	k4-n06713	y	k4-s03389	Australopyrum pectinatum	ERR7599647	s28291	ERR7599647	1	0
+i10-n06073	k4-n06713	y	k4-s03390	Elymus ciliaris	SRR16483045			0	
+i10-n06073	k4-n06713	y	k4-s03391	Pseudoroegneria libanotica	SRR26109364			0	
+i10-n06073	k4-n06713	y	k4-s03392	Pseudoroegneria spicata	ERR7620783	s13143	ERR7620783	1	0
+i10-n06073	k4-n06713	y	k4-s03393	Kengyilia hirsuta	SRR16483097			0	
+i10-n06073	k4-n06713	y	k4-s03394	Eremopyrum orientale	SRR16234979			0	
+i10-n06073	k4-n06713	y	k4-s03395	Eremopyrum triticeum	SRR10186896	s20351	SRR10186896	1	0
+i10-n06073	k4-n06713	y	k4-s03396	Agropyron cristatum	SRR22796186			0	
+i10-n06073	k4-n06713	y	k4-s03397	Kengyilia melanthera	SRR16483100			0	
+i10-n06073	k4-n06713	y	k4-s03398	Agropyron desertorum	SRR3087737			0	
+i10-n06073	k4-n06713	y	k4-s03399	Agropyron mongolicum	SRR29979041			0	
+i10-n06073	k4-n06713	y	k4-s03400	Agropyron michnoi	SRR31735932			0	
+i10-n06073	k4-n06713	y	k4-s03401	Henrardia persica	ERR7620942	s13953	ERR7620942	1	0
+i10-n06073	k4-n06713	y	k4-s03402	Eremopyrum bonaepartis	SRR3938605	s31319	SRR3938605	1	0
+i10-n06073	k4-n06713	y	k4-s03403	Thinopyrum intermedium	SRR8239661			0	
+i10-n06073	k4-n06713	y	k4-s03404	Secale cereale	ERR12321164			0	
+i10-n06073	k4-n06713	y	k4-s03405	Secale strictum	SRR23873618			0	
+i10-n06073	k4-n06713	y	k4-s03406	Crithopsis delileana	ERR16920041			0	
+i10-n06073	k4-n06713	y	k4-s03407	Taeniatherum caput-medusae	SRR3938606	s31483	SRR3938606	1	0
+i10-n06073	k4-n06713	y	k4-s03408	Thinopyrum elongatum	GCA_011799875.1			0	
+i10-n06073	k4-n06713	y	k4-s03409	Aegilops tauschii subsp. tauschii	GCF_001957025.1			0	
+i10-n06073	k4-n06713	y	k4-s03410	Aegilops umbellulata	GCA_032464435.1			0	
+i10-n06073	k4-n06713	y	k4-s03411	Aegilops comosa	GCA_044584955.1			0	
+i10-n06073	k4-n06713	y	k4-s03412	Aegilops longissima	GCA_964264335.1			0	
+i10-n06073	k4-n06713	y	k4-s03413	Aegilops bicornis	GCA_021605145.1			0	
+i10-n06073	k4-n06713	y	k4-s03414	Dasypyrum villosum	SRR17799465			0	
+i10-n06073	k4-n06713	y	k4-s03415	Triticum timopheevii	ERR12409399			0	
+i10-n06073	k4-n06713	y	k4-s03416	Triticum monococcum	GCA_034509565.1			0	
+i10-n06073	k4-n06713	y	k4-s03417	Triticum urartu	GCF_003073215.2			0	
+i10-n06073	k4-n06713	y	k4-s03418	Triticum turgidum subsp. dicoccoides	GCF_002162155.2			0	
+i10-n06073	k4-n06713	y	k4-s03419	Triticum aestivum	GCF_018294505.1			0	

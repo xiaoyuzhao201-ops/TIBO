@@ -14,6 +14,8 @@ python3 -IB tools/g23_replay.py --trees TIBO-numeric-trees-r1/data --output repl
 python3 -B -m tibo.challenge --verify --cells replay23
 python3 -IB tools/g23_replay.py --inputs study/g24/inputs --trees TIBO-numeric-trees-r1/data --output replay24
 python3 -B -m tibo.benchmark --verify --cells replay24 --previous replay23
+python3 -IB tools/g25_replay.py --trees TIBO-numeric-trees-r1/data --output replay25
+python3 -B -m tibo.exterior --verify --cells replay25 --earlier replay23 replay24
 ```
 
 `loci`、`z24-loci`、`z24-raw`、`chen-loci`、`onekp-loci` 用于 G23。G24 的四区投影只足以覆盖其中的 Kew 和 Zuntini。另存四种敏感性处理。保留重复的位点号和处理来源，不能将 4,595 行当作独立位点。数字树列为 `locus` 和无枝长的 `tree`，保留外部材料的整数末端，即使某项统计只选被子植物。

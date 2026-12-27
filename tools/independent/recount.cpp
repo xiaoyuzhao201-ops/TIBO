@@ -16,7 +16,7 @@ using namespace std;
 using I = int64_t;
 using cell = array<I,8>;
 struct tally {
-    int a=0,b=0,c=0,used=0;
+    int a=0,b=0,c=0,marked=0;
     I ab=0,cd=0,ac=0,bd=0,bc=0,ad=0,abcd=0;
     bool active=false;
 };
@@ -54,13 +54,17 @@ struct tree {
     static I resolve(I a,I b,I c,I d,I ao,I bo,I co,I do_, I sab,I scd,I prod4){
         return (a*b-sab)*co*do_ + (c*d-scd)*ao*bo - (sab*scd-prod4);
     }
-    cell answer(const array<vector<int>,4>& arms, const vector<int>& mapping){
+    cell answer(const array<vector<int>,4>& arms, const vector<int>& mapping, bool include_d){
         array<int,4> sums{};
         for(int g=0;g<4;g++)for(int idx:arms[g]){
             int j=mapping[idx];if(j<0)continue;
             sums[g]++;
         }
-        const int A=sums[0],B=sums[1],C=sums[2],D=m[root].population-sums[3]-A-B-C;
+        const int A=sums[0],B=sums[1],C=sums[2];
+        // G25 supports short lists of D members as well as short exclusions.
+        // Mark only D leaves in include mode, and all non-D leaves otherwise.
+        const int D=include_d ? sums[3] : m[root].population-sums[3]-A-B-C;
+        require(D>=0,"negative exterior count");
         cell out{A,B,C,D,0,0,0,0};
         if(!A||!B||!C||!D)return out;
         post.clear();
@@ -68,17 +72,17 @@ struct tree {
             int j=mapping[idx]; if(j<0)continue;
             const int start=(int)post.size();
             auto& t=m[j].q;
-            t.a=(g==0);t.b=(g==1);t.c=(g==2);t.used=1;
+            t.a=(g==0);t.b=(g==1);t.c=(g==2);t.marked=(!include_d || g==3);
             while(j>=0 && !m[j].q.active){m[j].q.active=true;post.push_back(j);j=m[j].parent;}
             reverse(post.begin()+start,post.end());
         }
         for(auto it=post.rbegin();it!=post.rend();++it){
             point& v=m[*it];
             auto& t=v.q;
-            I a=t.a,b=t.b,c=t.c,d=v.population-t.used;
+            I a=t.a,b=t.b,c=t.c,d=include_d ? t.marked : v.population-t.marked;
             if(v.parent>=0){
                 auto& p=m[v.parent].q;
-                p.a+=a;p.b+=b;p.c+=c;p.used+=t.used;
+                p.a+=a;p.b+=b;p.c+=c;p.marked+=t.marked;
                 p.ab+=a*b;p.ac+=a*c;p.bc+=b*c;p.cd+=c*d;p.bd+=b*d;p.ad+=a*d;
                 p.abcd+=a*b*c*d;
             }
@@ -104,9 +108,14 @@ int main(){
     vector<int> left(n),right(n),li(n),ri(n);
     for(int i=0;i<n;i++)cin>>left[i]>>right[i];
     vector<array<vector<int>,4>> tests(q);
-    for(auto& arms:tests)for(auto& part:arms){
-        int size;cin>>size;part.resize(size);
-        for(int& i:part)cin>>i;
+    vector<int> include_d(q);
+    for(int j=0;j<q;j++){
+        require(bool(cin>>include_d[j]) && (include_d[j]==0||include_d[j]==1),"D mode");
+        for(auto& part:tests[j]){
+            int size;require(bool(cin>>size)&&size>=0&&size<=n,"region size");
+            part.resize(size);
+            for(int& i:part)require(bool(cin>>i)&&i>=0&&i<n,"mapped tip");
+        }
     }
     tree x,y,mask; I total=0,measured=0;
     for(int t=0;t<h;t++){
@@ -132,8 +141,8 @@ int main(){
                     throw runtime_error("mismatched tally");
                 }
             };
-            if(L)check(x.answer(tests[j],li));
-            if(R)check(y.answer(tests[j],ri));
+            if(L)check(x.answer(tests[j],li,include_d[j]));
+            if(R)check(y.answer(tests[j],ri,include_d[j]));
         }
     }
     require(cin.peek()==-1,"unconsumed records");

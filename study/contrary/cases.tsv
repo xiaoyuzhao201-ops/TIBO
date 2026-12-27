@@ -1,0 +1,14 @@
+node	z_reference	g10_gate	guided	average	nj	g11	g11_heldout	g11_review	g11_opposite	g23	unit_loci	literal_loci	lost	half0	half1	near_d	control	control_loci	control_status	control_k	control_z	deletions	still_opposed	lost_after
+i10-n00948	bc	candidate	pass	pass	pass	i11-n33335	1	1		original_counter	231	0	a	insufficient	insufficient		restored	231	opposed	ab	bc	0	0	
+i10-n01032	bc	candidate	pass	pass	pass	i11-n33419	1	1		original_counter	54	0	c	insufficient	insufficient		restored	44	opposed	ab	bc	0	0	
+i10-n01089	ac	no_majority	weak	weak	weak					local_gate	186	0	c	insufficient	insufficient		restored	140	one_sided	ab	mixed	0	0	
+i10-n02083	bc	candidate	pass	pass	pass	i11-n34472	0	0		original_counter	22	22		one_sided	one_sided	27	near	22	one_sided	mixed	bc	34	28	1086,1087,1088,1089,1101,1106
+i10-n05702	ac	candidate	pass	pass	pass	i11-n38437	1	0	nuclear	original_counter	293	293		one_sided	opposed	1	near	274	one_sided	ab	mixed	4	2	3129,3131
+i10-n11365	bc	start_sensitive	pass	absent	pass					local_gate	167	167		one_sided	one_sided	11	near	167	one_sided	ab	mixed	31	31	
+i10-n15953	ac	candidate	pass	pass	pass	i11-n13829	1	0	nuclear	original_counter	53	53		opposed	opposed	0	near	0	insufficient	insufficient	insufficient	0	0	
+i10-n22079	bc	candidate	pass	pass	pass	i11-n04232	0	0	nuclear	original_counter	60	60		one_sided	opposed	1	near	59	one_sided	ab	mixed	0	0	
+i10-n29169	ac	candidate	pass	pass	pass	i11-n21294	1	1		original_counter	318	0	bc	insufficient	insufficient		restored	318	opposed	ab	ac	0	0	
+i10-n29452	ac	candidate	pass	pass	pass	i11-n21578	1	1		original_counter	135	0	ab	insufficient	insufficient		restored	135	opposed	ab	ac	0	0	
+i10-n30655	bc	start_sensitive	absent	weak	absent					local_gate	304	0	a	insufficient	insufficient		restored	304	opposed	ab	bc	0	0	
+i10-n37069	bc	start_sensitive	pass	absent	pass	i11-n29494	1	1		local_gate	288	0	c	insufficient	insufficient		restored	164	opposed	ab	bc	0	0	
+i10-n37320	ac	candidate	pass	pass	pass	i11-n29745	1	1		original_counter	176	0	b	insufficient	insufficient		restored	176	opposed	ab	ac	0	0	

@@ -1,7 +1,8 @@
 // Four-way comparison of two crossing clades. Inputs are numeric unrooted
 // topologies. A query partitions the matched records as X,Z,Y,D and optionally
 // excludes other witnesses. The algorithm counts at the median of X, Z and Y.
-// Only paths from non-D leaves to the root are revisited between queries.
+// G25 can pass --d-lists to mark either the included or excluded D leaves.
+// Only paths from labelled leaves to the root are revisited between queries.
 #include <algorithm>
 #include <array>
 #include <cstdint>
@@ -13,7 +14,7 @@
 
 using namespace std;
 using I = int64_t;
-using V = array<int, 4>; // X, Z, Y, excluded
+using V = array<int, 4>; // X, Z, Y, explicit D or excluded
 using Cell = array<I, 8>;
 using Query = vector<pair<int, int>>;
 
@@ -97,7 +98,7 @@ struct Topology {
 
     // Directions without selected X,Z,Y leaves do not contribute here.
     // Their D leaves are still counted in the unresolved denominator.
-    void median(const Node& v, const V& whole, Cell& out) const {
+    void median(const Node& v, const V& whole, Cell& out, bool positives) const {
         V up = difference(whole, v.v);
         int room = nodes[0].total - v.total;
         I corr_ab = I(up[0])*up[1], corr_ac = I(up[0])*up[2], corr_bc = I(up[1])*up[2];
@@ -106,7 +107,7 @@ struct Topology {
             corr_ab += I(a)*b; corr_ac += I(a)*c; corr_bc += I(b)*c;
         }
         auto vote = [&](const V& s, int total) {
-            I w = outside(total, s);
+            I w = positives ? s[3] : outside(total, s);
             if (!w) return;
             I a = s[0], b = s[1], c = s[2];
             I x = whole[0] - a, y = whole[1] - b, z = whole[2] - c;
@@ -118,7 +119,7 @@ struct Topology {
         for (int j = v.head; j != -1; j = nodes[j].next) vote(nodes[j].v, nodes[j].total);
     }
 
-    Cell count(const Query& query, const vector<int>& labels) {
+    Cell count(const Query& query, const vector<int>& labels, bool positives) {
         V whole{};
         touched.clear();
         ready.clear();
@@ -141,12 +142,12 @@ struct Topology {
                 u = p;
             }
         }
-        Cell out{whole[0],whole[1],whole[2],outside(nodes[0].total, whole),0,0,0,0};
+        Cell out{whole[0],whole[1],whole[2],positives ? whole[3] : outside(nodes[0].total, whole),0,0,0,0};
         I n = out[0]*out[1]*out[2]*out[3];
         if (n) {
             for (size_t i = 0; i < ready.size(); ++i) {
                 const Node& v = nodes[ready[i]];
-                if (v.head >= 0 && nodes[v.head].next >= 0) median(v, whole, out);
+                if (v.head >= 0 && nodes[v.head].next >= 0) median(v, whole, out, positives);
                 if (v.parent >= 0) {
                     Node& p = nodes[v.parent];
                     add(p.v, v.v);
@@ -182,7 +183,7 @@ static void emit(const Cell& r) {
     cout.write(buf, p);
 }
 
-static void work() {
+static void work(bool d_lists) {
     int L = integer(4, 32000), R = integer(4, 32000);
     int n = integer(4, min(L,R)), q = integer(1, 50000);
     vector<int> a(n), b(n), ix(L+1, -1), iy(R+1, -1);
@@ -192,7 +193,10 @@ static void work() {
         ix[a[i]] = iy[b[i]] = i;
     }
     vector<Query> queries(q);
-    for (auto& query: queries) {
+    vector<bool> positives(q, false);
+    for (int id = 0; id < q; ++id) {
+        auto& query = queries[id];
+        if (d_lists) positives[id] = integer(0, 1);
         vector<bool> used(n);
         for (int c = 0; c < 4; ++c) {
             int size = integer(c == 3 ? 0 : 1, n);
@@ -220,10 +224,11 @@ static void work() {
             }
         }
         left.finish(); right.finish();
-        for (const auto& query: queries) {
+        for (int id = 0; id < q; ++id) {
+            const auto& query = queries[id];
             Cell x{}, y{};
-            if (l) { x = left.count(query,a); emit(x); }
-            if (r) { y = right.count(query,b); emit(y); }
+            if (l) { x = left.count(query,a,positives[id]); emit(x); }
+            if (r) { y = right.count(query,b,positives[id]); emit(y); }
             if (l && r) check(equal(x.begin(),x.begin()+4,y.begin()), "asymmetric sampling");
         }
     }
@@ -231,10 +236,13 @@ static void work() {
     check(cin.eof() && bool(cout), "I/O failure");
 }
 
-int main() {
+int main(int argc, char** argv) {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
-    try { work(); }
+    try {
+        check(argc == 1 || (argc == 2 && string(argv[1]) == "--d-lists"), "unknown option");
+        work(argc == 2);
+    }
     catch (const exception& e) { cerr << e.what() << '\n'; return 1; }
     return 0;
 }

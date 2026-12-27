@@ -47,12 +47,13 @@ def query_files(inputs):
     return matches, queries
 
 
-def header(left,right,mapping,tests):
+def header(left,right,mapping,tests,modes=None):
     yield f"{left} {right} {len(mapping)} {len(tests)}\n"
     for x,y in mapping:
         yield f"{x} {y}\n"
-    for _,arms in tests:
-        yield " ".join(str(len(a))+" "+" ".join(map(str,a)) for a in arms)+"\n"
+    for ident,arms in tests:
+        prefix = str(int(modes[ident]))+" " if modes is not None else ""
+        yield prefix+" ".join(str(len(a))+" "+" ".join(map(str,a)) for a in arms)+"\n"
 
 
 def topology_rows(path):
@@ -100,19 +101,19 @@ def plans(peer):
         yield "main", "right"
 
 
-def run(binary,folder,peer,policy,mapping,tests,mode,side,out,tmp):
+def run(binary,folder,peer,policy,mapping,tests,mode,side,out,tmp,modes=None):
     stage = tmp / "request"
     result = tmp / "reply"
     tag = f"{peer}-{policy}-{mode}-{side}"
     loci = []
     with stage.open("wb") as f:
-        for s in header(TAXA[LEFT], TAXA[SOURCE[peer]], mapping, tests):
+        for s in header(TAXA[LEFT], TAXA[SOURCE[peer]], mapping, tests, modes):
             f.write(s.encode("ascii"))
         for k,line in stream(folder,peer,mode,side):
             f.write(line)
             loci.append(k)
     with stage.open("rb") as req, result.open("wb") as reply:
-        subprocess.run([binary],stdin=req,stdout=reply,check=True)
+        subprocess.run([binary, "--d-lists"] if modes is not None else [binary],stdin=req,stdout=reply,check=True)
     size = len(tests)*len(loci)*(2 if side == "pair" else 1)*CELL.size
     ensure(result.stat().st_size == size, "incomplete count transcript")
     name = tag + ".bin.gz"
