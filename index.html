@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f9f8f2">
+  <meta name="description" content="TIBO 被子植物演化分类系统。检索植物中名、学名、异名与取样号，浏览核基因树、年代树、争议分支和 TEL 演化事件。Explore plant relationships, competing clades and evolutionary events.">
+  <title>TIBO · 被子植物演化树</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tibo.svg">
+  <link rel="preload" href="assets/lindman-491.jpg" as="image">
+  <link rel="preload" href="data/g23.json.gz" as="fetch" crossorigin>
+  <link rel="preload" href="data/catalog.json.gz" as="fetch" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="explorer.css">
+  <link rel="stylesheet" href="studies.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="defs" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.75" cy="10.75" r="7.25"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 5v6h6M4 10A8.5 8.5 0 1 1 6 18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="i-full" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6M3 3l6.5 6.5M21 21l-6.5-6.5M21 3l-6.5 6.5M3 21l6.5-6.5"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M4 10V4h6m10 10v6h-6M9 15l11-11m-7 0h7v7M4 14v6h6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M5 19 19 5M6.5 5H19v12.5"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7.5-.5l-3 3a5 5 0 1 0 7 7l2-2"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .65a11.5 11.5 0 0 0-3.63 22.41c.58.11.78-.24.78-.54l-.02-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.35-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.95.1-.74.4-1.25.73-1.53-2.55-.29-5.23-1.28-5.23-5.7 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.93 10.93 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.43-2.69 5.4-5.25 5.68.42.36.79 1.06.79 2.14l-.02 3.17c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .65Z"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24"><path d="M2 12h4V5h7M6 12v6h7m-3-6h5m-5 6v-6"/><circle cx="16" cy="5" r="2.4"/><circle cx="18" cy="12" r="2.4"/><circle cx="16" cy="18" r="2.4"/></symbol>
+    <symbol id="i-fold" viewBox="0 0 24 24"><path d="M4 4v16m0-8h5m0 0 11-7v14Z"/></symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24"><path d="M6 7v11m0-7h5a7 7 0 0 1 7 7M18 7v3"/><circle cx="6" cy="4.5" r="2.5"/><circle cx="18" cy="4.5" r="2.5"/><circle cx="6" cy="19.5" r="2.5"/><circle cx="18" cy="19.5" r="2.5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4q5-1 9 2 4-3 9-2v15q-5-1-9 2-4-3-9-2V4Zm9 2v15"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M2 7 12 2l10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="i-language" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20.5 3C17 5 9 3 5 9c-4 7 3 13 9 10 6-3 6-9 6.5-16ZM3 22 14 10"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 7h8m5 0h5M3 17h3m5 0h10"/><circle cx="13.5" cy="7" r="2.5"/><circle cx="8.5" cy="17" r="2.5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m10 10v6h-6M3 21 21 3m-7 0h7v7M3 14v7h7"/></symbol>
+    <symbol id="i-events" viewBox="0 0 24 24"><path d="M5 2v20m6-16h9m-9 6h6m-6 6h9"/><circle cx="5" cy="6" r="1.8" fill="currentColor"/><circle cx="5" cy="12" r="1.8" fill="currentColor"/><circle cx="5" cy="18" r="1.8" fill="currentColor"/></symbol>
+  </svg>
+  <a href="#main" id="skip">跳至正文</a>
+  <header id="header" class="masthead"></header>
+  <main id="main" tabindex="-1">
+    <div class="loading"><img src="assets/tibo.svg" height="54" alt=""><strong>TIBO</strong><span>正在载入取样记录和分支…　Loading the tree…</span></div>
+    <noscript><p>查询与绘图需要 JavaScript。<a href="https://github.com/xiaoyuzhao201-ops/TIBO/tree/main/study/g23">直接查阅研究数据与原始表格</a>。</p></noscript>
+  </main>
+  <footer id="footer"></footer>
+  <div id="toast" role="status" hidden></div>
+  <dialog id="share"><form method="dialog"><h2>复制链接</h2><input readonly aria-label="URL"><button>OK</button></form></dialog>
+  <dialog id="modal"></dialog>
+</body>
+</html>
