@@ -1,4 +1,4 @@
-# TEL 0.15.0　集合与记录类型
+# TEL 0.16.0　集合与记录类型
 
 [语言说明](README.md) · [结构定义](tel.schema.json) · [生成程序](../../tools/language_reference.py)
 
@@ -25,12 +25,13 @@
 | 0.13.0 | 30 | — | `extensions` |
 | 0.14.0 | 30 | — | `ensembles` |
 | 0.15.0 | 32 | `assemblies`、`spectra` | — |
+| 0.16.0 | 44 | `evidenceFiles`、`registrations`、`studyPlans`、`classifications`、`memberSets`、`reidentifications`、`quartetPanels`、`branchDecisions`、`quartetTransitions`、`historyProfiles`、`formProfiles`、`researchBundles` | — |
 
 早期版某些语义约束由版本号决定，例如 0.1.2 的区间类型。表中只列集合和直接记录类型名的变化。
 
 ## 现行集合索引
 
-[sources](#sources) · [evidence](#evidence) · [taxa](#taxa) · [trees](#trees) · [nodes](#nodes) · [observations](#observations) · [references](#references) · [changes](#changes) · [events](#events) · [placements](#placements) · [relations](#relations) · [metrics](#metrics) · [reticulations](#reticulations) · [traits](#traits) · [organisms](#organisms) · [populations](#populations) · [genealogies](#genealogies) · [lineages](#lineages) · [states](#states) · [homologies](#homologies) · [structures](#structures) · [hypotheses](#hypotheses) · [projections](#projections) · [temporal](#temporal) · [matrices](#matrices) · [reconstructions](#reconstructions) · [extents](#extents) · [ensembles](#ensembles) · [inferences](#inferences) · [extensions](#extensions) · [assemblies](#assemblies) · [spectra](#spectra)
+[sources](#sources) · [evidence](#evidence) · [taxa](#taxa) · [trees](#trees) · [nodes](#nodes) · [observations](#observations) · [references](#references) · [changes](#changes) · [events](#events) · [placements](#placements) · [relations](#relations) · [metrics](#metrics) · [reticulations](#reticulations) · [traits](#traits) · [organisms](#organisms) · [populations](#populations) · [genealogies](#genealogies) · [lineages](#lineages) · [states](#states) · [homologies](#homologies) · [structures](#structures) · [hypotheses](#hypotheses) · [projections](#projections) · [temporal](#temporal) · [matrices](#matrices) · [reconstructions](#reconstructions) · [extents](#extents) · [ensembles](#ensembles) · [inferences](#inferences) · [extensions](#extensions) · [assemblies](#assemblies) · [spectra](#spectra) · [evidenceFiles](#evidenceFiles) · [registrations](#registrations) · [studyPlans](#studyPlans) · [classifications](#classifications) · [memberSets](#memberSets) · [reidentifications](#reidentifications) · [quartetPanels](#quartetPanels) · [branchDecisions](#branchDecisions) · [quartetTransitions](#quartetTransitions) · [historyProfiles](#historyProfiles) · [formProfiles](#formProfiles) · [researchBundles](#researchBundles)
 
 ### sources
 
@@ -240,3 +241,75 @@
 | 记录类型 | 必填 | 可选 |
 |---|---|---|
 | `spectrum` | `id`、`evidence`、`format`、`assembly`、`extent`、`control`、`group`、`matrices`、`traits`、`trials`、`conditioning`、`missing`、`assumptions`、`files` | — |
+
+### evidenceFiles
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `evidenceFile` | `id`、`evidence`、`file`、`media`、`compression`、`digestOf`、`digest`、`bytes` | `columns`、`rowCount`、`keys` |
+
+### registrations
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `registration` | `id`、`evidence`、`policy`、`table`、`unitColumn`、`reference`、`recordCount`、`anchorCount`、`unitCount`、`universe`、`partition`、`anchors` | `predecessor` |
+
+### studyPlans
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `studyPlan` | `id`、`evidence`、`version`、`title`、`method`、`geometry`、`prior`、`bindings` | `registration`、`alternateRegistrations`、`criterion`、`scopes` |
+
+### classifications
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `classification` | `id`、`evidence`、`study`、`registration`、`topology`、`root`、`terminals`、`groups`、`space`、`layer`、`window` | `contractionOf`、`projectionOf`、`membershipView`、`memberColumns` |
+
+### memberSets
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `memberSet` | `id`、`evidence`、`space`、`records`、`signature` | — |
+
+### reidentifications
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `reidentification` | `id`、`evidence`、`study`、`group`、`original`、`target`、`state` | `blockers`、`olderViews`、`derivedViews`、`addedAnchors`、`model`、`common`、`onlyGroup`、`onlyOther`、`opponent` |
+
+### quartetPanels
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `quartetPanel` | `id`、`evidence`、`study`、`matrix`、`measurements`、`digest`、`x`、`z`、`y`、`d`、`windows` | — |
+
+### branchDecisions
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `branchDecision` | `id`、`evidence`、`study`、`group`、`node`、`working`、`strict`、`starting`、`priorStrict`、`sourceStrict`、`earlierDispute`、`projection`、`visible`、`opponents`、`tests`、`matched`、`native`、`decision`、`keepWorking`、`keepStrict`、`comparisons`、`extensions` | `halves` |
+
+### quartetTransitions
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `quartetTransition` | `id`、`evidence`、`study`、`basis`、`test`、`claims`、`matchedLeft`、`matchedRight`、`nativeLeft`、`nativeRight`、`loci`、`usable`、`choices`、`stable`、`switched`、`toUnresolved`、`fromUnresolved`、`unresolved`、`minimumSwitches`、`first` | `directMean`、`directMinimum` |
+
+### historyProfiles
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `historyProfile` | `id`、`evidence`、`study`、`view`、`traitCode`、`coverage`、`observed`、`unknown`、`observations`、`root`、`costGain`、`costLoss` | `classification`、`score`、`sampling`、`stateCounts`、`optima` |
+
+### formProfiles
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `formProfile` | `id`、`evidence`、`study`、`view`、`traitCode`、`coverage`、`observed`、`unknown`、`observations`、`root`、`cost`、`score`、`sampling`、`stateCounts`、`optima` | `classification` |
+
+### researchBundles
+
+| 记录类型 | 必填 | 可选 |
+|---|---|---|
+| `researchBundle` | `id`、`evidence`、`profile`、`publicRelease`、`parent`、`plans`、`registrations`、`classifications`、`content`、`closed` | — |

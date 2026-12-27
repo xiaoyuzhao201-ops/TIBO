@@ -1,8 +1,8 @@
-# TIBO Event Language · TEL 0.15.0
+# TIBO Event Language · TEL 0.16.0
 
 TEL 记录可以追溯的演化断言。读者应能区分某研究观测到什么、作者解释了什么、哪条入边可能承载这件事，以及本项目在什么条件下算出了哪些结果。分类与证据可以分别修订。
 
-当前实例（本地 `build/research/current.tel`） · 等价 JSON（本地 `build/research/current.tel.json`） · [合成实例](../../tests/fixtures/modern.tel) · [结构规范](tel.schema.json) · [0.1 档案](legacy.md) · [设计依据](../research/00-standards.md)
+[公开实证文档与查询](../../study/tel16/README.md) · [行式 TEL](../../study/tel16/public.tel.gz) · [规范 JSON](../../study/tel16/public.tel.json.gz) · 当前实例（本地 `build/research/current.tel`） · 等价 JSON（本地 `build/research/current.tel.json`） · [合成实例](../../tests/fixtures/modern.tel) · [结构规范](tel.schema.json) · [0.1 档案](legacy.md) · [设计依据](../research/00-standards.md)
 
 ## 1　读一条真实记录
 
@@ -24,7 +24,7 @@ relations r01 {"evidence":["ma.return"],"from":"e01","note":{"en":"Part of the t
 document   = header, { record }
 header     = "TEL", space, version, space, dataset, space, ID
 version    = "0.1.1" | "0.1.2" | "0.1.3" | "0.", minor, ".0"
-minor      = "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" | "10" | "11" | "12" | "13" | "14" | "15"
+minor      = "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" | "10" | "11" | "12" | "13" | "14" | "15" | "16"
 dataset    = "literature" | "synthetic"
 record     = collection, space, ID, space, JSON-object-without-id
 ID         = /[a-z][a-z0-9._-]{1,79}/
@@ -32,13 +32,13 @@ collection = 本版本下列集合之一的准确字段名
 ```
 
 - 文本采用 UTF-8，可读 BOM 和 gzip。上面各行用 LF 或 CRLF 分隔，末行可无换行。跳过空行及首个非空白字符为 `#` 的整行。分隔字段用空白，写出时用单空格。禁止行尾注释。正文 JSON 可在字符串中使用转义换行。允许前向引用，文件末尾统一校验。重复字段、未知字段、未知版本、非有限数和孤立代理码无效。
-- JSON 顶层包含 `tel`、`dataset`、`release` 和每一个规定的集合数组。行式的 ID 回填到相应对象的 `id`。数组保持输入相对顺序。`sources evidence taxa trees nodes` 五个集合至少各一项，其他集合显式允许为空。文本行式省略的集合读成空数组。编码时按版本集合顺序输出。注释和排版不属于语义。
+- JSON 顶层包含 `tel`、`dataset`、`release` 和每一个规定的集合数组。行式的 ID 回填到相应对象的 `id`。数组保持输入相对顺序。各版都要求 `sources` 与 `evidence` 至少各一项。0.15 及以前还要求 `taxa`、`trees`、`nodes` 各有记录。0.16 可以让这三者同时为空，此时须提供闭合的 `researchBundles` 及所需研究记录。文本行式省略的集合读成空数组。编码时按版本集合顺序输出。注释和排版不属于语义。
 - 项目规范 JSON 使用 Python 有限整数及浮点数序列化，键排序、紧凑分隔符、直接 UTF-8 字符、禁止 NaN。规范字节串用于检查内容与复用存储，未宣称跨语言 JCS 兼容。一个文档内所有 ID 全局唯一。外部数据文件内的原编号另按 genealogy、study 和 release 限定。
 - 同一差分可以描述不同发生。同一发生可以由不同文献、粒度和定位表达。描述相合只能支持候选对应。事件 ID 不由名称、坐标、表型、推定年代或树边编号导出。同一发布号只能对应一份内容。研究史按 release 累积，生物学时间另有明确单位和模型。
 
 ## 3　完整类型表
 
-现行版有 32 个集合。可以按集合查[记录类型、必填和可选字段](type-index.md)。每项的必填、可选字段及枚举见[机器规范](tel.schema.json)。带标签的叙述字段通常有 `zh` 与 `en` 两个非空字符串，学名和原始引文定位另存。
+现行版有 44 个集合。可以按集合查[记录类型、必填和可选字段](type-index.md)。每项的必填、可选字段及枚举见[机器规范](tel.schema.json)。带标签的叙述字段通常有 `zh` 与 `en` 两个非空字符串，学名和原始引文定位另存。
 
 | 集合 | 表达对象 | 必须维持的区别 |
 |---|---|---|
@@ -58,6 +58,13 @@ collection = 本版本下列集合之一的准确字段名
 | `extensions` | 全登记补入、相容条件、组内安排和跨单位共同边证明 | 单研究的同一落点与多个来源的原树共同位置分开。更强条件须附额外证据 |
 | `assemblies` | 多研究共同拟合、不同起点和计分下的终点与分组 | 同分位置不等于新分支，单叶不能改善不保证全树最优。此字段记录补位试验，与基因组组装登记号分开 |
 | `spectra` | 一组树上性状转变的可取值、并列和代价断点 | 每种相容二叉细化各求最优，不按性状代价挑树。未知允许任意状态，缺测不记为 0 |
+| `evidenceFiles`、`studyPlans` | 有角色、主键和内容摘要的资源，带上游依赖的研究方案 | 一个研究可以消费多个附件，同一附件只能按登记的角色使用 |
+| `registrations`、`classifications` | 登记政策、材料全集、锚点、分类视图与收缩或投影关系 | 同名、同一材料、同一单位、同一成员集合与同一分支分别判定 |
+| `memberSets`、`reidentifications` | 完整成员集及在另一套登记中的重认结果 | 标出切开登记单位、交叉、相容或精确重认。相容不保证实际显示 |
+| `quartetPanels`、`branchDecisions` | 有序比较、不同可见范围、分支对手与判读 | 条件改变后每道问题保留各自分母、未解和缺区。工作层与严格层分别核定 |
+| `quartetTransitions` | 同一位点同四份材料的配对改向 | 两边的边际多数不能给出直接改向的组合数 |
+| `historyProfiles`、`formProfiles` | 特定树、覆盖、代价和根约束下的二态及多态重建 | 保存全部并列结果。没有观测时不能把代价零解释成从未发生转变 |
+| `researchBundles` | 研究文档的版本边界与闭合声明 | 固定父版、登记、研究方案、分类与新增集合的有序摘要 |
 
 实际资料的 `sources` 使用 HTTPS 定位，项目自身衍生数据可用与 locator 一致且有上游依赖的 `urn:tibo:`。合成资料只用 `urn:synthetic:`。证据区分观察、计算、解释、综合与元数据，分别注明摘录方式和审核状态。支持、反对、未定和背景有各自的 `stance`。引用不默认支持整项历史。只持反对意见时，保留相反论点和证据，不能单靠反对材料建立肯定关系。
 
@@ -102,6 +109,12 @@ L0 为基础差分，L1 为基因与基因组结构，L2 为分子功能与调�
 * `spectrum.g10` 采用 `profile-transition-1`。它指向 `assembly.g10`、取样范围、原对照、焦点分支、三个性状矩阵和转变模型。九个试验分别保存各自的编码、根状态、最优集合、代价比和四状态记录。次数用有序对「转入／转出」表达，保留同分解和未解分叉。见[检查实现](../../tibo/spectrum_science.py)和海草结果（本地 `docs/research/133-marine-results.md`）。
 
 研究补编 G20–G22 暂作独立的逐表复核与导出。它不改变第 20 个资料版的输入、单位、树或事件位置。查询 `jointfit` 与 `python -m tibo.atlas --view joint` 时，先核对所用登记版。
+
+### 0.16 的研究记录
+
+[公开资料 p20261227.1](../../study/tel16/README.md) 可脱离本地历史馆藏查阅。用 `python -m tibo.ledger i10-n01423 --members --sources` 定位分支、成员和来源。用 `python -m tibo.ledger --check` 从全部 211 个登记附件复算公开声明，并逐项核对两种编码。公开文档可以只使用外置分类，避免用无关小树占位。新合成测试见 [study16.tel](../../tests/fixtures/study16.tel)。
+
+[研究语义检查](../../tibo/study_validation.py)负责文档内部的跨表约束。[资源检查](../../tibo/study_release.py)对已登记的资料版额外核对文件摘要、主键、成员、父边与判读结果。任意通过结构验证的外来文档不能指定下载、执行或读盘位置。旧数据迁移只增加空集合，加入真实研究需要明确附件与独立的新资料版。旧版迁移与首个公开资料的复核条件见[设计记录](../decisions/0004-tel-registration.md)。
 
 ## 7　外部表和兼容
 

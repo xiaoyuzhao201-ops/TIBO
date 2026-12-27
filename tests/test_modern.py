@@ -174,7 +174,7 @@ class Current(unittest.TestCase):
         self.assertEqual(len({r["subject"] for r in self.d["temporal"]}),193)
 
     def test_current_g7_representations(self):
-        self.assertEqual(self.d["tel"],"0.15.0")
+        self.assertEqual(self.d["tel"],"0.16.0")
         self.assertEqual(item(self.d,"genealogies","gen.balanced")["nodeCount"],32604)
         self.assertEqual(item(self.d,"matrices","matrix.balanced")["sourceMatrix"],"matrix.kew4")
         self.assertIn("ev.g7.order",item(self.d,"hypotheses","hyp.joint.tbc95a9aab559872f7e2dc3")["contrary"])

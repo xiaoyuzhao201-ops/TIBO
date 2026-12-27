@@ -6,6 +6,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from tibo import ROOT,VERSION
+from tibo.study_schema import KINDS
 from tibo.locus_science import parse_tree
 from tibo.notation import read_document,encode,decode
 from tibo.panel_science import archived
@@ -87,7 +88,8 @@ class PanelTEL(unittest.TestCase):
 
     def test_upgrade(self):
         old=read_document(FIX/"loci.tel")
-        self.assertEqual(upgrade(old,"test.u6"),{**old,"release":"test.u6","tel":VERSION,"inferences":[],"extensions":[],"assemblies":[],"spectra":[]})
+        self.assertEqual(upgrade(old,"test.u6"),{**old,"release":"test.u6","tel":VERSION,"inferences":[],"extensions":[],"assemblies":[],"spectra":[],
+                          **{key:[] for key in KINDS}})
         self.doc["tel"]="0.5.0"
         with self.assertRaises(ValueError):
             validate(self.doc)

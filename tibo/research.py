@@ -10,7 +10,7 @@ from .extended import run_model
 from .validate import read, validate, require
 from .graph import Tree
 
-RELEASE="r20261226.20"
+RELEASE="r20261227.21"
 
 
 def upgrade(doc,release):
@@ -315,6 +315,8 @@ def assemble_current():
     add_plastome(doc,citation,evidence)
     from .janssens import add as add_forest
     add_forest(doc,citation,evidence)
+    from .study_release import attach
+    attach(doc)
     return validate(doc)
 
 
@@ -402,7 +404,13 @@ def linked(doc, base=ROOT):
 
 
 def verify_resources(doc, base=ROOT):
+    from .study_release import LOCAL, PUBLIC, verify_resources as check_studies
+    study_counts={}
+    if doc["release"]==PUBLIC:
+        return check_studies(doc,base)
     cache,matrices=linked(doc,base)
+    if doc.get("researchBundles") or doc["release"]==LOCAL:
+        study_counts=check_studies(doc,base)
     from .fieldwork import execute
     from .joint_resources import families
     from .joint_science import check_result
@@ -410,7 +418,7 @@ def verify_resources(doc, base=ROOT):
     for model in doc.get("reconstructions",()):
         if model["id"] in cases:
             result=cases[model["id"]].compute(model)
-            if doc["release"]==RELEASE and doc["dataset"]=="literature":
+            if doc["release"] in (RELEASE,"r20261226.20") and doc["dataset"]=="literature":
                 check_result(result)
         if "matrix" in model:
             execute(model,matrices[model["matrix"]])
@@ -418,4 +426,4 @@ def verify_resources(doc, base=ROOT):
     ensemble_counts=check_ensembles(doc,cache,Path(base).resolve())
     from .fit_validation import verify_fits
     ensemble_counts.update(verify_fits(doc,cache,Path(base).resolve()))
-    return {**ensemble_counts,**{k:len(t.tips) for k,(t,_) in cache.items()},**{k:len(m.records) for k,m in matrices.items()}}
+    return {**study_counts,**ensemble_counts,**{k:len(t.tips) for k,(t,_) in cache.items()},**{k:len(m.records) for k,m in matrices.items()}}

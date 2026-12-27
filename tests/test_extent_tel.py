@@ -6,6 +6,7 @@ import shutil
 import unittest
 
 from tibo import ROOT, VERSION
+from tibo.study_schema import KINDS
 from tibo.extended import run_model
 from tibo.notation import decode,encode,read_document
 from tibo.research import upgrade,verify_resources
@@ -26,7 +27,8 @@ class ExtentTEL(unittest.TestCase):
         for old in (6,7,8):
             d=read_document(ROOT/f"data/history/r20261226.{old}.tel.json.gz")
             u=upgrade(d,"upgrade.04")
-            self.assertEqual(u,{**d,"release":"upgrade.04","tel":VERSION,"extents":[],"ensembles":[],"inferences":[],"extensions":[],"assemblies":[],"spectra":[]})
+            self.assertEqual(u,{**d,"release":"upgrade.04","tel":VERSION,"extents":[],"ensembles":[],"inferences":[],"extensions":[],"assemblies":[],"spectra":[],
+                              **{key:[] for key in KINDS}})
             self.assertEqual(d,decode(encode(d)))
         self.d["tel"]="0.3.0"
         with self.assertRaises(ValueError):

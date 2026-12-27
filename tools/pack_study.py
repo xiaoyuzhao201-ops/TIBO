@@ -38,7 +38,7 @@ def main():
     p.add_argument("out", type=Path)
     args = p.parse_args()
     name = args.manifest.stem
-    ensure(re.fullmatch(r"TIBO-G[0-9]+-[a-z-]+", name), "incorrect bundle name")
+    ensure(re.fullmatch(r"TIBO-(?:G|TEL)[0-9]+-[a-z-]+", name), "incorrect bundle name")
     pack(selected(args.manifest), args.out, name)
 
 

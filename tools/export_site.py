@@ -427,7 +427,8 @@ def main():
         return
     joint(out)
     trees(out)
-    tel = json.loads(Path("build/research/current.tel.json").read_text(encoding="utf-8"))
+    # The original article views are an immutable 0.15.0 edition.
+    tel = json.loads(gzip.decompress(Path("data/history/r20261226.20.tel.json.gz").read_bytes()))
     tel_examples(out, tel)
     catalog(out, tel)
     checks = []

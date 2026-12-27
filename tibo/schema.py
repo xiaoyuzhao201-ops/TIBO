@@ -1,6 +1,7 @@
 """Human-maintainable source for the published Draft 2020-12 schema."""
 from . import VERSION
 from .change_model import CHANGE_EXTRA
+from .study_schema import KINDS as RESEARCH, declare as study_types
 
 
 def record(required, optional=None):
@@ -329,12 +330,16 @@ TYPES.update({
          "files":record({k:ARTIFACT for k in ("single","certificate","offshoots","example","projected",
                         "relaxed","sides","support","counts","paired","pairsSummary")})}),
 })
-COLLECTIONS={**V14,"assemblies":"assembly","spectra":"spectrum"}
+V15={**V14,"assemblies":"assembly","spectra":"spectrum"}
+TYPES.update(study_types())
+COLLECTIONS={**V15,**RESEARCH}
 
 
 def collections_for(version):
     if version==VERSION:
         return COLLECTIONS
+    if version=="0.15.0":
+        return V15
     if version=="0.14.0":
         return V14
     if version=="0.13.0":
@@ -367,12 +372,20 @@ def collections_for(version):
 
 
 def layout(v):
+    if v==VERSION:
+        root=record({"tel":{"const":v},"release":ID,"dataset":enum("synthetic literature"),
+             **{k:array(ref(t),1 if k in ("sources","evidence") else 0)
+                for k,t in collections_for(v).items()}})
+        old=("taxa","trees","nodes")
+        root["anyOf"]=[{"properties":{k:{"minItems":1} for k in old}},
+                       {"properties":{**{k:{"maxItems":0} for k in old},"researchBundles":{"minItems":1}}}]
+        return root
     return record({"tel":{"const":v},"release":ID,"dataset":enum("synthetic literature"),
         **{k:array(ref(t),1 if k in ("sources","evidence","trees","nodes","taxa") else 0)
            for k,t in collections_for(v).items()}})
 
 
-VERSIONS=("0.1.1","0.1.2","0.1.3","0.2.0","0.3.0","0.4.0","0.5.0","0.6.0","0.7.0","0.8.0","0.9.0","0.10.0","0.11.0","0.12.0","0.13.0","0.14.0",VERSION)
+VERSIONS=("0.1.1","0.1.2","0.1.3","0.2.0","0.3.0","0.4.0","0.5.0","0.6.0","0.7.0","0.8.0","0.9.0","0.10.0","0.11.0","0.12.0","0.13.0","0.14.0","0.15.0",VERSION)
 SCHEMA={"$schema":"https://json-schema.org/draft/2020-12/schema","title":"TEL "+VERSION,
         "$defs":TYPES,"type":"object","required":["tel"],"properties":{"tel":{"enum":list(VERSIONS)}},
         "allOf":[{"if":{"properties":{"tel":{"const":v}}},"then":layout(v)} for v in VERSIONS]}

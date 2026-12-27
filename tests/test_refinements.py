@@ -96,7 +96,8 @@ class Resolutions(unittest.TestCase):
     def test_migration_from_frozen_02(self):
         old=read_document(ROOT/"data/history/r20261226.6.tel.json.gz")
         new=upgrade(old,"upgraded.03")
-        self.assertEqual(new,{**old,"tel":"0.15.0","extents":[],"ensembles":[],"inferences":[],"extensions":[],"assemblies":[],"spectra":[],"release":"upgraded.03"})
+        from tibo.study_schema import KINDS
+        self.assertEqual(new,{**old,**{key:[] for key in KINDS},"tel":"0.16.0","extents":[],"ensembles":[],"inferences":[],"extensions":[],"assemblies":[],"spectra":[],"release":"upgraded.03"})
         self.assertEqual(decode(encode(new)),new)
         self.assertEqual(old["tel"],"0.2.0")
         measured=next(r for r in old["reconstructions"] if r.get("matrix") and r["method"]=="sankoff")

@@ -6,7 +6,7 @@
 
 TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追到材料和证据的无等级分类。学名、科和目用于索引与事后检验。遇到与已发表系统树不同的分组，可以直接比较两种解释涉及的材料，并保留不确定性。
 
-[G34 同四叶改向](study/g34/README.md) · [G33 跨版分类](study/g33/README.md) · [G32 换样检验](study/g32/README.md) · [G31 观测范围](study/g31/README.md) · [G30 无患子科](study/g30/README.md) · [G29 海生转变](study/g29/README.md) · [G28 跨树成员](study/g28/README.md) · [G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
+[TEL 0.16 公开实证资料](study/tel16/README.md) · [G34 同四叶改向](study/g34/README.md) · [G33 跨版分类](study/g33/README.md) · [G32 换样检验](study/g32/README.md) · [G31 观测范围](study/g31/README.md) · [G30 无患子科](study/g30/README.md) · [G29 海生转变](study/g29/README.md) · [G28 跨树成员](study/g28/README.md) · [G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.16.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
 
 ## 从一份材料开始
 
@@ -77,11 +77,19 @@ python3 -IB tools/g23_controls.py
 
 TEL 把遗传变化、文献描述、观测、树上位置和模型解释分开。高层事件可以引用子事件与竞争假说。没有证据的因果边、序列和年代保持空缺。
 
-以下步骤使用标明为 synthetic 的合成测试文件，供练习语义校验和版本存储。建议 CPython 3.14。
+[TEL 0.16.0 公开资料](study/tel16/README.md)把 18 项研究、82 个分类视图和 11,764 条分支判断接到同一套记录中。可以直接从分支查到对手、成员和判断条件，也可以查单个位点的同四叶改向。以下命令在仓库根目录运行，建议 CPython 3.14。
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m tibo.ledger i10-n01423 --members --sources
+.venv/bin/python -m tibo.ledger g33-e951c44c1b2590d269b8 --gene 5271
+.venv/bin/python -m tibo.ledger --check
+```
+
+下列合成例子用于练习语义校验与版本存储。
+
+```sh
 .venv/bin/python -m tibo validate tests/fixtures/modern.tel
 .venv/bin/python -m tibo --db demo.sqlite ingest tests/fixtures/modern.tel
 .venv/bin/python -m unittest discover -s tests -p 'test_database.py'

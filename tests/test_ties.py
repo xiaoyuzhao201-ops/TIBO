@@ -6,6 +6,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from tibo import ROOT
+from tibo.study_schema import KINDS
 from tibo.notation import read_document,encode,decode
 from tibo.research import verify_resources,upgrade
 from tibo.store import connect,export,ingest,trace
@@ -43,7 +44,8 @@ class TiedFits(unittest.TestCase):
         legacy=read_document(FIX/"fit.tel")
         legacy["tel"]="0.9.0"
         upgraded=upgrade(legacy,"upgraded.09")
-        self.assertEqual(upgraded,{**legacy,"tel":upgraded["tel"],"extensions":[],"release":"upgraded.09","assemblies":[],"spectra":[]})
+        self.assertEqual(upgraded,{**legacy,"tel":upgraded["tel"],"extensions":[],"release":"upgraded.09","assemblies":[],"spectra":[],
+                          **{key:[] for key in KINDS}})
         self.assertEqual(verify_resources(upgraded)["test.fit"],4)
 
     def test_screen_drops_tied_partition(self):

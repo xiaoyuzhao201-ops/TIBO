@@ -156,6 +156,13 @@ def publish_science(out,dbpath,c):
         inputs={p.relative_to(ROOT).as_posix():check_file(p) for p in sorted(DATA.rglob("*"))
                 if p.is_file() and not p.name.startswith(".") and p.suffix in (".tsv",".gz",".json",".psv",".nwk",".txt")},
         outputs=files)
+    if doc.get("researchBundles"):
+        from .study_release import FOLDER, JSON_FILE, LINES_FILE, stats
+        from .study_files import INVENTORY
+        report["studies"]=stats(doc)
+        for key in [INVENTORY,*(FOLDER+"/"+f for f in (JSON_FILE,LINES_FILE,"manifest.json")),
+                    *(f["file"] for f in doc["evidenceFiles"])]:
+            report["inputs"][key]=check_file(ROOT/key)
     write(out/"manifest.json",pretty(report))
     return report
 

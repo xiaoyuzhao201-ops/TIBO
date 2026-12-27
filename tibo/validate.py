@@ -4,7 +4,7 @@ import json
 import math
 from urllib.parse import urlparse
 
-from jsonschema import Draft202012Validator
+from jsonschema import Draft202012Validator, validators
 from .graph import Tree
 from . import MODERN
 from .change_model import validate_change
@@ -55,6 +55,10 @@ def links(kind, obj, version=None):
     }
     if version in MODERN:
         from .extended import TARGETS
+        from .study_schema import KINDS, TARGETS as STUDY_TARGETS, references
+        if kind in KINDS:
+            specs[kind]=dict(STUDY_TARGETS.get(kind,{}))
+            yield from references(kind,obj)
         specs.setdefault(kind,{}).update(TARGETS.get(kind,{}))
         if kind=="changes":
             if "destination" in obj:
@@ -150,8 +154,21 @@ def check_tree_times(tree):
         latest[key] = upper
 
 
+def unique_items(validator, enabled, value, schema):
+    # JSON Schema compares unhashable objects pairwise. A distinct string ID
+    # on each object is a sufficient certificate of unequal JSON objects.
+    if enabled and isinstance(value,list) and len(value)>1:
+        if all(isinstance(x,dict) and isinstance(x.get("id"),str) for x in value):
+            if len({x["id"] for x in value}) == len(value):
+                return
+    yield from Draft202012Validator.VALIDATORS["uniqueItems"](validator,enabled,value,schema)
+
+
+_VALIDATOR = validators.extend(Draft202012Validator,{"uniqueItems":unique_items})(SCHEMA)
+
+
 def validate(doc):
-    problem = next(Draft202012Validator(SCHEMA).iter_errors(doc), None)
+    problem = next(_VALIDATOR.iter_errors(doc), None)
     if problem:
         raise ValueError(f"{problem.json_path}: {problem.message[:280]}")
     canonical(doc).encode("utf-8")  # also reject overflowed exponents and lone surrogates
@@ -324,4 +341,7 @@ def validate(doc):
     if doc["tel"] in MODERN:
         from .extended import check
         check(doc, idx, kinds, trees)
+        if "researchBundles" in doc:
+            from .study_validation import check_studies
+            check_studies(doc,idx)
     return doc

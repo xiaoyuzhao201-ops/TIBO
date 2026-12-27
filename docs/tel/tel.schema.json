@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "TEL 0.15.0",
+  "title": "TEL 0.16.0",
   "$defs": {
     "citation": {
       "type": "object",
@@ -8975,6 +8975,2084 @@
         "assumptions",
         "files"
       ]
+    },
+    "evidenceFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "file": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "media": {
+          "enum": [
+            "tsv",
+            "json",
+            "jsonl",
+            "newick",
+            "markdown"
+          ]
+        },
+        "compression": {
+          "enum": [
+            "plain",
+            "gzip"
+          ]
+        },
+        "digestOf": {
+          "const": "uncompressed_bytes"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "maxLength": 64
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "columns": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "rowCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "file",
+        "media",
+        "compression",
+        "digestOf",
+        "digest",
+        "bytes"
+      ]
+    },
+    "registration": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "policy": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "table": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "unitColumn": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "reference": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "recordCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "anchorCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "unitCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "universe": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "maxLength": 64
+        },
+        "partition": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "maxLength": 64
+        },
+        "anchors": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "maxLength": 64
+        },
+        "predecessor": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "policy",
+        "table",
+        "unitColumn",
+        "reference",
+        "recordCount",
+        "anchorCount",
+        "unitCount",
+        "universe",
+        "partition",
+        "anchors"
+      ]
+    },
+    "studyPlan": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "version": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "title": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "method": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "geometry": {
+          "enum": [
+            "anchor_fit",
+            "registration",
+            "original_sides",
+            "intersections",
+            "exterior",
+            "extension",
+            "joint_members",
+            "histories",
+            "replacement",
+            "matched_change"
+          ]
+        },
+        "prior": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "bindings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "role": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              },
+              "file": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              }
+            },
+            "required": [
+              "role",
+              "file"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "registration": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "alternateRegistrations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "criterion": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "weight": {
+              "enum": [
+                "equal_loci",
+                "equal_rows"
+              ]
+            },
+            "denominator": {
+              "const": "include_unresolved"
+            },
+            "coverage": {
+              "const": "observed_all_four"
+            },
+            "minimum": {
+              "const": 2
+            },
+            "majority": {
+              "const": "strict_after_any_one_omission"
+            },
+            "partition": {
+              "enum": [
+                "alternate_original_order",
+                "not_reported"
+              ]
+            }
+          },
+          "required": [
+            "weight",
+            "denominator",
+            "coverage",
+            "minimum",
+            "majority",
+            "partition"
+          ]
+        },
+        "scopes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "version",
+        "title",
+        "method",
+        "geometry",
+        "prior",
+        "bindings"
+      ]
+    },
+    "classification": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "study": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "registration": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "topology": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "root": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "terminals": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "groups": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "space": {
+          "enum": [
+            "anchors",
+            "units"
+          ]
+        },
+        "layer": {
+          "enum": [
+            "working",
+            "strict",
+            "replicated",
+            "challenged",
+            "historical"
+          ]
+        },
+        "window": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "contractionOf": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "projectionOf": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "membershipView": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "memberColumns": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "study",
+        "registration",
+        "topology",
+        "root",
+        "terminals",
+        "groups",
+        "space",
+        "layer",
+        "window"
+      ]
+    },
+    "memberSet": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "space": {
+          "enum": [
+            "anchors",
+            "records"
+          ]
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "signature": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "maxLength": 64
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "space",
+        "records",
+        "signature"
+      ]
+    },
+    "reidentification": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "study": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "group": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "original": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "state": {
+          "enum": [
+            "split",
+            "exact",
+            "compatible",
+            "crossing"
+          ]
+        },
+        "blockers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "unit": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              },
+              "inside": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                  "not": {
+                    "pattern": "[^a-z0-9._-]"
+                  }
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "outside": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                  "not": {
+                    "pattern": "[^a-z0-9._-]"
+                  }
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            },
+            "required": [
+              "unit",
+              "inside",
+              "outside"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "olderViews": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "derivedViews": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "addedAnchors": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "model": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "common": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "onlyGroup": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "onlyOther": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "opponent": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "study",
+        "group",
+        "original",
+        "target",
+        "state"
+      ]
+    },
+    "quartetPanel": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "study": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "matrix": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "measurements": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "maxLength": 64
+        },
+        "x": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "z": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "d": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "windows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "side": {
+                "enum": [
+                  "left",
+                  "right"
+                ]
+              },
+              "window": {
+                "enum": [
+                  "M",
+                  "S",
+                  "N",
+                  "E"
+                ]
+              },
+              "usable": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "direction": {
+                "enum": [
+                  "xz",
+                  "xy",
+                  "yz",
+                  "missing",
+                  "single",
+                  "mixed"
+                ]
+              },
+              "even": {
+                "enum": [
+                  "xz",
+                  "xy",
+                  "yz",
+                  "missing",
+                  "single",
+                  "mixed"
+                ]
+              },
+              "odd": {
+                "enum": [
+                  "xz",
+                  "xy",
+                  "yz",
+                  "missing",
+                  "single",
+                  "mixed"
+                ]
+              },
+              "nEven": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "nOdd": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "side",
+              "window",
+              "usable",
+              "direction",
+              "even",
+              "odd",
+              "nEven",
+              "nOdd"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 8
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "study",
+        "matrix",
+        "measurements",
+        "digest",
+        "x",
+        "z",
+        "y",
+        "d",
+        "windows"
+      ]
+    },
+    "branchDecision": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "study": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "group": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "node": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "working": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "strict": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "starting": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "priorStrict": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "sourceStrict": {
+          "type": "boolean"
+        },
+        "earlierDispute": {
+          "type": "boolean"
+        },
+        "projection": {
+          "enum": [
+            "universe",
+            "empty",
+            "singleton",
+            "displayed",
+            "compatible",
+            "crossing"
+          ]
+        },
+        "visible": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "opponents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tests": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "matched": {
+          "enum": [
+            "supports",
+            "insufficient",
+            "counter",
+            "not_tested"
+          ]
+        },
+        "native": {
+          "enum": [
+            "supports",
+            "insufficient",
+            "counter",
+            "not_tested"
+          ]
+        },
+        "decision": {
+          "enum": [
+            "supports",
+            "insufficient",
+            "counter",
+            "not_tested"
+          ]
+        },
+        "keepWorking": {
+          "type": "boolean"
+        },
+        "keepStrict": {
+          "type": "boolean"
+        },
+        "comparisons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "candidate": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "opponent": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "branches": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "leftAncestor": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "rightAncestor": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "base": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              },
+              "nearLeft": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              },
+              "nearRight": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              },
+              "common": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              }
+            },
+            "required": [
+              "candidate",
+              "opponent",
+              "branches",
+              "leftAncestor",
+              "rightAncestor",
+              "base",
+              "nearLeft",
+              "nearRight"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "extensions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "layer": {
+                "enum": [
+                  "working",
+                  "strict"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "one",
+                  "many",
+                  "none"
+                ]
+              },
+              "ways": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)$",
+                "not": {
+                  "pattern": "[^0-9]"
+                }
+              },
+              "unique": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              },
+              "low": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              },
+              "high": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              },
+              "conflict": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "proof": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              },
+              "hops": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "conflictingTarget": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "sharedUnit": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+                "not": {
+                  "pattern": "[^a-z0-9._-]"
+                }
+              }
+            },
+            "required": [
+              "layer",
+              "status",
+              "ways"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "halves": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "study",
+        "group",
+        "node",
+        "working",
+        "strict",
+        "starting",
+        "priorStrict",
+        "sourceStrict",
+        "earlierDispute",
+        "projection",
+        "visible",
+        "opponents",
+        "tests",
+        "matched",
+        "native",
+        "decision",
+        "keepWorking",
+        "keepStrict",
+        "comparisons",
+        "extensions"
+      ]
+    },
+    "quartetTransition": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "study": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "basis": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "test": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "matchedLeft": {
+          "enum": [
+            "xz",
+            "xy",
+            "yz",
+            "missing",
+            "single",
+            "mixed"
+          ]
+        },
+        "matchedRight": {
+          "enum": [
+            "xz",
+            "xy",
+            "yz",
+            "missing",
+            "single",
+            "mixed"
+          ]
+        },
+        "nativeLeft": {
+          "enum": [
+            "xz",
+            "xy",
+            "yz",
+            "missing",
+            "single",
+            "mixed"
+          ]
+        },
+        "nativeRight": {
+          "enum": [
+            "xz",
+            "xy",
+            "yz",
+            "missing",
+            "single",
+            "mixed"
+          ]
+        },
+        "loci": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "usable": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "choices": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "stable": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "switched": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "toUnresolved": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fromUnresolved": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unresolved": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "minimumSwitches": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "first": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "locus": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "z": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "d": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "left": {
+              "enum": [
+                "xz",
+                "xy",
+                "yz"
+              ]
+            },
+            "right": {
+              "enum": [
+                "xz",
+                "xy",
+                "yz"
+              ]
+            },
+            "leftTree": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "rightTree": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "runs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "uniqueItems": true,
+              "minItems": 4
+            }
+          },
+          "required": [
+            "locus",
+            "x",
+            "z",
+            "y",
+            "d",
+            "left",
+            "right",
+            "leftTree",
+            "rightTree",
+            "runs"
+          ]
+        },
+        "directMean": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "numerator": {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)$",
+              "not": {
+                "pattern": "[^0-9]"
+              }
+            },
+            "denominator": {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)$",
+              "not": {
+                "pattern": "[^0-9]"
+              }
+            }
+          },
+          "required": [
+            "numerator",
+            "denominator"
+          ]
+        },
+        "directMinimum": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "numerator": {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)$",
+              "not": {
+                "pattern": "[^0-9]"
+              }
+            },
+            "denominator": {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)$",
+              "not": {
+                "pattern": "[^0-9]"
+              }
+            }
+          },
+          "required": [
+            "numerator",
+            "denominator"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "study",
+        "basis",
+        "test",
+        "claims",
+        "matchedLeft",
+        "matchedRight",
+        "nativeLeft",
+        "nativeRight",
+        "loci",
+        "usable",
+        "choices",
+        "stable",
+        "switched",
+        "toUnresolved",
+        "fromUnresolved",
+        "unresolved",
+        "minimumSwitches",
+        "first"
+      ]
+    },
+    "historyProfile": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "study": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "view": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "traitCode": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "coverage": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "observed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unknown": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "observations": {
+          "enum": [
+            "observed",
+            "no_observations"
+          ]
+        },
+        "root": {
+          "enum": [
+            "0",
+            "1",
+            "free"
+          ]
+        },
+        "costGain": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "costLoss": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "classification": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "score": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sampling": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "published",
+                "locus_fit",
+                "anchor",
+                "historical",
+                "one_history",
+                "unique",
+                "minimal_witness"
+              ]
+            },
+            "policy": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+              "not": {
+                "pattern": "[^a-z0-9._-]"
+              }
+            },
+            "linked": {
+              "type": "boolean"
+            },
+            "full": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "units": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "records": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "coding": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "material": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+              "not": {
+                "pattern": "[^a-z0-9._-]"
+              }
+            },
+            "mrca": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "outside": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "boundary": {
+              "enum": [
+                "exact",
+                "compatible",
+                "crossing"
+              ]
+            },
+            "topology": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$",
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "kind",
+            "policy",
+            "linked",
+            "full",
+            "units",
+            "records",
+            "coding",
+            "material",
+            "mrca",
+            "outside",
+            "boundary",
+            "topology"
+          ]
+        },
+        "stateCounts": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "0": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "1": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "0",
+            "1"
+          ]
+        },
+        "optima": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "root": {
+                "enum": [
+                  "0",
+                  "1"
+                ]
+              },
+              "gains": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "losses": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "root",
+              "gains",
+              "losses"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "study",
+        "view",
+        "traitCode",
+        "coverage",
+        "observed",
+        "unknown",
+        "observations",
+        "root",
+        "costGain",
+        "costLoss"
+      ]
+    },
+    "formProfile": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "study": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "view": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "traitCode": {
+          "const": "author_form"
+        },
+        "coverage": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "observed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unknown": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "observations": {
+          "enum": [
+            "observed",
+            "no_observations"
+          ]
+        },
+        "root": {
+          "enum": [
+            "0",
+            "1",
+            "free"
+          ]
+        },
+        "cost": {
+          "enum": [
+            "equal",
+            "ordered"
+          ]
+        },
+        "score": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sampling": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "published",
+                "locus_fit",
+                "anchor",
+                "historical",
+                "one_history",
+                "unique",
+                "minimal_witness"
+              ]
+            },
+            "policy": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+              "not": {
+                "pattern": "[^a-z0-9._-]"
+              }
+            },
+            "linked": {
+              "type": "boolean"
+            },
+            "full": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "units": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "records": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "coding": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "material": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+              "not": {
+                "pattern": "[^a-z0-9._-]"
+              }
+            },
+            "mrca": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "outside": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "boundary": {
+              "enum": [
+                "exact",
+                "compatible",
+                "crossing"
+              ]
+            },
+            "topology": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$",
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "kind",
+            "policy",
+            "linked",
+            "full",
+            "units",
+            "records",
+            "coding",
+            "material",
+            "mrca",
+            "outside",
+            "boundary",
+            "topology"
+          ]
+        },
+        "stateCounts": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "0": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "1": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "2": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "3": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        "optima": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "root": {
+                "enum": [
+                  "0",
+                  "1",
+                  "2",
+                  "3"
+                ]
+              },
+              "fromLand": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "fromEmergent": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "fromSubmerged": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "exits": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "root",
+              "fromLand",
+              "fromEmergent",
+              "fromSubmerged",
+              "exits"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "classification": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "study",
+        "view",
+        "traitCode",
+        "coverage",
+        "observed",
+        "unknown",
+        "observations",
+        "root",
+        "cost",
+        "score",
+        "sampling",
+        "stateCounts",
+        "optima"
+      ]
+    },
+    "researchBundle": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "profile": {
+          "const": "linked-studies-1"
+        },
+        "publicRelease": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+          "not": {
+            "pattern": "[^a-z0-9._-]"
+          }
+        },
+        "parent": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "release": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+              "not": {
+                "pattern": "[^a-z0-9._-]"
+              }
+            },
+            "tel": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "digest": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$",
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "release",
+            "tel",
+            "digest"
+          ]
+        },
+        "plans": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "registrations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "classifications": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "content": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "maxLength": 64
+        },
+        "closed": {
+          "const": true
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "profile",
+        "publicRelease",
+        "parent",
+        "plans",
+        "registrations",
+        "classifications",
+        "content",
+        "closed"
+      ]
     }
   },
   "type": "object",
@@ -9000,7 +11078,8 @@
         "0.12.0",
         "0.13.0",
         "0.14.0",
-        "0.15.0"
+        "0.15.0",
+        "0.16.0"
       ]
     }
   },
@@ -13574,6 +15653,469 @@
           "extensions",
           "assemblies",
           "spectra"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "tel": {
+            "const": "0.16.0"
+          }
+        }
+      },
+      "then": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "tel": {
+            "const": "0.16.0"
+          },
+          "release": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$",
+            "not": {
+              "pattern": "[^a-z0-9._-]"
+            }
+          },
+          "dataset": {
+            "enum": [
+              "synthetic",
+              "literature"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/citation"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/line08"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "taxa": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/taxon"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "trees": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/tree"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "nodes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/node"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "observations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/materialObservation"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "references": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/identifiedReference"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "changes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/detailedChange"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "events": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/event08"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "placements": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/placement"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "relations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/relation"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "metrics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/metric06"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "reticulations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/reticulation"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "traits": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/trait"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "organisms": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/organism"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "populations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/population"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "genealogies": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/genealogy10"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "lineages": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/lineage"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "states": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/biologicalState"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "homologies": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/homology"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "structures": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/structure"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "hypotheses": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/hypothesis"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "projections": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/projection"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "temporal": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/temporal"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "matrices": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/matrix10"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "reconstructions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/model10"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "extents": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/extent"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "ensembles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/panel14"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "inferences": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/fit10"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "extensions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/extension13"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "assemblies": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/assembly"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "spectra": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/spectrum"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "evidenceFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/evidenceFile"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "registrations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/registration"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "studyPlans": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/studyPlan"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "classifications": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/classification"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "memberSets": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/memberSet"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "reidentifications": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/reidentification"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "quartetPanels": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/quartetPanel"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "branchDecisions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/branchDecision"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "quartetTransitions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/quartetTransition"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "historyProfiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/historyProfile"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "formProfiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/formProfile"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          },
+          "researchBundles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/researchBundle"
+            },
+            "uniqueItems": true,
+            "minItems": 0
+          }
+        },
+        "required": [
+          "tel",
+          "release",
+          "dataset",
+          "sources",
+          "evidence",
+          "taxa",
+          "trees",
+          "nodes",
+          "observations",
+          "references",
+          "changes",
+          "events",
+          "placements",
+          "relations",
+          "metrics",
+          "reticulations",
+          "traits",
+          "organisms",
+          "populations",
+          "genealogies",
+          "lineages",
+          "states",
+          "homologies",
+          "structures",
+          "hypotheses",
+          "projections",
+          "temporal",
+          "matrices",
+          "reconstructions",
+          "extents",
+          "ensembles",
+          "inferences",
+          "extensions",
+          "assemblies",
+          "spectra",
+          "evidenceFiles",
+          "registrations",
+          "studyPlans",
+          "classifications",
+          "memberSets",
+          "reidentifications",
+          "quartetPanels",
+          "branchDecisions",
+          "quartetTransitions",
+          "historyProfiles",
+          "formProfiles",
+          "researchBundles"
+        ],
+        "anyOf": [
+          {
+            "properties": {
+              "taxa": {
+                "minItems": 1
+              },
+              "trees": {
+                "minItems": 1
+              },
+              "nodes": {
+                "minItems": 1
+              }
+            }
+          },
+          {
+            "properties": {
+              "taxa": {
+                "maxItems": 0
+              },
+              "trees": {
+                "maxItems": 0
+              },
+              "nodes": {
+                "maxItems": 0
+              },
+              "researchBundles": {
+                "minItems": 1
+              }
+            }
+          }
         ]
       }
     }

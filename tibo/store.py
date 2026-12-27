@@ -132,12 +132,27 @@ def trace(db, release, key):
             values=item.get(field,[])
             if (key in values if isinstance(values,list) else key==values):
                 owners.append((role,item["id"]))
+    if doc.get("researchBundles"):
+        from .study_schema import KINDS
+        research = {r["id"]: k for k in KINDS for r in doc[k]}
+        if key in research:
+            for name, target, collection in links(research[key], obj, doc["tel"]):
+                if collection in KINDS:
+                    owners.append((name, target))
+            if research[key] in ("memberSets","branchDecisions","evidenceFiles"):
+                for owner, role in db.execute(
+                    "SELECT subject,predicate FROM links WHERE release=? AND object=? ORDER BY subject,predicate",
+                    (release, key),
+                ):
+                    if owner in research:
+                        owners.append(("usedBy."+role, owner))
     # Each inferred or ancillary link retains its own owner. Supporting an
     # alternative hypothesis does not count as evidence for the original.
     for _,ident in owners.copy():
         related=catalog[ident]
         for field in ("changes","observations","alternatives"):
-            owners.extend((field,item) for item in related.get(field,()))
+            if isinstance(related.get(field),list):
+                owners.extend((field,item) for item in related[field])
         owners.extend(("matrix",m) for m in related.get("matrices",()))
         for field in ("lineage","matrix","extent","ensemble"):
             if field in related:

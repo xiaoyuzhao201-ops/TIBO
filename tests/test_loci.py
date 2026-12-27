@@ -6,6 +6,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from tibo import ROOT, VERSION
+from tibo.study_schema import KINDS
 from tibo.locus_science import parse_tree
 from tibo.notation import read_document, encode, decode
 from tibo.research import upgrade, verify_resources
@@ -65,7 +66,8 @@ class LociTEL(unittest.TestCase):
 
     def test_old_version_unchanged(self):
         old=read_document(ROOT/"data/history/r20261226.9.tel.json.gz")
-        self.assertEqual(upgrade(old,"upgrade.05"),{**old,"tel":VERSION,"release":"upgrade.05","ensembles":[],"inferences":[],"extensions":[],"assemblies":[],"spectra":[]})
+        self.assertEqual(upgrade(old,"upgrade.05"),{**old,"tel":VERSION,"release":"upgrade.05","ensembles":[],"inferences":[],"extensions":[],"assemblies":[],"spectra":[],
+                          **{key:[] for key in KINDS}})
         self.assertEqual(old["tel"],"0.4.0")
         self.doc["tel"]="0.4.0"
         with self.assertRaises(ValueError):

@@ -5,6 +5,7 @@ import shutil
 from tempfile import TemporaryDirectory
 import unittest
 from tibo import ROOT,VERSION
+from tibo.study_schema import KINDS
 from tibo.domain_science import interval
 from tibo.notation import decode,encode,read_document
 from tibo.research import upgrade,verify_resources
@@ -21,7 +22,8 @@ class Domains(unittest.TestCase):
     def test_schema(self):
         self.assertEqual(self.doc,decode(encode(self.doc)))
         previous=read_document(ROOT/"tests/fixtures/tied.tel")
-        self.assertEqual(upgrade(previous,"toy.up"),{**previous,"tel":VERSION,"release":"toy.up","extensions":[],"assemblies":[],"spectra":[]})
+        self.assertEqual(upgrade(previous,"toy.up"),{**previous,"tel":VERSION,"release":"toy.up","extensions":[],"assemblies":[],"spectra":[],
+                          **{key:[] for key in KINDS}})
         validate(previous)
         self.assertEqual(verify_resources(self.doc)["tree.plus"],4)
         with connect(":memory:") as db:

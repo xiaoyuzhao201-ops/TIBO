@@ -5,6 +5,7 @@ from tempfile import TemporaryDirectory
 from copy import deepcopy
 from pathlib import Path
 from tibo import ROOT,VERSION
+from tibo.study_schema import KINDS
 from tibo.notation import read_document,encode,decode
 from tibo.research import verify_resources,upgrade
 from tibo.store import connect,ingest,trace,export
@@ -33,7 +34,8 @@ class StudyAgreement(unittest.TestCase):
     def test_backward(self):
         legacy=read_document(ROOT/"tests/fixtures/domains.tel")
         new=upgrade(legacy,"new.example")
-        self.assertEqual(new,{**legacy,"tel":VERSION,"release":"new.example","assemblies":[],"spectra":[]})
+        self.assertEqual(new,{**legacy,"tel":VERSION,"release":"new.example","assemblies":[],"spectra":[],
+                          **{key:[] for key in KINDS}})
         self.assertEqual(verify_resources(legacy),verify_resources(new))
         self.doc["tel"]="0.11.0"
         with self.assertRaises(ValueError):

@@ -41,7 +41,7 @@ class Storage(unittest.TestCase):
                     backup(db,path)
             with connect(path) as db:
                 self.assertEqual(export(db,self.d["release"]),self.d)
-                self.assertEqual(db.execute("pragma user_version").fetchone()[0],4)
+                self.assertEqual(db.execute("pragma user_version").fetchone()[0],5)
 
     def test_wrong_database_left_untouched(self):
         import sqlite3
