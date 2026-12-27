@@ -4,7 +4,21 @@
 
 TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追到材料和证据的无等级分类。学名、科和目用于索引与事后检验。遇到与已发表系统树不同的分组，可以直接比较两种解释涉及的材料，并保留不确定性。
 
-[本轮比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
+[G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
+
+## 按遗传证据检查竞争分支
+
+[G23 工作树](study/g23/results/working.nwk)覆盖 20,475 份 Kew 取样，保留 11,849 个非根分支。其中 208 个与其他发表树交叉。[更严格的复核](study/g23/results/challenged.nwk)要求原四侧有跨研究位点支持，遇到交叉时所有直接比较也须支持。通过该层条件的 2,833 个分支中仍有 31 个存在发表树异议。
+
+在项目根目录复算三棵公开树和对照结果，或逐条查看实测分支。以下命令仅需 Python 标准库。
+
+```sh
+python3 -m tibo.challenge --verify
+python3 -m tibo.challenge i10-n01283
+python3 -IB tools/g23_controls.py
+```
+
+[比较表](study/g23/controls.tsv) · [摘要](study/g23/results/summary.json) · [方法与假设](docs/research/146-challenge-protocol.md)
 
 ## 让一份事件记录接受检验
 

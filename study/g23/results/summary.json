@@ -1,0 +1,40 @@
+{
+  "version": "g20261227.23",
+  "terminals": 20475,
+  "comparisons": 2220,
+  "candidates_with_comparisons": 322,
+  "local": 11963,
+  "reasons": {
+    "no_challenge": 11641,
+    "original_counter": 16,
+    "quartet_counter": 98,
+    "open_challenge": 122,
+    "all_supported": 86
+  },
+  "primary": {
+    "unresolved": 517,
+    "counter": 969,
+    "supports": 732,
+    "insufficient": 2
+  },
+  "treatments": {
+    "working": {
+      "nonroot": 11849,
+      "published_conflicts": 208,
+      "root_fan": 2,
+      "largest_fan": 280
+    },
+    "replicated": {
+      "nonroot": 2846,
+      "published_conflicts": 44,
+      "root_fan": 18,
+      "largest_fan": 876
+    },
+    "challenged": {
+      "nonroot": 2833,
+      "published_conflicts": 31,
+      "root_fan": 18,
+      "largest_fan": 876
+    }
+  }
+}

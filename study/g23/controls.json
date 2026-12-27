@@ -1,0 +1,144 @@
+{
+  "contested": {
+    "n": 322,
+    "decision": {
+      "all_supported": 86,
+      "open_challenge": 122,
+      "original_counter": 16,
+      "quartet_counter": 98
+    },
+    "direct": {
+      "counter": 109,
+      "open": 126,
+      "supports": 87
+    },
+    "masked": {
+      "counter": 111,
+      "open": 117,
+      "supports": 94
+    },
+    "raw": {
+      "counter": 112,
+      "open": 118,
+      "supports": 92
+    },
+    "both_halves": {
+      "counter": 124,
+      "open": 153,
+      "supports": 45
+    },
+    "fixed_runs": {
+      "counter": 12,
+      "not_tested": 273,
+      "open": 10,
+      "supports": 27
+    },
+    "same_result_across_treatments": 312,
+    "fixed_peers": 27,
+    "shared_peer_components": 146,
+    "shared_record_components": 48
+  },
+  "prior_genetic": {
+    "n": 94,
+    "decision": {
+      "all_supported": 31,
+      "open_challenge": 13,
+      "quartet_counter": 50
+    },
+    "direct": {
+      "counter": 50,
+      "open": 13,
+      "supports": 31
+    },
+    "masked": {
+      "counter": 51,
+      "open": 11,
+      "supports": 32
+    },
+    "raw": {
+      "counter": 51,
+      "open": 11,
+      "supports": 32
+    },
+    "both_halves": {
+      "counter": 52,
+      "open": 22,
+      "supports": 20
+    },
+    "fixed_runs": {
+      "counter": 12,
+      "not_tested": 45,
+      "open": 10,
+      "supports": 27
+    },
+    "same_result_across_treatments": 92,
+    "fixed_peers": 14,
+    "shared_peer_components": 38,
+    "shared_record_components": 19
+  },
+  "prior_literal": {
+    "n": 48,
+    "decision": {
+      "all_supported": 25,
+      "open_challenge": 8,
+      "quartet_counter": 15
+    },
+    "direct": {
+      "counter": 15,
+      "open": 8,
+      "supports": 25
+    },
+    "masked": {
+      "counter": 15,
+      "open": 7,
+      "supports": 26
+    },
+    "raw": {
+      "counter": 15,
+      "open": 7,
+      "supports": 26
+    },
+    "both_halves": {
+      "counter": 17,
+      "open": 15,
+      "supports": 16
+    },
+    "fixed_runs": {
+      "counter": 12,
+      "open": 9,
+      "supports": 27
+    },
+    "same_result_across_treatments": 47,
+    "fixed_peers": 14,
+    "shared_peer_components": 29,
+    "shared_record_components": 14
+  },
+  "all_supported": {
+    "n": 31,
+    "decision": {
+      "all_supported": 31
+    },
+    "direct": {
+      "supports": 31
+    },
+    "masked": {
+      "supports": 31
+    },
+    "raw": {
+      "supports": 31
+    },
+    "both_halves": {
+      "open": 11,
+      "supports": 20
+    },
+    "fixed_runs": {
+      "not_tested": 5,
+      "open": 2,
+      "supports": 24
+    },
+    "same_result_across_treatments": 31,
+    "fixed_peers": 0,
+    "shared_peer_components": 22,
+    "shared_record_components": 13
+  }
+}
