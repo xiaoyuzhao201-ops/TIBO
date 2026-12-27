@@ -1,0 +1,27 @@
+test	cluster	node	in_full	uses
+complete	3	f	1	1
+complete	4		0	1
+omit.g1	3	f	1	0
+omit.g1	4		0	1
+omit.g4	3	f	1	0
+omit.g4	4		0	1
+keep.half.0	3	f	1	1
+keep.half.0	4		0	1
+keep.half.1	3	f	1	1
+keep.half.1	4		0	1
+omit.tenth.0	3	f	1	0
+omit.tenth.0	4		0	1
+omit.tenth.3	3	f	1	0
+omit.tenth.3	4		0	1
+omit.tenth.4	3	f	1	1
+omit.tenth.4	4		0	1
+omit.tenth.5	3	f	1	1
+omit.tenth.5	4		0	1
+omit.tenth.6	3	f	1	1
+omit.tenth.6	4		0	1
+omit.tenth.7	3	f	1	1
+omit.tenth.7	4		0	1
+omit.tenth.8	3	f	1	1
+omit.tenth.8	4		0	1
+omit.tenth.9	3	f	1	1
+omit.tenth.9	4		0	1

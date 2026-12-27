@@ -1,0 +1,9 @@
+mode	genealogy	id	parent	sample	record
+basic	tree.demo	xroot			
+basic	tree.echo	eroot			
+basic	tree.demo	xX	xroot	ux	rx
+basic	tree.demo	yY	xroot	uy	ry
+basic	tree.demo	zZ	xroot	uz	rz
+basic	tree.echo	y2	eroot	uy	sy
+basic	tree.echo	z2	eroot	uz	sz
+basic	tree.echo	w2	eroot	uw	sw

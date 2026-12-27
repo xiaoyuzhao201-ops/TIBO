@@ -1,0 +1,9 @@
+mode	group	kew_n	must_n	may_n	must	may_only
+basic	xroot	3	2	3	sy,sz	sw
+basic	xX	1	0	0		
+basic	yY	1	1	1	sy	
+basic	zZ	1	1	1	sz	
+all	xroot	3	2	3	sy,sz	sw
+all	xX	1	0	0		
+all	yY	1	1	1	sy	
+all	zZ	1	1	1	sz	

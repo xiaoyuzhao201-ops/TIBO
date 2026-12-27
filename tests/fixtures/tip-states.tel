@@ -1,0 +1,57 @@
+TEL 0.10.0 synthetic test.010.states
+sources test.source {"authors":"TIBO","group":"synthetic","license":"internal fixture","locator":"tests/fixtures/synthetic.tel.json","method":{"en":"Synthetic test · finite","zh":"合成测试 · finite"},"scope":{"en":"Synthetic test · xy","zh":"合成测试 · xy"},"title":"Synthetic finite symbols","url":"urn:synthetic:symbols","version":"1","year":2026}
+evidence test.line {"basis":"synthetic","extraction":"fixture","note":{"en":"Synthetic test · not biological","zh":"合成测试 · not biological"},"review":"synthetic","source":"test.source","stance":"support","where":"fixture"}
+taxa tx {"aliases":[],"evidence":["test.line"],"label":{"en":"Synthetic test · x","zh":"合成测试 · x"},"latin":"x","rank":"clade"}
+taxa ty {"aliases":[],"evidence":["test.line"],"label":{"en":"Synthetic test · y","zh":"合成测试 · y"},"latin":"y","rank":"clade"}
+taxa tz {"aliases":[],"evidence":["test.line"],"label":{"en":"Synthetic test · z","zh":"合成测试 · z"},"latin":"z","rank":"clade"}
+trees tr {"description":{"en":"Synthetic test · tr","zh":"合成测试 · tr"},"evidence":["test.line"],"model":"synthetic","scope":"clade","short":"tr","title":{"en":"Synthetic test · tr","zh":"合成测试 · tr"}}
+nodes root {"label":{"en":"Synthetic test · root","zh":"合成测试 · root"},"parent":null,"tree":"tr"}
+nodes nx {"label":{"en":"Synthetic test · x","zh":"合成测试 · x"},"parent":"root","taxon":"tx","tree":"tr"}
+nodes ny {"label":{"en":"Synthetic test · y","zh":"合成测试 · y"},"parent":"root","taxon":"ty","tree":"tr"}
+nodes nz {"label":{"en":"Synthetic test · z","zh":"合成测试 · z"},"parent":"root","taxon":"tz","tree":"tr"}
+observations obs0 {"evidence":["test.line"],"note":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"taxon":"tx","trait":"symbol","value":"off"}
+observations obs1 {"evidence":["test.line"],"note":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"taxon":"ty","trait":"symbol","value":"on"}
+observations obs2 {"evidence":["test.line"],"note":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"taxon":"tz","trait":"symbol","value":"na"}
+references ref {"accession":"test","alphabet":"abstract","evidence":["test.line"],"length":1,"version":"1"}
+references altref {"accession":"fixture-alternative","alphabet":"abstract","evidence":["test.line"],"length":4,"version":"1"}
+changes delta {"after":{"type":"literal","value":"◇"},"before":{"type":"literal","value":"○"},"end":1,"evidence":["test.line"],"kind":"substitution","meaning":"inferred","orientation":"+","reference":"ref","start":0,"system":"0-based-half-open"}
+changes other.delta {"after":{"type":"literal","value":"◇"},"before":{"type":"literal","value":"○"},"end":3,"evidence":["test.line"],"kind":"substitution","meaning":"inferred","orientation":"+","reference":"altref","start":2,"system":"0-based-half-open"}
+events ax {"changes":["delta"],"claim":{"en":"Synthetic test · occurrence","zh":"合成测试 · occurrence"},"evidence":["test.line"],"gap":{"en":"Synthetic test · test","zh":"合成测试 · test"},"kind":"swap","knowledge":"A","level":0,"taxa":["tx"],"title":{"en":"Synthetic test · ax","zh":"合成测试 · ax"}}
+events ay {"changes":["delta"],"claim":{"en":"Synthetic test · occurrence","zh":"合成测试 · occurrence"},"evidence":["test.line"],"gap":{"en":"Synthetic test · test","zh":"合成测试 · test"},"kind":"swap","knowledge":"A","level":0,"taxa":["ty"],"title":{"en":"Synthetic test · ay","zh":"合成测试 · ay"}}
+events bx {"claim":{"en":"Synthetic test · bx","zh":"合成测试 · bx"},"evidence":["test.line"],"gap":{"en":"Synthetic test · unknown","zh":"合成测试 · unknown"},"kind":"symbol","knowledge":"B","level":2,"taxa":["tx","ty"],"title":{"en":"Synthetic test · bx","zh":"合成测试 · bx"}}
+events by {"claim":{"en":"Synthetic test · by","zh":"合成测试 · by"},"evidence":["test.line"],"gap":{"en":"Synthetic test · unknown","zh":"合成测试 · unknown"},"kind":"symbol","knowledge":"B","level":2,"taxa":["tx","ty"],"title":{"en":"Synthetic test · by","zh":"合成测试 · by"}}
+events cz {"claim":{"en":"Synthetic test · cz","zh":"合成测试 · cz"},"evidence":["test.line"],"gap":{"en":"Synthetic test · unknown","zh":"合成测试 · unknown"},"kind":"symbol","knowledge":"C","level":2,"taxa":["tx","ty"],"title":{"en":"Synthetic test · cz","zh":"合成测试 · cz"}}
+placements px {"event":"ax","evidence":["test.line"],"mode":"stem","nodes":["nx"],"note":{"en":"Synthetic test · x","zh":"合成测试 · x"},"tree":"tr"}
+placements py {"event":"ay","evidence":["test.line"],"mode":"stem","nodes":["ny"],"note":{"en":"Synthetic test · y","zh":"合成测试 · y"},"tree":"tr"}
+relations r0 {"evidence":["test.line"],"from":"bx","note":{"en":"Synthetic test · includes","zh":"合成测试 · includes"},"predicate":"includes","to":"ax"}
+relations r1 {"evidence":["test.line"],"from":"by","note":{"en":"Synthetic test · includes","zh":"合成测试 · includes"},"predicate":"includes","to":"ax"}
+relations r2 {"evidence":["test.line"],"from":"bx","note":{"en":"Synthetic test · includes","zh":"合成测试 · includes"},"predicate":"includes","to":"ay"}
+relations r3 {"evidence":["test.line"],"from":"ax","note":{"en":"Synthetic test · independent","zh":"合成测试 · independent"},"predicate":"independent","to":"ay"}
+relations r4 {"evidence":["test.line"],"from":"bx","note":{"en":"Synthetic test · associated","zh":"合成测试 · associated"},"predicate":"associated","to":"cz"}
+metrics m0 {"axis":"topology","definition":{"en":"Synthetic test · BS","zh":"合成测试 · BS"},"evidence":["test.line"],"measure":"BS","method":"fixture","target":"nx","value":0}
+metrics m1 {"axis":"topology","definition":{"en":"Synthetic test · unknown","zh":"合成测试 · unknown"},"evidence":["test.line"],"measure":"BS","method":"fixture","target":"ny","value":null}
+traits symbol {"definition":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"domain":["off","on","na"],"evidence":["test.line"],"label":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"missing":["na"]}
+organisms unit {"evidence":["test.line"],"kind":"individual","label":"fixture","references":["ref"],"taxon":"tx"}
+populations pop {"evidence":["test.line"],"members":["unit"],"scope":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"taxon":"tx"}
+genealogies tree.demo {"evidence":["test.line"],"interpretation":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"nodeCount":4,"sampleCount":3,"sampleDigest":"c73c7fc5cded6496b41a35b45ec7a70317aa3149014678017a795ef52dc3a4c2","sampleFile":"tests/fixtures/toy/sample.tsv","scope":"gene","title":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"treeDigest":"f8da8a5cee5d18bd69e9a534528054f0ce0ecdd5b84da6e224675b8e05e073aa","treeFile":"tests/fixtures/toy/tree.tsv"}
+lineages aa {"evidence":["test.line"],"label":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"scope":{"en":"Synthetic symbol test","zh":"虚构符号检验"}}
+lineages bb {"evidence":["test.line"],"label":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"scope":{"en":"Synthetic symbol test","zh":"虚构符号检验"}}
+lineages mixed {"evidence":["test.line"],"label":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"parents":[{"evidence":["test.line"],"lineage":"aa","weight":0.3},{"evidence":["test.line"],"lineage":"bb","weight":0.7}],"scope":{"en":"Synthetic symbol test","zh":"虚构符号检验"}}
+lineages joined {"anchor":"xroot","evidence":["test.line"],"genealogy":"tree.demo","label":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"scope":{"en":"Synthetic symbol test","zh":"虚构符号检验"}}
+states seen {"evidence":["test.line"],"note":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"observations":["obs0"],"status":"observed","subject":"tx","trait":"symbol","value":{"type":"literal","value":"off"}}
+states gap {"evidence":["test.line"],"note":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"observations":["obs2"],"status":"unknown","subject":"tz","trait":"symbol","value":{"type":"unknown"}}
+states open {"evidence":["test.line"],"note":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"status":"hypothesis","subject":"pop","trait":"symbol","value":{"type":"candidates","values":["off","on"]}}
+states inference {"evidence":["test.line"],"note":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"status":"inferred","subject":"unit","trait":"symbol","value":{"type":"literal","value":"off"}}
+states posterior {"evidence":["test.line"],"note":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"reconstruction":"fit","status":"reconstructed","subject":"root","trait":"symbol","value":{"type":"distribution","weights":{"off":0.5,"on":0.5}}}
+homologies hom {"evidence":["test.line"],"from":"ref","mode":"exact","orientation":"+","sourceEnd":1,"sourceStart":0,"targetEnd":3,"targetStart":2,"to":"altref"}
+structures gap.form {"context":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"direction":"relative","evidence":["test.line"],"junctions":[{"label":"?","maximum":1,"minimum":0,"resolution":"toy","unit":"bp"}],"kind":"indel","meaning":"observed","references":["ref","altref"],"size":{"precision":"approximate","unit":"bp","value":1},"stateAfter":{"type":"unknown"},"stateBefore":{"type":"unknown"},"uncertainty":{"en":"Synthetic symbol test","zh":"虚构符号检验"}}
+hypotheses h.aa {"alternatives":["h.bb"],"basis":"open","claim":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"evidence":["test.line"],"prediction":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"targets":["gap.form"],"test":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"title":{"en":"Synthetic symbol test","zh":"虚构符号检验"}}
+hypotheses h.bb {"alternatives":["h.aa"],"basis":"open","claim":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"evidence":["test.line"],"prediction":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"targets":["gap.form"],"test":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"title":{"en":"Synthetic symbol test","zh":"虚构符号检验"}}
+projections match {"event":"bx","evidence":["test.line"],"lineage":"joined","matches":[{"identity":"same_label","name":"test-xX","sample":"xX"}],"note":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"status":"candidate"}
+temporal age {"evidence":["test.line"],"kind":"distribution","method":"toy","points":[{"age":2,"probability":0.3},{"age":5,"probability":0.7}],"subject":"mixed","unit":"Ma"}
+temporal limit {"evidence":["test.line"],"kind":"fossil","method":"toy","subject":"aa","unit":"Ma","younger":3}
+matrices table {"anchor":"xroot","assumptions":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"digest":"9f1acb27cf4211936fe6e609ac120c38ac6dc64ff37788cbbb4fa134b3acf813","evidence":["test.line"],"file":"tests/fixtures/toy/states.tsv","format":"habitat-tsv-1","genealogy":"tree.demo","sampleCount":3}
+matrices toy.tips {"anchor":"xroot","assumptions":{"en":"Symbolic fixture. Missing data leave both states available.","zh":"符号测试，缺测不限制状态。"},"digest":"df6632887ba840a7a57049e63b16e3e56e53f6c4f73f64446c6504fd9c60ac3f","evidence":["test.line"],"file":"tests/fixtures/toy/tip-cells.tsv","format":"tip-states-1","genealogy":"tree.demo","sampleCount":3,"traits":["symbol"]}
+reconstructions fit {"assumptions":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"code":{"na":["off","on"],"off":["off"],"on":["on"]},"evidence":["test.line"],"method":"posterior","observations":["obs0","obs1","obs2"],"prior":[0.5,0.5],"states":["off","on"],"trait":"symbol","transitions":[[0.8,0.2],[0.2,0.8]],"tree":"tr"}
+reconstructions cost {"assumptions":{"en":"Synthetic symbol test","zh":"虚构符号检验"},"costs":[[0,1],[1,0]],"evidence":["test.line"],"field":"marine","matrix":"table","method":"sankoff","root":["off"],"scope":"all","states":["off","on"],"trait":"symbol"}
+reconstructions model.tips {"assumptions":{"en":"Symbolic fixture. Missing data leave both states available.","zh":"符号测试，缺测不限制状态。"},"costs":[[0,1],[1,0]],"evidence":["test.line"],"matrix":"toy.tips","method":"categorical_sankoff","states":["off","on"],"trait":"symbol"}

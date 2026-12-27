@@ -1,0 +1,1371 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TEL 0.1.3",
+  "$defs": {
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "title": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "authors": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "locator": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "license": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "method": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "group": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "dependsOn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "authors",
+        "year",
+        "locator",
+        "url",
+        "version",
+        "license",
+        "method",
+        "scope",
+        "group"
+      ]
+    },
+    "line": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "source": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "where": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "note": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "observation",
+            "computation",
+            "interpretation",
+            "synthesis",
+            "metadata",
+            "synthetic"
+          ]
+        },
+        "stance": {
+          "enum": [
+            "support",
+            "challenge",
+            "inconclusive",
+            "context"
+          ]
+        },
+        "extraction": {
+          "enum": [
+            "manual",
+            "programmatic",
+            "fixture"
+          ]
+        },
+        "review": {
+          "enum": [
+            "ai-checked",
+            "human-reviewed",
+            "unreviewed",
+            "synthetic"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "where",
+        "note",
+        "basis",
+        "stance",
+        "extraction",
+        "review"
+      ]
+    },
+    "taxon": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "latin": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "rank": {
+          "enum": [
+            "species",
+            "family",
+            "clade",
+            "order"
+          ]
+        },
+        "label": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "family": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "latin",
+        "rank",
+        "label",
+        "aliases"
+      ]
+    },
+    "metric": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "axis": {
+          "enum": [
+            "topology",
+            "monophyly",
+            "concordance",
+            "time",
+            "ancestry",
+            "occurrence",
+            "position",
+            "order",
+            "sequence",
+            "function",
+            "causality"
+          ]
+        },
+        "measure": {
+          "enum": [
+            "BS",
+            "LPP",
+            "q1",
+            "q2",
+            "q3",
+            "pp1",
+            "ICA",
+            "QC",
+            "QD",
+            "QI",
+            "raw",
+            "posterior",
+            "gCF",
+            "sCF"
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "method": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "definition": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "target",
+        "axis",
+        "measure",
+        "value",
+        "method",
+        "definition"
+      ]
+    },
+    "time": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "estimate": {
+          "type": "number",
+          "minimum": 0
+        },
+        "model": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "younger": {
+          "type": "number",
+          "minimum": 0
+        },
+        "older": {
+          "type": "number",
+          "minimum": 0
+        },
+        "interval": {
+          "enum": [
+            "HPD95",
+            "CI95",
+            "CI90",
+            "reported"
+          ]
+        }
+      },
+      "required": [
+        "estimate",
+        "model",
+        "evidence"
+      ]
+    },
+    "tree": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "title": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "description": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "short": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "scope": {
+          "enum": [
+            "species",
+            "family",
+            "clade",
+            "order"
+          ]
+        },
+        "model": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "title",
+        "description",
+        "short",
+        "scope",
+        "model"
+      ]
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "tree": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "parent": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "label": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "taxon": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "extra": {
+          "const": true
+        },
+        "disputed": {
+          "const": true
+        },
+        "times": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/time"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "tree",
+        "parent",
+        "label"
+      ]
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "taxon": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "trait": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "value": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "note": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "taxon",
+        "trait",
+        "value",
+        "note"
+      ]
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "version": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "alphabet": {
+          "enum": [
+            "abstract",
+            "DNA",
+            "RNA",
+            "protein"
+          ]
+        },
+        "accession": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "length": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "version",
+        "alphabet",
+        "accession",
+        "length"
+      ]
+    },
+    "state": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "literal"
+            },
+            "value": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "value"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "unknown"
+            }
+          },
+          "required": [
+            "type"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "candidates"
+            },
+            "values": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            }
+          },
+          "required": [
+            "type",
+            "values"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "distribution"
+            },
+            "weights": {
+              "type": "object",
+              "propertyNames": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "minProperties": 1,
+              "additionalProperties": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            }
+          },
+          "required": [
+            "type",
+            "weights"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "interval"
+            },
+            "min": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "max": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "type",
+            "min",
+            "max"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "partial"
+            },
+            "known": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "detail": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "type",
+            "known",
+            "detail"
+          ]
+        }
+      ]
+    },
+    "change": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "reference": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "system": {
+          "const": "0-based-half-open"
+        },
+        "orientation": {
+          "enum": [
+            "+",
+            "-"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "substitution",
+            "insertion",
+            "deletion",
+            "duplication",
+            "inversion",
+            "translocation",
+            "copy_number",
+            "rearrangement"
+          ]
+        },
+        "before": {
+          "$ref": "#/$defs/state"
+        },
+        "after": {
+          "$ref": "#/$defs/state"
+        },
+        "meaning": {
+          "enum": [
+            "observed",
+            "inferred"
+          ]
+        },
+        "homology": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "external": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "reference",
+        "start",
+        "end",
+        "system",
+        "orientation",
+        "kind",
+        "before",
+        "after",
+        "meaning"
+      ]
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "title": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "claim": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "gap": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "knowledge": {
+          "enum": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "taxa": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "changes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "times": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/time"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "title",
+        "claim",
+        "gap",
+        "kind",
+        "level",
+        "knowledge",
+        "taxa"
+      ]
+    },
+    "reticulation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "tree": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "donor": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "recipient": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "gamma": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "exclusiveMaximum": 1
+        },
+        "model": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "note": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "tree",
+        "donor",
+        "recipient",
+        "gamma",
+        "model",
+        "note"
+      ]
+    },
+    "placement": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "event": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "tree": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "mode": {
+          "enum": [
+            "stem",
+            "lineage",
+            "candidates"
+          ]
+        },
+        "note": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "event",
+        "tree",
+        "nodes",
+        "mode",
+        "note"
+      ]
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "from": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+        },
+        "predicate": {
+          "enum": [
+            "includes",
+            "precedes",
+            "simultaneous",
+            "unordered",
+            "inherits",
+            "homologous",
+            "independent",
+            "parallel",
+            "convergent",
+            "requires",
+            "conditional",
+            "compensates",
+            "reverses",
+            "replaces",
+            "associated",
+            "causes",
+            "exclusive",
+            "competes",
+            "maintains",
+            "secondary",
+            "relaxation",
+            "context",
+            "possible_match"
+          ]
+        },
+        "note": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "en": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "zh",
+            "en"
+          ]
+        },
+        "warrant": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "id",
+        "evidence",
+        "from",
+        "to",
+        "predicate",
+        "note"
+      ]
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "tel": {
+      "enum": [
+        "0.1.1",
+        "0.1.2",
+        "0.1.3"
+      ]
+    },
+    "release": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9._-]{1,79}$"
+    },
+    "dataset": {
+      "enum": [
+        "synthetic",
+        "literature"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/citation"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/line"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "taxa": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/taxon"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "trees": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tree"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/node"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/observation"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/change"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "placements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/placement"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relation"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/metric"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "reticulations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reticulation"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    }
+  },
+  "required": [
+    "tel",
+    "release",
+    "dataset",
+    "sources",
+    "evidence",
+    "taxa",
+    "trees",
+    "nodes",
+    "observations",
+    "references",
+    "changes",
+    "events",
+    "placements",
+    "relations",
+    "metrics"
+  ],
+  "if": {
+    "properties": {
+      "tel": {
+        "const": "0.1.3"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "reticulations"
+    ]
+  },
+  "else": {
+    "not": {
+      "required": [
+        "reticulations"
+      ]
+    }
+  }
+}

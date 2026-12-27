@@ -1,0 +1,2 @@
+node	genes	decisive	ab	ac	bc	other	states	quartets_ab	quartets_ac	quartets_bc	f_ab	f_ac	f_bc	q_ab	q_ac	q_bc	gcf	pooled_q_ab	min_without_one	max_without_one	strict_mean	strict_after_any_one
+f	4	4	4	0	0	0	1111	4	0	0	4	0	0	1	0	0	1	1	1	1	1	1

@@ -1,0 +1,2 @@
+node	genes	decisive	ab	ac	bc	other	only_unresolved	partly_unresolved	states	quartets_ab	quartets_ac	quartets_bc	quartets_u	f_ab	q_ab	f_ac	q_ac	f_bc	q_bc	f_u	q_u	any_resolved	conditional_ab	conditional_ac	conditional_bc	gcf	pooled_q_ab	upper_ab	min_without_one	max_without_one	strict_mean	strict_after_any_one	possible_mean_bound	possible_after_any_one_bound
+f	4	3	2	1	0	0	0	0	12.1	2	1	0	0	2	0.666666666666667	1	0.333333333333333	0	0	0	0	3	0.666666666666667	0.333333333333333	0	0.666666666666667	0.666666666666667	0.666666666666667	0.5	1	1	0	1	0

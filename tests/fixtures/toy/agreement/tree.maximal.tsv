@@ -1,0 +1,7 @@
+id	parent	sample	units	occurrences	anchor	endpoint
+tbgfab20d5de3edc8a7014c			4	9	r	DI,DI
+tbg6818c8b514a39129bd5d	tbgfab20d5de3edc8a7014c		2	5	x	I,I
+ux	tbg6818c8b514a39129bd5d	ux	1	3		
+uw	tbg6818c8b514a39129bd5d	uw	1	2		
+uy	tbgfab20d5de3edc8a7014c	uy	1	2		
+uz	tbgfab20d5de3edc8a7014c	uz	1	2		

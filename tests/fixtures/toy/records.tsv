@@ -1,0 +1,7 @@
+record	genealogy	sample	unit	focal
+rx	tree.demo	xX	ux	xX
+ry	tree.demo	yY	uy	yY
+rz	tree.demo	zZ	uz	zZ
+sy	tree.echo	y2	uy	
+sz	tree.echo	z2	uz	
+sw	tree.echo	w2	uw	

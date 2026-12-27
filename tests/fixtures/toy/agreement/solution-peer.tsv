@@ -1,0 +1,2 @@
+unit	panel	sample	record	query	valid	varying	present	changed	disjoint	omissions	optima	optima_edges	optima_positions	normalized	normalized_edges	normalized_positions	even	even_edges	even_positions	odd	odd_edges	odd_positions	union	union_edges	union_positions	intersection	intersection_edges	intersection_positions	normalized_bound	normalized_bound_edges	normalized_bound_positions
+uw	peer	w2	sw	1	4	0	4	0	0		2	1	1	2	1	1	2	1	1	2	1	1	2	1	1	2	1	1	2	1	1

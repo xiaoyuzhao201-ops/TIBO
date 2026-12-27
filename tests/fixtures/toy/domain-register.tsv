@@ -1,0 +1,7 @@
+record	genealogy	sample	unit	focal
+rx	tree.binary	xX	ux	xX
+ry	tree.binary	yY	uy	yY
+rz	tree.binary	zZ	uz	zZ
+sx	tree.peer	x2	ux	
+sy	tree.peer	y2	uy	
+sw	tree.peer	w2	uw	

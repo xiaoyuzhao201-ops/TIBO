@@ -1,0 +1,4 @@
+sample	scientific_name	marine	marine_broad	submerged	material_direct	match	source	locator	possible_issues
+xX	test-xX	0	0	0	0	fixture	test.source	synthetic	
+yY	test-yY	1	1	1	0	fixture	test.source	synthetic	
+zZ	test-zZ				0	fixture	test.source	synthetic	

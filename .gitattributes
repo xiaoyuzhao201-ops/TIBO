@@ -1,0 +1,5 @@
+*.tsv whitespace=-blank-at-eol
+*.gz binary
+*.jpg binary
+*.sqlite binary
+*.woff2 binary
