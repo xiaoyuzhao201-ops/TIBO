@@ -46,6 +46,8 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 
 [3.0 资料版](https://sftp.kew.org/pub/paftol/releases/3.0/kew_tree_of_life_release_notes_3.0.txt)与 [4.0 资料版](https://sftp.kew.org/pub/paftol/releases/4.0/kew_tree_of_life_release_notes_4.0.txt)来自英国皇家植物园邱园 PAFTOL，[Baker 等 2022](https://doi.org/10.1093/sysbio/syab035)，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提取、重编号和投影。见 [Kew 3.0 与 4.0](study/kew3_pair/README.md)、[两份 Maundia](study/maundia/README.md) 与[近邻取样](study/pair_scope/README.md)。其他研究的交叉记录只作溯源，详见各表及说明的原始资料和许可。没有随附任何序列、标本影像或受限论文附件。
 
+[G33 早期发表树对照](study/g33/README.md)保留两版原有根向，在完整运行集合相同的 7,239 对材料上投影，按核位点树计算四叶方向。派生摘录沿用上述邱园来源及 CC BY 4.0。另见[桃金娘目材料核对](study/myrtales/README.md)。末端代号、登记号和来源对应摘自 [Maurin 等](https://doi.org/10.5281/zenodo.4268316)、[Zuntini 等](https://doi.org/10.5281/zenodo.10778207)、邱园与 GBIF 所列提供方的 CC BY 4.0 资料，以及 [Baker 等的同期表](https://doi.org/10.5061/dryad.ns1rn8ps7)（CC0）和 [ENA](https://www.ebi.ac.uk/about/terms-of-use/) 的公开登记事实。原件、变换与逐项署名见[来源表](study/myrtales/sources.tsv)。未复制论文附表。
+
 ## 外部研究软件
 
 部分既有研究计算使用 ASTER / ASTRAL。其程序未随本项目分发。第三方实现及论文保持各自许可。代码依赖清单见 [requirements.txt](requirements.txt)。

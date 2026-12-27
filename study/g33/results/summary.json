@@ -1,0 +1,194 @@
+{
+  "version": "g20261227.33",
+  "inputs": "3bb40e90ab1759afeeb72851d1ab478bcd2578b6a0db496d215f9e8b985fd8f0",
+  "counts": "724f40d4943c4783346ec647a19763ee3adc94d7150bf9d3b19bb5c7fc5a1acc",
+  "loci": 353,
+  "queries": 2837,
+  "primary": 2746,
+  "cells": 4005844,
+  "measured": {
+    "leftM": 237265,
+    "leftN": 283509,
+    "rightM": 237265,
+    "rightN": 443409
+  },
+  "votes": {
+    "M": {
+      "insufficient": 168,
+      "supports": 61,
+      "counter": 19
+    },
+    "S": {
+      "insufficient": 166,
+      "supports": 62,
+      "counter": 20
+    },
+    "N": {
+      "insufficient": 180,
+      "supports": 41,
+      "counter": 27
+    },
+    "E": {
+      "insufficient": 164,
+      "counter": 63,
+      "supports": 21
+    },
+    "MN": {
+      "insufficient": 181,
+      "supports": 38,
+      "counter": 29
+    }
+  },
+  "opposed": {
+    "M_opposed": 25,
+    "N_opposed": 43,
+    "left_flip": 1,
+    "right_flip": 6
+  },
+  "per_filter": {
+    "M_working": {
+      "count": 11745,
+      "kew3": 229,
+      "earlier": 263,
+      "both": 67,
+      "all_disputes": 425,
+      "kew4": 100,
+      "other": 173,
+      "unique": 6245,
+      "new_projection": {
+        "many": 125,
+        "one": 104
+      },
+      "joint_projection": {
+        "many": 239,
+        "one": 181,
+        "none": 5
+      }
+    },
+    "M_strict": {
+      "count": 2761,
+      "kew3": 26,
+      "earlier": 20,
+      "both": 0,
+      "all_disputes": 46,
+      "kew4": 4,
+      "other": 17,
+      "unique": 1081,
+      "new_projection": {
+        "one": 6,
+        "many": 20
+      },
+      "joint_projection": {
+        "none": 1,
+        "many": 35,
+        "one": 10
+      }
+    },
+    "N_working": {
+      "count": 11737,
+      "kew3": 221,
+      "earlier": 261,
+      "both": 65,
+      "all_disputes": 417,
+      "kew4": 99,
+      "other": 172,
+      "unique": 6242,
+      "new_projection": {
+        "many": 120,
+        "one": 101
+      },
+      "joint_projection": {
+        "many": 234,
+        "one": 178,
+        "none": 5
+      }
+    },
+    "N_strict": {
+      "count": 2754,
+      "kew3": 19,
+      "earlier": 20,
+      "both": 0,
+      "all_disputes": 39,
+      "kew4": 4,
+      "other": 17,
+      "unique": 1081,
+      "new_projection": {
+        "one": 6,
+        "many": 13
+      },
+      "joint_projection": {
+        "none": 1,
+        "many": 28,
+        "one": 10
+      }
+    },
+    "MN_working": {
+      "count": 11735,
+      "kew3": 219,
+      "earlier": 260,
+      "both": 64,
+      "all_disputes": 415,
+      "kew4": 99,
+      "other": 171,
+      "unique": 6241,
+      "new_projection": {
+        "many": 119,
+        "one": 100
+      },
+      "joint_projection": {
+        "many": 233,
+        "one": 177,
+        "none": 5
+      }
+    },
+    "MN_strict": {
+      "count": 2753,
+      "kew3": 18,
+      "earlier": 20,
+      "both": 0,
+      "all_disputes": 38,
+      "kew4": 4,
+      "other": 17,
+      "unique": 1081,
+      "new_projection": {
+        "one": 6,
+        "many": 12
+      },
+      "joint_projection": {
+        "none": 1,
+        "many": 27,
+        "one": 10
+      }
+    }
+  },
+  "trees": {
+    "working": {
+      "terminals": 20475,
+      "nonroot": 11735,
+      "removed": 29,
+      "root_degree": 2,
+      "max_degree": 281
+    },
+    "whole_working": {
+      "terminals": 22005,
+      "nonroot": 6241,
+      "removed": 15,
+      "root_degree": 4039,
+      "max_degree": 4039
+    },
+    "strict": {
+      "terminals": 20475,
+      "nonroot": 2753,
+      "removed": 35,
+      "root_degree": 1233,
+      "max_degree": 1233
+    },
+    "whole_strict": {
+      "terminals": 22005,
+      "nonroot": 1081,
+      "removed": 9,
+      "root_degree": 9733,
+      "max_degree": 9733
+    }
+  }
+}

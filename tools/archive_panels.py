@@ -110,6 +110,14 @@ def transcript(edition, cells, out):
         from tibo.exterior import edition as check_edition
 
         check_edition(meta, cells)
+    elif edition == "g33":
+        from tibo.kew_reuse import reuse
+        from tibo.kew_votes import recount
+
+        paths["LICENSE"] = ROOT / "LICENSE"
+        paths["index.json"] = meta / "counts/index.json"
+        recount(cells)
+        reuse(cells)
     else:
         raise ValueError("unknown study")
     pack(paths, out, "TIBO-" + edition.upper() + "-quartets")
@@ -121,11 +129,13 @@ if __name__ == "__main__":
     a.add_argument("--verify", type=Path, metavar="PANELS")
     a.add_argument("--g24", type=Path, metavar="TRANSCRIPTS")
     a.add_argument("--g25", type=Path, metavar="TRANSCRIPTS")
+    a.add_argument("--g33", type=Path, metavar="TRANSCRIPTS")
     p.add_argument("--out", type=Path, help="write a ZIP and .sha256 in this directory")
     args = p.parse_args()
-    if args.g24 or args.g25:
+    if args.g24 or args.g25 or args.g33:
         ensure(args.out, "provide --out")
-        transcript("g24" if args.g24 else "g25", args.g24 or args.g25, args.out)
+        edition = next(k for k in ("g24", "g25", "g33") if getattr(args, k))
+        transcript(edition, getattr(args, edition), args.out)
     else:
         files = panels(args.verify)
         if args.out:

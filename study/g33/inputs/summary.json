@@ -1,0 +1,29 @@
+{
+  "version": "g20261227.33",
+  "paired": 7239,
+  "universe": "4e1cf8f21d17577b4db05a7da2e5c9a41947836a9e6d1fe906ce13390103e784",
+  "published": 10707,
+  "by_projection": 8369,
+  "working": {
+    "universe": 1,
+    "displayed": 4588,
+    "singleton": 3095,
+    "empty": 3832,
+    "crossing": 248
+  },
+  "strict": {
+    "empty": 87,
+    "displayed": 2436,
+    "singleton": 212,
+    "crossing": 53
+  },
+  "candidates": 6246,
+  "cases": 1064,
+  "unique": 1006,
+  "edges": 1176,
+  "no_exterior": 0,
+  "no_common": 428,
+  "identical_near": 280,
+  "identical_all": 0,
+  "queries": 2837
+}

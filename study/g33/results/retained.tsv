@@ -1,0 +1,39 @@
+node	id	full	projected	status	opponents	tests	original_strict	disputed	kew_cross	other_cross	g11	g11_pass	old_halves	g28_working	g28_strict	M	M_halves	M_working	M_strict	S	S_halves	N	N_halves	N_working	N_strict	E	E_halves	MN	MN_halves	MN_working	MN_strict
+i10-n40515	tbc9538d8eae813a1756073	2	0	empty	0	0	1	1	0	1	i11-n00559	1	1	none	none	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n01283	tbc664b41167719a174d9fd	5	1	singleton	0	0	1	1	0	1	i11-n33670	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n01423	tbc40e02c695374055875d9	22	22	crossing	3	8	1	0	0	0	i11-n33810	1		one	one	supports	1	1	1	supports	1	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n01605	tbced5653dbfa5c86eeb318	2	2	displayed	0	0	1	1	0	1	i11-n33992	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n01658	tbc5d392a39e12f07904284	29	3	displayed	0	0	1	1	0	1	i11-n34045	1	1	one	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n02179	tbc631da96a1d6b094c41b9	99	28	crossing	7	21	1	0	0	0	i11-n34568	1		one	many	supports	0	1	1	supports	0	supports	1	1	1	supports	0	supports	0	1	1
+i10-n02216	tbc57de89210aa7da4d67ec	19	7	crossing	6	17	1	0	0	0	i11-n34605	1		one	one	supports	1	1	1	supports	1	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n02275	tbc2a7d5bdf346756319ea7	2	2	crossing	8	24	1	0	0	0	i11-n34662	1		one	one	supports	0	1	1	supports	0	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n02321	tbc5d00c3371f412ffef520	2	2	crossing	14	42	1	0	0	0	i11-n34710	1		one	one	supports	0	1	1	supports	0	supports	1	1	1	supports	0	supports	0	1	1
+i10-n02854	tbc078704ae6d61b82b2451	2	2	crossing	9	27	1	0	0	0	i11-n35312	1		many	many	supports	1	1	1	supports	1	supports	1	1	1	supports	0	supports	1	1	1
+i10-n02857	tbcf46f8d2fe7c8f1a67b36	5	4	crossing	6	18	1	0	0	0	i11-n35315	1		many	many	supports	1	1	1	supports	1	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n02893	tbccee035d3e4aefe2155d3	5	5	crossing	8	24	1	0	0	0	i11-n35352	1		many	many	supports	1	1	1	supports	1	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n02899	tbc529ccc9f6c246e7c0456	2	2	crossing	10	29	1	0	0	0	i11-n35358	1		many	many	supports	0	1	1	supports	1	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n02906	tbca3c043d98f2bee5f8156	2	2	displayed	0	0	1	1	0	1	i11-n35368	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n03663	tbc1dd0f67eec37be23725d	4	4	crossing	8	24	1	0	0	0	i11-n36096	1		many	many	supports	0	1	1	supports	0	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n03815	tbcb2099908813744b134e8	18	3	crossing	8	24	1	0	0	0	i11-n36248	1		many	many	supports	1	1	1	supports	0	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n07750	tbc5146fa5b362bfb98521a	2	2	displayed	0	0	1	1	0	1	i11-n40630	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n07817	tbc1d56ff3b277c270afc9e	7	2	crossing	2	6	1	0	0	0	i11-n40445	1		many	many	supports	1	1	1	supports	1	supports	1	1	1	supports	1	supports	1	1	1
+i10-n08388	tbcdae2b4158c6e0081c0a3	13	12	crossing	6	17	1	0	0	0	i11-n36889	1		many	many	supports	1	1	1	supports	1	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n09361	tbc4bbae75c38c5dfbf996a	18	9	displayed	0	0	1	1	0	1	i11-n01789	1	0	one	one	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n09383	tbc3e76fb1f28b1acb75f98	7	5	displayed	0	0	1	1	0	1	i11-n01811	1	1	one	one	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n09385	tbcb72c2e671491ee5c5991	6	4	displayed	0	0	1	1	0	1	i11-n01813	1	1	one	one	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n09482	tbc891577850a0c36013bca	71	29	crossing	2	4	1	0	0	0				one	one	supports	1	1	1	supports	1	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n10052	tbc3dc0f88f867121726a4d	78	22	crossing	6	16	1	0	0	0	i11-n02473	1		one	one	supports	1	1	1	supports	1	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n12370	tbc907456a153d68477a78d	2	1	singleton	0	0	1	1	1	0	i11-n08594	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n14108	tbc2cdac3aca1bc2a1df5a5	2	1	singleton	0	0	1	1	1	1			1	one	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n14780	tbc1b0a0d87389557c202a1	3	3	displayed	0	0	1	1	1	0	i11-n12968	1	1	one	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n16075	tbcf99ef23a4187d115ea46	11	1	singleton	0	0	1	1	0	1	i11-n13549	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n18748	tbc3b0c6ca06ec82733d74f	81	22	crossing	2	6	1	0	0	0	i11-n06764	1		one	many	supports	1	1	1	supports	1	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n21211	tbca36364d33c859cd662a6	6	6	displayed	0	0	1	1	0	1	i11-n03113	0	1	one	one	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n22485	tbc37979e46dd1fee97a4d2	2	2	crossing	4	9	1	0	0	0	i11-n14906	0		one	many	supports	1	1	1	supports	1	supports	1	1	1	supports	0	supports	1	1	1
+i10-n27555	tbc35cadee71659919af17d	4	3	crossing	4	10	1	0	0	0	i11-n19978	1		many	many	supports	1	1	1	supports	1	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n29304	tbc137b223d1a7a057f06d6	3	3	displayed	0	0	1	1	1	0	i11-n21430	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n31080	tbc35acef5b6a3bc0abd1f4	3	2	displayed	0	0	1	1	0	1	i11-n23987	1	0	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n35151	tbcee156e7e153692437548	9	2	displayed	0	0	1	1	0	1	i11-n27575	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n35157	tbcb5c55f91fe3b7905d716	6	2	displayed	0	0	1	1	0	1	i11-n27581	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n35158	tbc6cc87fc3aa9abad1b086	2	1	singleton	0	0	1	1	0	1	i11-n27582	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n39210	tbc732fa137e0346b872bf8	2	2	displayed	0	0	1	1	0	1	i11-n31635	0	0	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1

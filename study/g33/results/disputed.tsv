@@ -1,0 +1,445 @@
+node	id	full	projected	status	opponents	tests	original_strict	disputed	kew_cross	other_cross	g11	g11_pass	old_halves	g28_working	g28_strict	M	M_halves	M_working	M_strict	S	S_halves	N	N_halves	N_working	N_strict	E	E_halves	MN	MN_halves	MN_working	MN_strict
+i10-n00004	tbc19a72f486520e26d5afa	17	5	displayed	0	0	0	1	1	0	i11-n00004	0	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n00005	tbc249ad301f6af7275b1ea	3	1	singleton	0	0	0	1	1	0	i11-n00005	0	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n00006	tbcffb859d163c9dea8f22b	2	1	singleton	0	0	0	1	1	0	i11-n00006	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n02256	tbc81be77c73ee4a887e284	2	0	empty	0	0	0	1	1	0				one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n09421	tbcbed789c99a07a26d2328	3	0	empty	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n09422	tbca0b5707307dd23f1bc42	2	0	empty	0	0	0	1	1	0				one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10302	tbcaf1b343e92a3b0a29222	2	0	empty	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10756	tbcf27da2fb43d97a1a4eb8	2	0	empty	0	0	0	1	1	0	i11-n08849	0		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n16382	tbc72b3d48ec6112afdcd81	5	0	empty	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n16386	tbc06ecfe8adfcb6c3e9f02	3	0	empty	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n16388	tbc33b827f5a38f5732f36a	2	0	empty	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n17187	tbc32c4fd781ce74c3d3d7b	6	0	empty	0	0	0	1	1	0	i11-n05190	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n24693	tbca0076fbb21abd89423e0	3	0	empty	0	0	0	1	1	0	i11-n17117	0		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n25549	tbcfdadb4a2dfa8ecb8b6e1	2	0	empty	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n25887	tbcab31f2b5c563d506ad48	7	0	empty	0	0	0	1	1	0				one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n26460	tbc57f382bf2db232063e9f	2	0	empty	0	0	0	1	1	0	i11-n18883	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n26795	tbc59fa7670f653689ebcfa	3	0	empty	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n29511	tbc3342d3338d9be75c7262	7	0	empty	0	0	0	1	0	1	i11-n21639	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n31182	tbc20ff94d8e42ef533e394	2	0	empty	0	0	0	1	0	1	i11-n24084	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n31425	tbc230c4a1f9c3ad51dd953	2	0	empty	0	0	0	1	1	0	i11-n24270	1		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n31435	tbc2e0a3752b512e740a45d	3	0	empty	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n35426	tbc49fb661ebaf79755dea9	2	0	empty	0	0	0	1	0	1	i11-n27850	1	0	none		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n40515	tbc9538d8eae813a1756073	2	0	empty	0	0	1	1	0	1	i11-n00559	1	1	none	none	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n00037	tbc5c5aaa2992247dc5f462	20457	7234	displayed	0	0	0	1	1	0	i11-n00037	0	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n00057	tbc66983d43f8a28059ddbe	20447	7233	displayed	0	0	0	1	1	0			0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n00291	tbc5d18553381ed8c585974	5	3	crossing	1	2	0	1	0	1	i11-n32678	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n00384	tbc46bac3e374e0c8aa507a	136	30	crossing	1	2	0	0	0	0	i11-n32771	1		many		supports	0	1	0	supports	0	supports	0	1	0	insufficient	0	supports	0	1	0
+i10-n01274	tbcca63f3bcec1fad3d4fd3	3	2	crossing	1	2	0	0	0	0	i11-n33661	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n01283	tbc664b41167719a174d9fd	5	1	singleton	0	0	1	1	0	1	i11-n33670	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n01310	tbc2d28a8243949b044d0e5	11	9	crossing	1	2	0	0	0	0	i11-n33697	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n01348	tbc45a861514b4dfd6f60cf	16	9	displayed	0	0	0	1	0	1	i11-n33735	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n01364	tbce6dcde73bef4a8d49d08	8	3	displayed	0	0	0	1	0	1	i11-n33751	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n01381	tbc0cfd9ce66458b02f7cb3	4	3	crossing	3	8	0	0	0	0	i11-n33768	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n01397	tbcb068fbed3083dce4232e	4	2	crossing	1	2	0	0	0	0	i11-n33784	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n01413	tbcfbde15ee0cc9cc30e2a8	27	26	crossing	3	6	0	0	0	0	i11-n33800	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n01420	tbc415276a78cee35be573d	2	2	crossing	6	16	0	0	0	0	i11-n33807	1		one		supports	0	1	0	supports	0	supports	0	1	0	insufficient	0	supports	0	1	0
+i10-n01423	tbc40e02c695374055875d9	22	22	crossing	3	8	1	0	0	0	i11-n33810	1		one	one	supports	1	1	1	supports	1	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n01433	tbc60981cd8bab3d6384c62	2	2	crossing	6	18	0	0	0	0	i11-n33820	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n01440	tbce28a24c3f478259901a9	2	2	crossing	4	12	0	0	0	0	i11-n33827	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n01444	tbcc15d1bb6c234ab4a8da5	2	2	crossing	4	11	0	0	0	0	i11-n33831	1		one		supports	0	1	0	supports	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n01457	tbc6ba7e54ab3033941898b	5	5	crossing	3	8	0	0	0	0	i11-n33844	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n01458	tbc38d8c739c6b18543eb16	2	2	crossing	4	11	0	0	0	0	i11-n33845	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n01466	tbc49531ffcba02a1072ca7	192	63	displayed	0	0	0	1	0	1	i11-n33853	1	1	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n01602	tbc84461fb24335a964fe92	10	4	displayed	0	0	0	1	0	1	i11-n33989	1	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n01605	tbced5653dbfa5c86eeb318	2	2	displayed	0	0	1	1	0	1	i11-n33992	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n01608	tbc41e240e5ebad7cba8940	7	2	displayed	0	0	0	1	0	1	i11-n33995	1	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n01614	tbc177edf45efc94807931b	4	2	displayed	0	0	0	1	0	1	i11-n34001	1	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n01618	tbca0784fdf9e9fc6da1972	2	2	displayed	0	0	0	1	0	1	i11-n34005	1	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n01621	tbcf82305fea18b132d9f32	114	36	displayed	0	0	0	1	0	1	i11-n34008	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n01622	tbcba477fc6a7d5825b97d1	47	11	displayed	0	0	0	1	0	1	i11-n34009	1	1	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n01624	tbcb80507c9dca9e8dd4ea5	46	11	displayed	0	0	0	1	0	1	i11-n34011	1	1	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n01625	tbcf9f74fe31d076a6ea8a2	17	8	crossing	1	2	0	1	0	1	i11-n34012	0	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n01658	tbc5d392a39e12f07904284	29	3	displayed	0	0	1	1	0	1	i11-n34045	1	1	one	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n01666	tbc11a7d65407ff5e8c1bc5	25	2	displayed	0	0	0	1	0	1	i11-n34053	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n01673	tbc71842333df9f6666c96d	4	1	singleton	0	0	0	1	0	1	i11-n34060	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n02007	tbc6dfcda1b048b863a74e5	14	2	displayed	0	0	0	1	0	1	i11-n34395	1	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n02016	tbc365f52c3261727e1b27e	5	1	singleton	0	0	0	1	0	1	i11-n34404	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n02017	tbc8814d6afd332e2feae8d	3	1	singleton	0	0	0	1	1	1	i11-n34405	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n02081	tbcc68fc168bd8325378b0a	148	63	crossing	6	16	0	0	0	0	i11-n34470	0		many		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02082	tbc12a3b655b280d8a72a05	49	35	crossing	4	12	0	0	0	0	i11-n34471	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n02179	tbc631da96a1d6b094c41b9	99	28	crossing	7	21	1	0	0	0	i11-n34568	1		one	many	supports	0	1	1	supports	0	supports	1	1	1	supports	0	supports	0	1	1
+i10-n02180	tbc13e05bae40dcbc03525f	3	3	crossing	2	6	0	0	0	0	i11-n34569	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02185	tbcdb9170401e10d7c9a36f	96	25	crossing	10	27	0	0	0	0	i11-n34574	1		one		supports	1	1	0	supports	1	supports	1	1	0	supports	0	supports	1	1	0
+i10-n02186	tbc37b17d8e4e1967517263	34	10	crossing	9	27	0	0	0	0	i11-n34575	1		one		supports	1	1	0	supports	1	supports	1	1	0	supports	0	supports	1	1	0
+i10-n02188	tbcda1a55f6c0ac637b28ee	33	10	crossing	9	27	0	0	0	0	i11-n34577	1		one		supports	1	1	0	supports	1	supports	1	1	0	supports	0	supports	1	1	0
+i10-n02189	tbc69def0e140b8ce1ada94	13	2	crossing	7	21	0	0	0	0	i11-n34578	1		one		supports	1	1	0	supports	1	supports	0	1	0	insufficient	0	supports	0	1	0
+i10-n02214	tbc8b1bb2935dd508452853	20	8	crossing	5	15	0	0	0	0	i11-n34603	0		one		supports	1	1	0	supports	1	supports	1	1	0	supports	1	supports	1	1	0
+i10-n02216	tbc57de89210aa7da4d67ec	19	7	crossing	6	17	1	0	0	0	i11-n34605	1		one	one	supports	1	1	1	supports	1	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n02218	tbcafa4a09ad32761946e88	18	6	crossing	7	21	0	0	0	0	i11-n34607	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02221	tbc0bc3fe8599fef101a6c8	7	2	crossing	3	9	0	0	0	0	i11-n34610	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02240	tbc3b4e25898038cbc97bed	7	2	crossing	5	15	0	0	0	0	i11-n34629	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02253	tbcbd31fd346e84586c7fd8	62	15	crossing	16	48	0	0	0	0	i11-n34642	0		one		supports	1	1	0	supports	1	supports	1	1	0	supports	0	supports	1	1	0
+i10-n02255	tbc789e28e23da28a89e649	61	15	crossing	16	48	0	0	0	0	i11-n34644	0		one		supports	1	1	0	supports	1	supports	1	1	0	supports	0	supports	1	1	0
+i10-n02267	tbcb75033ee646a46d621da	6	3	crossing	11	33	0	0	0	0	i11-n34654	1		one		supports	0	1	0	supports	1	supports	1	1	0	supports	0	supports	0	1	0
+i10-n02273	tbcf0b90e90e3734a3db4d7	3	3	crossing	11	33	0	0	0	0	i11-n34660	1		one		supports	0	1	0	supports	1	supports	1	1	0	supports	0	supports	0	1	0
+i10-n02275	tbc2a7d5bdf346756319ea7	2	2	crossing	8	24	1	0	0	0	i11-n34662	1		one	one	supports	0	1	1	supports	0	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n02295	tbc82c4ca3dcbe766941dbe	41	10	crossing	15	45	0	1	1	0				one		supports	1	1	0	supports	1	supports	1	1	0	supports	0	supports	1	1	0
+i10-n02304	tbc6339afeeceddd817c7e3	16	7	crossing	16	48	0	0	0	0	i11-n34693	0		one		supports	0	1	0	supports	0	supports	1	1	0	supports	0	supports	0	1	0
+i10-n02317	tbc3ba6844c9dbce08789a6	2	2	crossing	5	15	0	0	0	0	i11-n34706	1		one		insufficient	0	1	0	insufficient	0	supports	1	1	0	supports	0	insufficient	0	1	0
+i10-n02321	tbc5d00c3371f412ffef520	2	2	crossing	14	42	1	0	0	0	i11-n34710	1		one	one	supports	0	1	1	supports	0	supports	1	1	1	supports	0	supports	0	1	1
+i10-n02332	tbc43dc9fa04d7efa49a4ec	2	2	crossing	5	15	0	0	0	0	i11-n34721	1		one		insufficient	0	1	0	insufficient	0	supports	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02402	tbcf21af42daa5a27bae907	6	2	crossing	3	9	0	1	0	1	i11-n36426	1	0	many		counter	0	0	0	counter	0	insufficient	0	1	0	insufficient	0	counter	0	0	0
+i10-n02609	tbc88043927dcfb0267f315	170	85	displayed	0	0	0	1	1	0	i11-n35069	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n02796	tbcc71449847b37598dfde9	2	2	crossing	10	27	1	0	0	0	i11-n35254	1		many	many	insufficient	0	1	0	insufficient	0	supports	0	1	1	insufficient	0	insufficient	0	1	0
+i10-n02823	tbccc77bf5409a30bcc8622	2	2	crossing	10	30	0	0	0	0	i11-n35281	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02831	tbc7844d55185684f02b967	5	5	crossing	4	12	1	0	0	0	i11-n35288	1		many	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02832	tbcfae13ba4eba422261dcb	2	2	crossing	5	15	0	0	0	0	i11-n35289	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02854	tbc078704ae6d61b82b2451	2	2	crossing	9	27	1	0	0	0	i11-n35312	1		many	many	supports	1	1	1	supports	1	supports	1	1	1	supports	0	supports	1	1	1
+i10-n02857	tbcf46f8d2fe7c8f1a67b36	5	4	crossing	6	18	1	0	0	0	i11-n35315	1		many	many	supports	1	1	1	supports	1	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n02866	tbcb60e23a4f4e429d3a880	9	5	crossing	15	45	0	0	0	0	i11-n35324	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02867	tbcd293dba305ad84abd805	3	3	crossing	12	36	0	0	0	0	i11-n35325	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02872	tbcd8fbba99ff0996e56157	6	2	crossing	6	18	0	0	0	0	i11-n35330	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02891	tbc940fb0051a949d504a5b	6	6	crossing	18	54	1	0	0	0	i11-n35350	1		many	many	supports	0	1	1	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02893	tbccee035d3e4aefe2155d3	5	5	crossing	8	24	1	0	0	0	i11-n35352	1		many	many	supports	1	1	1	supports	1	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n02899	tbc529ccc9f6c246e7c0456	2	2	crossing	10	29	1	0	0	0	i11-n35358	1		many	many	supports	0	1	1	supports	1	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n02906	tbca3c043d98f2bee5f8156	2	2	displayed	0	0	1	1	0	1	i11-n35368	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n02923	tbc58f9d940058df9fde994	8	8	crossing	3	8	0	1	0	1	i11-n35386	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n02939	tbcb2f5422830714900c85e	3	2	crossing	8	24	0	1	0	1	i11-n35402	1	0	many		supports	0	1	0	supports	0	supports	0	1	0	supports	0	supports	0	1	0
+i10-n02998	tbc10267914d3dcfef72a47	219	51	displayed	0	0	0	1	1	0	i11-n35459	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n03442	tbc9f27cbde51cc84c33d33	225	44	crossing	3	7	0	0	0	0	i11-n35903	0		many		supports	1	1	0	supports	1	supports	1	1	0	supports	1	supports	1	1	0
+i10-n03446	tbcc78a22399063243661e3	223	44	crossing	3	7	0	0	0	0				many		supports	1	1	0	supports	1	supports	1	1	0	supports	1	supports	1	1	0
+i10-n03480	tbc0ddf1011bb34da196d26	81	13	crossing	23	66	0	0	0	0	i11-n35913	0		many		supports	0	1	0	supports	1	supports	1	1	0	insufficient	0	supports	0	1	0
+i10-n03557	tbce1dd0442c351897e68f5	2	2	crossing	12	36	0	0	0	0	i11-n36003	0		many		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n03572	tbc24588165a1e0560c608b	24	6	crossing	15	43	0	0	0	0	i11-n36018	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n03641	tbc619b96c9acf96c223e02	86	19	crossing	21	63	0	0	0	0	i11-n36074	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n03662	tbcb91183d60aac365be969	25	5	crossing	7	21	0	0	0	0	i11-n36095	1		many		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n03663	tbc1dd0f67eec37be23725d	4	4	crossing	8	24	1	0	0	0	i11-n36096	1		many	many	supports	0	1	1	supports	0	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n03720	tbcc296dbbd4e626f5c5ba2	21	3	crossing	7	21	0	1	0	1	i11-n36152	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n03761	tbc1091306c0ff4e83fe8f3	26	7	crossing	16	48	0	0	0	0	i11-n36193	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n03765	tbcc5ff44e9629576bdaa85	24	6	crossing	16	47	0	0	0	0	i11-n36197	1		many		insufficient	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n03813	tbc0c7a2a8ef6ab135b1a98	19	4	crossing	13	39	0	1	0	1	i11-n36246	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n03815	tbcb2099908813744b134e8	18	3	crossing	8	24	1	0	0	0	i11-n36248	1		many	many	supports	1	1	1	supports	0	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n03819	tbc16fef0e38784669a16e9	16	2	crossing	6	18	0	0	0	0	i11-n36252	1		many		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n03825	tbc0b64b2c67253fe3f7902	13	2	crossing	6	18	0	0	0	0	i11-n36258	0		many		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n03856	tbcae7b1e08c5cb34aef9d4	18	3	crossing	6	18	0	0	0	0	i11-n36289	1		many		supports	1	1	0	supports	1	supports	1	1	0	insufficient	0	supports	1	1	0
+i10-n03872	tbc61cbae2d99202bbdb110	10	2	crossing	4	12	0	0	0	0	i11-n36305	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n03874	tbc19741bf8cf5bb4cf0dcf	9	2	crossing	4	12	0	0	0	0	i11-n36307	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n04171	tbc884a0aeee263b8f3cff9	5	4	crossing	1	2	0	0	0	0	i11-n36988	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n04173	tbc377937305fea0186c920	4	3	crossing	2	4	0	1	0	1	i11-n36990	0	0	one		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n04307	tbc7d6f570fbfd2034ade22	8	4	crossing	2	4	0	0	0	0	i11-n37121	0		one		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n04313	tbc67ef00fbb71aa868beaf	5	3	crossing	1	2	0	0	0	0	i11-n37127	0		one		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n04317	tbc1c50017602232d4f20e5	3	3	crossing	1	2	0	0	0	0	i11-n37131	0		one		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n04322	tbc3dee79658ef6d54fd958	17	10	crossing	3	7	0	0	0	0	i11-n37136	0		one		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n04405	tbc9feae32671fbaeb91c50	7	3	displayed	0	0	0	1	0	1	i11-n37219	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n04493	tbc4eb344e9a44834266420	4	4	displayed	0	0	0	1	0	1	i11-n37307	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n04572	tbc95f2f86733267aa5488f	2	2	crossing	1	2	0	0	0	0	i11-n37386	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n04610	tbcdd3d225d53ae55f455f2	14	2	displayed	0	0	0	1	0	1	i11-n37424	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n04637	tbcb41766de2d1112c41e12	22	3	crossing	2	4	0	1	0	1	i11-n37451	1	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n04810	tbc190e2725a15ef62d4741	2	2	displayed	0	0	0	1	1	0			0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n04941	tbc7ed1a85c3283546846cf	11	4	crossing	3	8	0	0	0	0	i11-n37755	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n04982	tbc480e2db48735714463f8	4	3	crossing	4	12	0	1	0	1	i11-n37798	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n04989	tbc244bafde8368e4b59899	4	4	crossing	3	9	1	0	0	0	i11-n37805	1		many	many	supports	0	1	1	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n04993	tbc85f73daa580ff7c11d3e	2	2	crossing	4	12	0	1	0	1	i11-n37809	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n05013	tbc7988bb5598cd37d5ef7e	2	2	crossing	5	14	0	0	0	0	i11-n37829	1		many		supports	1	1	0	supports	1	supports	1	1	0	supports	0	supports	1	1	0
+i10-n05388	tbc347ca251f984e1a48dd1	4	3	crossing	2	5	0	0	0	0	i11-n38201	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n05572	tbcb6c52fd9ec280dc61797	523	243	displayed	0	0	0	1	1	0	i11-n38387	1		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n05590	tbc44f3be40859b5cc6a1ca	11	5	crossing	1	2	0	0	0	0	i11-n38405	0		many		insufficient	0	1	0	insufficient	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n05598	tbc12f8b8ef86317bbf1b7b	7	3	crossing	2	4	0	0	0	0	i11-n38413	0		many		insufficient	0	1	0	insufficient	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n05743	tbcc4d24be34267a5ee4dd6	2	2	crossing	4	10	0	1	0	1	i11-n38558	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n05748	tbc13c338b70725c9ed5f6c	2	2	crossing	2	4	0	0	0	0	i11-n38563	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n05756	tbca3e48031d9ca560080b0	2	2	displayed	0	0	0	1	0	1	i11-n38571	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n05937	tbc87a2ff96c4a42ba12ea3	7	4	displayed	0	0	0	1	0	1	i11-n38752	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n05958	tbc38195938f45bc1514072	22	11	crossing	1	2	0	1	1	1			0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n06054	tbcbd729209b072a97f05b0	282	91	crossing	3	7	0	1	1	0				many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n06073	tbc98cca8faadf488283fe9	209	74	crossing	1	3	0	1	1	0	i11-n38888	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n06124	tbc37bab7f47fa358e4ffeb	18	3	crossing	8	23	0	1	0	1	i11-n39074	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n06125	tbc62601bc74334f62f3869	7	1	singleton	0	0	0	1	0	1	i11-n39075	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n06138	tbcea9247bd36621b2b55bf	11	2	crossing	9	25	0	1	0	1	i11-n39088	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n06239	tbcba8b92de8df33a0f6793	2	2	crossing	11	32	0	1	1	0				many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n06313	tbc34604869d3414c378622	3	3	crossing	12	33	0	1	1	0	i11-n39284	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n06326	tbcb74a279a627ef5283a05	4	2	crossing	5	15	0	1	0	1	i11-n39114	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n06367	tbc9ed9445c874f5543815d	15	7	crossing	5	15	0	0	0	0	i11-n38909	1		many		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n06371	tbc27bbb2395e0ed19d08bb	13	6	crossing	7	21	0	1	0	1	i11-n38913	1	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n06381	tbccd7f25d5c82a18547321	8	3	crossing	2	6	0	0	0	0	i11-n38923	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n06382	tbc65c3f7ff79c8855bbc96	2	2	crossing	3	9	0	0	0	0	i11-n38924	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n06524	tbccc154ddde220a6fcb552	47	11	crossing	2	4	0	0	0	0	i11-n39339	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n06671	tbc3364455f40e43788cf9f	24	10	displayed	0	0	0	1	0	1	i11-n39482	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n06683	tbc0c4285de280c5daae7b1	18	9	crossing	1	2	0	1	0	1	i11-n39494	0	0	many		supports	0	1	0	supports	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n06823	tbcd3470df3ddeaf15b607d	12	4	crossing	4	12	0	1	0	1	i11-n39633	1	0	many		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n06871	tbc168aa97c943249cded96	4	3	crossing	3	7	0	1	0	1	i11-n39681	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n06895	tbc9850553b5e5dbe9a9e18	4	1	singleton	0	0	0	1	0	1	i11-n39705	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n07057	tbc254dad3c3dc38f3d9140	2	1	singleton	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n07074	tbc8b47c2c3386f4f5fc843	10	5	crossing	1	2	0	1	0	1	i11-n39891	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n07351	tbc085547d15d680cd92041	21	16	crossing	2	6	0	1	1	1			0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n07361	tbc9e8a8f6098fa999d78f8	16	12	displayed	0	0	0	1	0	1	i11-n40192	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n07643	tbc38bc24a7cbd4d51b1769	6	4	crossing	4	12	0	0	0	0	i11-n40523	0		many		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n07741	tbc5c8fe87c04329667294a	15	10	displayed	0	0	0	1	0	1	i11-n40621	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n07747	tbcc9bfe150338f0dab7293	12	8	displayed	0	0	0	1	0	1	i11-n40627	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n07750	tbc5146fa5b362bfb98521a	2	2	displayed	0	0	1	1	0	1	i11-n40630	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n07817	tbc1d56ff3b277c270afc9e	7	2	crossing	2	6	1	0	0	0	i11-n40445	1		many	many	supports	1	1	1	supports	1	supports	1	1	1	supports	1	supports	1	1	1
+i10-n07875	tbc3240f931e4210f742317	4	2	displayed	0	0	0	1	0	1	i11-n40429	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n07944	tbcb93a06e93b69ebfd3279	12	2	crossing	2	5	1	0	0	0	i11-n40759	1		one	one	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n08176	tbc527e0647dab848c2048f	2	2	crossing	1	2	0	1	0	1	i11-n36682	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n08240	tbc19b85253898b9e7a3242	2	2	displayed	0	0	0	1	0	1	i11-n36746	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n08243	tbceffa0ce4b02753bb97bb	88	60	displayed	0	0	0	1	0	1	i11-n36749	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n08254	tbc8a33ee404db0b747455d	5	5	displayed	0	0	0	1	0	1	i11-n36760	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n08258	tbc370ad4863f8674c86d06	3	3	displayed	0	0	0	1	0	1	i11-n36764	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n08351	tbcbabf59ad40c184a52c1d	14	8	crossing	7	21	0	1	0	1	i11-n36852	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n08381	tbc05bcd7efa458ee4e4896	4	2	crossing	3	8	0	0	0	0	i11-n36882	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n08388	tbcdae2b4158c6e0081c0a3	13	12	crossing	6	17	1	0	0	0	i11-n36889	1		many	many	supports	1	1	1	supports	1	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n08413	tbc1e40d3739f656d662178	3	3	crossing	10	29	0	0	0	0	i11-n36914	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n08415	tbc72932d55437ea1b530d4	2	2	crossing	7	20	0	1	0	1	i11-n36916	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n08431	tbc912580eafbe33a6e62f1	27	13	crossing	1	2	0	0	0	0	i11-n40816	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n08446	tbc3df4153b1ecb1ec11bc6	6	6	crossing	1	2	0	0	0	0	i11-n40831	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n09173	tbc4d5c442ad2f18500e49a	15	5	crossing	1	2	0	1	0	1	i11-n01601	1	0	one		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n09228	tbc0b658db2233069768a53	31	17	crossing	1	2	0	1	0	1	i11-n01656	0	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n09232	tbc0cf67043abad92744436	29	15	crossing	2	5	0	1	0	1	i11-n01660	0	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n09237	tbc6dd70c07c6d57cb063dc	7	3	crossing	4	9	0	1	0	1	i11-n01665	1	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n09294	tbc3c8a18ae833d19509ca9	17	13	crossing	1	3	1	0	0	0	i11-n01722	0		one	one	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n09297	tbc3fea7d866613defa4119	3	3	crossing	4	11	1	0	0	0	i11-n01725	0		one	one	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n09361	tbc4bbae75c38c5dfbf996a	18	9	displayed	0	0	1	1	0	1	i11-n01789	1	0	one	one	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n09383	tbc3e76fb1f28b1acb75f98	7	5	displayed	0	0	1	1	0	1	i11-n01811	1	1	one	one	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n09385	tbcb72c2e671491ee5c5991	6	4	displayed	0	0	1	1	0	1	i11-n01813	1	1	one	one	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n09432	tbc7282387290e63ecf9b90	3	2	displayed	0	0	0	1	1	0	i11-n01857	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n09433	tbc09fdeb5786972a85d9ef	2	2	displayed	0	0	0	1	1	0	i11-n01858	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n09482	tbc891577850a0c36013bca	71	29	crossing	2	4	1	0	0	0				one	one	supports	1	1	1	supports	1	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n09515	tbc01fbbeb5df7bd5632ad6	14	4	crossing	4	11	0	0	0	0	i11-n01939	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n09566	tbcfd03419aaaa270982034	29	11	crossing	2	4	0	0	0	0				one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n09915	tbc618c11ac05c3a1fcf028	191	54	crossing	4	11	1	0	0	0	i11-n02336	0		many	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n09920	tbc2d4a1e5c608587d70baf	144	34	crossing	8	21	0	0	0	0	i11-n02341	0		one		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n10052	tbc3dc0f88f867121726a4d	78	22	crossing	6	16	1	0	0	0	i11-n02473	1		one	one	supports	1	1	1	supports	1	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n10301	tbcc140d1942360620ef602	4	1	singleton	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10363	tbc0876db7a7d6cc6ea99b8	47	17	crossing	8	20	0	1	1	0				many		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n10364	tbcc84f2a2e43661f7b0593	26	13	displayed	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10365	tbc79c0404c3c62d04b97b5	22	11	displayed	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10366	tbc030ee6da475b8cc53243	21	10	displayed	0	0	0	1	1	0				one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10367	tbcddbd37c2b7ac581ea691	7	3	displayed	0	0	0	1	1	0				one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10463	tbc7911014f7bc9b586e1ae	2	2	displayed	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10480	tbc414ea3ee2445eedf47a1	5	2	displayed	0	0	0	1	0	1	i11-n10542	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10502	tbc114faa74b70160ac847a	10	7	displayed	0	0	0	1	0	1	i11-n10564	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10507	tbc10d7b031dec98b079f8a	3	2	displayed	0	0	0	1	0	1	i11-n10569	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10551	tbcd51a36f27173a2936950	79	39	displayed	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10559	tbc47c7f2d67f16eb5c3f41	75	36	displayed	0	0	0	1	1	0	i11-n10353	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10579	tbc4e42cae2dc5438ce84df	65	32	displayed	0	0	0	1	1	0	i11-n10373	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10583	tbc553478076b3623401e72	63	30	displayed	0	0	0	1	1	0	i11-n10377	0		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10585	tbc51734409453eb71edfb0	62	30	displayed	0	0	0	1	1	0	i11-n10379	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10587	tbcd0e255c7b1d71fdba315	61	29	displayed	0	0	0	1	1	0	i11-n10381	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10595	tbcff601d3f1a4f7d38df19	57	28	displayed	0	0	0	1	1	0	i11-n10389	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10609	tbc3c493339ec410bf0fa2b	50	25	displayed	0	0	0	1	1	0	i11-n10403	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10611	tbc5f41c2e3f0c098bae390	49	25	displayed	0	0	0	1	1	0	i11-n10405	0		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10660	tbc0ffb4d69ff9b4a226d18	4	2	crossing	3	7	0	1	0	1	i11-n10455	0	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n10690	tbca2582691f1dbcd3fe09c	8	3	displayed	0	0	0	1	1	1	i11-n10484	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10698	tbc127dca729c033f1d1c3e	2	1	singleton	0	0	0	1	1	0	i11-n10492	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10754	tbc32fbbaed013763bd8ddc	8	1	singleton	0	0	0	1	1	0	i11-n08847	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10778	tbc7864b8ef6aeee1658a05	5	1	singleton	0	0	0	1	1	0	i11-n09620	0	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10795	tbcc1ec16ff11dcae1eeed9	203	93	displayed	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n10988	tbcb2a5d7bedb324d3e8c72	2	2	displayed	0	0	0	1	0	1	i11-n09070	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n11020	tbc73bbb69e821d359d85ad	9	9	displayed	0	0	0	1	0	1	i11-n09102	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n11568	tbcac04ee1ad9e25ba22b96	10	2	displayed	0	0	0	1	0	1	i11-n09658	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n11658	tbcfc6f384fd2bead934dd1	29	11	displayed	0	0	0	1	0	1	i11-n09789	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n11691	tbc3bde3e4c4528e72683ce	3	1	singleton	0	0	0	1	0	1	i11-n09822	1	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n11693	tbcfc6d6562cb48f102f973	2	1	singleton	0	0	0	1	0	1	i11-n09824	1	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n12007	tbc789fc669518e6adb09c8	6	2	displayed	0	0	0	1	0	1	i11-n10096	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n12063	tbcfc9159325063a0be580e	3	2	displayed	0	0	0	1	0	1	i11-n10152	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n12297	tbc9aba4428a2943e2afb2f	145	118	crossing	2	4	1	0	0	0	i11-n08523	1		many	many	counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n12299	tbcff67d6e4f22186a93010	144	117	crossing	3	7	1	0	0	0	i11-n08525	0		many	many	counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n12344	tbc43a1410e42eeb9cd6339	11	9	crossing	3	8	0	1	0	1	i11-n08568	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n12370	tbc907456a153d68477a78d	2	1	singleton	0	0	1	1	1	0	i11-n08594	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n12574	tbcfcfc637801335a507660	2	2	crossing	1	2	0	0	0	0	i11-n08800	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n12669	tbc3b0acef6cf0fabd319f2	3	2	crossing	3	7	0	0	0	0	i11-n10858	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n12685	tbcfc578831e17032f35c64	22	14	displayed	0	0	0	1	1	0	i11-n10874	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n12716	tbce43bd7a0442ac2c63315	2	2	crossing	1	2	0	1	0	1	i11-n10905	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n12803	tbc5f668dd5cc445d362cbd	7	6	displayed	0	0	0	1	0	1	i11-n10992	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n12809	tbcdb659513848623c350cf	4	4	displayed	0	0	0	1	0	1	i11-n10998	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n12810	tbc6303f0aa5fd91f433840	2	2	crossing	2	4	0	0	0	0	i11-n10999	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n12925	tbc88aad747acc7584957c0	127	96	crossing	1	2	1	0	0	0	i11-n11114	1		one	one	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n12952	tbc78727315e20daf30da45	51	39	displayed	0	0	0	1	0	1	i11-n11141	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n12966	tbc304cb2046c4af7d83504	44	34	displayed	0	0	0	1	0	1	i11-n11155	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n13061	tbc6a2737e5edef38c7b15f	15	9	displayed	0	0	0	1	1	1	i11-n11250	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n13069	tbc174c08752b56c1945e29	11	6	displayed	0	0	0	1	0	1	i11-n11258	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n13075	tbca1e1006571e12a7e4ac7	8	4	crossing	1	2	0	1	0	1	i11-n11264	1	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n13398	tbc94cc5d8c6ba0712f6c87	4	3	displayed	0	0	0	1	0	1	i11-n11587	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n13452	tbcc854d10166f2b2f2cf64	3	2	displayed	0	0	0	1	0	1	i11-n11641	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n13454	tbc5ca9e8f30dcba4515bea	2	2	displayed	0	0	0	1	0	1	i11-n11643	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n13582	tbc2aae0ab0b341cda41151	2	1	singleton	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n13848	tbc01ecd4409ab46dd28039	71	24	crossing	1	3	1	0	0	0	i11-n12037	1		many	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n13990	tbc2e0d9b7787775b352e7a	48	41	crossing	1	2	0	0	0	0	i11-n12179	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n14042	tbcf1ccc1c46fb6bd18e1e6	4	3	displayed	0	0	0	1	0	1	i11-n12231	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n14098	tbc6434eb199cf580ea0ab7	1109	348	crossing	1	3	1	0	0	0	i11-n12287	1		one	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n14099	tbcd81320c332b1f275c0cf	490	193	crossing	2	6	0	0	0	0	i11-n12288	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n14105	tbc224538cf22d0f3ce7467	487	193	crossing	2	6	0	0	0	0	i11-n12294	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n14108	tbc2cdac3aca1bc2a1df5a5	2	1	singleton	0	0	1	1	1	1			1	one	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n14652	tbc9dac7ac40f108e0258a2	6	2	displayed	0	0	0	1	0	1	i11-n12840	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n14765	tbc7fd8250da7a11262223a	157	43	crossing	1	2	0	1	0	1	i11-n12953	0	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n14780	tbc1b0a0d87389557c202a1	3	3	displayed	0	0	1	1	1	0	i11-n12968	1	1	one	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n15456	tbc79b06ac604809087278f	2	1	singleton	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n15938	tbca5f8a96efae838c0297c	12	4	displayed	0	0	0	1	0	1	i11-n13814	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n15942	tbc2d44d6650eba079fd4de	10	4	displayed	0	0	0	1	0	1	i11-n13818	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n15975	tbcd1c667d94a1afbf6bde7	18	6	crossing	1	2	0	0	0	0	i11-n13851	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n15981	tbcd819e20a4aee7ed43e12	15	6	crossing	1	2	0	0	0	0	i11-n13857	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n15989	tbc0fb101c0971fa549c342	11	6	crossing	1	2	0	0	0	0	i11-n13865	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n16075	tbcf99ef23a4187d115ea46	11	1	singleton	0	0	1	1	0	1	i11-n13549	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n16360	tbcf14a9341c19dbcca9db0	16	6	displayed	0	0	0	1	1	0				one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n16372	tbce42e6b54ed1f2e87adca	10	3	displayed	0	0	0	1	1	0				one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n16378	tbca03c29fdce3dfc836fc5	7	2	displayed	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n16542	tbc392adedecf300295e1d0	6	2	crossing	2	4	0	1	0	1	i11-n04546	1	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n16764	tbc5321a9ab4c55cc5be3a6	2	1	singleton	0	0	0	1	1	0	i11-n04767	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n17127	tbc3a3b7a000c0288f2f910	2	2	crossing	2	5	0	1	1	1			0	many		insufficient	0	1	0	counter	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n17131	tbc3b1e9558d30270f7d137	6	2	displayed	0	0	0	1	1	1			0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n17211	tbc315d4f1c77379879dc29	2	2	crossing	3	9	1	1	0	1	i11-n05214	1	1	many	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n17252	tbc0628eb34e0cf1402ad89	13	3	crossing	2	4	0	1	0	1	i11-n05255	1	0	one		supports	1	1	0	supports	1	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n17579	tbcda15331897566fd37040	11	5	displayed	0	0	0	1	0	1	i11-n05582	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n18353	tbcf7340766905abbb426a3	3	3	displayed	0	0	0	1	1	0	i11-n06356	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n18702	tbc30edf58c5f1b3ac2ba51	104	27	crossing	1	2	0	0	0	0	i11-n06718	0		many		supports	1	1	0	supports	1	supports	1	1	0	insufficient	0	supports	1	1	0
+i10-n18720	tbc51aff04e3cda07bab8e9	95	26	crossing	4	8	0	0	0	0	i11-n06736	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n18722	tbc3fd79b07a7eaccabb0a8	7	2	crossing	5	12	1	0	0	0	i11-n06738	0		one	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n18748	tbc3b0c6ca06ec82733d74f	81	22	crossing	2	6	1	0	0	0	i11-n06764	1		one	many	supports	1	1	1	supports	1	supports	1	1	1	insufficient	0	supports	1	1	1
+i10-n18790	tbc4d81c9afdfa83125b5ac	60	17	crossing	3	6	0	0	0	0	i11-n06806	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n19175	tbc63ee83664b5fdc8833fb	3	2	displayed	0	0	0	1	1	0	i11-n07176	0		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n19408	tbcfa4b34895b801f7769c4	2	1	singleton	0	0	0	1	1	0	i11-n07410	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n19841	tbcaeb7faac3535370c343b	5	2	displayed	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n19867	tbc857ebb1a50a73b0bb1ee	4	3	displayed	0	0	0	1	0	1	i11-n07872	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n20620	tbc612c026f0f652d65233b	6	5	crossing	2	4	0	0	0	0	i11-n02771	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n20653	tbcc8208eaa4303fa2359a4	40	16	crossing	1	2	1	0	0	0	i11-n02804	0		one	one	counter	0	0	0	counter	0	insufficient	0	1	0	insufficient	0	counter	0	0	0
+i10-n20721	tbc400e165b2859b59964d8	6	2	displayed	0	0	0	1	0	1	i11-n02872	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n21005	tbc5089232bf3cac2041fc5	14	14	crossing	1	2	0	0	0	0	i11-n03401	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n21016	tbc4c28f362a3d510ca3d39	2	2	crossing	1	2	1	0	0	0	i11-n03412	0		one	one	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n21038	tbc770986bd52da4b5f947c	2	2	crossing	3	6	1	1	0	1	i11-n03434	0	0	one	one	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n21211	tbca36364d33c859cd662a6	6	6	displayed	0	0	1	1	0	1	i11-n03113	0	1	one	one	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n21215	tbcba4f0a5c59a54e9a740e	4	4	displayed	0	0	0	1	0	1	i11-n03117	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n21329	tbce2200cf2416ab8098939	62	29	crossing	1	3	1	0	0	0	i11-n03231	1		many	many	supports	0	1	1	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n21335	tbcf554e2e2fd8b41b22205	59	27	crossing	3	7	0	0	0	0	i11-n03237	0		many		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n21339	tbc7659f7278244d9b266f1	2	1	singleton	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n21394	tbc226a770f9a98fa8df85d	22	5	crossing	1	3	0	0	0	0	i11-n03247	1		many		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n21396	tbcf43a137e71981d14f83f	21	5	crossing	1	3	0	0	0	0	i11-n03249	1		one		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n21508	tbc8cdc2b66c2347ffb0ac6	8	7	crossing	3	7	0	1	1	0	i11-n03661	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n21509	tbcb3e01bf20af6fdf104e5	4	4	crossing	4	10	0	1	1	0	i11-n03662	0	0	many		insufficient	0	1	0	insufficient	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n21510	tbcd87a2921b0f7cf2acc97	2	2	crossing	5	12	1	1	1	0	i11-n03663	0	1	many	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n22002	tbc80f6c72cae560a8162e4	3	2	crossing	2	6	0	0	0	0	i11-n04152	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n22018	tbc6d560bb2c4b42a63a84f	7	5	crossing	5	15	0	1	0	1	i11-n04168	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n22073	tbc8b818b07dd2d91c98c22	5	5	crossing	2	6	0	1	0	1	i11-n04226	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n22077	tbcb0b8171bdac03c13c178	3	3	crossing	1	3	0	1	0	1	i11-n04230	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n22485	tbc37979e46dd1fee97a4d2	2	2	crossing	4	9	1	0	0	0	i11-n14906	0		one	many	supports	1	1	1	supports	1	supports	1	1	1	supports	0	supports	1	1	1
+i10-n22759	tbca925ecfd02ac7fb845f5	2	2	crossing	10	30	0	0	0	0	i11-n15243	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n22764	tbc15133f6b859b0b7bbe59	4	4	crossing	7	21	0	0	0	0	i11-n15248	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n22913	tbca08a3a9875fcb945cf34	14	7	crossing	2	4	0	1	0	1	i11-n15334	1	0	one		insufficient	0	1	0	insufficient	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n22919	tbccd8d2495d73beef7bdf0	11	6	crossing	1	2	0	0	0	0	i11-n15340	0		one		insufficient	0	1	0	insufficient	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n23090	tbcfaec77159007e91446ce	2	2	crossing	2	4	1	0	0	0	i11-n15511	1		many	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n23169	tbc21e754c1dcbf869b1e65	2	1	singleton	0	0	0	1	1	0	i11-n15590	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n23182	tbcc64ee03f588f79b9f004	2	2	crossing	2	5	0	0	0	0	i11-n15603	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n23231	tbc46268497f6620d198f33	27	15	displayed	0	0	0	1	0	1	i11-n15652	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n23310	tbcf3b3a6364b192f4a6cc1	3	3	crossing	1	2	0	0	0	0	i11-n15731	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n23705	tbc8bc8bc44f4e4d0a819ef	6	4	displayed	0	0	0	1	0	1	i11-n16126	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n24180	tbc2acaee0583ffce26f1a2	4	4	crossing	4	10	0	1	0	1	i11-n16601	1	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n24262	tbc0617885652203178fecf	12	4	crossing	2	4	0	1	0	1	i11-n16683	1	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n24368	tbc935fa1902bc97bedeea1	4	3	displayed	0	0	0	1	0	1	i11-n16791	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n24383	tbc50efa01f54e2c699eb1d	2	2	crossing	1	3	0	0	0	0	i11-n16806	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n24687	tbc82f172b0853df01dc0ff	6	1	singleton	0	0	0	1	1	0	i11-n17111	0		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n24843	tbc4620861362d06b499e4b	6	3	displayed	0	0	0	1	0	1	i11-n17267	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n24915	tbc00985c20421f8cbe1080	22	7	displayed	0	0	0	1	0	1	i11-n17339	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n24937	tbc13f34ed3c8be592cdbe8	11	4	displayed	0	0	0	1	0	1	i11-n17361	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n25528	tbc176db6dc826677ff268e	145	20	displayed	0	0	0	1	1	0	i11-n17952	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n26391	tbc7afa9bbc6fdb891d689d	2	1	singleton	0	0	0	1	1	0				one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n26410	tbcbfb94457ed74cd6b6e9f	7	1	singleton	0	0	0	1	1	0	i11-n18833	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n26458	tbc6cfaf3df46acf54071a8	8	2	displayed	0	0	0	1	1	0	i11-n18881	1		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n26459	tbca345a4d7f69efa49d4c2	7	2	displayed	0	0	0	1	1	0	i11-n18882	1		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n26630	tbc4ab874be81e31a2eb01e	10	4	crossing	1	2	0	1	0	1	i11-n19053	0	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n26668	tbc2ffbdb3830be9c2a57e8	549	252	crossing	2	5	0	0	0	0	i11-n19091	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n26911	tbcaac9697ec218c95c202b	15	6	displayed	0	0	0	1	0	1	i11-n19334	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n27122	tbceb95b3f83dd2b945f925	8	6	crossing	2	5	0	1	0	1	i11-n19545	1	0	one		counter	0	0	0	counter	0	counter	0	0	0	insufficient	0	counter	0	0	0
+i10-n27123	tbc4ce75c31833d5ab45561	2	2	crossing	3	8	0	1	0	1	i11-n19546	0	0	one		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n27328	tbc3d5c54df09a735c60d05	6	4	displayed	0	0	0	1	0	1	i11-n19751	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n27334	tbc9e7b7a70f423e80ff7a5	3	2	displayed	0	0	0	1	0	1	i11-n19757	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n27359	tbcfa1097cbc62bfe0ec800	203	94	displayed	0	0	0	1	1	0	i11-n19782	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n27386	tbc42283eb79cd3473b5ba2	11	6	displayed	0	0	0	1	1	1	i11-n19809	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n27387	tbc1b608fe4029471aeb26f	3	1	singleton	0	0	0	1	1	0	i11-n19810	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n27400	tbcc709c3de0415d1864d06	4	2	displayed	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n27444	tbc7d3d5169b65e8b763f60	4	3	crossing	2	5	0	1	0	1	i11-n19867	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n27473	tbc6c2d2acd934eac0be06f	9	6	crossing	12	33	0	0	0	0	i11-n19896	1		many		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n27477	tbc0765c9ab9a7bf52c6a91	7	5	crossing	13	38	0	0	0	0	i11-n19900	1		one		supports	0	1	0	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n27555	tbc35cadee71659919af17d	4	3	crossing	4	10	1	0	0	0	i11-n19978	1		many	many	supports	1	1	1	supports	1	supports	0	1	1	insufficient	0	supports	0	1	1
+i10-n27625	tbcbc82b982649a6af7d8a9	3	2	crossing	5	13	0	0	0	0	i11-n20050	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n27775	tbce223bda95d06559e2876	2450	254	crossing	2	6	0	1	0	1	i11-n20198	0	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n27981	tbcedd658b71532ed89f592	12	3	crossing	3	7	0	0	0	0	i11-n20404	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n28023	tbc2eed91e87d217980942c	10	6	crossing	3	7	0	0	0	0	i11-n20446	0		many		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n28042	tbca17861c71daa88a706e7	2315	214	crossing	2	5	1	0	0	0	i11-n20465	1		many	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n28126	tbcb02099cbcba05c1b8e0d	2273	200	crossing	1	2	0	1	0	1	i11-n20549	0	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n28305	tbc65ad2d0bfbaadd7db85c	2183	189	crossing	2	5	0	1	0	1	i11-n20728	1	0	many		counter	0	0	0	counter	0	counter	0	0	0	insufficient	0	counter	0	0	0
+i10-n28323	tbc86b5eed4268031731ba8	4	1	singleton	0	0	0	1	0	1	i11-n20746	1	0	none		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n28534	tbc74156f54db00f4db92ff	20	2	crossing	3	6	0	1	0	1	i11-n24953	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n28548	tbcdef7f30eb2f24f6a7807	13	2	crossing	3	6	0	1	0	1	i11-n24967	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n28713	tbcedb88513e9105d1b4647	2	1	singleton	0	0	0	1	1	0	i11-n20848	0		one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n29304	tbc137b223d1a7a057f06d6	3	3	displayed	0	0	1	1	1	0	i11-n21430	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n29305	tbcd4f444ca6374c306ac1b	2	2	displayed	0	0	0	1	1	0	i11-n21431	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n30689	tbcb57a58d3f8351c850e2d	246	40	displayed	0	0	0	1	0	1	i11-n23592	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n30722	tbcd5a1a61ae94cdf106da2	8	1	singleton	0	0	0	1	0	1	i11-n23625	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n30999	tbc9b0d4f877c88ca779533	30	7	displayed	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n31055	tbc8f7981e0f804925e5c60	2	1	singleton	0	0	0	1	1	0	i11-n23957	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n31080	tbc35acef5b6a3bc0abd1f4	3	2	displayed	0	0	1	1	0	1	i11-n23987	1	0	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n31082	tbc30f138795de122a661cb	2	1	singleton	0	0	0	1	0	1	i11-n23989	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n31290	tbc3bb747459555038769fb	5	1	singleton	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n31977	tbc4a9d28f002067119ba26	112	10	crossing	1	2	1	0	0	0	i11-n23314	1		many	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	supports	0	insufficient	0	1	0
+i10-n32266	tbcdcce5285bf476ab1dbe6	9	2	crossing	1	2	0	0	0	0	i11-n22852	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n32460	tbcefbea53495eccdc40e93	12	6	displayed	0	0	0	1	1	0				one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n32805	tbcea612cd9b12248736b6f	2	1	singleton	0	0	0	1	1	1	i11-n25228	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n32970	tbccc52c1741bd8e54b1ea3	40	14	displayed	0	0	0	1	1	0	i11-n25395	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n33132	tbcf7d91120ad8b8d00d387	5	2	crossing	3	7	0	0	0	0	i11-n25557	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n33187	tbc85808bfdeb5a30f67476	8	3	crossing	6	18	0	0	0	0	i11-n25612	0		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n33204	tbce5fe1f19378e8f1aefb9	10	3	crossing	3	9	0	1	0	1	i11-n25629	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n33324	tbcdd3b27be98e55cf6869d	1312	403	crossing	6	12	0	1	0	1	i11-n25749	0	0	many		insufficient	0	1	0	insufficient	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n33507	tbcefbdfdb6935d38fda906	57	12	crossing	2	4	0	0	0	0	i11-n25932	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n33523	tbc4084c27f7bbb304ac9db	49	9	crossing	4	8	0	0	0	0	i11-n25948	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n33524	tbce34212eb1354d1fa0693	4	2	crossing	5	11	1	0	0	0	i11-n25949	1		one	one	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n33620	tbc8052979874622a1008ce	1164	374	crossing	5	10	0	1	0	1	i11-n26045	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n33704	tbcfeef767cdb569a01d8cd	1029	318	crossing	3	6	0	1	0	1	i11-n26128	1	1	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n33708	tbc10255861c1263cd513a0	206	47	crossing	3	7	0	1	0	1	i11-n26132	0	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n33811	tbc8055cf83990dc2ac695f	6	4	crossing	4	10	1	0	0	0	i11-n26235	1		many	many	supports	0	1	1	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n33812	tbcef1d0493a84d83ac4456	2	2	crossing	5	13	1	0	0	0	i11-n26236	1		one	many	insufficient	0	1	0	insufficient	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n33886	tbc68cf3c300d7d34077662	117	21	displayed	0	0	0	1	0	1	i11-n26310	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n34108	tbc4eeeadcc1024df3cbb69	6	2	crossing	1	2	0	1	0	1	i11-n26532	1	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n34400	tbcded37464caf0e6599600	4	1	singleton	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n34503	tbce380c55dc9c158a71d3f	324	90	crossing	1	2	0	0	0	0	i11-n26927	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n35151	tbcee156e7e153692437548	9	2	displayed	0	0	1	1	0	1	i11-n27575	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n35157	tbcb5c55f91fe3b7905d716	6	2	displayed	0	0	1	1	0	1	i11-n27581	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n35158	tbc6cc87fc3aa9abad1b086	2	1	singleton	0	0	1	1	0	1	i11-n27582	1	1	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n35504	tbc4586f8e34cccce683b83	2	2	displayed	0	0	0	1	0	1	i11-n27928	0	0	none		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n35579	tbc232cd5073dccd2668444	5	4	crossing	1	2	1	0	0	0	i11-n28003	1		one	one	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n35582	tbc12133a1a269f76507cbf	3	2	crossing	1	3	0	0	0	0	i11-n28006	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n35967	tbcc2bc90f8111abc13a0a8	42	8	crossing	1	2	0	0	0	0	i11-n28392	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n36051	tbcdf3393e098419e895a22	407	143	crossing	3	6	1	0	0	0	i11-n28476	1		many	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n36079	tbc002a7d031f3e7e6be854	11	4	crossing	2	4	0	0	0	0	i11-n28504	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n36304	tbcd4d674c012762a009b14	12	8	crossing	3	8	0	0	0	0	i11-n28654	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n36380	tbc6e6a1bcc6a80bdd2a4fb	6	3	crossing	1	2	0	1	0	1	i11-n28805	0	0	one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n36752	tbcbec31e6a4c1b24dddbc3	13	4	displayed	0	0	0	1	0	1	i11-n29177	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n36844	tbcd44ae7981bd4bb0ff83c	2	2	displayed	0	0	0	1	0	1	i11-n29269	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n37369	tbc0d2baf0870c2e5b9fec0	19	3	displayed	0	0	0	1	0	1	i11-n29794	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n37751	tbc5a8355b9e720b15e0e37	7	2	displayed	0	0	0	1	0	1	i11-n30176	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n37845	tbc268b2876f3ad60d2a9de	5	4	crossing	2	4	1	1	0	1	i11-n30270	0	1	one	many	insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n37848	tbc3f3c97b3eff7d63afe2a	2	2	crossing	4	9	0	1	0	1	i11-n30273	0	0	one		counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n37987	tbc57320f5d0a3791334647	28	18	crossing	1	3	0	0	0	0	i11-n30412	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n38093	tbcd3134fa4600ab7a3963f	3	2	crossing	1	2	0	0	0	0	i11-n30518	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n38129	tbcfb07bcaee89003cfbe62	202	126	crossing	1	2	1	0	0	0	i11-n30554	1		one	many	supports	0	1	1	supports	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n38130	tbcf230c9e13de8fb0d3aa8	92	67	crossing	2	4	1	0	0	0	i11-n30555	1		one	many	supports	0	1	1	supports	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n38131	tbccd81529d2b68416e5918	41	25	crossing	3	6	1	0	0	0	i11-n30556	1		one	many	supports	0	1	1	supports	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n38161	tbc10a1e20ee27faa6364dd	26	19	crossing	4	8	0	0	0	0	i11-n30586	0		many		insufficient	0	1	0	insufficient	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n38167	tbc6506307a0d64fbc4f3ef	9	8	displayed	0	0	0	1	1	0	i11-n30592	0		many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n38193	tbced4e9d894ca027f0d026	2	2	crossing	1	2	0	0	0	0	i11-n30618	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n38289	tbc85184b2ad3566c5b80ac	2	2	crossing	3	8	0	0	0	0	i11-n30714	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n38472	tbccc2dbbc8372ae5bb7edd	18	10	crossing	2	4	0	0	0	0	i11-n30897	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n38498	tbcd99eb85b3885874bff5a	5	5	crossing	5	10	0	0	0	0	i11-n30923	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n38502	tbca8683141f6589577cd2b	3	3	crossing	6	13	0	0	0	0	i11-n30927	0		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n38690	tbc53cb6cde5c623b2e87a1	69	22	crossing	1	2	0	0	0	0	i11-n31115	1		many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n38828	tbc1114d47d4463045190f5	90	12	crossing	1	2	1	0	0	0	i11-n31253	0		one	many	counter	0	0	0	counter	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n39210	tbc732fa137e0346b872bf8	2	2	displayed	0	0	1	1	0	1	i11-n31635	0	0	many	many	not_tested		1	1	not_tested		not_tested		1	1	not_tested		not_tested		1	1
+i10-n39287	tbcae94e54ecd7f45d06b29	16	3	displayed	0	0	0	1	0	1	i11-n31712	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n39289	tbcf90c2be09bbe82de40ca	15	2	displayed	0	0	0	1	0	1	i11-n31714	1	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n39291	tbce7184011fefe07e65e3d	14	2	displayed	0	0	0	1	0	1	i11-n31716	1	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n39292	tbcb432aa79f15fbd8e115b	3	2	displayed	0	0	0	1	0	1	i11-n31717	1	1	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n39466	tbccfc4399c836f47fa644d	5	2	displayed	0	0	0	1	0	1	i11-n31891	1	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n39576	tbcef42ee0d983e6495a453	2	1	singleton	0	0	0	1	1	0				many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n39765	tbc19317a9edd0171aee2b0	8	4	displayed	0	0	0	1	0	1	i11-n32186	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n40015	tbc4dd0f93011b0cee2593c	468	166	crossing	2	6	1	0	0	0	i11-n00059	1		many	many	insufficient	0	1	0	insufficient	0	counter	0	0	0	counter	0	counter	0	0	0
+i10-n40042	tbc6b87a8c413fdf013ccbf	62	5	crossing	3	9	1	0	0	0	i11-n00086	1		many	many	supports	0	1	1	supports	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n40043	tbc88c9889c5b63576ddcdd	17	3	crossing	4	12	0	1	0	1	i11-n00087	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n40181	tbc4c5b5996462fc5991658	10	3	crossing	2	4	0	0	0	0	i11-n00225	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n40200	tbc5825ac65dfece6d686eb	154	58	crossing	1	2	0	0	0	0	i11-n00244	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n40233	tbc6b124d3e0517830c5711	3	3	crossing	1	2	0	0	0	0	i11-n00276	1		one		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	counter	0	insufficient	0	1	0
+i10-n40396	tbca6e51571817c91001a55	56	16	crossing	1	2	0	1	0	1	i11-n00440	1	0	many		insufficient	0	1	0	insufficient	0	insufficient	0	1	0	insufficient	0	insufficient	0	1	0
+i10-n40397	tbc5de2cfc6a5ff96b8cb24	24	6	displayed	0	0	0	1	0	1	i11-n00441	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n40422	tbc040d0d9e163256a17e9c	4	2	displayed	0	0	0	1	0	1	i11-n00466	1	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n40424	tbcb9faadab4d8667fedcc4	3	2	displayed	0	0	0	1	0	1	i11-n00468	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n40444	tbc27106c6ae226a7f52134	32	10	displayed	0	0	0	1	0	1	i11-n00488	0	0	many		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n40509	tbcfca2f68a74e715923e6d	5	2	displayed	0	0	0	1	0	1	i11-n00553	1	0	none		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0
+i10-n40539	tbc299542f0fb6252c3a60d	9	5	displayed	0	0	0	1	0	1	i11-n00583	0	0	one		not_tested		1	0	not_tested		not_tested		1	0	not_tested		not_tested		1	0

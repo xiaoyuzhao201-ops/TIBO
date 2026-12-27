@@ -1,0 +1,29 @@
+{
+  "version": "g20261227.33",
+  "all": {
+    "directed": 2837,
+    "families": 2725,
+    "orientations": 2725,
+    "singleton": 2639
+  },
+  "primary": {
+    "directed": 2746,
+    "families": 2634,
+    "orientations": 2634,
+    "singleton": 2554
+  },
+  "retained": {
+    "directed": 326,
+    "families": 311,
+    "orientations": 311,
+    "singleton": 303
+  },
+  "common_singleton": 194,
+  "retained_common_singleton": 13,
+  "copies": {
+    "1": 2613,
+    "2": 112
+  },
+  "expected_recomparisons": 158144,
+  "retained_tip_count": 18
+}

@@ -6,16 +6,19 @@
 
 TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追到材料和证据的无等级分类。学名、科和目用于索引与事后检验。遇到与已发表系统树不同的分组，可以直接比较两种解释涉及的材料，并保留不确定性。
 
-[G32 换样检验](study/g32/README.md) · [G31 观测范围](study/g31/README.md) · [G30 无患子科](study/g30/README.md) · [G29 海生转变](study/g29/README.md) · [G28 跨树成员](study/g28/README.md) · [G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
+[G33 跨版分类](study/g33/README.md) · [G32 换样检验](study/g32/README.md) · [G31 观测范围](study/g31/README.md) · [G30 无患子科](study/g30/README.md) · [G29 海生转变](study/g29/README.md) · [G28 跨树成员](study/g28/README.md) · [G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
 
 ## 从一份材料开始
 
+- 点分叉沿子支连续浏览，或从环形总览定位。也可查[研究索引](https://xiaoyuzhao201-ops.github.io/TIBO/#research)与[视觉说明](docs/public/visual-design.md)。
 - [浏览大叶藻](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?view=g25work&id=tbm014968)或查找学名、中文名、异名、登记号、分支与事件。32 个视图涵盖不同研究取样及筛选条件。用比较功能核对共同祖先、后代范围和跨树差异。
 - [近邻条件下的反向](https://xiaoyuzhao201-ops.github.io/TIBO/#review?id=i10-n28351&branch=z24-10eaced933a7658d&policy=literal_runs)、[仍与 Kew 原树分歧的五组](https://xiaoyuzhao201-ops.github.io/TIBO/#review?grade=kew)和[缺失近邻的对照](https://xiaoyuzhao201-ops.github.io/TIBO/#review?id=i10-n06073)可按材料范围和可测位点逐项核对。
 - [铃兰属的分歧](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n01605)与[反向证据](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n16096)展示如何检查两组冲突的解释。可逐项切换位点面板、取样条件与对手。
 - [海生转变](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=e01)和[暂未核准坐标的变化](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=willow.change)展示 TEL 如何区分事件、证据与缺口。
 
 ## 按遗传证据检查竞争分支
+
+[G33](study/g33/README.md) 以 7,239 对运行完全相同的材料直接检查 Kew 3.0 的发表分组。20,475 份锚点的[工作树](study/g33/results/working.nwk)保留 11,735 组，[严格树](study/g33/results/strict.nwk)保留 2,753 组。[38 个严格层异议](study/g33/results/retained.tsv)中，18 个与 Kew 3.0 交叉，20 个延续此前异议。10 个在全部 22,005 个登记单位上成员唯一。两个版本共用取样，不能计为独立重复。[逐项检查](study/g33/results/disputed.tsv) · [关键取样](study/g33/reuse/required.tsv) · [原始整数包](https://github.com/xiaoyuzhao201-ops/TIBO/releases/tag/g20261227.33)
 
 [G25 近邻检验](study/g25/README.md)把第四份材料改选自两棵树各自最近的一层。20,475 份取样中，[工作树](study/g25/results/working.nwk)保留 11,782 个非根分支，[严格树](study/g25/results/strict.nwk)保留 2,794 个。严格层有 5 组与 Kew 4.0 交叉，27 组与其他研究交叉，重合 1 组。另有 23 组在近邻条件下出现反证，从工作树退出。查看[469 组逐项记录](study/g25/branches.tsv)、[8 个焦点组的跨版取样](study/kew-sources/README.md)和[原四侧反向对照](study/contrary/README.md)。
 
