@@ -1,0 +1,14 @@
+{
+  "nodes.tsv.gz": {
+    "sha256": "ca27fc40a9fa701d85648a9c18d2732cf2534cd6ddc5edd6832f1334e3773a6d",
+    "bytes": 1965076
+  },
+  "views.tsv": {
+    "sha256": "8421a729384da4a4d4266f411afed0336005063fd5ebaae9bbd7d105244fb265",
+    "bytes": 7574
+  },
+  "summary.json": {
+    "sha256": "98accaa007e4a053d8db59532c84c4d2429d42048cbd191a8b48f0d34465658c",
+    "bytes": 234
+  }
+}

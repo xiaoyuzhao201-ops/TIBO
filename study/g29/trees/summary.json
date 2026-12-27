@@ -1,0 +1,14 @@
+{
+  "version": "g20261227.29",
+  "focus": "tbg9001cf3c9c7a34b7321b",
+  "views": 39,
+  "topologies": 26,
+  "primary": [
+    "g27_working",
+    "g27_strict",
+    "g28_working",
+    "g28_strict"
+  ],
+  "records": 576,
+  "nodes": 16343
+}

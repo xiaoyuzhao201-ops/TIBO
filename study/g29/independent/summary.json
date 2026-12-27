@@ -1,0 +1,24 @@
+{
+  "edges_on_paths": 335,
+  "masks_changed": 241,
+  "masks_cost_changed": 213,
+  "masks_vectors_only": 28,
+  "record_paths": 97,
+  "tables": {
+    "exact": {
+      "rows": 5148,
+      "sha256": "ff0e9ad03af367b0eb4692df780b61f53b3248f30e06f9585a2bad979a1c15de"
+    },
+    "masked": {
+      "rows": 4611,
+      "sha256": "6a3f82615e79b2dcc0cae9719d95be23155c35780820a0183a39dd634df0bb3c"
+    },
+    "paths": {
+      "rows": 639,
+      "sha256": "860d4d11b4a249d821a0230e4271abca67a65da24dfd3028d3198d1f0d26183a"
+    }
+  },
+  "tied_roots": 118,
+  "ties": 1931,
+  "views": 39
+}

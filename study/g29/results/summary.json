@@ -1,0 +1,111 @@
+{
+  "version": "g20261227.29",
+  "views": 39,
+  "topologies": 26,
+  "independent": {
+    "exact": {
+      "rows": 5148,
+      "sha256": "ff0e9ad03af367b0eb4692df780b61f53b3248f30e06f9585a2bad979a1c15de"
+    },
+    "masked": {
+      "rows": 4611,
+      "sha256": "6a3f82615e79b2dcc0cae9719d95be23155c35780820a0183a39dd634df0bb3c"
+    },
+    "paths": {
+      "rows": 639,
+      "sha256": "860d4d11b4a249d821a0230e4271abca67a65da24dfd3028d3198d1f0d26183a"
+    }
+  },
+  "records": {
+    "observations": 624,
+    "frontiers": 936,
+    "exact": 5148,
+    "regimes": 5201,
+    "influences": 264,
+    "masking": 78,
+    "masked_classes": 160,
+    "sensitivity": 351,
+    "paths": 291,
+    "edges": 1917,
+    "range": 351
+  },
+  "masking": {
+    "hard": {
+      "tests": 4611,
+      "unchanged": 4370,
+      "changed_score": 213,
+      "changed_directions_only": 28
+    },
+    "joint": {
+      "tests": 4611,
+      "unchanged": 4588,
+      "changed_score": 14,
+      "changed_directions_only": 9
+    }
+  },
+  "primary": [
+    {
+      "view": "g27_working",
+      "treatment": "native",
+      "root": "0",
+      "ruppia": "tbm014958",
+      "observed": 96,
+      "positive": 20,
+      "evidence": "observed",
+      "hard": 4,
+      "hard_optima": "0,3,1|0,4,0",
+      "joint": 4,
+      "joint_optima": "0,2,2|0,3,1|0,4,0",
+      "costs": "4",
+      "worst": 4
+    },
+    {
+      "view": "g27_strict",
+      "treatment": "native",
+      "root": "0",
+      "ruppia": "tbm014958",
+      "observed": 96,
+      "positive": 20,
+      "evidence": "observed",
+      "hard": 5,
+      "hard_optima": "0,2,3",
+      "joint": 3,
+      "joint_optima": "0,2,1|0,3,0",
+      "costs": "3,4,5",
+      "worst": 5
+    },
+    {
+      "view": "g28_working",
+      "treatment": "native",
+      "root": "0",
+      "ruppia": "tbu857cb71ee9bc11cea8b1",
+      "observed": 137,
+      "positive": 28,
+      "evidence": "observed",
+      "hard": 5,
+      "hard_optima": "0,2,3",
+      "joint": 3,
+      "joint_optima": "0,2,1|0,3,0",
+      "costs": "3,4,5",
+      "worst": 5
+    },
+    {
+      "view": "g28_strict",
+      "treatment": "native",
+      "root": "0",
+      "ruppia": "tbu857cb71ee9bc11cea8b1",
+      "observed": 137,
+      "positive": 28,
+      "evidence": "observed",
+      "hard": 17,
+      "hard_optima": "0,2,15",
+      "joint": 2,
+      "joint_optima": "0,2,0",
+      "costs": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17",
+      "worst": 17
+    }
+  ],
+  "unary_suppression": "equal_cost_binary_optima_unchanged",
+  "scope": "induced rooted trees",
+  "proof": "observational histories conditional on labels, roots and costs"
+}

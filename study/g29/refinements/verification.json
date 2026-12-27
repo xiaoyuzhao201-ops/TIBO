@@ -1,0 +1,200 @@
+{
+  "1": {
+    "hard_tied_vectors": 0,
+    "infeasible_root": 2,
+    "joint_tied_vectors": 0,
+    "refinements": 3,
+    "root_checks": 9,
+    "soft_varies": 0,
+    "trees": 3
+  },
+  "2": {
+    "hard_tied_vectors": 1,
+    "infeasible_root": 0,
+    "joint_tied_vectors": 1,
+    "refinements": 6,
+    "root_checks": 18,
+    "soft_varies": 0,
+    "trees": 6
+  },
+  "3": {
+    "hard_tied_vectors": 6,
+    "infeasible_root": 0,
+    "joint_tied_vectors": 8,
+    "refinements": 48,
+    "root_checks": 84,
+    "soft_varies": 4,
+    "trees": 28
+  },
+  "4": {
+    "hard_tied_vectors": 53,
+    "infeasible_root": 0,
+    "joint_tied_vectors": 63,
+    "refinements": 498,
+    "root_checks": 468,
+    "soft_varies": 35,
+    "trees": 156
+  },
+  "5": {
+    "hard_tied_vectors": 430,
+    "infeasible_root": 0,
+    "joint_tied_vectors": 518,
+    "refinements": 5940,
+    "root_checks": 2844,
+    "soft_varies": 276,
+    "trees": 948
+  },
+  "6": {
+    "hard_tied_vectors": 3531,
+    "infeasible_root": 0,
+    "joint_tied_vectors": 4281,
+    "refinements": 78738,
+    "root_checks": 18618,
+    "soft_varies": 2177,
+    "trees": 6206
+  },
+  "star_profile_checks": 451,
+  "unary": {
+    "hard_tied_vectors": 4,
+    "infeasible_root": 0,
+    "joint_tied_vectors": 2,
+    "refinements": 18,
+    "root_checks": 24,
+    "soft_varies": 3,
+    "trees": 8
+  },
+  "wide": {
+    "1": {
+      "child_counts": {
+        "0": 1000,
+        "1": 1000,
+        "?": 1000
+      },
+      "degree": 3000,
+      "hard": 1000,
+      "hard_ties": 2,
+      "joint": 1,
+      "joint_ties": 2,
+      "limits": [
+        1,
+        1000
+      ],
+      "per_tree_vectors": 501500,
+      "root": null
+    },
+    "2": {
+      "child_counts": {
+        "0": 1000,
+        "1": 1000,
+        "?": 1000
+      },
+      "degree": 3000,
+      "hard": 1000,
+      "hard_ties": 1,
+      "joint": 1,
+      "joint_ties": 1,
+      "limits": [
+        1,
+        1000
+      ],
+      "per_tree_vectors": 500500,
+      "root": 0
+    },
+    "3": {
+      "child_counts": {
+        "1": 3000
+      },
+      "degree": 3000,
+      "hard": 0,
+      "hard_ties": 1,
+      "joint": 0,
+      "joint_ties": 1,
+      "limits": [
+        0,
+        0
+      ],
+      "per_tree_vectors": 1,
+      "root": null
+    },
+    "4": {
+      "child_counts": {
+        "1": 3000
+      },
+      "degree": 3000,
+      "hard": 3000,
+      "hard_ties": 1,
+      "joint": 2,
+      "joint_ties": 1,
+      "limits": [
+        2,
+        2
+      ],
+      "per_tree_vectors": 1,
+      "root": 0
+    },
+    "5": {
+      "child_counts": {
+        "?": 3000
+      },
+      "degree": 3000,
+      "hard": 0,
+      "hard_ties": 1,
+      "joint": 0,
+      "joint_ties": 1,
+      "limits": [
+        0,
+        0
+      ],
+      "per_tree_vectors": 1,
+      "root": null
+    },
+    "6": {
+      "child_counts": {
+        "?": 3000
+      },
+      "degree": 3000,
+      "hard": 0,
+      "hard_ties": 1,
+      "joint": 0,
+      "joint_ties": 1,
+      "limits": [
+        0,
+        0
+      ],
+      "per_tree_vectors": 1,
+      "root": 0
+    },
+    "7": {
+      "child_counts": {
+        "(0, 1)": 1200
+      },
+      "degree": 1200,
+      "hard": 1200,
+      "hard_ties": 2,
+      "joint": 1200,
+      "joint_ties": 2,
+      "limits": [
+        1200,
+        1200
+      ],
+      "per_tree_vectors": 2,
+      "root": null
+    },
+    "8": {
+      "child_counts": {
+        "(0, 1)": 1200
+      },
+      "degree": 1200,
+      "hard": 1200,
+      "hard_ties": 1,
+      "joint": 1200,
+      "joint_ties": 1,
+      "limits": [
+        1200,
+        1200
+      ],
+      "per_tree_vectors": 1,
+      "root": 0
+    }
+  }
+}
