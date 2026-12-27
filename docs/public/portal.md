@@ -58,7 +58,7 @@ node tests/portal_browser.cjs http://127.0.0.1:8000/
 ```sh
 git push origin main
 site_commit=$(git subtree split --prefix=site main)
-git push origin "$site_commit:refs/heads/gh-pages"
+git push origin "${site_commit}:refs/heads/gh-pages"
 ```
 
 完成后重查公开地址、分支状态和下载表摘要。
