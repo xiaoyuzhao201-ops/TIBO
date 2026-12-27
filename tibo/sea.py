@@ -101,10 +101,50 @@ def validate_paths(trees, chains, edges):
             ensure(edge["pairs"] == ",".join(sorted(pairs)), "path not equal to achievable histories")
 
 
+def witnesses(base=HOME / "witness"):
+    """Join the concrete examples to every attainable score and direction."""
+    trees = {}
+    for r in rows(base / "trees.tsv.gz"):
+        ref = "w29-" + sha256(r["newick"].encode("ascii")).hexdigest()[:20]
+        ensure(ref == r["witness"] and ref not in trees, "incorrect witness ID")
+        trees[ref] = r
+    expected = {
+        (r["view"], r["treatment"], int(r["cost"]), int(g))
+        for r in rows(HOME / "refinements/spectra.tsv.gz")
+        if r["view"] in ("g27_working", "g27_strict", "g28_working", "g28_strict") and r["root"] == "0"
+        for g in r["gains"].split(",")
+    }
+    matches = defaultdict(list)
+    catalog = index(rows(base / "supports.tsv"), "witness view treatment")
+    ensure(
+        set(catalog)
+        == {
+            (k, view, t) for k, r in trees.items() for view in r["views"].split(",") for t in TREATMENTS
+        },
+        "missing witness case",
+    )
+    for (k, view, treatment), r in catalog.items():
+        for gain in map(int, r["gains"].split(",")):
+            matches[view, treatment, int(r["cost"]), gain].append(k)
+    ensure(len(trees) == 19 and set(matches) == expected and len(matches) == 421, "direction coverage")
+    for r in rows(base / "vectors.tsv"):
+        key = (r["view"], r["treatment"], int(r["cost"]), int(r["gains"]))
+        ensure(
+            key in expected
+            and key[2] - key[3] == int(r["losses"])
+            and r["witnesses"].split(",") == sorted(set(matches[key])),
+            "witness index mismatch",
+        )
+        expected.remove(key)
+    ensure(not expected, "incomplete witness index")
+    return trees, matches
+
+
 def verify_public(rebuild=True):
     """Verify public invariants without claiming to have rebuilt unprovided observations."""
     if rebuild:
         deliver(TREES, prepare(), True)
+    witnesses()
     trees = slices()
     verify_files(RESULTS, [*(k + ".tsv.gz" for k in TABLES), "summary.json"])
     meta = json.loads((RESULTS / "summary.json").read_text())
@@ -253,6 +293,18 @@ def query(name, trait="marine", scope="all", root="0", treatment="native", rate=
             for r in rows(HOME / "refinements/spectra.tsv.gz")
             if (r["view"], r["treatment"], r["root"]) == (name, treatment, root)
         ]
+        if root == "0" and name in ("g27_working", "g27_strict", "g28_working", "g28_strict"):
+            _, matching = witnesses()
+            result["refinement_examples"] = [
+                {
+                    "score": cost,
+                    "gains": gain,
+                    "losses": cost - gain,
+                    "trees": sorted(matching[v, t, cost, gain]),
+                }
+                for v, t, cost, gain in sorted(matching)
+                if (v, t) == (name, treatment)
+            ]
         if root == "0":
             result["paths"] = find("paths", treatment=treatment)
             result["edges"] = find("edges", treatment=treatment)
@@ -269,6 +321,9 @@ def main():
     mode.add_argument("--verify", action="store_true")
     mode.add_argument("--build", type=Path, metavar="NEW_DIRECTORY")
     mode.add_argument("--summary", action="store_true")
+    mode.add_argument(
+        "--witness", metavar="W29_ID", help="print the canonical rooted Newick for one example"
+    )
     mode.add_argument("view", nargs="?")
     p.add_argument("--chen", type=Path, help="original supplementary ZIP or S1-8 workbook")
     p.add_argument(
@@ -295,6 +350,11 @@ def main():
             print(VERSION, "character input loaded and primary results recalculated")
         else:
             print("No S1 attachment supplied. Individual coding and reconstruction were not replayed.")
+    elif a.witness is not None:
+        trees, _ = witnesses()
+        if a.witness not in trees:
+            p.error("unknown witness ID")
+        print(trees[a.witness]["newick"])
     elif a.summary:
         print((RESULTS / "summary.json").read_text(), end="")
     elif a.list:

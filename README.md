@@ -25,7 +25,7 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 
 [另行复核](study/audits/README.md)表明，这 31 组均与 Zuntini 等的核树有分歧。29 组在 Kew 4.0 原树已有相同成员，包括通过交替分半及 G11 位点复核的全部 16 组。各研究间可能复用材料。直接比较中还有 141 项与既往检验完全相同。
 
-[G29](study/g29/README.md)比较 39 个树和取样视图。以狭义海生、根为非海生、双向等价为例，G27 工作树的每棵二叉细化都需要至少四次改变，方向有三种并列解释。G28 严格树的各细化最优值从 2 到 17。这些结论都限于诱导树和指定标签。[取样依据](study/ruppia/README.md) · [最优历史及证明](study/g29/refinements/README.md)
+[G29](study/g29/README.md)比较 39 个树和取样视图。以狭义海生、根为非海生、双向等价为例，G27 工作树的每棵二叉细化都需要至少四次改变，方向有三种并列解释。G28 严格树的各细化最优值从 2 到 17。这些结论都限于诱导树和指定标签。[取样依据](study/ruppia/README.md) · [最优历史及证明](study/g29/refinements/README.md) · [19 棵见证树](study/g29/witness/README.md) · [数据包](https://github.com/xiaoyuzhao201-ops/TIBO/releases/tag/g20261227.29)
 
 [G28](study/g28/README.md)要求在 18 棵历史条件树上都能放入**完全相同的成员**。22,005 个登记单位中，[工作树](study/g28/results/working.nwk)显示 6,266 个成员唯一的分支，[严格树](study/g28/results/strict.nwk)显示 1,093 个。工作层另有 5,393 个多解、123 个无解。严格层 31 组发表树异议中有 8 组完整成员唯一，22 组多解，1 组无解。[最后一组的取样](study/g28/samples/README.md)保留了同一条码的两种鉴定记录。
 

@@ -1,6 +1,6 @@
 # G29 · 现有遗传分支可以支持几种海生转变史
 
-2026-12-27 UTC　`g20261227.29` ｜ [比较方案](../../docs/research/152-marine-histories.md) · [树表](trees/views.tsv) · [标签定位](../marine_inputs/README.md) · [主结果](results/summary.json) · [逐细化结果与证明](refinements/README.md) · [原多叉独立复核](independent/README.md)
+2026-12-27 UTC　`g20261227.29` ｜ [比较方案](../../docs/research/152-marine-histories.md) · [树表](trees/views.tsv) · [标签定位](../marine_inputs/README.md) · [主结果](results/summary.json) · [逐细化结果与证明](refinements/README.md) · [原多叉独立复核](independent/README.md) · [19 棵见证树](witness/README.md)
 
 在保留原有分支的前提下，进一步分清未决关系会改变什么？
 
@@ -84,3 +84,14 @@ python3 -B -m unittest discover -s tests -p 'test_sea.py'
 [主算法](../../tibo/character.py)按状态求二态进退次数的 Pareto 前沿，四态并列用向量卷积。另以数量多项式按二叉细化的最优根类保存每个可达代价。固定树的[独立程序](independent/review.py)保留最优赋值计数，并用最小割检查等价二态最优值及路径边可达性。两实现交叉核对 5,148 行参数、4,611 行遮盖、639 行目标路径边。三者均未见差别。多棵树或多个目标可共用边。
 
 [逐细化算法](refinements/METHOD.md)用两种计算路径求 351 套条件的完整方向谱，两者共用局部构造判据。主算法独立核对了 2,079 个逐细化可达代价、原多叉与联合最小的最优值和对应方向。在小树穷举所有细化和状态。全部逐代价向量另见[复核说明](refinements/README.md)。这些算法共同依赖同一份取样和编码，无法通过彼此一致排除上游误差。
+## 同一棵树上能有多种历史吗
+
+在原编码、根为 0、进退等价的条件下，`w29-509386c96d36a46cb842` 保留 G27 工作树的全部分组。它已完全二叉化，仍有 (2,2)、(3,1) 和 (4,0) 三种并列最优方向。全部四个视图和三个处理共有 421 项「视图、处理、总代价、进、退」组合。用叶集固定的具名树作例子，最少需要 19 棵。[逐树核查、边上可能发生的改变及最小性证明](witness/README.md)都可复查。增加分叉仅为举例，不给任何分支追加遗传支持。`refinement_examples` 对应进退等价的二叉细化，`hard_at_rate` 另列指定代价的原多叉结果。
+
+```sh
+python3 -m tibo.sea g27_working
+python3 -m tibo.sea --witness w29-509386c96d36a46cb842
+python3 -IB study/g29/witness/witness.py
+```
+
+[版本附件](https://github.com/xiaoyuzhao201-ops/TIBO/releases/tag/g20261227.29)提供树、结论和见证程序，解压后可从附件根目录运行上面的第三条命令。完整复算和前两条命令请用该版仓库与上文指定来源。附件未含原始性状矩阵。仓库可用 `python3 -IB tools/pack_study.py tools/bundles/TIBO-G29-histories.sha256 out` 按固定清单打包。

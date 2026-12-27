@@ -31,6 +31,14 @@ class MarineStudy(unittest.TestCase):
         self.assertEqual(report["masking"]["hard"]["changed_directions_only"], 28)
         self.assertEqual(report["records"]["exact"], 5148)
 
+    def test_example_resolution(self):
+        examples = query("g27_working")["refinement_examples"]
+        self.assertEqual([(r["gains"], r["losses"]) for r in examples], [(2, 2), (3, 1), (4, 0)])
+        self.assertEqual({tuple(r["trees"]) for r in examples}, {("w29-509386c96d36a46cb842",)})
+        self.assertEqual(len(query("g28_strict")["refinement_examples"]), 136)
+        self.assertNotIn("refinement_examples", query("g27_working", root="free"))
+        self.assertNotIn("refinement_examples", query("g27_working_linked"))
+
     def test_rate_and_root(self):
         result = query("g27_working", rate=Fraction(9))
         self.assertEqual(result["hard_at_rate"]["optima"], [(0, 1, 12), (0, 2, 3)])
