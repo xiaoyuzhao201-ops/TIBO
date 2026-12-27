@@ -38,6 +38,10 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 
 [性状输入](study/marine_inputs/README.md)记录 Chen 等 S1 的行号、处理方式和少量另行查证的物种事实。S1 原件由复算者直接向原作者资料库获取，使用按论文及附件的适用条件。[91 端对照](study/marine_ready/README.md)只用 Figshare v9 的作者数值拓扑和档案编号，已改根、剪叶和换为项目记录号。旧站点转录有两处支持值标注差别，不用于 G29 计分。[*Ruppia* 登记](study/ruppia/README.md)另据 EMBL-EBI、GBIF 和相关原文，各出处与许可见该项说明。
 
+## 新材料覆盖调查
+
+[跨研究清单](study/holdout_survey/README.md)列出逐项署名、版本、许可、材料范围与未核实之处。Buerki 等 [2021 年论文](https://doi.org/10.1002/ajb2.1693)的附表不随项目分发。[Zenodo 数值树](https://doi.org/10.5281/zenodo.6616570)依[档案权利字段](https://api.datacite.org/dois/10.5281/zenodo.6616570)为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，本项目重编码末端、投影并计算分组，详见[比较规则](docs/research/153-sapindaceae.md)。各研究共用的材料保持原登记来源。
+
 ## 外部研究软件
 
 部分既有研究计算使用 ASTER / ASTRAL。其程序未随本项目分发。第三方实现及论文保持各自许可。代码依赖清单见 [requirements.txt](requirements.txt)。
