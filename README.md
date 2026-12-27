@@ -1,20 +1,30 @@
 # TIBO · 演化分类系统
 
+**[打开 TIBO 主页](https://xiaoyuzhao201-ops.github.io/TIBO/)**　·　[English](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?lang=en)　·　[版本与下载](https://github.com/xiaoyuzhao201-ops/TIBO/releases)　·　[离线与部署](docs/public/portal.md)　·　[参与](CONTRIBUTING.md)
+
 **Tree of Innovations and Biological Origins** is an open research project on genetic evidence for angiosperm relationships and the representation of evolutionary events.
 
 TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追到材料和证据的无等级分类。学名、科和目用于索引与事后检验。遇到与已发表系统树不同的分组，可以直接比较两种解释涉及的材料，并保留不确定性。
 
 [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
 
+## 从一份材料开始
+
+- [浏览大叶藻](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?view=working&id=tbm014968)或查找学名、中文名、异名、登记号、分支与事件。28 个视图涵盖不同研究取样及筛选条件。用比较功能核对共同祖先、后代范围和跨树差异。
+- [铃兰属的分歧](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n01605)与[反向证据](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n16096)展示如何检查两组冲突的解释。可逐项切换位点面板、取样条件与对手。
+- [海生转变](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=e01)和[暂未核准坐标的变化](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=willow.change)展示 TEL 如何区分事件、证据与缺口。
+
 ## 按遗传证据检查竞争分支
 
 [G23 工作树](study/g23/results/working.nwk)覆盖 20,475 份 Kew 取样，保留 11,849 个非根分支。其中 208 个与其他发表树交叉。[更严格的复核](study/g23/results/challenged.nwk)要求原四侧有跨研究位点支持，遇到交叉时所有直接比较也须支持。通过该层条件的 2,833 个分支中仍有 31 个存在发表树异议。
+
+[另行复核](study/audits/README.md)表明，这 31 组均与 Zuntini 等的核树有分歧。29 组在 Kew 4.0 原树已有相同成员，包括通过交替分半及 G11 位点复核的全部 16 组。各研究间可能复用材料。直接比较中还有 141 项与既往检验完全相同。
 
 在项目根目录复算三棵公开树和对照结果，或逐条查看实测分支。以下命令仅需 Python 标准库。
 
 ```sh
 python3 -m tibo.challenge --verify
-python3 -m tibo.challenge i10-n01283
+python3 -m tibo.challenge i10-n01605
 python3 -IB tools/g23_controls.py
 ```
 

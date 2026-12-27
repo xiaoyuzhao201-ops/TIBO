@@ -1,0 +1,32 @@
+node	id	g11	halves	locus	both	original	g11_confirmation	z24_main	z24_peer_all	g11_train0	g11_train1	children_match	sister_match	same_neighbourhood	kew4	kew4_rivals	g11_peer_topology	g23_peer_topology	g23_same_unit	g23_same_runs	original_pairs	expanded_pairs	nunit	nruns	shared_rivals	min_loci	min_half_loci	min_xz	peer_component	material_component
+i10-n01283	tbc664b41167719a174d9fd	i11-n33670	0	1	0	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	2	2	1	1	1	24	9	0.623192054603807	i10-n01283	i10-n01283
+i10-n01605	tbced5653dbfa5c86eeb318	i11-n33992	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	2	2	5	5	6	48	24	0.61713590875956	i10-n01602	i10-n01283
+i10-n01658	tbc5d392a39e12f07904284	i11-n34045	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	8	8	5	5	5	37	18	0.748027074010416	i10-n01466	i10-n01283
+i10-n02906	tbca3c043d98f2bee5f8156	i11-n35368	1	1	1	0	nuclear	ab	1	pass	pass	1	0	0	shared	0	conflict	conflict	conflict	conflict	2	2	7	7	7	15	7	0.786266921768525	i10-n02904	i10-n02402
+i10-n06671	tbc3364455f40e43788cf9f	i11-n39482	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	10	11	1	1	1	17	7	0.770821830899583	i10-n06671	i10-n05386
+i10-n07750	tbc5146fa5b362bfb98521a	i11-n40630	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	2	2	17	17	17	163	77	0.641984315046894	i10-n07741	i10-n05386
+i10-n09173	tbc4d5c442ad2f18500e49a	i11-n01601	0	1	0	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	7	7	1	1	1	24	10	0.576811594202899	i10-n09173	i10-n09173
+i10-n09361	tbc4bbae75c38c5dfbf996a	i11-n01789	0	1	0	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	9	10	3	3	3	41	18	0.522006200933968	i10-n09361	i10-n09361
+i10-n09383	tbc3e76fb1f28b1acb75f98	i11-n01811	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	5	5	4	4	4	43	18	0.708616123340771	i10-n09361	i10-n09361
+i10-n09385	tbcb72c2e671491ee5c5991	i11-n01813	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	4	4	5	5	5	36	16	0.652558545120429	i10-n09361	i10-n09361
+i10-n11658	tbcfc6f384fd2bead934dd1	i11-n09789	0	1	0	0		open	0	pass	pass	1	0	0	shared	0	conflict	conflict	conflict	conflict	11	16	3	3	3	24	10	0.550248320488962	i10-n11565	i10-n10308
+i10-n12952	tbc78727315e20daf30da45	i11-n11141	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	39	39	1	1	1	24	12	0.63944409606592	i10-n12952	i10-n10308
+i10-n12972	tbc9e61670f4c80a1e18414	i11-n11161	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	32	32	3	3	3	24	12	0.641176605576423	i10-n12952	i10-n10308
+i10-n14108	tbc2cdac3aca1bc2a1df5a5		1	0	0	0			0						conflict	2	conflict	conflict	conflict	conflict	2	2	3	3	3	30	10	0.89655877685575	i10-n14108	i10-n10308
+i10-n16075	tbcf99ef23a4187d115ea46	i11-n13549	1	1	1	1		absent	0	pass	pass	1	1	1	shared	0	unassessed	conflict	conflict	unassessed	1	2	3	0	0	136	63	0.599213629642909	i10-n16011	i10-n10308
+i10-n17127	tbc3a3b7a000c0288f2f910		0	0	0	0			0						conflict	12	conflict	conflict	conflict	conflict	2	2	9	7	12	292	142	0.504428158424868	i10-n17127	i10-n10308
+i10-n17211	tbc315d4f1c77379879dc29	i11-n05214	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	2	2	2	2	3	305	150	0.559693218358856	i10-n17127	i10-n10308
+i10-n21038	tbc770986bd52da4b5f947c	i11-n03434	1	0	0	0	nuclear	ab	1	absent	absent	1	1	1	shared	0	conflict	conflict	conflict	conflict	2	2	2	2	2	165	82	0.539255748211938	i10-n21038	i10-n10308
+i10-n21211	tbca36364d33c859cd662a6	i11-n03113	1	0	0	0	nuclear	ab	1	absent	absent	1	1	1	shared	0	conflict	conflict	conflict	conflict	6	6	2	2	2	35	16	0.671810240862964	i10-n21211	i10-n10308
+i10-n26911	tbcaac9697ec218c95c202b	i11-n19334	0	1	0	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	5	5	1	1	1	17	4	0.701569394800312	i10-n26911	i10-n26911
+i10-n27122	tbceb95b3f83dd2b945f925	i11-n19545	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	6	6	3	3	3	82	37	0.574157333480431	i10-n27122	i10-n27122
+i10-n31080	tbc35acef5b6a3bc0abd1f4	i11-n23987	0	1	0	0		sister	0	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	2	3	5	3	4	53	24	0.543057935194833	i10-n30689	i10-n27775
+i10-n33324	tbcdd3b27be98e55cf6869d	i11-n25749	0	0	0	0	nuclear	ab	1	pass	absent	1	0	0	shared	0	conflict	conflict	conflict	conflict	447	470	6	6	6	58	28	0.551701586440272	i10-n32805	i10-n32805
+i10-n33620	tbc8052979874622a1008ce	i11-n26045	0	1	0	0	nuclear	ab	1	pass	pass	0	1	0	shared	0	conflict	conflict	conflict	conflict	414	437	5	5	5	58	28	0.566672394160717	i10-n32805	i10-n32805
+i10-n33704	tbcfeef767cdb569a01d8cd	i11-n26128	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	conflict	352	375	3	3	3	58	28	0.658627613597558	i10-n32805	i10-n32805
+i10-n35151	tbcee156e7e153692437548	i11-n27575	1	1	1	0	nuclear,onekp	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	shared	5	5	5	0	0	136	60	0.743146680283808	i10-n32805	i10-n32805
+i10-n35157	tbcb5c55f91fe3b7905d716	i11-n27581	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	shared	4	4	6	0	0	133	57	0.697236997673756	i10-n32805	i10-n32805
+i10-n35158	tbc6cc87fc3aa9abad1b086	i11-n27582	1	1	1	0	nuclear	ab	1	pass	pass	1	1	1	shared	0	conflict	conflict	conflict	unassessed	2	2	7	0	0	128	55	0.729880348662197	i10-n32805	i10-n32805
+i10-n37845	tbc268b2876f3ad60d2a9de	i11-n30270	1	0	0	0	nuclear	ab	1	pass	absent	1	1	1	shared	0	conflict	conflict	conflict	conflict	3	4	5	4	5	220	106	0.634789883172643	i10-n37843	i10-n37843
+i10-n39210	tbc732fa137e0346b872bf8	i11-n31635	0	0	0	0	nuclear	ab	1	absent	absent	1	1	1	shared	0	conflict	conflict	conflict	conflict	2	2	4	4	4	23	9	0.691304863961639	i10-n39210	i10-n39210
+i10-n40515	tbc9538d8eae813a1756073	i11-n00559	0	1	0	1		absent	0	pass	pass	1	1	1	shared	0	unassessed	conflict	conflict	unassessed	0	2	3	0	0	91	44	0.588919571157963	i10-n40509	i10-n40509
