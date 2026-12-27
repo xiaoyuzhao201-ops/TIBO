@@ -3,8 +3,10 @@ import {t,tx,h,s,$,$$,count,dec,clamp,iconButton,unique,bindClicks,replaceRoute,
 import {firstTip,firstRoot,viewName,scopeText,families,familyName,isView,ancestors,contains,mrca,
   contextNode} from "./models.js";
 import {Plot,initiallyOpen,legend,chartButtons} from "./plot.js";
+import {overview} from "./radial.js";
 import {Search,searchBox} from "./search.js";
 import {panel,plateDialog} from "./facts.js";
+import {Branches} from "./branches.js";
 import {matchMembers,compareDialog,versions} from "./compare.js";
 
 export class Explorer {
@@ -59,7 +61,8 @@ export class Explorer {
             <button data-act="views" class="view-trigger" aria-haspopup="true" aria-expanded="false">${s("layers",17)}
             <span>${h(viewName(view))}</span> ${s("down",15)}</button>
             <div class="dropdown view-switch" hidden>${this.viewMenu()}</div></div>
-        </div><p class="scope">${h(scopeText(tree))}</p></div>
+        </div><p class="scope">${tree.study ? h(scopeText(tree)) : h(scopeText(tree))
+          .replace(/[\d,]+/g,"<strong>$&</strong>").replace(" · ",'<span class="sep" aria-hidden="true"></span>')}</p></div>
         ${searchBox()}
       </div>
       <div class="workspace">
@@ -78,15 +81,17 @@ export class Explorer {
       </div>
       <div id="compare-bar" hidden></div>
       <div class="caption">
-        <span>${s("info",15)} ${t("点击节点查看证据，再次点击可折叠。三角形表示可展开的分支。","Select a node for evidence. Select again to collapse. Triangles expand.")}</span>
+        <span>${s("info",15)} ${t("点分叉看直接子支，逐层选择可沿分支向下探索。再点分叉可折叠。","Select a fork to follow its children. Select the fork again to collapse it.")}</span>
         <button class="text-btn" data-act="help">${t("操作说明","Controls")} ${s("right",14)}</button>
       </div>
       </section>`;
     this.search=new Search(this);
     this.area=$("#canvas");
     this.plot=new Plot(this,this.area);
+    this.branches=new Branches(this);
     this.listen();
     this.refresh(true);
+    this.plot.traceSelection();
     if (p.rank && tree.byRank.has(p.rank)) this.locateRank(p.rank,true);
     if (this.collapsed) this.notice(t("该候选在此视图中已折叠，当前显示最近保留的上级。","Contracted here. Showing the closest retained ancestor."),
       `<a href="${treeLink("candidate",this.collapsed)}">${t("看原候选","View candidate")}</a>`);
@@ -99,6 +104,8 @@ export class Explorer {
     return `<div class="plot-toolbar">
       <div id="crumbs" class="crumbs"></div>
       <div class="tool-set">
+        ${!tree.dated && !tree.study && !tree.network.length?`<button class="text-btn overview-btn" data-act="overview" title="${t("环形总览","Tree overview")}" aria-haspopup="dialog">
+          ${s("target",17)}<span>${t("环形总览","Overview")}</span></button>`:""}
         <button class="text-btn compare-btn" data-act="compare" title="${t("类群比较","Compare groups")}">
           ${s("compare",17)}<span>${t("比较","Compare")}</span><b hidden></b></button>
         <div class="tool-popup">
@@ -231,28 +238,58 @@ listen() {
       ${marks.map(n=>button(n,tree.label(n,true))).join(s("right",15))}
       <span class="crumb-size">${count(root.size)}</span>`;
   }
+  renderPanel() {
+    panel(this);
+    this.branches.render();
+  }
   refresh(reveal=false) {
     this.crumbs();
     this.timeline();
     if ($(".q-check")) $(".q-check").textContent=this.support?"✓":"";
     if ($(".ev-check")) $(".ev-check").textContent=this.showEvents?"✓":"";
-    panel(this);
+    this.renderPanel();
     this.compareBar();
     this.plot.layout();
     if (reveal) this.plot.reveal(true);
   }
   select(n, scroll=true) {
     if (!n) return;
+    this.followed=null;
     this.selected=n;
     this.tab="summary";
-    panel(this);
-    this.plot.paint();
+    this.renderPanel();
+    if (this.plot.resized()) this.plot.layout();
+    else this.plot.paint();
+    this.plot.reveal();
+    this.plot.traceSelection();
     this.save();
-    if (scroll && window.innerWidth<800 && !this.pinned) $("#details").scrollIntoView({block:"start"});
-    if (this.pinned) toast(this.tree.label(n,true)+" · "+n.id);
+    if (scroll && n.leaf && window.innerWidth<800 && !this.pinned)
+      $("#details").scrollIntoView({block:"start",behavior:this.plot.motion.matches?"smooth":"instant"});
+    if (this.pinned && n.leaf) toast(this.tree.label(n,true)+" · "+n.id);
+  }
+  // Follow one actual edge. Preserve zoom, comparison, filters and the user's
+  // expanded branches. Only leaving the current root changes the export scope.
+  follow(n) {
+    if (!n || !(n.parent===this.selected || this.selected.parent===n)) return;
+    if (n===this.root.parent) {
+      this.root=n;
+      this.crumbs();
+      this.timeline();
+    }
+    if (n.parent===this.selected) this.open.add(this.selected);
+    if (!n.leaf) this.open.add(n);
+    this.followed=n;
+    this.selected=n;
+    this.tab="summary";
+    this.renderPanel();
+    this.plot.layout();
+    this.plot.reveal(true);
+    this.plot.traceSelection();
+    this.save();
   }
   locate(n,root=null) {
     if (!n) return;
+    this.followed=null;
     this.clearFilter();
     this.root=root && !root.leaf ? root:contextNode(n);
     if (this.tree.root.size<=24) this.root=this.tree.root;
@@ -261,6 +298,7 @@ listen() {
     this.open=initiallyOpen(this.root,n,this.tree.root.size<=24?24:17);
     this.plot.scale=1;
     this.refresh(true);
+    this.plot.traceSelection();
     this.save();
     if (this.area.getBoundingClientRect().top < 0) this.area.scrollIntoView({block:"start"});
   }
@@ -300,9 +338,11 @@ listen() {
       else this.open=initiallyOpen(n,n);
     } else if (this.open.has(n)) this.open.delete(n);
     else this.open.add(n);
+    const previous=this.plot.entries;
     this.selected=n;
     this.tab="summary";
     this.refresh(true);
+    this.plot.unfold(previous);
     this.save();
   }
 compareBar() {
@@ -326,7 +366,7 @@ compareBar() {
     else this.comparing.push(id);
     this.compareBar();
     this.plot.paint();
-    panel(this);
+    this.renderPanel();
     this.save();
     if (this.modal.open) this.openCompare();
     else if (this.comparing.length===1) toast(t("已选 1 项。再选一个取样或分支即可比较。","Select another tip or clade to compare."));
@@ -335,6 +375,7 @@ compareBar() {
   fullscreen() {
     this.pinned=!this.pinned;
     document.body.classList.toggle("pinned",this.pinned);
+    this.branches.render();
     const button=$('[data-act="fullscreen"]');
     button.innerHTML=s(this.pinned?"close":"full");
     const label=this.pinned?t("退出大图","Exit full view"):t("展开画布","Expand canvas");
@@ -364,7 +405,7 @@ compareBar() {
         "view\ttip\tlabel\trecords\tsamples\n"+lines.join("\n")+"\n");
     }
   }
-  async action(act,el) {
+  async action(act,el,e) {
     const id=el.dataset.id, tree=this.tree;
     if (act==="views" || act==="options") {
       const menu=$(".dropdown",el.parentElement);
@@ -377,6 +418,11 @@ compareBar() {
     if (this.modal.open && !["compare-drop","copy","versions"].includes(act)) this.modal.close();
     switch(act) {
       case "dismiss": break;
+      case "overview":overview(this);break;
+      case "return-tree":
+        this.plot.surface.focus({preventScroll:true});
+        this.area.scrollIntoView({block:"start",behavior:this.plot.motion.matches?"smooth":"instant"});
+        break;
       case "switch": return this.switchView(id);
       case "rank": this.locateRank(id); break;
       case "clear-notice": this.clearFilter();this.plot.paint();this.save();break;
@@ -388,7 +434,20 @@ compareBar() {
         break;
       }
       case "focus": this.locate(this.selected,this.selected);break;
-      case "parent": this.locate(this.selected.parent);break;
+      case "step-prev":case "step-next": this.branches.page(act==="step-prev"?-1:1);break;
+      case "step-details":
+        $("#details").scrollIntoView({block:"start",behavior:this.plot.motion.matches?"smooth":"instant"});
+        break;
+      case "parent":case "step-up":case "step-down": {
+        const up=act!=="step-down";
+        this.follow(up ? this.selected.parent : tree.get(id));
+        if (act==="parent" && this.branches.narrow.matches) this.area.scrollIntoView({block:"start"});
+        if (e.detail===0) {
+          const focus=$(up?".child-row[data-returned]":".child-row");
+          (focus || $('[data-act="step-up"]') || $('[data-act="parent"]') || this.plot.surface).focus({preventScroll:true});
+        }
+        break;
+      }
       case "locate": this.locate(tree.get(id));break;
       case "locate-mrca": {
         const n=tree.get(id);
@@ -402,7 +461,7 @@ compareBar() {
       }
       case "ancestry":this.listDialog(t("上溯路径","Ancestry"),ancestors(this.selected).reverse());break;
       case "members":this.listDialog(this.tree.rankName(this.currentRank),this.filter.tips);break;
-      case "panel":this.tab=id;panel(this);this.save();$('.spec-tabs [aria-pressed=true]').focus({preventScroll:true});break;
+      case "panel":this.tab=id;this.renderPanel();this.save();$('.spec-tabs [aria-pressed=true]').focus({preventScroll:true});break;
       case "compare-add":this.compareToggle(this.selected.id);break;
       case "compare-drop":this.compareToggle(id);break;
       case "compare-clear":this.comparing=[];this.refresh();this.save();break;
@@ -425,7 +484,8 @@ compareBar() {
       case "help":this.showModal(`<div class="simple-dialog"><div class="dialog-head">
         <h2>${t("怎样读这棵树","Reading the tree")}</h2>${iconButton("dismiss","close",t("关闭","Close"))}</div>
         <h4>${t("浏览","Navigate")}</h4>
-        <p>${t("点名称看取样，点分叉圆点查证据，再点一次折叠。三角形代表收起的组，右侧数字为末端数。点路径左侧的树形图标可查完整上溯路径。","Select a label or branch point for details. Select the node again to collapse it. Triangles open groups, numbers give tip counts. The tree icon lists ancestors.")}</p>
+        <p>${t("点分叉后，在「直接子支」里逐层选择，树图会跟随。点 ↑ 返回上一级。子支多时，可按名称、编号或所含取样筛选。数字表示末端数，叶片表示单份取样。手机上点「详情」查看证据。","Select a fork and follow its direct children. The tree tracks your selection. Use ↑ to go back one level. Filter large forks by name, ID or a tip within a branch. Numbers count tips and a leaf marks one tip. On phones, tap Details for evidence.")}</p>
+        <p>${t("再点已选的分叉可折叠，点三角形或收起的分支名可展开。点路径左侧的树形图标可查完整上溯路径。","Reselect a fork to collapse it. Select a triangle or folded label to expand. The tree icon lists ancestors.")}</p>
         <h4>${t("移动与选择","Move and select")}</h4>
         <p>${t("用滚轮、手指滑动或鼠标拖动浏览大树。按 Ctrl 或 ⌘ 加滚轮缩放。键盘聚焦画布后用方向键选择，按回车展开或折叠，按 0 还原比例。","Scroll or drag a large tree. Ctrl or ⌘ plus wheel zooms. With the canvas focused, arrow keys move, Enter toggles and 0 resets zoom.")}</p>
         <h4>${t("查询与比较","Search and compare")}</h4>

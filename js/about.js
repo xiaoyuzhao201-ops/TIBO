@@ -110,6 +110,8 @@ python3 -m http.server 8000 --directory site</pre>
       <p>${t("原创代码按 MIT 开源，请保留版权与许可声明。外部数据库、文献和图版各有其许可。本站重新编号、筛选和计算了公开资料，来源作者未审定本项目的新分支。",
         "Original software is under MIT. Keep the copyright and license notice. Source data and illustrations retain their own terms. TIBO renumbered, filtered and recomputed records. New clades have not been endorsed by the source authors.")}</p>
       <div class="data-credits">${data.map(([label,url,lic])=>`<div>${textLink(url,label)} <small>${lic}</small></div>`).join("")}</div>
+      <p class="method-note">${t("页眉的花枝是 AI 生成的装饰插画。大叶藻图版出自 Lindman 原著，不能据此鉴定取样。",
+        "The floral header is AI-generated decoration. Lindman’s eelgrass plate illustrates the species and cannot identify a sample.")}</p>
       <p>${t("中文科目名参考刘冰等的附图等资料。种名优先用 TEL 和植物志记录，部分检索提示来自 Wikidata 的同名条目，未经逐条审校。WCVP 只显示有唯一接受名对应的种级名称。",
         "Chinese rank labels use Liu et al. and related sources. Species labels prioritize TEL and floras. Wikidata suggestions are not individually reviewed. WCVP links use unique accepted targets at species rank.")}</p>
       <div class="paper-links">${textLink(repo+"/blob/main/NOTICE.md",t("来源声明","Attribution"))}

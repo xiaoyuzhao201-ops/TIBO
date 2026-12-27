@@ -1,0 +1,45 @@
+/* Keep navigation and caption motion outside the virtual scrolling renderer. */
+@media (prefers-reduced-motion:no-preference) {
+  :root{--ease:cubic-bezier(.2,.76,.23,1)}
+  button,a,.search-bar,summary>.icon{transition:color .18s,background-color .18s,border-color .18s,box-shadow .24s,transform .26s var(--ease)}
+  nav a span{transition:transform .25s var(--ease)}
+  button:enabled:active,.btn:active{transform:scale(.97)}
+  .intro-row h1,.scope,.intro-row>.btn,.search-bar{animation:rise .49s var(--ease) backwards}
+  .scope{animation-delay:55ms}
+  .intro-row::after{animation:print-in 1.05s var(--ease)}
+  .dropdown:not([hidden]),.suggest-wrap:not([hidden]),.plot-tip:not([hidden]){animation:open-menu .21s var(--ease);transform-origin:top}
+  .view-trigger>.icon:last-child{transition:transform .24s var(--ease)}
+  .view-trigger[aria-expanded=true]>.icon:last-child{transform:rotate(-180deg)}
+  dialog[open]{animation:open-dialog .3s var(--ease)}
+  dialog[open]::backdrop,#toast,.evidence-item[open] p,.plain-details[open]>:not(summary){animation:appear .3s var(--ease)}
+  #compare-bar:not([hidden]),.paper-head,.spec-body{animation:rise .32s var(--ease)}
+  .spec-head,.plate{animation:appear .35s var(--ease)}
+  .illustration img{transition:transform .58s var(--ease)}
+  .illustration:hover img{transform:scale(1.045)}
+  .spec-tabs button[aria-pressed=true]::after{animation:extend .27s var(--ease)}
+  .track,.stack{animation:appear .33s var(--ease)}
+  .text-btn .icon:last-child,.more .icon,.paper-links a .icon,.study-list a .icon{transition:transform .24s var(--ease)}
+  .text-btn:hover .icon:last-child,.more:hover .icon,.paper-links a:hover .icon{transform:translateX(3px)}
+  .study-list a:hover .icon{transform:translate(2px,-2px)}
+  .loading img{animation:appear .8s ease-in-out infinite alternate}
+  @keyframes rise{from{opacity:0;transform:translateY(7px)}}
+  @keyframes appear{from{opacity:0}}
+  @keyframes extend{from{transform:scaleX(0)}}
+  @keyframes open-menu{from{opacity:0;transform:translateY(-5px) scale(.99)}}
+  @keyframes open-dialog{from{opacity:0;transform:translateY(14px) scale(.98)}}
+  @keyframes print-in{from{opacity:0;transform:scale(.976)}}
+}
+
+.board{transform-origin:0 0}
+.focus-ring{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:no-preference) {
+  .plot-surface{animation:unveil .57s var(--ease)}
+  .node-point .hit,.branch-text{transition:background-color .16s,fill .16s}
+  .study-list li,.chapter:first-of-type .chapter-content,.reading .index-column{animation:rise .43s var(--ease) backwards}
+  .study-list li:nth-child(2){animation-delay:40ms}
+  .study-list li:nth-child(3){animation-delay:80ms}
+  .study-list li:nth-child(n+4){animation-delay:120ms}
+  .radial-map canvas{animation:fan-in .62s var(--ease)}
+  @keyframes unveil{from{clip-path:inset(0 95% 0 0);opacity:.2}to{clip-path:inset(0);opacity:1}}
+  @keyframes fan-in{from{opacity:.35;transform:scale(.95) rotate(-4deg)}}
+}

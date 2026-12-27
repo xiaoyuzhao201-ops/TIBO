@@ -139,7 +139,6 @@ function branchPanel(app,n) {
   const info = n.data;
   const metadata = [];
   if (n.code) metadata.push(fact(t("原枝号","Source node"),code(n.code)));
-  metadata.push(fact(t("直接子支","Children"),count(n.children.length)));
   if (n.loci!=null) metadata.push(fact(t("四侧可测位点","Usable loci"),count(n.loci)+" / 353"));
   if (n.views!=null) metadata.push(fact(t("全材料视图","Full-panel views"),n.views+" / 16"));
   if (tree.g11 && n.parent) metadata.push(fact(t("半集留出","Held-out halves"),"2 / 2"));
@@ -232,9 +231,11 @@ export function panel(app) {
   if (n.leaf) tabs.splice(1,0,["names",t("名称","Names")]);
   const selected=app.comparing.includes(n.id);
   box.innerHTML=`<div class="spec-head">
-    <div class="spec-meta"><span>${h(n.id)}</span>${iconButton("copy","link",t("复制当前链接","Copy URL"))}</div>
-    <h2 class="${latin && display===n.name ? "sci":""}">${h(display)}</h2>
-    ${sub && sub!==display ? `<div class="subtitle ${latin && sub===n.name?"sci":""}">${h(sub)}</div>`:""}
+    <div class="spec-meta"><span>${s(n.leaf?"leaf":"tree",16)}${h(n.id)}</span>
+      <button class="text-btn return-tree" data-act="return-tree">${s("up",15)}${t("回到树图","Back to tree")}</button>
+      ${iconButton("copy","link",t("复制当前链接","Copy URL"))}</div>
+    <h2 class="${latin && display===n.name ? "sci":!n.leaf && display.length>24 ? "long-branch":""}">${h(display)}</h2>
+    ${sub && sub!==display ? `<div class="subtitle ${latin && sub===n.name?"sci":""}">${h(sub)}${n.leaf?"":`<span class="branch-total"> · ${count(n.children.length)}${t(" 个直接子支"," direct children")}</span>`}</div>`:""}
     ${n.leaf && tags.length?`<div class="taxon-path">${tags.map(k=>rank(tree,k)).join(s("right",13))}</div>`:""}
     </div>
     ${plate && side==="summary"?`<div class="plate">
