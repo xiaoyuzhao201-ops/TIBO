@@ -1,0 +1,139 @@
+{
+  "id": "G11-r1",
+  "fit": {
+    "score": 1093835104601151921,
+    "total": 1200614067304025975,
+    "ties": "3",
+    "forced": 20481,
+    "genes": 353,
+    "clusters": 198129,
+    "tripartitions": 582220,
+    "allowed_internal": 177644,
+    "missing_neighbours": 0,
+    "genes_sha256": "54045779aedca721ac1b84bfb3ca7469fc959f74643747cb830053adf9ed277d"
+  },
+  "starts": [
+    "guided",
+    "average",
+    "nj",
+    "search",
+    "internal",
+    "alternative-1",
+    "alternative-2"
+  ],
+  "projection": {
+    "nuclear": 8118,
+    "chen": 55,
+    "onekp": 383
+  },
+  "panels": {
+    "z24": {
+      "source": "37c31daa063f4c4a752923bcc4742a7f9f7bf63571bec198bc3f7f7604b46c19",
+      "shared": 7401,
+      "genes": 353,
+      "materials": "e39f52bf49cb7c116610cad7840bde544c8251d0188c52e86c59a032ef16df1b",
+      "base": "868aa011334a66b751317b76c4eeff25126886da305c0f65c88c49171ffe0f76",
+      "direct": 5879
+    },
+    "z24retained": {
+      "source": "511d29143f7d50b1568675aba890911bd085871f3862495351cc963bc38cbf0f",
+      "shared": 7401,
+      "genes": 353,
+      "materials": "e39f52bf49cb7c116610cad7840bde544c8251d0188c52e86c59a032ef16df1b",
+      "base": "868aa011334a66b751317b76c4eeff25126886da305c0f65c88c49171ffe0f76",
+      "direct": 5879
+    },
+    "z24cut": {
+      "source": "53bd89d7a5ebd3dd9a4670cc7912c87cd7a4dc12b2f5f7f83ea544c3a59ee3de",
+      "shared": 7401,
+      "genes": 353,
+      "materials": "e39f52bf49cb7c116610cad7840bde544c8251d0188c52e86c59a032ef16df1b",
+      "base": "868aa011334a66b751317b76c4eeff25126886da305c0f65c88c49171ffe0f76",
+      "direct": 5879
+    },
+    "z24raw": {
+      "source": "9392a3b65d4ea3c8ff00e970ca7f920eef32efdabc95b1d2a388a5e05562daaa",
+      "shared": 7401,
+      "genes": 353,
+      "materials": "e39f52bf49cb7c116610cad7840bde544c8251d0188c52e86c59a032ef16df1b",
+      "base": "868aa011334a66b751317b76c4eeff25126886da305c0f65c88c49171ffe0f76",
+      "direct": 5879
+    },
+    "chen": {
+      "source": "2e31038a891dead7233c99176b0c602d71cd262a409805451a791d51a1cb9d14",
+      "shared": 55,
+      "genes": 1005,
+      "materials": "e39f52bf49cb7c116610cad7840bde544c8251d0188c52e86c59a032ef16df1b",
+      "base": "868aa011334a66b751317b76c4eeff25126886da305c0f65c88c49171ffe0f76",
+      "direct": 41
+    },
+    "chen50": {
+      "source": "a2b88ecadc7ec657e7e699975ec9cabb6071c8290e905cf1d72accad54b482ab",
+      "shared": 55,
+      "genes": 1005,
+      "materials": "e39f52bf49cb7c116610cad7840bde544c8251d0188c52e86c59a032ef16df1b",
+      "base": "868aa011334a66b751317b76c4eeff25126886da305c0f65c88c49171ffe0f76",
+      "direct": 41
+    },
+    "onekp": {
+      "source": "9b30c46d9a6d9072a0a08c70a6b1c14dc84ad204759dab890d68ebc770af9f48",
+      "shared": 383,
+      "genes": 410,
+      "materials": "e39f52bf49cb7c116610cad7840bde544c8251d0188c52e86c59a032ef16df1b",
+      "base": "868aa011334a66b751317b76c4eeff25126886da305c0f65c88c49171ffe0f76",
+      "direct": 193
+    },
+    "onekpraw": {
+      "source": "94b03abbaac4c69cb32c9b9d821b796895af282bead2d61fd6ebd8b026e524c9",
+      "shared": 383,
+      "genes": 410,
+      "materials": "e39f52bf49cb7c116610cad7840bde544c8251d0188c52e86c59a032ef16df1b",
+      "base": "868aa011334a66b751317b76c4eeff25126886da305c0f65c88c49171ffe0f76",
+      "direct": 193
+    }
+  },
+  "heldout": [
+    {
+      "method": "tied-two-way-1",
+      "fold": 0,
+      "training": 177,
+      "test": 176,
+      "genes_sha256": "54045779aedca721ac1b84bfb3ca7469fc959f74643747cb830053adf9ed277d",
+      "training_sha256": "696303ac220d87eec88919fc32ecbaba679e11631b329aeb34bb76a0343b78f6",
+      "test_sha256": "5d5dd492b049a9dfbfe57f8831d5f3e9bacff36b39829b7d1e7bafc264aa08ba",
+      "score": 557631816677015518,
+      "total": 610935207901206045,
+      "representatives": 9,
+      "unique_splits": 20477,
+      "unique_neighbourhoods": 20483,
+      "forced": 20471,
+      "stable_neighbourhoods": 20468,
+      "robust_heldout": 11456,
+      "heldout": 536165504604904759,
+      "denominator": 589678859402819930,
+      "minimum": 536165504604837937,
+      "maximum": 536165504604908146
+    },
+    {
+      "method": "tied-two-way-1",
+      "fold": 1,
+      "training": 176,
+      "test": 177,
+      "genes_sha256": "54045779aedca721ac1b84bfb3ca7469fc959f74643747cb830053adf9ed277d",
+      "training_sha256": "5d5dd492b049a9dfbfe57f8831d5f3e9bacff36b39829b7d1e7bafc264aa08ba",
+      "test_sha256": "696303ac220d87eec88919fc32ecbaba679e11631b329aeb34bb76a0343b78f6",
+      "score": 536285546786248425,
+      "total": 589678859402819930,
+      "representatives": 3,
+      "unique_splits": 20475,
+      "unique_neighbourhoods": 20479,
+      "forced": 20472,
+      "stable_neighbourhoods": 20470,
+      "robust_heldout": 11426,
+      "heldout": 557455663749846215,
+      "denominator": 610935207901206045,
+      "minimum": 557455663748873469,
+      "maximum": 557455663750168559
+    }
+  ]
+}

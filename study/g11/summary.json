@@ -1,0 +1,141 @@
+{
+  "non_root": 20473,
+  "direction": {
+    "root_sensitive": 4,
+    "missing_in_tie": 1
+  },
+  "heldout": {
+    "0": {
+      "loci": 176,
+      "total": 589678859402819930,
+      "g10": 536157506525386736,
+      "g11": 536165504604904759,
+      "delta": 7998079518023,
+      "increased": 96,
+      "unchanged": 0,
+      "pooled": 1.3563449648038632e-05,
+      "equal": 1.3525870130575411e-05
+    },
+    "1": {
+      "loci": 177,
+      "total": 610935207901206045,
+      "g10": 557475809113155258,
+      "g11": 557455663749846215,
+      "delta": -20145363309043,
+      "increased": 91,
+      "unchanged": 0,
+      "pooled": -3.2974631431457285e-05,
+      "equal": -1.4825111621047465e-05
+    },
+    "all": {
+      "loci": 353,
+      "total": 1200614067304025975,
+      "g10": 1093633315638541994,
+      "g11": 1093621168354750974,
+      "delta": -12147283791020,
+      "increased": 187,
+      "unchanged": 0,
+      "pooled": -1.011755910731304e-05,
+      "equal": -6.897779431845018e-07
+    }
+  },
+  "single_conditions": {
+    "fixed": 16939,
+    "neighbourhood": 12148,
+    "oriented": 20468,
+    "held_out": 10845,
+    "locus_review": 20440,
+    "original_rule": 18619
+  },
+  "cumulative": {
+    "candidate": 20473,
+    "fixed": 16939,
+    "neighbourhood": 11972,
+    "oriented": 11972,
+    "held_out": 10820,
+    "locus_review": 10813,
+    "original_rule": 10680
+  },
+  "overlap": {
+    "working": {
+      "original": 11849,
+      "candidate": 11707,
+      "fixed": 11632,
+      "neighbourhood": 11599,
+      "oriented": 11599,
+      "held_out": 10584,
+      "locus_review": 10584,
+      "original_rule": 10462
+    },
+    "replicated": {
+      "original": 2846,
+      "candidate": 2804,
+      "fixed": 2795,
+      "neighbourhood": 2789,
+      "oriented": 2789,
+      "held_out": 2671,
+      "locus_review": 2671,
+      "original_rule": 2642
+    },
+    "challenged": {
+      "original": 2833,
+      "candidate": 2791,
+      "fixed": 2782,
+      "neighbourhood": 2776,
+      "oriented": 2776,
+      "held_out": 2661,
+      "locus_review": 2661,
+      "original_rule": 2639
+    },
+    "crossed31": {
+      "original": 31,
+      "candidate": 29,
+      "fixed": 29,
+      "neighbourhood": 29,
+      "oriented": 29,
+      "held_out": 24,
+      "locus_review": 24,
+      "original_rule": 2
+    },
+    "halves20": {
+      "original": 20,
+      "candidate": 19,
+      "fixed": 19,
+      "neighbourhood": 19,
+      "oriented": 19,
+      "held_out": 16,
+      "locus_review": 16,
+      "original_rule": 1
+    },
+    "published322": {
+      "original": 322,
+      "candidate": 295,
+      "fixed": 283,
+      "neighbourhood": 277,
+      "oriented": 277,
+      "held_out": 201,
+      "locus_review": 195,
+      "original_rule": 69
+    },
+    "high94": {
+      "original": 94,
+      "candidate": 83,
+      "fixed": 81,
+      "neighbourhood": 81,
+      "oriented": 81,
+      "held_out": 68,
+      "locus_review": 67,
+      "original_rule": 37
+    },
+    "all": {
+      "original": 20473,
+      "candidate": 19385,
+      "fixed": 16632,
+      "neighbourhood": 11839,
+      "oriented": 11839,
+      "held_out": 10748,
+      "locus_review": 10742,
+      "original_rule": 10613
+    }
+  }
+}

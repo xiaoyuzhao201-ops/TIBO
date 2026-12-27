@@ -51,3 +51,4 @@ dist/
 !/docs/tel/*
 !/docs/theory/
 !/docs/research/00-standards.md
+!/docs/research/98-g11-protocol.md

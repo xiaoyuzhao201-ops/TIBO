@@ -1,0 +1,323 @@
+previous	id	prior_genetic	g23	g23_halves	node	candidate	fixed	neighbourhood	oriented	held_out	locus_review	original_rule	opposite	corroborating
+i10-n00155	tbc3fdf3491ca88d913f764	0	counter	counter	i11-n32542	1	1	1	1	1	0	0	chen	nuclear
+i10-n00162	tbc3b227328dae88b23cd13	0	counter	counter	i11-n32549	1	0	0	0	0	0	0	chen	nuclear
+i10-n00164	tbc5352f636ed9d0adf33e2	1	counter	counter	i11-n32551	1	0	0	0	0	0	0		nuclear,chen
+i10-n00168	tbc654901fed3e518767a01	1	counter	counter	i11-n32555	1	0	0	0	0	0	0		nuclear,chen
+i10-n00291	tbc5d18553381ed8c585974	0	open	counter	i11-n32678	1	0	0	0	0	0	0		
+i10-n00334	tbc12a07ccc06510ad13ded	0	counter	counter	i11-n32721	1	1	1	1	0	0	0		
+i10-n00337	tbc2c28f3991e2b66852334	0	counter	counter	i11-n32724	1	1	1	1	0	0	0		
+i10-n00930	tbcd6df2d9989b1708402d0	1	counter	counter	i11-n33317	1	1	1	1	1	1	1		nuclear
+i10-n00934	tbcdb637f2640bb1add7613	1	counter	counter	i11-n33321	1	1	1	1	1	1	1		nuclear
+i10-n00938	tbcdd5a83d4e41752992d1b	1	counter	counter	i11-n33325	1	1	1	1	1	1	1		nuclear
+i10-n00942	tbcb458706a1453059834bd	1	counter	counter	i11-n33329	1	1	1	1	1	1	1		nuclear
+i10-n00948	tbc077eb15e05df7b7bc69b	0	counter	counter	i11-n33335	1	1	1	1	1	1	1		
+i10-n01029	tbc57e2c371252b28b01105	1	counter	counter	i11-n33416	1	1	1	1	1	1	1		nuclear
+i10-n01032	tbc768173b4682eaef20365	0	counter	counter	i11-n33419	1	1	1	1	1	1	1		
+i10-n01063	tbcfdeb8dbd984f8795261b	1	counter	counter	i11-n33450	1	1	1	1	1	1	1		nuclear
+i10-n01064	tbc4c7b4af69e4e85f4bf52	1	counter	counter	i11-n33451	1	1	1	1	1	1	1		
+i10-n01065	tbc81993d574e43bbaf2c71	1	counter	counter	i11-n33452	1	1	1	1	1	1	1		
+i10-n01067	tbc42878e5eb85137a6352a	1	counter	counter	i11-n33454	1	1	1	1	1	1	1		
+i10-n01079	tbc6d43a6a7bc9e6975eb81	1	counter	counter	i11-n33466	1	1	1	1	1	1	1		
+i10-n01081	tbc5deb3df52c80d6f86d0c	0	counter	counter	i11-n33468	1	1	1	1	1	1	1		
+i10-n01082	tbc0bda8140c8b9d3b436a9	1	counter	counter	i11-n33469	1	1	1	1	1	1	1		nuclear
+i10-n01088	tbc463c021553656bb12238	0	counter	counter	i11-n33475	1	1	1	1	1	1	1		
+i10-n01092	tbc0a0f22e73a8b7bd410a1	0	counter	counter	i11-n33478	1	1	1	1	1	1	1		
+i10-n01103	tbc524e9585bce2b0a568ff	1	counter	counter	i11-n33490	1	1	1	1	1	1	1		nuclear
+i10-n01111	tbc9a35e72763d32f6fcb29	0	counter	counter	i11-n33498	1	1	1	1	1	1	1		
+i10-n01114	tbccb38865faf0747f627f5	0	counter	counter	i11-n33501	1	1	1	1	1	1	1		
+i10-n01116	tbc2ebb3f8cc66d083ab4a5	0	counter	counter	i11-n33503	1	1	1	1	1	1	1		
+i10-n01283	tbc664b41167719a174d9fd	1	supports	open	i11-n33670	1	1	1	1	1	1	0		nuclear
+i10-n01348	tbc45a861514b4dfd6f60cf	0	supports	open	i11-n33735	1	1	1	1	0	0	0		
+i10-n01364	tbce6dcde73bef4a8d49d08	0	open	open	i11-n33751	1	1	1	1	1	1	0		
+i10-n01466	tbc49531ffcba02a1072ca7	0	supports	open	i11-n33853	1	1	1	1	1	1	0		
+i10-n01602	tbc84461fb24335a964fe92	0	supports	supports	i11-n33989	1	1	1	1	1	1	0		
+i10-n01605	tbced5653dbfa5c86eeb318	1	supports	supports	i11-n33992	1	1	1	1	1	1	0		nuclear
+i10-n01608	tbc41e240e5ebad7cba8940	0	supports	supports	i11-n33995	1	1	1	1	1	1	0		
+i10-n01614	tbc177edf45efc94807931b	0	supports	supports	i11-n34001	1	1	1	1	1	1	0		
+i10-n01618	tbca0784fdf9e9fc6da1972	0	supports	supports	i11-n34005	1	1	1	1	1	1	0		
+i10-n01621	tbcf82305fea18b132d9f32	0	supports	supports	i11-n34008	1	1	1	1	1	1	0		
+i10-n01622	tbcba477fc6a7d5825b97d1	0	supports	supports	i11-n34009	1	1	1	1	1	1	0		
+i10-n01624	tbcb80507c9dca9e8dd4ea5	0	supports	supports	i11-n34011	1	1	1	1	1	1	0		
+i10-n01625	tbcf9f74fe31d076a6ea8a2	0	open	open	i11-n34012	1	1	1	1	0	0	0		
+i10-n01658	tbc5d392a39e12f07904284	1	supports	supports	i11-n34045	1	1	1	1	1	1	0		nuclear
+i10-n01666	tbc11a7d65407ff5e8c1bc5	1	open	open	i11-n34053	1	1	1	1	1	1	0		nuclear
+i10-n01673	tbc71842333df9f6666c96d	0	open	open	i11-n34060	1	1	1	1	1	1	0		
+i10-n02007	tbc6dfcda1b048b863a74e5	0	supports	supports	i11-n34395	1	1	1	1	1	1	0		
+i10-n02016	tbc365f52c3261727e1b27e	0	supports	open	i11-n34404	1	1	1	1	1	1	0		
+i10-n02017	tbc8814d6afd332e2feae8d	0	supports	open	i11-n34405	1	1	1	1	1	1	0		
+i10-n02083	tbcdeaf78adccdbfed9118e	0	counter	counter	i11-n34472	1	1	1	1	0	0	0		
+i10-n02137	tbc2d437fe2a339acb15f92	0	counter	counter	i11-n34526	1	1	1	1	0	0	0		
+i10-n02139	tbc414ecf9f42ff9a956f82	0	counter	counter	i11-n34528	1	1	1	1	0	0	0		
+i10-n02149	tbc551372b787bbde6c7764	0	counter	counter	i11-n34538	1	1	1	1	0	0	0		
+i10-n02157	tbc78c3782cacae1e043366	0	counter	counter	i11-n34546	1	1	1	1	0	0	0		
+i10-n02161	tbc07d1a403ce2e5f1aa18a	0	counter	counter	i11-n34550	1	1	1	1	0	0	0		
+i10-n02402	tbcf21af42daa5a27bae907	0	open	open	i11-n36426	1	1	1	1	1	1	0		
+i10-n02904	tbc955f563c7d570595c904	0	open	counter		0	0	0	0	0	0	0		
+i10-n02906	tbca3c043d98f2bee5f8156	1	supports	supports	i11-n35368	1	1	1	1	1	1	0		nuclear
+i10-n02923	tbc58f9d940058df9fde994	0	open	open	i11-n35386	1	0	0	0	0	0	0		
+i10-n02939	tbcb2f5422830714900c85e	0	supports	open	i11-n35402	1	1	1	1	1	1	0		
+i10-n03720	tbcc296dbbd4e626f5c5ba2	0	supports	open	i11-n36152	1	1	0	0	0	0	0		
+i10-n03813	tbc0c7a2a8ef6ab135b1a98	0	open	open	i11-n36246	1	1	1	1	0	0	0		
+i10-n04173	tbc377937305fea0186c920	0	open	open	i11-n36990	1	1	1	1	0	0	0		
+i10-n04332	tbc2024f5f3d24fcc39b945	0	open	counter		0	0	0	0	0	0	0		
+i10-n04405	tbc9feae32671fbaeb91c50	0	open	open	i11-n37219	1	1	1	1	1	1	0		
+i10-n04418	tbc6f56b762f40168a6ab72	0	counter	counter	i11-n37232	1	1	1	1	1	1	0		
+i10-n04428	tbc996535e4776a229a37db	0	open	counter	i11-n37242	1	1	1	1	1	1	0		
+i10-n04429	tbcd11c910d48b9a042e9ee	0	open	open	i11-n37243	1	1	1	1	1	1	0		
+i10-n04430	tbc519ee185927a642c4303	0	open	open	i11-n37244	1	1	1	1	1	1	0		
+i10-n04482	tbc160803b26bc3b15bf34c	1	open	open	i11-n37296	1	1	1	1	1	1	0		nuclear
+i10-n04493	tbc4eb344e9a44834266420	0	open	open	i11-n37307	1	1	1	1	0	0	0		
+i10-n04610	tbcdd3d225d53ae55f455f2	0	supports	open	i11-n37424	1	1	1	1	1	1	0		
+i10-n04637	tbcb41766de2d1112c41e12	0	open	open	i11-n37451	1	1	1	1	1	1	0		
+i10-n04938	tbcbececc998a94bc9885cd	0	counter	counter		0	0	0	0	0	0	0		
+i10-n04982	tbc480e2db48735714463f8	0	open	open	i11-n37798	1	1	1	1	1	1	0		
+i10-n04993	tbc85f73daa580ff7c11d3e	0	open	open	i11-n37809	1	1	1	1	1	1	0		
+i10-n05386	tbc0a91e254d6e7bd7bbd7e	0	counter	counter		0	0	0	0	0	0	0		
+i10-n05395	tbc07dedcb4617985070f69	1	counter	counter		0	0	0	0	0	0	0		
+i10-n05396	tbc703954e340868a910038	1	counter	counter		0	0	0	0	0	0	0		
+i10-n05402	tbc64b222c86659a3a4f80e	1	counter	counter	i11-n38217	1	1	1	1	0	0	0		nuclear
+i10-n05431	tbca1de9e17e9d7363fb5dc	1	counter	counter	i11-n38246	1	1	1	1	0	0	0		nuclear
+i10-n05702	tbcdc45c9a1a33df1fe0661	0	counter	counter	i11-n38437	1	1	1	1	1	0	0	nuclear	
+i10-n05743	tbcc4d24be34267a5ee4dd6	0	open	open	i11-n38558	1	1	1	1	1	1	0		
+i10-n05756	tbca3e48031d9ca560080b0	0	supports	open	i11-n38571	1	1	1	1	1	1	0		
+i10-n05937	tbc87a2ff96c4a42ba12ea3	0	open	open	i11-n38752	1	1	1	1	1	1	0		
+i10-n05958	tbc38195938f45bc1514072	0	open	open		0	0	0	0	0	0	0		
+i10-n06124	tbc37bab7f47fa358e4ffeb	0	open	open	i11-n39074	1	1	1	1	1	1	0		
+i10-n06125	tbc62601bc74334f62f3869	0	open	open	i11-n39075	1	1	1	1	0	0	0		
+i10-n06138	tbcea9247bd36621b2b55bf	0	supports	open	i11-n39088	1	1	1	1	1	1	0		
+i10-n06282	tbc9f0d6a0cc5b17a241009	0	open	open	i11-n39253	1	1	0	0	0	0	0		
+i10-n06326	tbcb74a279a627ef5283a05	0	supports	open	i11-n39114	1	1	1	1	0	0	0		
+i10-n06371	tbc27bbb2395e0ed19d08bb	0	open	open	i11-n38913	1	1	1	1	1	1	0		
+i10-n06671	tbc3364455f40e43788cf9f	1	supports	supports	i11-n39482	1	1	1	1	1	1	0		nuclear
+i10-n06683	tbc0c4285de280c5daae7b1	0	supports	supports	i11-n39494	1	1	0	0	0	0	0		
+i10-n06823	tbcd3470df3ddeaf15b607d	0	open	open	i11-n39633	1	1	1	1	1	1	0		
+i10-n06871	tbc168aa97c943249cded96	0	open	open	i11-n39681	1	1	1	1	1	1	0		
+i10-n06895	tbc9850553b5e5dbe9a9e18	0	open	open	i11-n39705	1	1	1	1	0	0	0		
+i10-n07043	tbc0c6e33388ae2127c747c	0	supports	supports		0	0	0	0	0	0	0		
+i10-n07056	tbce5dc66f550d8d9e039d9	0	open	open		0	0	0	0	0	0	0		
+i10-n07074	tbc8b47c2c3386f4f5fc843	0	open	open	i11-n39891	1	0	0	0	0	0	0		
+i10-n07351	tbc085547d15d680cd92041	0	open	open		0	0	0	0	0	0	0		
+i10-n07361	tbc9e8a8f6098fa999d78f8	0	open	open	i11-n40192	1	1	1	1	1	1	0		
+i10-n07741	tbc5c8fe87c04329667294a	0	supports	supports	i11-n40621	1	1	1	1	1	1	0		
+i10-n07747	tbcc9bfe150338f0dab7293	0	open	open	i11-n40627	1	1	1	1	1	1	0		
+i10-n07750	tbc5146fa5b362bfb98521a	1	supports	supports	i11-n40630	1	1	1	1	1	1	0		nuclear
+i10-n07875	tbc3240f931e4210f742317	0	supports	open	i11-n40429	1	1	1	1	1	1	0		
+i10-n08176	tbc527e0647dab848c2048f	0	open	open	i11-n36682	1	1	1	1	0	0	0		
+i10-n08207	tbcb2a3c6d83dcf199b7213	0	open	open	i11-n36713	1	1	1	1	1	0	0	nuclear	
+i10-n08240	tbc19b85253898b9e7a3242	0	supports	supports	i11-n36746	1	1	1	1	1	1	0		
+i10-n08243	tbceffa0ce4b02753bb97bb	0	supports	open	i11-n36749	1	1	1	1	1	1	0		
+i10-n08254	tbc8a33ee404db0b747455d	0	open	open	i11-n36760	1	1	1	1	1	1	0		
+i10-n08258	tbc370ad4863f8674c86d06	0	supports	open	i11-n36764	1	1	1	1	1	1	0		
+i10-n08318	tbcf47f37564fefc93dcd2b	0	open	open	i11-n36819	1	1	1	1	0	0	0	nuclear	
+i10-n08351	tbcbabf59ad40c184a52c1d	0	open	open	i11-n36852	1	1	1	1	0	0	0		
+i10-n08415	tbc72932d55437ea1b530d4	0	open	open	i11-n36916	1	1	1	1	1	1	0		
+i10-n09173	tbc4d5c442ad2f18500e49a	1	supports	open	i11-n01601	1	1	1	1	1	1	0		nuclear
+i10-n09228	tbc0b658db2233069768a53	1	open	open	i11-n01656	1	1	1	1	0	0	0		nuclear
+i10-n09232	tbc0cf67043abad92744436	0	open	open	i11-n01660	1	1	1	1	0	0	0		
+i10-n09237	tbc6dd70c07c6d57cb063dc	0	open	open	i11-n01665	1	1	1	1	1	1	0		
+i10-n09361	tbc4bbae75c38c5dfbf996a	1	supports	open	i11-n01789	1	1	1	1	1	1	0		nuclear
+i10-n09383	tbc3e76fb1f28b1acb75f98	1	supports	supports	i11-n01811	1	1	1	1	1	1	0		nuclear
+i10-n09385	tbcb72c2e671491ee5c5991	1	supports	supports	i11-n01813	1	1	1	1	1	1	0		nuclear
+i10-n10291	tbc45f314be00665d8d5ac9	0	open	open	i11-n02712	1	1	1	1	1	0	0	nuclear	
+i10-n10308	tbcccf2e6aabeabce72951a	0	counter	counter		0	0	0	0	0	0	0		
+i10-n10309	tbc35929a2cf69542740d75	1	counter	counter		0	0	0	0	0	0	0		
+i10-n10311	tbcc72b3e133b1d641f95b9	0	counter	counter		0	0	0	0	0	0	0		
+i10-n10480	tbc414ea3ee2445eedf47a1	0	open	open	i11-n10542	1	1	1	1	0	0	0		
+i10-n10502	tbc114faa74b70160ac847a	0	open	open	i11-n10564	1	1	0	0	0	0	0		
+i10-n10507	tbc10d7b031dec98b079f8a	0	supports	supports	i11-n10569	1	1	0	0	0	0	0		
+i10-n10660	tbc0ffb4d69ff9b4a226d18	0	open	open	i11-n10455	1	1	1	1	0	0	0		
+i10-n10690	tbca2582691f1dbcd3fe09c	0	supports	open	i11-n10484	1	1	1	1	1	1	0		
+i10-n10988	tbcb2a5d7bedb324d3e8c72	1	open	open	i11-n09070	1	1	1	1	1	1	1		nuclear
+i10-n10998	tbce6ee381b76ca0a0c01ca	1	counter	counter	i11-n09080	1	1	1	1	1	1	1		nuclear
+i10-n10999	tbc43e81872c6dafb8de0f1	0	counter	counter	i11-n09081	1	1	1	1	1	1	1		nuclear
+i10-n11003	tbcf89e9ecc0fe86db39db3	0	counter	counter	i11-n09085	1	1	1	1	1	1	1		
+i10-n11004	tbcac77aed9292064b6f204	0	counter	counter	i11-n09086	1	1	1	1	1	1	1		
+i10-n11020	tbc73bbb69e821d359d85ad	0	open	open	i11-n09102	1	1	1	1	1	1	1		
+i10-n11565	tbc743460618b48d9e4bfc4	0	counter	counter	i11-n09655	1	1	1	1	0	0	0		
+i10-n11568	tbcac04ee1ad9e25ba22b96	1	open	open	i11-n09658	1	1	1	1	1	1	0		nuclear
+i10-n11580	tbca9ac3941a343ff03ffaf	0	open	open	i11-n09670	1	0	0	0	0	0	0		
+i10-n11587	tbcf4d185552e4dd3e16795	0	counter	counter	i11-n09677	1	1	1	1	0	0	0		
+i10-n11609	tbc83ca3b846056c1918a27	0	counter	counter	i11-n09699	1	1	1	1	0	0	0		
+i10-n11611	tbc4ebe3a49834499f939b5	1	counter	counter	i11-n09701	1	1	1	1	0	0	0		
+i10-n11651	tbc2594b92f2d8a60fc4c20	1	counter	counter	i11-n09741	1	1	1	1	1	1	1		nuclear
+i10-n11658	tbcfc6f384fd2bead934dd1	1	supports	open	i11-n09789	1	1	1	1	1	1	0		
+i10-n11691	tbc3bde3e4c4528e72683ce	0	supports	supports	i11-n09822	1	1	1	1	1	1	0		
+i10-n11693	tbcfc6d6562cb48f102f973	0	supports	supports	i11-n09824	1	1	1	1	1	1	0		
+i10-n11720	tbcf104b5cbe9e9dac718ad	0	counter	counter	i11-n09749	1	1	1	1	1	1	1		
+i10-n11722	tbc6f68b6ce30fc577c0d7a	1	counter	counter	i11-n09751	1	1	1	1	1	1	1		nuclear
+i10-n12007	tbc789fc669518e6adb09c8	0	supports	supports	i11-n10096	1	1	1	1	1	1	0		
+i10-n12063	tbcfc9159325063a0be580e	0	supports	open	i11-n10152	1	1	1	1	1	1	0		
+i10-n12135	tbcd3cd443b2ce1d163e040	0	counter	counter	i11-n10224	1	1	1	1	0	0	0		
+i10-n12344	tbc43a1410e42eeb9cd6339	0	open	open	i11-n08568	1	1	1	1	1	1	0		
+i10-n12716	tbce43bd7a0442ac2c63315	0	open	open	i11-n10905	1	1	1	1	0	0	0		
+i10-n12803	tbc5f668dd5cc445d362cbd	1	open	open	i11-n10992	1	1	1	1	1	1	0		nuclear
+i10-n12809	tbcdb659513848623c350cf	0	open	open	i11-n10998	1	1	1	1	0	0	0		
+i10-n12952	tbc78727315e20daf30da45	1	supports	supports	i11-n11141	1	1	1	1	1	1	0		nuclear
+i10-n12966	tbc304cb2046c4af7d83504	0	supports	supports	i11-n11155	1	1	1	1	1	1	0		
+i10-n12972	tbc9e61670f4c80a1e18414	1	supports	supports	i11-n11161	1	1	1	1	1	1	0		nuclear
+i10-n13019	tbcf75b281f9a49b490de23	0	open	open	i11-n11208	1	1	1	1	1	1	0		
+i10-n13055	tbc497b75a93743d508947c	1	counter	counter	i11-n11244	1	1	1	1	0	0	0		nuclear
+i10-n13061	tbc6a2737e5edef38c7b15f	1	open	counter	i11-n11250	1	1	1	1	0	0	0		nuclear
+i10-n13069	tbc174c08752b56c1945e29	0	open	open	i11-n11258	1	1	1	1	0	0	0		
+i10-n13075	tbca1e1006571e12a7e4ac7	0	open	open	i11-n11264	1	1	1	1	1	1	0		
+i10-n13398	tbc94cc5d8c6ba0712f6c87	0	open	open	i11-n11587	1	1	1	1	1	1	0		
+i10-n13451	tbcf927ac4a5380018b252f	0	open	open	i11-n11640	1	0	0	0	0	0	0		
+i10-n13452	tbcc854d10166f2b2f2cf64	0	supports	open	i11-n11641	1	0	0	0	0	0	0		
+i10-n13454	tbc5ca9e8f30dcba4515bea	0	supports	open	i11-n11643	1	0	0	0	0	0	0		
+i10-n13592	tbc5c4105c3d1017b14a8a6	0	counter	counter	i11-n11802	1	1	1	1	0	0	0		
+i10-n13802	tbc2ea3f2fb66edb5d3db99	1	open	counter	i11-n11991	1	1	1	1	1	1	0		nuclear
+i10-n14042	tbcf1ccc1c46fb6bd18e1e6	0	open	open	i11-n12231	1	1	1	1	0	0	0		
+i10-n14108	tbc2cdac3aca1bc2a1df5a5	1	supports	supports		0	0	0	0	0	0	0		
+i10-n14652	tbc9dac7ac40f108e0258a2	0	open	open	i11-n12840	1	1	1	1	1	1	0		
+i10-n14765	tbc7fd8250da7a11262223a	0	open	open	i11-n12953	1	1	1	1	0	0	0		
+i10-n15123	tbc85b8b0b853a3b354c4e7	0	supports	open	i11-n13312	1	1	1	1	1	1	0		
+i10-n15127	tbc4cbd6eb356a07f785e26	0	supports	open	i11-n13316	1	1	1	1	1	1	0		
+i10-n15129	tbc73197b270e8153b27d51	0	supports	open	i11-n13318	1	1	1	1	1	1	0		
+i10-n15938	tbca5f8a96efae838c0297c	0	open	counter	i11-n13814	1	1	1	1	1	1	0		
+i10-n15942	tbc2d44d6650eba079fd4de	0	open	counter	i11-n13818	1	1	1	1	1	1	0		
+i10-n15953	tbc88c618c9f24efe88bc11	0	counter	counter	i11-n13829	1	1	1	1	1	0	0	nuclear	
+i10-n16011	tbc2888a2b885b1d2557db3	0	counter	counter	i11-n13485	1	1	1	1	1	1	1		
+i10-n16013	tbc4fe816cb85490422289f	0	counter	counter	i11-n13487	1	1	1	1	1	1	1		
+i10-n16075	tbcf99ef23a4187d115ea46	1	supports	supports	i11-n13549	1	1	1	1	1	1	1		
+i10-n16096	tbce30aa86ed25a160fabff	1	counter	counter	i11-n13570	1	1	1	1	0	0	0		nuclear
+i10-n16099	tbcfe0ce0772212c1428ef8	1	counter	counter	i11-n13573	1	1	1	1	1	1	1		nuclear
+i10-n16103	tbcad6bad522e561ac90864	0	counter	counter	i11-n13577	1	1	1	1	1	1	1		
+i10-n16105	tbc4e16c9a3b2285cd4ff96	0	counter	counter	i11-n13579	1	1	1	1	1	1	1		
+i10-n16107	tbcddf7eb3eaa6966dcddae	1	counter	counter	i11-n13581	1	1	1	1	1	1	1		nuclear
+i10-n16542	tbc392adedecf300295e1d0	0	open	open	i11-n04546	1	1	1	1	1	1	0		
+i10-n17127	tbc3a3b7a000c0288f2f910	1	supports	open		0	0	0	0	0	0	0		
+i10-n17131	tbc3b1e9558d30270f7d137	0	open	open		0	0	0	0	0	0	0		
+i10-n17211	tbc315d4f1c77379879dc29	1	supports	supports	i11-n05214	1	1	1	1	1	1	0		nuclear
+i10-n17252	tbc0628eb34e0cf1402ad89	0	supports	supports	i11-n05255	1	1	1	1	1	1	0		
+i10-n17579	tbcda15331897566fd37040	0	open	open	i11-n05582	1	1	1	1	1	1	0		
+i10-n18873	tbc8702016ad8a52a2dc3bb	0	open	open	i11-n06890	1	1	1	1	0	0	0		
+i10-n19005	tbcc540eee01c1a8a24960b	0	open	open		0	0	0	0	0	0	0		
+i10-n19867	tbc857ebb1a50a73b0bb1ee	0	supports	open	i11-n07872	1	1	1	1	1	1	0		
+i10-n20631	tbc2354bb8d1d758348e6b1	1	counter	counter		0	0	0	0	0	0	0		
+i10-n20721	tbc400e165b2859b59964d8	0	open	open	i11-n02872	1	1	1	1	0	0	0		
+i10-n20907	tbc7c3a8950f53aae5a6e5d	1	counter	counter		0	0	0	0	0	0	0		
+i10-n20908	tbc80ed689af97bb43db878	1	counter	counter		0	0	0	0	0	0	0		
+i10-n20928	tbcb7f5f198b6ca45a6c562	1	counter	counter		0	0	0	0	0	0	0		
+i10-n21038	tbc770986bd52da4b5f947c	1	supports	supports	i11-n03434	1	1	1	1	0	0	0		nuclear
+i10-n21211	tbca36364d33c859cd662a6	1	supports	supports	i11-n03113	1	1	1	1	0	0	0		nuclear
+i10-n21215	tbcba4f0a5c59a54e9a740e	0	supports	supports	i11-n03117	1	1	1	1	0	0	0		
+i10-n22018	tbc6d560bb2c4b42a63a84f	0	supports	open	i11-n04168	1	1	1	1	1	1	0		
+i10-n22073	tbc8b818b07dd2d91c98c22	0	supports	open	i11-n04226	1	1	1	1	0	0	0		
+i10-n22077	tbcb0b8171bdac03c13c178	1	open	open	i11-n04230	1	1	1	1	1	1	0		nuclear
+i10-n22079	tbcdf8a98f987fef521f3aa	0	counter	counter	i11-n04232	1	1	1	1	0	0	0	nuclear	
+i10-n22913	tbca08a3a9875fcb945cf34	0	open	open	i11-n15334	1	1	1	1	1	1	0		
+i10-n23231	tbc46268497f6620d198f33	0	open	open	i11-n15652	1	1	1	1	1	1	0		
+i10-n23705	tbc8bc8bc44f4e4d0a819ef	0	supports	open	i11-n16126	1	1	1	1	1	1	0		
+i10-n24180	tbc2acaee0583ffce26f1a2	0	open	open	i11-n16601	1	1	1	1	1	1	0		
+i10-n24262	tbc0617885652203178fecf	0	open	open	i11-n16683	1	1	1	1	1	1	0		
+i10-n24368	tbc935fa1902bc97bedeea1	0	open	open	i11-n16791	1	1	1	1	1	1	0		
+i10-n24843	tbc4620861362d06b499e4b	0	open	open	i11-n17267	1	1	1	1	1	1	0		
+i10-n24915	tbc00985c20421f8cbe1080	0	supports	open	i11-n17339	1	1	1	1	1	1	0		
+i10-n24937	tbc13f34ed3c8be592cdbe8	0	open	open	i11-n17361	1	1	1	1	1	1	0		
+i10-n26630	tbc4ab874be81e31a2eb01e	0	open	open	i11-n19053	1	1	1	1	0	0	0		
+i10-n26911	tbcaac9697ec218c95c202b	1	supports	open	i11-n19334	1	1	1	1	1	1	0		nuclear
+i10-n26917	tbcce969242bfacd9dfd9b7	0	supports	counter	i11-n19340	1	1	1	1	0	0	0		
+i10-n27122	tbceb95b3f83dd2b945f925	1	supports	supports	i11-n19545	1	1	1	1	1	1	0		nuclear
+i10-n27123	tbc4ce75c31833d5ab45561	0	open	open	i11-n19546	1	1	1	1	0	0	0		
+i10-n27328	tbc3d5c54df09a735c60d05	0	open	open	i11-n19751	1	1	1	1	0	0	0		
+i10-n27334	tbc9e7b7a70f423e80ff7a5	0	supports	open	i11-n19757	1	1	1	1	0	0	0		
+i10-n27386	tbc42283eb79cd3473b5ba2	0	supports	supports	i11-n19809	1	1	1	1	0	0	0		
+i10-n27444	tbc7d3d5169b65e8b763f60	0	open	open	i11-n19867	1	1	1	1	0	0	0		
+i10-n27775	tbce223bda95d06559e2876	0	open	open	i11-n20198	1	1	1	1	0	0	0		
+i10-n28126	tbcb02099cbcba05c1b8e0d	0	open	open	i11-n20549	1	1	1	1	0	0	0		
+i10-n28305	tbc65ad2d0bfbaadd7db85c	0	open	counter	i11-n20728	1	1	1	1	1	1	0		
+i10-n28323	tbc86b5eed4268031731ba8	0	supports	open	i11-n20746	1	1	1	1	1	1	0		
+i10-n28330	tbcb698e9033cc1583307d9	0	counter	counter	i11-n20753	1	1	1	1	1	1	0		
+i10-n28351	tbcb960c04457bf8f6bdaab	0	open	open	i11-n24770	1	1	1	1	0	0	0		nuclear
+i10-n28433	tbcf1c9494042bca9de8b91	0	open	open	i11-n24852	1	1	1	1	1	1	0		
+i10-n28534	tbc74156f54db00f4db92ff	0	open	open	i11-n24953	1	1	1	1	1	1	0		
+i10-n28548	tbcdef7f30eb2f24f6a7807	0	open	counter	i11-n24967	1	1	1	1	1	1	0		
+i10-n28635	tbcd54d1954848f554a18e6	1	counter	counter	i11-n20760	1	1	1	1	1	1	1		
+i10-n28687	tbc1a0a2f9f3c82b94ffe7c	1	counter	counter	i11-n20812	1	1	1	1	1	1	1		
+i10-n28706	tbcf5f855e5023474b46be8	0	open	open	i11-n20831	1	1	1	1	1	1	0		
+i10-n28727	tbc7a8a7f968bfb2317adac	0	counter	counter	i11-n20852	1	1	1	1	1	1	1		
+i10-n28735	tbcf0c1789bc78b3a8c28dd	1	counter	counter	i11-n20860	1	1	1	1	1	1	1		
+i10-n28757	tbc7a216f3863c449eafda9	1	counter	counter	i11-n20882	1	1	1	1	1	1	1		
+i10-n28997	tbcd7437f47e3b6dce9765e	1	counter	counter	i11-n21122	1	1	1	1	1	1	1		
+i10-n29001	tbc85607952e4bfe3cf7d15	1	counter	counter	i11-n21126	1	1	1	1	1	1	1		
+i10-n29007	tbcb87e93d5f73617ffe1e5	1	counter	counter	i11-n21132	1	1	1	1	1	1	1		
+i10-n29045	tbc3e760177463764b0f17e	1	counter	counter	i11-n21170	1	1	1	1	1	1	1		nuclear
+i10-n29146	tbc588974397e470e6b6570	0	counter	counter	i11-n21271	1	1	1	1	1	1	1		
+i10-n29166	tbc9788fd2c9c0d99905201	0	counter	counter	i11-n21291	1	1	1	1	1	1	1		nuclear
+i10-n29167	tbce8a6c3b523c49580ac2e	0	counter	counter	i11-n21292	1	1	1	1	1	1	1		
+i10-n29169	tbcc1372c874ca974d40cb9	0	counter	counter	i11-n21294	1	1	1	1	1	1	1		
+i10-n29194	tbc0699887a7d024c70f3a3	0	counter	counter	i11-n21319	1	1	1	1	1	1	1		
+i10-n29213	tbc18252b2a069a4c0e4f30	0	counter	counter	i11-n21338	1	1	1	1	1	1	1		
+i10-n29311	tbc9cfe7233f4d3b2f542e8	1	counter	counter	i11-n21437	1	1	1	1	1	1	1		nuclear
+i10-n29403	tbc593f986071955f90d3f1	0	counter	counter	i11-n21529	1	1	1	1	1	1	1		
+i10-n29421	tbc65278e038f71e658dd3a	1	counter	counter	i11-n21547	1	1	1	1	1	1	1		
+i10-n29447	tbc01032c38e61df541944b	0	counter	counter	i11-n21573	1	1	1	1	1	1	1		
+i10-n29452	tbca2600e7e517c957cfacb	0	counter	counter	i11-n21578	1	1	1	1	1	1	1		
+i10-n29511	tbc3342d3338d9be75c7262	0	open	open	i11-n21639	1	1	1	1	1	1	0		
+i10-n30689	tbcb57a58d3f8351c850e2d	0	open	open	i11-n23592	1	1	1	1	0	0	0		nuclear
+i10-n30722	tbcd5a1a61ae94cdf106da2	0	open	open	i11-n23625	1	1	1	1	0	0	0		
+i10-n30737	tbc7ccb809fd2c2f07fb6c0	0	supports	supports	i11-n23640	1	1	0	0	0	0	0		
+i10-n31080	tbc35acef5b6a3bc0abd1f4	1	supports	open	i11-n23987	1	1	1	1	1	1	0		
+i10-n31082	tbc30f138795de122a661cb	0	open	open	i11-n23989	1	1	1	1	1	1	0		
+i10-n31181	tbc0ca4671efadb73669dec	1	counter	counter	i11-n24083	1	1	1	1	1	1	1		
+i10-n31182	tbc20ff94d8e42ef533e394	0	open	open	i11-n24084	1	1	1	1	0	0	0		
+i10-n31188	tbc06b84a9ab9231d8defe7	0	counter	counter	i11-n24090	1	1	1	1	0	0	0		
+i10-n31266	tbc87cae3262c3041b21c79	0	counter	counter	i11-n24168	1	1	1	1	0	0	0		
+i10-n32805	tbcea612cd9b12248736b6f	0	open	counter	i11-n25228	1	1	1	1	1	1	0		
+i10-n33204	tbce5fe1f19378e8f1aefb9	0	supports	supports	i11-n25629	1	1	1	1	1	1	0		
+i10-n33324	tbcdd3b27be98e55cf6869d	1	supports	open	i11-n25749	1	1	1	1	0	0	0		nuclear
+i10-n33620	tbc8052979874622a1008ce	1	supports	open	i11-n26045	1	1	1	1	1	1	0		nuclear
+i10-n33621	tbca2b2a2f30b10bd7c8460	0	counter	counter		0	0	0	0	0	0	0		
+i10-n33704	tbcfeef767cdb569a01d8cd	1	supports	supports	i11-n26128	1	1	1	1	1	1	0		nuclear
+i10-n33708	tbc10255861c1263cd513a0	1	open	open	i11-n26132	1	1	1	1	0	0	0		nuclear
+i10-n33886	tbc68cf3c300d7d34077662	0	open	open	i11-n26310	1	1	1	1	0	0	0		
+i10-n34108	tbc4eeeadcc1024df3cbb69	0	open	open	i11-n26532	1	1	1	1	1	1	0		
+i10-n35151	tbcee156e7e153692437548	1	supports	supports	i11-n27575	1	1	1	1	1	1	0		nuclear,onekp
+i10-n35157	tbcb5c55f91fe3b7905d716	1	supports	supports	i11-n27581	1	1	1	1	1	1	0		nuclear
+i10-n35158	tbc6cc87fc3aa9abad1b086	1	supports	supports	i11-n27582	1	1	1	1	1	1	0		nuclear
+i10-n35426	tbc49fb661ebaf79755dea9	0	open	open	i11-n27850	1	1	1	1	1	1	1		
+i10-n35504	tbc4586f8e34cccce683b83	0	open	open	i11-n27928	1	1	1	1	0	0	0		
+i10-n35761	tbc326cc39cf5cb4f67b28b	1	counter	counter		0	0	0	0	0	0	0		
+i10-n35801	tbcba01ec0eb8fbc505633a	1	counter	counter		0	0	0	0	0	0	0		
+i10-n35815	tbc828cc9234baf8e52c84a	1	counter	counter	i11-n28241	1	1	1	1	1	0	0	nuclear	
+i10-n35817	tbce4a40eccd99d34eb3352	0	counter	counter	i11-n28243	1	1	1	1	1	1	0		
+i10-n35821	tbc4cefd2c09e9af90c4875	1	counter	counter	i11-n28247	1	1	1	1	1	1	0		nuclear
+i10-n36380	tbc6e6a1bcc6a80bdd2a4fb	0	supports	counter	i11-n28805	1	1	1	1	0	0	0		
+i10-n36752	tbcbec31e6a4c1b24dddbc3	0	open	open	i11-n29177	1	1	1	1	1	1	0		
+i10-n36844	tbcd44ae7981bd4bb0ff83c	0	open	open	i11-n29269	1	1	1	1	0	0	0		
+i10-n37076	tbc18c5be3db8b19a1c6f9d	1	counter	counter	i11-n29501	1	1	1	1	1	1	1		nuclear
+i10-n37077	tbc2a0f8ab244c2d88ed7e0	0	counter	counter	i11-n29502	1	1	1	1	1	1	1		
+i10-n37251	tbc339ecd3f09ccbf318a31	0	counter	counter	i11-n29676	1	1	1	1	1	1	1		nuclear
+i10-n37284	tbce5873e7e878834c76994	1	counter	counter	i11-n29709	1	1	1	1	1	1	1		nuclear
+i10-n37307	tbc6c05244a46480b5612b1	0	counter	counter	i11-n29732	1	1	1	1	1	1	1		
+i10-n37309	tbcdc9bdee5c10d7d642456	1	counter	counter	i11-n29734	1	1	1	1	1	1	1		
+i10-n37320	tbca8a621ea2064aa7c910b	0	counter	counter	i11-n29745	1	1	1	1	1	1	1		
+i10-n37361	tbc8ffab88ffe603357b9c8	1	counter	counter	i11-n29786	1	1	1	1	1	1	1		nuclear
+i10-n37369	tbc0d2baf0870c2e5b9fec0	1	open	open	i11-n29794	1	1	1	1	1	1	1		nuclear
+i10-n37751	tbc5a8355b9e720b15e0e37	0	open	open	i11-n30176	1	1	1	1	0	0	0		
+i10-n37843	tbc09707742bb270640b562	0	counter	counter	i11-n30268	1	1	1	1	0	0	0		
+i10-n37845	tbc268b2876f3ad60d2a9de	1	supports	supports	i11-n30270	1	1	1	1	0	0	0		nuclear
+i10-n37848	tbc3f3c97b3eff7d63afe2a	0	supports	open	i11-n30273	1	1	1	1	0	0	0		
+i10-n39210	tbc732fa137e0346b872bf8	1	supports	open	i11-n31635	1	1	1	1	0	0	0		nuclear
+i10-n39287	tbcae94e54ecd7f45d06b29	0	supports	open	i11-n31712	1	1	1	1	1	1	0		
+i10-n39289	tbcf90c2be09bbe82de40ca	0	supports	supports	i11-n31714	1	1	1	1	1	1	0		
+i10-n39291	tbce7184011fefe07e65e3d	0	supports	supports	i11-n31716	1	1	1	1	1	1	0		
+i10-n39292	tbcb432aa79f15fbd8e115b	0	supports	supports	i11-n31717	1	1	1	1	1	1	0		
+i10-n39466	tbccfc4399c836f47fa644d	0	open	open	i11-n31891	1	1	1	1	1	1	0		
+i10-n39612	tbc643b35b62273c4878d47	0	open	open	i11-n32033	1	1	1	1	1	1	0		
+i10-n39637	tbc22d0790945ec0001866b	1	open	open	i11-n32058	1	1	1	1	1	1	0		nuclear
+i10-n39642	tbc0e2853bc7bcc199fd6ac	0	open	open	i11-n32063	1	0	0	0	0	0	0		
+i10-n39765	tbc19317a9edd0171aee2b0	0	open	open	i11-n32186	1	1	1	1	0	0	0		
+i10-n40043	tbc88c9889c5b63576ddcdd	0	open	open	i11-n00087	1	1	1	1	1	1	0		
+i10-n40278	tbcf06a0577056845d566f5	0	open	open		0	0	0	0	0	0	0		
+i10-n40360	tbc83fa881161a118fa533c	0	open	open		0	0	0	0	0	0	0		
+i10-n40368	tbc00b58ad70cb878b0ba99	0	open	counter		0	0	0	0	0	0	0		
+i10-n40370	tbca6218eb4287ce41f6337	0	open	counter	i11-n00414	1	0	0	0	0	0	0		
+i10-n40396	tbca6e51571817c91001a55	0	open	open	i11-n00440	1	1	1	1	1	1	0		
+i10-n40397	tbc5de2cfc6a5ff96b8cb24	0	open	open	i11-n00441	1	1	1	1	1	1	0		
+i10-n40422	tbc040d0d9e163256a17e9c	0	open	open	i11-n00466	1	1	1	1	1	1	0		
+i10-n40424	tbcb9faadab4d8667fedcc4	0	open	open	i11-n00468	1	1	1	1	0	0	0		
+i10-n40444	tbc27106c6ae226a7f52134	0	open	open	i11-n00488	1	1	1	1	0	0	0		
+i10-n40509	tbcfca2f68a74e715923e6d	1	open	open	i11-n00553	1	1	1	1	1	1	1		
+i10-n40515	tbc9538d8eae813a1756073	1	supports	open	i11-n00559	1	1	1	1	1	1	1		
+i10-n40539	tbc299542f0fb6252c3a60d	0	open	open	i11-n00583	1	1	1	1	0	0	0		
