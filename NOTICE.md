@@ -34,6 +34,10 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 
 [G28 材料核对](study/g28/samples/README.md)另用 Zuntini 等在 GBIF 的[材料引用](https://doi.org/10.15468/4njn8b)及 Royal Botanic Gardens, Kew 的[标本记录](https://doi.org/10.15468/ly60bx)。两数据集均按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 摘取编号、名称、年份与配对事实，并和 [ENA](https://www.ebi.ac.uk/about/terms-of-use/) 登记对照。来源定位与转换见[逐条表](study/g28/samples/sources.tsv)。未附图像及原始库。
 
+## 海生转变研究
+
+[性状输入](study/marine_inputs/README.md)记录 Chen 等 S1 的行号、处理方式和少量另行查证的物种事实。S1 原件由复算者直接向原作者资料库获取，使用按论文及附件的适用条件。[91 端对照](study/marine_ready/README.md)只用 Figshare v9 的作者数值拓扑和档案编号，已改根、剪叶和换为项目记录号。旧站点转录有两处支持值标注差别，不用于 G29 计分。[*Ruppia* 登记](study/ruppia/README.md)另据 EMBL-EBI、GBIF 和相关原文，各出处与许可见该项说明。
+
 ## 外部研究软件
 
 部分既有研究计算使用 ASTER / ASTRAL。其程序未随本项目分发。第三方实现及论文保持各自许可。代码依赖清单见 [requirements.txt](requirements.txt)。

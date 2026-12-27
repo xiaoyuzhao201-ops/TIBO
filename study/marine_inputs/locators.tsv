@@ -1,0 +1,577 @@
+record	row	figure	match	donor	issue	missing	source
+tbm000097	8788		unknown			open_name	
+tbm000122	8633		unknown			no_rule	
+tbm000134	8793		same_name	tbm014217			
+tbm001151	8761		species_habitat				CA
+tbm001168	8774		unknown			no_rule	
+tbm001985	8639		unknown			no_rule	
+tbm001986	8640		unknown			no_rule	
+tbm001987	8641		unknown			no_rule	
+tbm001988	8642		unknown			no_rule	
+tbm001989	8649		unknown			no_rule	
+tbm001990	8653		unknown			no_rule	
+tbm001991	8654		unknown			no_rule	
+tbm001992	8655		unknown			no_rule	
+tbm001993	8656		unknown			no_rule	
+tbm001994	8657		unknown			no_rule	
+tbm001995	8658		unknown			no_rule	
+tbm001996	8660		unknown			no_rule	
+tbm001997	8661		unknown			no_rule	
+tbm001998	8662		unknown			open_name	
+tbm001999	8664		same_name	tbm014152			
+tbm002000	8666		unknown			no_rule	
+tbm002001	8667		unknown			no_rule	
+tbm002002	8668		unknown			no_rule	
+tbm002003	8669		unknown			no_rule	
+tbm002004	8670		unknown			no_rule	
+tbm002005	8673		unknown			no_rule	
+tbm002006	8677		unknown			no_rule	
+tbm002007	8678		unknown			no_rule	
+tbm002008	8689		unknown			no_rule	
+tbm002009	8690		unknown			no_rule	
+tbm002010	8692		same_name	tbm014171			
+tbm002011	8696		unknown			no_rule	
+tbm002012	8703		unknown			no_rule	
+tbm002013	8736		unknown			no_rule	
+tbm002014	8704		unknown			no_rule	
+tbm002015	8707		unknown			no_rule	
+tbm002016	8688		unknown			no_rule	
+tbm002017	8712		unknown			no_rule	
+tbm002018	8717		unknown			no_rule	
+tbm002019	8676		unknown			no_rule	
+tbm002020	8727		unknown			no_rule	
+tbm002021	8731		same_name	tbm014203			
+tbm002022	8732		unknown			no_rule	
+tbm002023	8734		unknown			no_rule	
+tbm002024	8739		unknown			no_rule	
+tbm002025	8743		unknown			no_rule	
+tbm002026	8744		unknown			no_rule	
+tbm002027	8745		unknown			no_rule	
+tbm002028	8746		unknown			no_rule	
+tbm002351	8646		unknown			no_rule	
+tbm002352	8714		unknown			no_rule	
+tbm002353	8671		unknown			no_rule	
+tbm002354	8695		unknown			no_rule	
+tbm002355	8644		unknown			no_rule	
+tbm002356	8683		unknown			no_rule	
+tbm002357	8694		unknown			no_rule	
+tbm002358	8682		unknown			no_rule	
+tbm002359	8730		unknown			no_rule	
+tbm002360	8726		unknown			no_rule	
+tbm002361	8645		unknown			no_rule	
+tbm002362	8715		unknown			no_rule	
+tbm002364	8635		unknown			no_rule	
+tbm002365	8650		unknown			no_rule	
+tbm002366	8663		unknown			no_rule	
+tbm002367	8720		unknown			open_name	
+tbm002419	8680		unknown			no_rule	
+tbm002420	8710		unknown			open_name	
+tbm002421	8723		unknown			no_rule	
+tbm002422	8722		unknown			no_rule	
+tbm002423	8651		unknown			no_rule	
+tbm002439	8648		unknown			no_rule	
+tbm002440	8693		unknown			no_rule	
+tbm002441	8700		unknown			no_rule	
+tbm002442	8713		unknown			no_rule	
+tbm002443	8706		unknown			no_rule	
+tbm002444	8740		unknown			no_rule	
+tbm002445	8643		unknown			no_rule	
+tbm002446	8685		unknown			no_rule	
+tbm002447	8681		unknown			no_rule	
+tbm002448	8699		unknown			no_rule	
+tbm002449	8705		unknown			no_rule	
+tbm002540	8733		unknown			no_rule	
+tbm002831	8708		unknown			open_name	
+tbm002832	8716		unknown			open_name	
+tbm002833	8721		unknown			no_rule	
+tbm002834	8724		unknown			open_name	
+tbm002835	8725		unknown			open_name	
+tbm002836	8735		unknown			no_rule	
+tbm002837	8737		unknown			no_rule	
+tbm002838	8679		unknown			no_rule	
+tbm002839	8698		unknown			open_name	
+tbm002850	8674		unknown			no_rule	
+tbm002851	8684		unknown			open_name	
+tbm002852	8687		unknown			no_rule	
+tbm002853	8697		unknown			no_rule	
+tbm002881	8675		unknown			no_rule	
+tbm002886	8701		unknown			no_rule	
+tbm002895	8665		unknown			no_rule	
+tbm002896	8686		unknown			no_rule	
+tbm002897	8647		unknown			no_rule	
+tbm002915	8637		unknown			no_rule	
+tbm002916	8636		unknown			no_rule	
+tbm002930	8790		unknown			no_rule	
+tbm002932	8770		species_habitat				VN
+tbm003089	8741		unknown			no_rule	
+tbm003090	8702		unknown			no_rule	
+tbm003275	8627		unknown			no_rule	
+tbm003276	8766		species_habitat				NSW
+tbm005159	8772		unknown			no_rule	
+tbm005315	8778		shared_run	tbm014186			
+tbm005330	8775		shared_run	tbm014208			
+tbm005361	8630		unknown			no_rule	
+tbm005792	8738		shared_run	tbm014211			
+tbm005890	8659		unknown			no_rule	
+tbm006354	8748		same_name	tbm014155			
+tbm006419	8786		unknown			no_rule	
+tbm006505	8764		same_name	tbm014179	chen		
+tbm007035	8728		unknown			no_rule	
+tbm007333	8729		ma_species				MA
+tbm007354	8751		shared_run	tbm014164			
+tbm007355	8752		shared_run	tbm014156	name		
+tbm007356	8753		shared_run	tbm014205	chen		
+tbm009063	8691		same_name	tbm014170			
+tbm009086	8616		shared_run	tbm014150	chen		
+tbm009087	8617		shared_run	tbm014130			
+tbm009088	8619		shared_run	tbm014143			
+tbm009089	8620		shared_run	tbm014146			
+tbm009090	8621		shared_run	tbm014151	chen		
+tbm009091	8618		shared_run	tbm014157	name		
+tbm009092	8622		shared_run	tbm014165			
+tbm009093	8623		shared_run	tbm014166			
+tbm009094	8624		shared_run	tbm014172			
+tbm009095	8625		shared_run	tbm014173			
+tbm009096	8626		shared_run	tbm014175			
+tbm009097	8628		shared_run	tbm014195	name		
+tbm009098	8629		shared_run	tbm014198			
+tbm009099	8631		shared_run	tbm014200			
+tbm009100	8632		shared_run	tbm014138	chen		
+tbm009101	8634		shared_run	tbm014139	chen		
+tbm009102	8638		shared_run	tbm014132			
+tbm009103	8652		shared_run	tbm014140			
+tbm009104	8672		shared_run	tbm014161			
+tbm009105	8709		shared_run	tbm014182	chen		
+tbm009106	8711		shared_run	tbm014184			
+tbm009107	8718		shared_run	tbm014196			
+tbm009108	8719		shared_run	tbm014197			
+tbm009109	8747		shared_run	tbm014147			
+tbm009110	8749		shared_run	tbm014154	chen		
+tbm009111	8750		shared_run	tbm014162			
+tbm009112	8754		shared_run	tbm014145			
+tbm009113	8755		shared_run	tbm014144			
+tbm009114	8756		shared_run	tbm014160			
+tbm009115	8757		shared_run	tbm014163			
+tbm009116	8758		shared_run	tbm014168			
+tbm009117	8759		shared_run	tbm014167			
+tbm009118	8760		shared_run	tbm014174	name		
+tbm009119	8762		shared_run	tbm014177			
+tbm009120	8763		shared_run	tbm014178			
+tbm009121	8765		shared_run	tbm014180			
+tbm009122	8767		shared_run	tbm014204			
+tbm009123	8768		shared_run	tbm014206	chen		
+tbm009124	8769		shared_run	tbm014212	name		
+tbm009125	8771		shared_run	tbm014213			
+tbm009126	8773		shared_run	tbm014153			
+tbm009127	8776		shared_run	tbm014209			
+tbm009128	8777		shared_run	tbm014176			
+tbm009129	8779		shared_run	tbm014188			
+tbm009130	8780		shared_run	tbm014190			
+tbm009131	8781		shared_run	tbm014194			
+tbm009132	8782		shared_run	tbm014192	chen		
+tbm009133	8783		shared_run	tbm014214			
+tbm009134	8785		shared_run	tbm014201			
+tbm009135	8787		shared_run	tbm014185			
+tbm009136	8789		shared_run	tbm014207			
+tbm009137	8791		shared_run	tbm014210	chen		
+tbm009138	8792		shared_run	tbm014181			
+tbm009463	8742		ma_species				MA
+tbm009509	8784		species_definition		definition		RM
+tbm014130	4	14	author_sample	tbm014130			
+tbm014131	5	15	author_sample	tbm014131	chen		
+tbm014132	70	70	author_sample	tbm014132			
+tbm014133	71	75	author_sample	tbm014133			
+tbm014134	72	77	author_sample	tbm014134			
+tbm014135	73	81	author_sample	tbm014135	chen		
+tbm014136	74	83	author_sample	tbm014136			
+tbm014137	75	82	author_sample	tbm014137			
+tbm014138	42	63	author_sample	tbm014138	chen		
+tbm014139	43	62	author_sample	tbm014139	chen		
+tbm014140	76	65	author_sample	tbm014140			
+tbm014141	77	64	author_sample	tbm014141			
+tbm014142	78	66	author_sample	tbm014142			
+tbm014143	6	16	author_sample	tbm014143			
+tbm014144	22	29	author_sample	tbm014144			
+tbm014145	21	30	author_sample	tbm014145			
+tbm014146	7	18	author_sample	tbm014146			
+tbm014147	37	35	author_sample	tbm014147			
+tbm014148	80	78	author_sample	tbm014148	chen		
+tbm014149	8	5	author_sample	tbm014149			
+tbm014150	3	11	author_sample	tbm014150	chen		
+tbm014151	9	6	author_sample	tbm014151	chen		
+tbm014152	81	73	author_sample	tbm014152			
+tbm014153	39	60	author_sample	tbm014153			
+tbm014154	59	51	author_sample	tbm014154	chen		
+tbm014155	60	52	author_sample	tbm014155			
+tbm014156	58	50	author_sample	tbm014156			
+tbm014157	10	8	author_sample	tbm014157			
+tbm014158	11	9	author_sample	tbm014158	chen		
+tbm014159	23	31	author_sample	tbm014159			
+tbm014160	24	24	author_sample	tbm014160			
+tbm014161	79	84	author_sample	tbm014161			
+tbm014162	61	54	author_sample	tbm014162			
+tbm014163	25	26	author_sample	tbm014163			
+tbm014164	62	53	author_sample	tbm014164			
+tbm014165	12	7	author_sample	tbm014165			
+tbm014166	13	13	author_sample	tbm014166			
+tbm014167	27	33	author_sample	tbm014167			
+tbm014168	26	21	author_sample	tbm014168			
+tbm014169	92	87	author_sample	tbm014169	chen		
+tbm014170	82	85	author_sample	tbm014170			
+tbm014171	84	86	author_sample	tbm014171			
+tbm014172	14	12	author_sample	tbm014172			
+tbm014173	15	4	author_sample	tbm014173			
+tbm014174	28	32	author_sample	tbm014174			
+tbm014175	16	17	author_sample	tbm014175			
+tbm014176	66	57	author_sample	tbm014176			
+tbm014177	29	23	author_sample	tbm014177			
+tbm014178	30	22	author_sample	tbm014178			
+tbm014179	31	27	author_sample	tbm014179	chen		
+tbm014180	32	28	author_sample	tbm014180			
+tbm014181	44	48	author_sample	tbm014181			
+tbm014182	86	69	author_sample	tbm014182	chen		
+tbm014183	87	68	author_sample	tbm014183			
+tbm014184	88	74	author_sample	tbm014184			
+tbm014185	67	91	author_sample	tbm014185			
+tbm014186	65	55	author_sample	tbm014186			
+tbm014187	64	56	author_sample	tbm014187			
+tbm014188	50	39	author_sample	tbm014188			
+tbm014189	51	37	author_sample	tbm014189	chen		
+tbm014190	52	40	author_sample	tbm014190			
+tbm014191	53	41	author_sample	tbm014191			
+tbm014192	56	42	author_sample	tbm014192	chen		
+tbm014193	54	38	author_sample	tbm014193			
+tbm014194	55	36	author_sample	tbm014194			
+tbm014195	17	10	author_sample	tbm014195			
+tbm014196	89	71	author_sample	tbm014196			
+tbm014197	90	72	author_sample	tbm014197			
+tbm014198	18	1	author_sample	tbm014198			
+tbm014199	19	2	author_sample	tbm014199			
+tbm014200	20	3	author_sample	tbm014200			
+tbm014201	38	61	author_sample	tbm014201			
+tbm014202	91	88	author_sample	tbm014202	chen		
+tbm014203	94	76	author_sample	tbm014203			
+tbm014204	33	34	author_sample	tbm014204			
+tbm014205	63	49	author_sample	tbm014205	chen		
+tbm014206	34	25	author_sample	tbm014206	chen		
+tbm014207	69	89	author_sample	tbm014207			
+tbm014208	40	58	author_sample	tbm014208			
+tbm014209	41	59	author_sample	tbm014209			
+tbm014210	68	90	author_sample	tbm014210	chen		
+tbm014211	95	67	author_sample	tbm014211			
+tbm014212	35	19	author_sample	tbm014212			
+tbm014213	36	20	author_sample	tbm014213			
+tbm014214	57	43	author_sample	tbm014214			
+tbm014215	96	79	author_sample	tbm014215			
+tbm014216	97	80	author_sample	tbm014216			
+tbm014217	47	46	author_sample	tbm014217			
+tbm014218	45	45	author_sample	tbm014218			
+tbm014219	48	47	author_sample	tbm014219			
+tbm014220	49	44	author_sample	tbm014220	chen		
+tbm014287	498		unknown			no_matrix	
+tbm014307	499		unknown			no_matrix	
+tbm014346	500		unknown			no_matrix	
+tbm014545	501		unknown			no_matrix	
+tbm014731	497		unknown			no_matrix	
+tbm014877	502		unknown			no_matrix	
+tbm014943	1380		unknown			no_rule	
+tbm014944	1378		shared_run	tbm014138	chen		
+tbm014945	1382		unknown			no_rule	
+tbm014946	1381		shared_run	tbm014139	chen		
+tbm014947	1379		unknown			no_rule	
+tbm014948	17130		shared_run	tbm014201			
+tbm014949	5203		unknown			no_rule	
+tbm014950	5204		shared_run	tbm014153	name		
+tbm014951	19418		same_name	tbm014209			
+tbm014952	19417		same_name	tbm014208			
+tbm014953	19416		unknown			no_rule	
+tbm014954	19419		unknown			no_rule	
+tbm014955	11708		shared_run	tbm014176			
+tbm014956	15410		same_name	tbm014186			
+tbm014957	15411		same_name	tbm014187			
+tbm014958	16762		species_definition		definition		RM
+tbm014959	8627		shared_run	tbm014162			
+tbm014960	8628		shared_run	tbm014164			
+tbm014961	918		species_checklist				CL
+tbm014962	13191		shared_run	tbm014156	name		
+tbm014963	18600		shared_run	tbm014205	chen		
+tbm014964	5235		same_name	tbm014155			
+tbm014965	5236		shared_run	tbm014154	chen		
+tbm014966	14703		species_checklist				CL
+tbm014967	14702		shared_run	tbm014181			
+tbm014968	20457		same_name	tbm014217			
+tbm014969	20458		same_name	tbm014219			
+tbm014970	20459		species_checklist				CL
+tbm014971	18429		shared_run	tbm014192	chen		
+tbm014972	20364		shared_run	tbm014214			
+tbm014973	8404		unknown			no_rule	
+tbm014974	15420		unknown			no_rule	
+tbm014975	15422		shared_run	tbm014193			
+tbm014976	15423		shared_run	tbm014194			
+tbm014977	15421		same_name	tbm014191			
+tbm014978	15419		shared_run	tbm014190			
+tbm014979	15418		shared_run	tbm014188			
+tbm014980	2878		shared_run	tbm014146			
+tbm014981	11234		shared_run	tbm014175			
+tbm014982	5444		unknown			no_rule	
+tbm014983	2065		shared_run	tbm014143			
+tbm014984	662		unknown			no_rule	
+tbm014985	661		unknown			ambiguous_name	
+tbm014986	10896		same_name	tbm014172			
+tbm014987	10899		shared_run	tbm014173			
+tbm014988	9428		shared_run	tbm014166			
+tbm014989	2894		unknown			no_rule	
+tbm014990	607		shared_run	tbm014150	chen		
+tbm014991	16118		unknown			no_rule	
+tbm014992	16119		shared_run	tbm014195	name		
+tbm014993	1408		shared_run	tbm014157	name		
+tbm014994	6507		unknown			no_rule	
+tbm014995	8807		shared_run	tbm014165			
+tbm014996	2983		shared_run	tbm014151	chen		
+tbm014997	16831		shared_run	tbm014198			
+tbm014998	16834		unknown			no_rule	
+tbm014999	16833		shared_run	tbm014200			
+tbm015000	16832		unknown			no_rule	
+tbm015001	2895		shared_run	tbm014147			
+tbm015002	9426		species_habitat				CA
+tbm015003	9424		shared_run	tbm014167			
+tbm015004	9425		shared_run	tbm014174	name		
+tbm015005	10293		species_habitat				ZA
+tbm015006	6653		same_name	tbm014159			
+tbm015007	2442		shared_run	tbm014144			
+tbm015008	2441		shared_run	tbm014145			
+tbm015009	13694		species_habitat				NSW
+tbm015010	13693		shared_run	tbm014180			
+tbm015011	13692		same_name	tbm014179	chen		
+tbm015012	18357		shared_run	tbm014204			
+tbm015013	6740		shared_run	tbm014160			
+tbm015014	18913		ma_species				MA
+tbm015015	18912		shared_run	tbm014206	chen		
+tbm015016	8632		species_checklist				CL
+tbm015017	8634		species_checklist				CL
+tbm015018	8633		shared_run	tbm014163			
+tbm015019	12682		shared_run	tbm014177			
+tbm015020	12683		shared_run	tbm014178			
+tbm015021	12681		species_habitat				OH
+tbm015022	9421		same_name	tbm014168			
+tbm015023	12768		species_habitat				IN
+tbm015024	19798		species_habitat				TX
+tbm015025	19801		shared_run	tbm014213			
+tbm015026	19800		species_habitat				VN
+tbm015027	19799		shared_run	tbm014212	name		
+tbm015028	15051		shared_run	tbm014185			
+tbm015029	8724		unknown			no_rule	
+tbm015030	19155		unknown			open_name	
+tbm015031	19156		shared_run	tbm014207			
+tbm015032	19284		same_name	tbm014210	chen		
+tbm015033	19283		unknown			no_rule	
+tbm015034	8526		unknown			no_rule	
+tbm015035	13581		unknown			no_rule	
+tbm015036	11300		unknown			no_rule	
+tbm015037	18548		unknown			no_rule	
+tbm015038	18549		unknown			no_rule	
+tbm015039	18061		ma_species				MA
+tbm015040	18062		same_name	tbm014169	chen		
+tbm015041	20203		ma_species				MA
+tbm015042	20204		unknown			no_rule	
+tbm015043	10544		same_name	tbm014170			
+tbm015044	10547		unknown			no_rule	
+tbm015045	10545		unknown			no_rule	
+tbm015046	10546		same_name	tbm014171			
+tbm015047	6303		unknown			no_rule	
+tbm015048	6304		unknown			no_rule	
+tbm015049	6302		unknown			no_rule	
+tbm015050	979		unknown			no_rule	
+tbm015051	19725		unknown			no_rule	
+tbm015052	10409		unknown			no_rule	
+tbm015053	980		unknown			no_rule	
+tbm015054	10400		unknown			no_rule	
+tbm015055	5380		unknown			no_rule	
+tbm015056	5379		unknown			no_rule	
+tbm015057	15182		unknown			no_rule	
+tbm015058	15976		unknown			no_rule	
+tbm015059	15439		unknown			no_rule	
+tbm015060	15441		unknown			no_rule	
+tbm015061	15442		unknown			no_rule	
+tbm015062	15438		unknown			no_rule	
+tbm015063	15440		unknown			no_rule	
+tbm015064	15437		unknown			no_rule	
+tbm015065	1265		unknown			no_rule	
+tbm015066	1266		unknown			no_rule	
+tbm015067	1270		unknown			no_rule	
+tbm015068	1264		unknown			no_rule	
+tbm015069	1267		unknown			no_rule	
+tbm015070	1269		unknown			no_rule	
+tbm015071	1263		unknown			no_rule	
+tbm015072	1268		unknown			no_rule	
+tbm015073	1261		same_name	tbm014136			
+tbm015074	1262		same_name	tbm014137			
+tbm015075	9235		unknown			no_rule	
+tbm015076	17951		unknown			no_rule	
+tbm015077	17954		unknown			no_rule	
+tbm015078	17952		unknown			no_rule	
+tbm015079	17953		unknown			no_rule	
+tbm015080	17955		unknown			no_rule	
+tbm015081	713		unknown			no_rule	
+tbm015082	9071		unknown			no_rule	
+tbm015083	712		unknown			no_rule	
+tbm015084	9072		unknown			no_rule	
+tbm015085	18235		unknown			no_rule	
+tbm015086	18236		unknown			no_rule	
+tbm015087	16430		unknown			open_name	
+tbm015088	16429		unknown			no_rule	
+tbm015089	17280		unknown			no_rule	
+tbm015090	6841		unknown			no_rule	
+tbm015091	6839		unknown			no_rule	
+tbm015092	6842		unknown			no_rule	
+tbm015093	16284		unknown			no_rule	
+tbm015094	16286		unknown			no_rule	
+tbm015095	16287		unknown			no_rule	
+tbm015096	16285		unknown			no_rule	
+tbm015097	16288		unknown			no_rule	
+tbm015098	970		unknown			no_rule	
+tbm015099	12404		unknown			no_rule	
+tbm015100	5057		unknown			no_rule	
+tbm015101	945		unknown			no_rule	
+tbm015102	946		unknown			no_rule	
+tbm015103	947		unknown			no_rule	
+tbm015104	6843		unknown			no_rule	
+tbm015105	6840		shared_run	tbm014161			
+tbm015106	18440		unknown			no_rule	
+tbm015107	18439		unknown			no_rule	
+tbm015108	895		unknown			no_rule	
+tbm015109	894		same_name	tbm014134			
+tbm015110	892		unknown			no_rule	
+tbm015111	893		same_name	tbm014133			
+tbm015112	891		unknown			no_rule	
+tbm015113	8683		unknown			no_rule	
+tbm015114	9886		unknown			no_rule	
+tbm015115	14712		unknown			no_rule	
+tbm015116	18580		unknown			no_rule	
+tbm015117	18581		unknown			no_rule	
+tbm015118	19651		unknown			no_rule	
+tbm015119	2944		shared_run	tbm014148	chen,name		
+tbm015120	2945		unknown			open_name	
+tbm015121	17107		unknown			no_rule	
+tbm015122	20448		unknown			no_rule	
+tbm015123	20449		unknown			no_rule	
+tbm015124	20257		unknown			no_rule	
+tbm015125	20254		unknown			no_rule	
+tbm015126	20255		unknown			no_rule	
+tbm015127	3990		unknown			no_rule	
+tbm015128	20252		unknown			no_rule	
+tbm015129	20253		unknown			no_rule	
+tbm015130	20256		unknown			no_rule	
+tbm015131	14215		unknown			no_rule	
+tbm015132	19640		unknown			no_rule	
+tbm015133	1612		unknown			no_rule	
+tbm015134	4479		unknown			no_rule	
+tbm015135	3383		unknown			no_rule	
+tbm015136	14921		shared_run	tbm014184			
+tbm015137	15568		unknown			no_rule	
+tbm015138	6728		unknown			no_rule	
+tbm015139	10773		unknown			no_rule	
+tbm015140	8682		unknown			no_rule	
+tbm015141	740		unknown			no_rule	
+tbm015142	739		shared_run	tbm014132			
+tbm015143	1560		unknown			no_rule	
+tbm015144	1559		unknown			no_rule	
+tbm015145	18283		same_name	tbm014203			
+tbm015146	4491		same_name	tbm014152			
+tbm015147	16219		shared_run	tbm014196			
+tbm015148	16220		shared_run	tbm014197			
+tbm015149	14836		shared_run	tbm014182	chen		
+tbm015150	14837		unknown			no_rule	
+tbm015151	14839		same_name	tbm014183			
+tbm015152	1570		unknown			no_rule	
+tbm015153	1561		unknown			no_rule	
+tbm015154	1567		unknown			no_rule	
+tbm015155	1562		unknown			no_rule	
+tbm015156	1569		unknown			no_rule	
+tbm015157	1565		shared_run	tbm014140			
+tbm015158	1566		unknown			no_rule	
+tbm015159	1563		unknown			no_rule	
+tbm015160	1571		unknown			no_rule	
+tbm015161	1568		unknown			no_rule	
+tbm015162	1564		unknown			no_rule	
+tbm015163	19638		unknown			no_rule	
+tbm015164	19637		unknown			no_rule	
+tbm015165	19636		shared_run	tbm014211			
+tbm015166	19639		unknown			no_rule	
+tbm015167	13395		unknown			no_rule	
+tbm015168	17058		unknown			no_rule	
+tbm015169	17059		unknown			no_rule	
+tbm015170	6316		unknown			no_rule	
+tbm015171	6317		unknown			no_rule	
+tbm015172	8841		unknown			no_rule	
+tbm015173	1678		unknown			no_rule	
+tbm015174	1677		unknown			no_rule	
+tbm015175	1676		same_name	tbm014142			
+tbm015176	10295		unknown			no_rule	
+tbm015177	10296		unknown			no_rule	
+tbm015178	5012		unknown			no_rule	
+tbm015179	5011		unknown			no_rule	
+tbm015180	14564		unknown			no_rule	
+tbm015181	1354		unknown			no_rule	
+tbm015182	17155		unknown			no_rule	
+tbm015183	14716		unknown			no_rule	
+tbm015184	17154		unknown			no_rule	
+tbm015185	12676		unknown			no_rule	
+tbm015186	19929		unknown			no_rule	
+tbm015187	4490		unknown			no_rule	
+tbm015188	17248		unknown			open_name	
+tbm015189	14763		unknown			open_name	
+tbm015190	15949		unknown			open_name	
+tbm015191	19157		unknown			no_rule	
+tbm015192	18750		unknown			no_rule	
+tbm015193	2806		unknown			open_name	
+tbm015194	17247		unknown			open_name	
+tbm015195	9048		unknown			no_rule	
+tbm015196	8981		unknown			open_name	
+tbm015197	12680		unknown			open_name	
+tbm015198	9929		unknown			no_rule	
+tbm015199	8301		unknown			no_rule	
+tbm015200	10108		unknown			no_rule	
+tbm015201	10107		unknown			no_rule	
+tbm015202	7543		unknown			no_rule	
+tbm015203	13396		unknown			no_rule	
+tbm015204	13397		unknown			no_rule	
+tbm015205	7886		unknown			no_rule	
+tbm015206	16462		unknown			no_rule	
+tbm015207	7815		unknown			no_rule	
+tbm015208	9318		unknown			open_name	
+tbm015209	1303		unknown			no_rule	
+tbm015210	1302		unknown			no_rule	
+tbm015211	2998		unknown			no_rule	
+tbm015212	12417		unknown			no_rule	
+tbm015213	5910		unknown			no_rule	
+tbm015214	17948		unknown			no_rule	
+tbm015215	4937		unknown			no_rule	
+tbm015216	18556		unknown			no_rule	
+tbm015217	1775		unknown			no_rule	
+tbm015218	18633		unknown			no_rule	
+tbm015219	3044		unknown			no_rule	
+tbm015220	20366		same_name	tbm014215			
+tbm015221	20368		shared_run	tbm014216			
+tbm015222	20367		unknown			no_rule	
+tbm015223	15697		unknown			no_rule	
+tbm015224	1000		unknown			no_rule	
+tbm015225	12958		unknown			no_rule	
+tbm015226	12959		unknown			no_rule	
+tbm015227	2620		unknown			no_rule	
+tbm015228	510		unknown			no_rule	
+tbm015229	508		unknown			no_rule	
+tbm015230	509		unknown			no_rule	
+tbm015231	3709		unknown			no_rule	
+tbm015232	8300		unknown			no_rule	
+tbm015233	5058		unknown			no_rule	
+tbm015234	9256		unknown			no_rule	
+tbm015235	9257		unknown			no_rule	
+tbm015236	7793		unknown			no_rule	
+tbm015237	281		unknown			no_rule	
+tbm015238	282		unknown			no_rule	
+tbm015239	14562		unknown			no_rule	
+tbm015240	14838		unknown			open_name	
+tbm015241	14559		unknown			no_rule	
+tbm015242	14561		unknown			no_rule	
+tbm015243	14560		unknown			no_rule	

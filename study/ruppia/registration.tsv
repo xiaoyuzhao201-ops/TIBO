@@ -1,0 +1,7 @@
+run	sample	secondary	submitter	taxon	month	region	area	stage	tissue	group
+SRR4272220	SAMN05791027	SRS1704462	RuppHS1	1902782	2014-07	Portugal: Faro	Ria Formosa area	adult shoots	Leaf	high
+SRR4272244	SAMN05791028	SRS1704463	RuppHS2	1902782	2014-07	Portugal: Faro	Ria Formosa area	adult shoots	Leaf	high
+SRR4272266	SAMN05791029	SRS1704465	RuppHS3	1902782	2014-07	Portugal: Faro	Ria Formosa area	adult shoots	Leaf	high
+SRR4272286	SAMN05791030	SRS1704468	RuppLS1	1902782	2014-07	Portugal: Faro	Ria Formosa area	adult shoots	Leaf	low
+SRR4272309	SAMN05791031	SRS1704469	RuppLS2	1902782	2014-07	Portugal: Faro	Ria Formosa area	adult shoots	Leaf	low
+SRR4272332	SAMN05791032	SRS1704471	RuppLS3	1902782	2014-07	Portugal: Faro	Ria Formosa area	adult shoots	Leaf	low

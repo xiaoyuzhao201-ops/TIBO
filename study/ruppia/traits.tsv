@@ -1,0 +1,3 @@
+record	study	sample	unit	run	name	matrix	line	marine	marine_broad	submerged	material_direct	match	author_form
+tbm009509	nuclear	s31885	tbu857cb71ee9bc11cea8b1	SRR4272220	Ruppia maritima	matrix.nuclear	152	0	1	1	0	species_definition	
+tbm014958	kew4	k4-s00046	tbu857cb71ee9bc11cea8b1	SRR4272220	Ruppia maritima	matrix.kew4	17	0	1	1	0	species_definition	

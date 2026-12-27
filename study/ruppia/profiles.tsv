@@ -1,0 +1,17 @@
+policy	trial	units	coded	changed_units	narrow	masked	broad	submerged
+old	prior_screen_exact	388	138	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+old	prior_raw_exact	388	138	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+old	simultaneous_screen_exact	388	138	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+old	simultaneous_raw_exact	388	138	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+old	forward-pooled	388	138	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+old	forward-balanced	388	138	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+old	reverse-pooled	388	138	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+old	reverse-balanced	388	138	1	4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+current	prior_screen_exact	362	137	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+current	prior_raw_exact	362	137	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+current	simultaneous_screen_exact	362	137	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+current	simultaneous_raw_exact	362	137	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+current	forward-pooled	362	137	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+current	forward-balanced	362	137	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+current	reverse-pooled	362	137	1	4=2/2 3/1 | 4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1
+current	reverse-balanced	362	137	1	4=2/2 3/1 4/0	3=2/1 3/0	3=2/1 3/0	4=3/1

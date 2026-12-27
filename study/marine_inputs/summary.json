@@ -1,0 +1,108 @@
+{
+  "files": {
+    "conditions.tsv": "71fabca95331461b1ac935468810c8e62312fd0ad98153986042771f8dd12c7a",
+    "locators.tsv": "5d2b9e95adff9921faaf2e84e071adc9c7f81f174ce9c2963ddd3cde82cbf944"
+  },
+  "full": {
+    "coded": {
+      "expanded": {
+        "author_form": [
+          118,
+          96,
+          91,
+          72
+        ],
+        "marine": [
+          137,
+          114,
+          91,
+          72
+        ],
+        "marine_broad": [
+          137,
+          114,
+          91,
+          72
+        ],
+        "submerged": [
+          133,
+          110,
+          91,
+          72
+        ]
+      },
+      "g27": {
+        "author_form": [
+          118,
+          96,
+          91,
+          72
+        ],
+        "marine": [
+          137,
+          114,
+          91,
+          72
+        ],
+        "marine_broad": [
+          137,
+          114,
+          91,
+          72
+        ],
+        "submerged": [
+          133,
+          110,
+          91,
+          72
+        ]
+      },
+      "previous": {
+        "author_form": [
+          119,
+          97,
+          91,
+          72
+        ],
+        "marine": [
+          138,
+          115,
+          91,
+          72
+        ],
+        "marine_broad": [
+          138,
+          115,
+          91,
+          72
+        ],
+        "submerged": [
+          134,
+          111,
+          91,
+          72
+        ]
+      }
+    },
+    "coding_sha256": {
+      "expanded": "a1da26c877f19675d3634d86ddc3bafc31af0e06f2180718f55be29d8d4bce93",
+      "g27": "a1da26c877f19675d3634d86ddc3bafc31af0e06f2180718f55be29d8d4bce93",
+      "previous": "b069689aaf09e365a48eaa239f671042a02ae1a8c7a598cb7d386ac5600beea1"
+    },
+    "group": "tbg9001cf3c9c7a34b7321b",
+    "missing": {
+      "ambiguous_name": 1,
+      "no_matrix": 6,
+      "no_rule": 288,
+      "open_name": 22
+    },
+    "rows_sha256": "bd20d519e907fd56f1101b0b92ed51d5311608655cd38312168296d6a5d1c97c",
+    "scope_order": [
+      "all",
+      "screened",
+      "direct",
+      "direct_screened"
+    ]
+  },
+  "mapping_sha256": "1a4fc404f143b6d491b0aaaa3ffdda42d5ae6c791851619bd411c550be0e38e3"
+}

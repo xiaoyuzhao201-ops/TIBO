@@ -1,0 +1,17 @@
+name	source	match	author_form	marine	marine_broad	submerged
+Amphibolis antarctica	CL	species_checklist	seagrass	1	1	1
+Halophila beccarii	CL	species_checklist	seagrass	1	1	1
+Halophila stipulacea	CL	species_checklist	seagrass	1	1	1
+Hydrocharis morsus-ranae	CA	species_habitat		0	0	0
+Lagarosiphon cordofanus	ZA	species_habitat		0	0	
+Najas gracillima	OH	species_habitat		0	0	
+Nechamandra alternifolia	IN	species_habitat		0	0	
+Ottelia ovalifolia	NSW	species_habitat		0	0	
+Phyllospadix torreyi	CL	species_checklist	seagrass	1	1	1
+Ruppia maritima	RM	species_definition		0	1	1
+Spirodela polyrhiza	MA	ma_species	non-seagrass	0	0	0
+Thalassia testudinum	MA	ma_species	seagrass	1	1	1
+Vallisneria americana	TX	species_habitat		0	0	1
+Vallisneria natans	VN	species_habitat		0	0	1
+Wolffia australiana	MA	ma_species	non-seagrass	0	0	0
+Zostera nigricaulis	CL	species_checklist	seagrass	1	1	1
