@@ -1,0 +1,14 @@
+{
+  "kew4.tsv.gz": {
+    "sha256": "0766b03c82aa78d564e832c3286e29fe60e01ef5a61617eb6358a649adb7e9da",
+    "bytes": 35008
+  },
+  "regions.tsv": {
+    "sha256": "d1637b6f7da633cf748c2a998822654354b448ff00049d276569db39c1a99c96",
+    "bytes": 219
+  },
+  "sources.json": {
+    "sha256": "d64575aacc66561f871298a6b2b824d35de15b2f25a520e8890a5158e60e9c7b",
+    "bytes": 402
+  }
+}

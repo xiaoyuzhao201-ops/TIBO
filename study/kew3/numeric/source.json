@@ -1,0 +1,12 @@
+{
+  "release": "Kew 3.0",
+  "license": "CC BY 4.0",
+  "gene_manifest": "f3421e632f9ca61a8e4bbedda6903cced1b49277a103c85df40893f1bf331064",
+  "notes": "53c3cd045c9b2d1ce74ab752be0af197fb439d9ee6c7d0ae8c292161ff39e787",
+  "sequence_manifest": "7078b66b742cd8ed732fe46fe81927e484896ea76ae1030d4b85ef919d98e1af",
+  "species_tree": "9ac4b6c7dcf7b55e998293dbe6873a5d84bb412ff13ab22d3bfa526cde72333e",
+  "rows": 354,
+  "gene_leaves": 2912295,
+  "unknown_label_id": 10710,
+  "unused_record": 2640
+}

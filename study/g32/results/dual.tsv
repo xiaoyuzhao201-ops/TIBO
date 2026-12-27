@@ -1,0 +1,9 @@
+panel	part	count_AB	count_AC	count_AD	count_U	usable	instances	vote	AB	min_AB	AC	min_AC	AD	min_AD	U
+B1_B2	all	1372	20	28	0	66	1420	AB	32/33	63/65	5/396	0	7/396	1/390	0
+B1_B2	odd	663	20	4	0	33	687	AB	32/33	31/32	5/198	0	1/198	0	0
+B1_B2	even	709	0	24	0	33	733	AB	32/33	31/32	0	0	1/33	0	0
+B1_B2	species	24	0	0	0	1	24	single	1		0		0		0
+B_C	all	1421	20	54	0	66	1495	AB	52/55	307/325	1/44	1/130	7/220	43/1950	0
+B_C	odd	690	10	36	0	33	736	AB	31/33	15/16	1/66	0	1/22	5/192	0
+B_C	even	731	10	18	0	33	759	AB	157/165	19/20	1/33	0	1/55	0	0
+B_C	species	30	0	0	0	1	30	single	1		0		0		0

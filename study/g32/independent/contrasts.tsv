@@ -1,0 +1,14 @@
+node	scope	variable	fixed	before	after	n	AB_AB	AB_AC	AB_AD	AB_U	AC_AB	AC_AC	AC_AD	AC_U	AD_AB	AD_AC	AD_AD	AD_U	U_AB	U_AC	U_AD	U_U
+i10-n00092	shared35	focal	55,37,36	S	E	35	19	0	0	0	0	8	0	0	0	0	5	0	1	0	0	2
+i10-n00092	shared35	focal	55,38,36	S	E	35	20	0	0	0	0	9	0	0	0	0	3	0	1	0	0	2
+i10-n00092	shared35	focal	55,41,36	S	E	35	20	0	0	0	0	6	0	0	0	0	7	0	0	0	0	2
+i10-n00092	shared35	reference	S	55,37,36	55,38,36	35	19	0	0	0	0	8	0	0	1	1	3	0	0	0	0	3
+i10-n00092	shared35	reference	E	55,37,36	55,38,36	35	20	0	0	0	0	8	0	0	1	1	3	0	0	0	0	2
+i10-n00092	shared35	reference	S	55,37,36	55,41,36	35	18	0	1	0	1	6	1	0	1	0	4	0	0	0	1	2
+i10-n00092	shared35	reference	E	55,37,36	55,41,36	35	18	0	2	0	1	6	1	0	1	0	4	0	0	0	0	2
+i10-n00092	shared35	reference	S	55,38,36	55,41,36	35	19	0	1	0	1	6	2	0	0	0	3	0	0	0	1	2
+i10-n00092	shared35	reference	E	55,38,36	55,41,36	35	19	0	2	0	1	6	2	0	0	0	3	0	0	0	0	2
+i10-n00094	shared56	focal	47,55,38	S	E	56	21	0	0	0	0	15	0	0	0	0	19	0	0	0	0	1
+i10-n00094	shared56	focal	52,55,38	S	E	56	22	0	0	0	0	16	0	0	0	0	16	0	0	0	0	2
+i10-n00094	shared56	reference	S	47,55,38	52,55,38	56	21	0	0	0	0	15	0	0	1	1	16	1	0	0	0	1
+i10-n00094	shared56	reference	E	47,55,38	52,55,38	56	21	0	0	0	0	15	0	0	1	1	16	1	0	0	0	1
