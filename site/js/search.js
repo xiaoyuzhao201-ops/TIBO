@@ -7,7 +7,7 @@ export function searchBox() {
     <div class="search-bar">${s("search",21)}
       <input type="search" id="lookup" role="combobox" aria-expanded="false" aria-autocomplete="list"
        aria-controls="suggestions" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="${aria}"
-       placeholder="${t("搜索中文名、学名、异名或编号","Search names, synonyms or IDs")}">
+       placeholder="${t("搜索中文名、学名、异名或编号","Names, synonyms or IDs")}">
       <kbd>${navigator.platform.includes("Mac")?"⌘":"Ctrl"} K</kbd>
     </div>
     <div class="suggest-wrap" hidden><div id="suggestions" role="listbox"></div></div></div>`;
