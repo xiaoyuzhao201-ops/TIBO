@@ -6,7 +6,7 @@
 
 TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追到材料和证据的无等级分类。学名、科和目用于索引与事后检验。遇到与已发表系统树不同的分组，可以直接比较两种解释涉及的材料，并保留不确定性。
 
-[G33 跨版分类](study/g33/README.md) · [G32 换样检验](study/g32/README.md) · [G31 观测范围](study/g31/README.md) · [G30 无患子科](study/g30/README.md) · [G29 海生转变](study/g29/README.md) · [G28 跨树成员](study/g28/README.md) · [G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
+[G34 同四叶改向](study/g34/README.md) · [G33 跨版分类](study/g33/README.md) · [G32 换样检验](study/g32/README.md) · [G31 观测范围](study/g31/README.md) · [G30 无患子科](study/g30/README.md) · [G29 海生转变](study/g29/README.md) · [G28 跨树成员](study/g28/README.md) · [G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
 
 ## 从一份材料开始
 
@@ -17,6 +17,8 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 - [海生转变](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=e01)和[暂未核准坐标的变化](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=willow.change)展示 TEL 如何区分事件、证据与缺口。
 
 ## 按遗传证据检查竞争分支
+
+[G34](study/g34/README.md) 逐位点核对相同的四份材料。25 个两版稳健方向不一致的问题中，仅 1 个有过半组合从一边的优势方向直接转到另一边的优势方向。另有部分组合变为未解。[逐问题表](study/g34/results/queries.tsv) · [可定位首例](study/g34/inputs/witnesses.tsv) · [外部材料核查](study/hold34/README.md)
 
 [G33](study/g33/README.md) 以 7,239 对运行完全相同的材料直接检查 Kew 3.0 的发表分组。20,475 份锚点的[工作树](study/g33/results/working.nwk)保留 11,735 组，[严格树](study/g33/results/strict.nwk)保留 2,753 组。[38 个严格层异议](study/g33/results/retained.tsv)中，18 个与 Kew 3.0 交叉，20 个延续此前异议。10 个在全部 22,005 个登记单位上成员唯一。两个版本共用取样，不能计为独立重复。[逐项检查](study/g33/results/disputed.tsv) · [关键取样](study/g33/reuse/required.tsv) · [原始整数包](https://github.com/xiaoyuzhao201-ops/TIBO/releases/tag/g20261227.33)
 

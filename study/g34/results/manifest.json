@@ -1,0 +1,26 @@
+{
+  "loci.tsv.gz": {
+    "sha256": "3f4aa6572b870b41b2473392339d8680be297f08e4fe021ab0b69b874b0032cf",
+    "bytes": 1244900
+  },
+  "panels.tsv.gz": {
+    "sha256": "d112e8bdf174c923ef72f701c6604d3364f96f70b97a4b0bbdf18dc19fefdb67",
+    "bytes": 56084
+  },
+  "queries.tsv": {
+    "sha256": "7d322fda37bacaf942f0ab3aa5abded4388da541e85def84a95063d9b41dfe02",
+    "bytes": 21789
+  },
+  "coverage.tsv": {
+    "sha256": "bfebdc40fa6a65cd7c9d9945d5ab6b1dcb8125ea7c4dc74a0c1ff9cfef61e351",
+    "bytes": 58993
+  },
+  "contexts.tsv": {
+    "sha256": "e6d141bd452c008e4738f38ea99cae7deb30ef4603c43b08bdf893b28ec668c5",
+    "bytes": 6798
+  },
+  "summary.json": {
+    "sha256": "db6f55c0ea681b29dd6ec11fe3cd8467e3004f58e1e856e54fb5ac00372d19da",
+    "bytes": 802
+  }
+}

@@ -48,6 +48,8 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 
 [G33 早期发表树对照](study/g33/README.md)保留两版原有根向，在完整运行集合相同的 7,239 对材料上投影，按核位点树计算四叶方向。派生摘录沿用上述邱园来源及 CC BY 4.0。另见[桃金娘目材料核对](study/myrtales/README.md)。末端代号、登记号和来源对应摘自 [Maurin 等](https://doi.org/10.5281/zenodo.4268316)、[Zuntini 等](https://doi.org/10.5281/zenodo.10778207)、邱园与 GBIF 所列提供方的 CC BY 4.0 资料，以及 [Baker 等的同期表](https://doi.org/10.5061/dryad.ns1rn8ps7)（CC0）和 [ENA](https://www.ebi.ac.uk/about/terms-of-use/) 的公开登记事实。原件、变换与逐项署名见[来源表](study/myrtales/sources.tsv)。未复制论文附表。
 
+[G34](study/g34/README.md) 按上述 Kew 3.0 与 4.0 的公开数值树重算配对四叶联表和最小例，保留 CC BY 4.0 署名。[外部材料核查](study/hold34/README.md)引用 Meerow 等、Pérez-Escobar 等、Grass Phylogeny Working Group III、Baker 等、Zuntini 等及 ENA、GBIF 的登记事实。[逐项出处](study/hold34/sources.tsv)含版本定位和摘要，仅提供对应键、覆盖与核查结果。第三方工作簿、序列和标本影像不随项目发布。
+
 ## 外部研究软件
 
 部分既有研究计算使用 ASTER / ASTRAL。其程序未随本项目分发。第三方实现及论文保持各自许可。代码依赖清单见 [requirements.txt](requirements.txt)。

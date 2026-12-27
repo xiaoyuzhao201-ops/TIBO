@@ -1,0 +1,37 @@
+{
+  "version": "g20261227.34",
+  "inputs": "df9ca3edb116903848fdc32672821c5d3df3b5d98b0da4fdd8aee0a4c66947cc",
+  "test_count": 50,
+  "nodes": 22,
+  "each_flag": {
+    "M_opposed": 25,
+    "N_opposed": 43,
+    "left_flip": 1,
+    "right_flip": 6
+  },
+  "primary_entries": 17650,
+  "measured": 8267,
+  "any_switch": 6835,
+  "only_switched": 1095,
+  "newly_unresolved": 954,
+  "choices": 31008734433,
+  "weights": {
+    "stable": 17535307810,
+    "switched": 13031939966,
+    "to_u": 441486657,
+    "from_u": 0,
+    "both_u": 0,
+    "min_changes": 12557403914,
+    "min_switched": 12115917257
+  },
+  "opposed_matched": {
+    "tests": 25,
+    "targets": 11,
+    "switched_majority": 7,
+    "switched_robust": 7,
+    "direct_majority": 1,
+    "direct_robust": [
+      "g33-e951c44c1b2590d269b8"
+    ]
+  }
+}
