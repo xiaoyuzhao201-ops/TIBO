@@ -1,0 +1,5 @@
+release	type	sha256	url
+3	manifest	7078b66b742cd8ed732fe46fe81927e484896ea76ae1030d4b85ef919d98e1af	https://sftp.kew.org/pub/paftol/releases/3.0/sequence_manifest.txt
+3	tree	9ac4b6c7dcf7b55e998293dbe6873a5d84bb412ff13ab22d3bfa526cde72333e	https://sftp.kew.org/pub/paftol/releases/3.0/tree/species/treeoflife.3.0.tree
+4	manifest	972b0fa4c4bd1ee3206167565ec697a3e765971a53014bd4208e2b249eaa7eb5	https://sftp.kew.org/pub/paftol/releases/4.0/sequence_manifest.txt
+4	tree	ff2cdf88a6f46da1f4155b36a4d9a96a838d415f9d609b8c8a284019f6e11b20	https://sftp.kew.org/pub/paftol/releases/4.0/tree/species/treeoflife.4.0.tree

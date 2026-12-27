@@ -42,6 +42,10 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 
 [跨研究清单](study/holdout_survey/README.md)列出逐项署名、版本、许可、材料范围与未核实之处。Buerki 等 [2021 年论文](https://doi.org/10.1002/ajb2.1693)的附表不随项目分发。[Zenodo 数值树](https://doi.org/10.5281/zenodo.6616570)依[档案权利字段](https://api.datacite.org/dois/10.5281/zenodo.6616570)为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，本项目重编码末端、投影并计算分组，详见[比较规则](docs/research/153-sapindaceae.md)。各研究共用的材料保持原登记来源。[G30 投影与重算](study/g30/README.md)以 Buerki 等、Baker 等与 Zuntini 等的数值树为输入，剪去未配对取样，改用本项目编号，去除枝长和支持标记，另存四叶计数。三项树的权利标记均为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。附件 S1 仅作就地核对。
 
+## Kew 跨版材料核对
+
+[3.0 资料版](https://sftp.kew.org/pub/paftol/releases/3.0/kew_tree_of_life_release_notes_3.0.txt)与 [4.0 资料版](https://sftp.kew.org/pub/paftol/releases/4.0/kew_tree_of_life_release_notes_4.0.txt)来自英国皇家植物园邱园 PAFTOL，[Baker 等 2022](https://doi.org/10.1093/sysbio/syab035)，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提取、重编号和投影。见 [Kew 3.0 与 4.0](study/kew3_pair/README.md)、[两份 Maundia](study/maundia/README.md) 与[近邻取样](study/pair_scope/README.md)。其他研究的交叉记录只作溯源，详见各表及说明的原始资料和许可。没有随附任何序列、标本影像或受限论文附件。
+
 ## 外部研究软件
 
 部分既有研究计算使用 ASTER / ASTRAL。其程序未随本项目分发。第三方实现及论文保持各自许可。代码依赖清单见 [requirements.txt](requirements.txt)。

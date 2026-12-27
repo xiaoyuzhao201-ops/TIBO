@@ -1,0 +1,35 @@
+metric	k3	k4
+rows	10709	20485
+single	7239	7239
+bundle	0	0
+partial	722	722
+absent	1919	10706
+set_repeated	0	0
+token_reused	0	0
+terminal_unresolved	0	0
+mixed_or_unknown	0	0
+nonrun_shared	131	131
+nonrun_other	698	1687
+all_token_uses	9880	19519
+catalog_ambiguous_terminal		2
+catalog_mapped		20434
+catalog_masked		39
+catalog_outside		10
+distinct_tokens	9880	19519
+full_multiple_runs	0	822
+full_single_run	9880	17845
+multiple_id_rows	0	2
+no_run_read_rows	53	0
+nonrun_shared_Transcript	65	65
+nonrun_shared_Unannotated_genome	66	66
+partial_4_size_2		699
+partial_4_size_3		22
+partial_4_size_4		1
+read_without_run_INSDC	20	0
+read_without_run_Kew_internal	33	0
+repeated_tokens	0	0
+shared_tokens	7961	7961
+terminal_ambiguous	0	2
+terminal_missing	1	0
+terminal_unique	10708	20483
+trimmed	2	0

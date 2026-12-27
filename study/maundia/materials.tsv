@@ -1,0 +1,7 @@
+source	record	sample	unit	table_row	tip	kind	identifier	biosample	voucher_status	trait_donor
+nuclear	tbm009128	s31015	tbuc596ab43cf23829a536d	8777	9238	run	SRR18139173	SAMN26138334	not_listed	tbm014176
+chen	tbm014176	c22-maunchen	tbuc596ab43cf23829a536d	66	57	run	SRR18139173	SAMN26138334	no_voucher	tbm014176
+kew4	tbm014955	k4-s00043	tbuc596ab43cf23829a536d	11708	43	run	SRR18139173	SAMN26138334	not_listed	tbm014176
+kew3				6176		run	ERR4180185	SAMEA6863580	K001275069	
+ppa2		p21-s0215		4591		code	FC216_3		Yi14538	
+li23		li23-s32		30	32	cngb	N_001484967		dash	
