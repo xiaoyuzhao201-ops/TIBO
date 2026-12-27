@@ -30,6 +30,10 @@ FROZEN = "0b752e9312ad184e970318f409e0fc588a737cf908e1d10f894318e1a9978344"
 GENEALOGY = {"gen.kp.figure": "figure", "gen.li23": "li23"}
 DIRECT = {"ma10": 6, "ma07": 6, "h0": 1, "figure": 244, "li23": 5}
 VIEWS = {
+    "g25work",
+    "g25strict",
+    "g24work",
+    "g24strict",
     "working",
     "challenged",
     "replicated",
@@ -102,6 +106,9 @@ def hashes():
         names
         >= {
             "papers.json",
+            "review.json",
+            "regions.json",
+            "atlas25.json",
             "g23.json",
             "g11.json",
             "joint.json",
@@ -417,6 +424,10 @@ def check_positions(d, idx):
     require(
         excluded
         == {
+            "g25work",
+            "g25strict",
+            "g24work",
+            "g24strict",
             "working",
             "challenged",
             "replicated",

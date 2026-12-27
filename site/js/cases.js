@@ -31,7 +31,7 @@ function stack(name,d) {
       <div class="vote-caption"><span>${verdictText(d.vote)}</span>
         <span>${t("撤一后 XZ 最低","Lowest XZ after deletion")} <b>${precise(d.min_xz)}</b></span></div></div>`;
 }
-function quartet(a,b,c,d,label,css) {
+export function quartet(a,b,c,d,label,css) {
   return `<div class="quartet ${css}">
     <svg viewBox="0 0 150 61" aria-label="${a+b+" | "+c+d}" role="img">
       <path d="M26 12H46L57 30 46 48H26M57 30H93M124 12H104L93 30 104 48H124"/>
@@ -108,9 +108,9 @@ class Cases {
   build() {
     $("#main").innerHTML=`<section class="shell series cases">
       <div class="intro-row"><div class="head-left">
-        <h1>${t("争议分支","Competing clades")}</h1>
+        <h1>G23 · ${t("争议分支","Competing clades")}</h1>
         <p class="scope">${t("322 个候选与发表树交叉。逐一查看 2,220 项同材料比较。","322 candidate clades cross published groups. Inspect 2,220 direct comparisons.")}</p>
-      </div><a class="btn" href="${link("about")}">${s("book",16)} ${t("怎样判读","Reading the evidence")}</a></div>
+      </div><a class="btn" href="${link("review")}">G25 · ${t("近邻检验","Nearest exterior")}</a><a class="btn" href="${link("about")}">${s("book",16)} ${t("怎样判读","Reading the evidence")}</a></div>
       <div class="cohort">
         <button data-choice="all">${t("全部","All")} <b>322</b></button>
         <button data-choice="high">${t("原四侧有支持","Original support")} <b>94</b></button><span class="within">${s("right",15)} ${t("其中","Of these")}</span>
@@ -229,7 +229,7 @@ class Cases {
         ${g.node && g.same_neighbourhood!=="1"?`<p>${t("G11 找回的成员组相同，但相邻的四个取样区有变。","G11 recovered the membership with different adjacent regions.")}</p>`:""}`:""}
       ${c.some(a=>a.reused)?`<p>${t("全部比较中，和既往四区及计数相同的有 ","Tests identical to prior quartet counts and regions: ")}${c.filter(a=>a.reused).length} / ${c.length}${t(" 项。其他比较也可能复用材料与位点。"," . Other tests may still share materials or loci.")}</p>`:""}
       <div class="paper-links">${textLink(repo+"/tree/main/study/audits",t("核对表与方法","Independent checks"))}</div>
-      <div class="paper-links">${textLink(paper,t("G23 报告与原表","G23 data"))}
+      <div class="paper-links"><a href="${link("review",{id:r.node})}">G25 · ${t("近邻复核","Recheck with neighbours")} ${s("arrow",14)}</a>${textLink(paper,t("G23 报告与原表","G23 data"))}
         ${textLink(repo+"/tree/main/study/g11",t("G11 稳健性","G11 stress test"))}</div>
     </div>`;
   }

@@ -248,8 +248,8 @@ export class Plot {
       }
       if (!visible(y)) return;
       if (joint) {
-        const high = tree.anchor ? n.flags & 4 : tree.joint ? n.stable : true;
-        const cross = n.case || n.disputed || n.conflicts;
+        const high = tree.anchor ? n.flags & tree.strongMask : tree.joint ? n.stable : true;
+        const cross = n.conflict || n.disputed || n.conflicts;
         const cls = sel ? "picked" : cross ? "conflict" : high || !n.parent ? "strong" : "weak";
         const tag = tree.label(n,true);
         markers.push(`<g class="node-point ${cls}" data-node="${h(n.id)}" transform="translate(${x},${y})">

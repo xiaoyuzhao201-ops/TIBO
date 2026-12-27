@@ -40,7 +40,8 @@ for(const event of p.events) {
   for(const tip of p.scope[anchor])add(samples,tip,event.id);
 }
 const active=new Set(), views=Object.values(families).flat(), sourceTrees=new Map();
-assert.equal(new Set(views).size,28);
+assert.equal(new Set(views).size,32);
+assert.equal(views.length,new Set(views).size);
 let total=0, panels=0, duplicateLinks=[];
 for(const key of views){
   const tree=await lib.tree(key);

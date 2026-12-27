@@ -1,5 +1,5 @@
 import {t,tx,lang,h,$,s,count,pct,dec,textLink,iconButton,stateText,studyName,
-  caseLink,treeLink,eventLink,link,commons,repo,unique} from "./lib.js";
+  reviewLink,caseLink,treeLink,eventLink,link,commons,repo,unique} from "./lib.js";
 import {viewName,ancestors} from "./models.js";
 
 const fact = (name,value) => `<div class="fact"><dt>${name}</dt><dd>${value}</dd></div>`;
@@ -148,7 +148,10 @@ function branchPanel(app,n) {
     metadata.push(fact(t("撤一仍必选","Required after deletion"),n.forced+" / 353"));
   }
   let top = "";
-  if (n.case || n.conflicts) {
+  if (tree.latest && n.review) {
+    top=`<a class="challenge-link" href="${reviewLink(n.code)}">
+    ${t("比较近邻与全范围","Exterior comparison")} · ${n.review.contexts} ${t("项","tests")} ${s("arrow",16)}</a>`;
+  } else if (n.case || n.conflicts) {
     top = n.case ? `<a class="challenge-link" href="${caseLink(n.code)}">
       ${t("与发表树有分歧","Published conflict")} · ${n.case.comparisons} ${t("项比较","tests")} ${s("arrow",16)}</a>` :
       note(t("原登记下有发表树分歧。","Published conflict under the earlier registration.")+h(n.conflicts));
@@ -181,7 +184,8 @@ function factsPanel(app,n) {
       parts.push(fact(code(k),h(voteLabels[value])));
     });
     parts.push("</dl>");
-    if (focus.case) parts.push(`<a class="more" href="${caseLink(focus.code)}">${t("查看直接比较","See direct challenges")} ${s("arrow",14)}</a>`);
+    if (focus.review) parts.push(`<a class="more" href="${reviewLink(focus.code)}">G25 · ${t("第四区与分歧","Exterior comparisons")} ${s("arrow",14)}</a>`);
+    if (focus.case) parts.push(`<a class="more" href="${caseLink(focus.code)}">G23 · ${t("查看直接比较","See direct challenges")} ${s("arrow",14)}</a>`);
   }
   if (tree.joint) {
     parts.push(note(t("按严格登记映射 4 项研究的材料。稳定性用两套登记各 8 种位置处理的成员交集检验。",

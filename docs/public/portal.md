@@ -15,7 +15,8 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 - [被子植物工作树](https://xiaoyuzhao201-ops.github.io/TIBO/#tree)以大叶藻附近的 14 个末端为入口。点击路径向上查看，选分叉点检查分母和位点证据。点击三角形展开，滚动或拖动浏览。聚焦画布后可用方向键选择，回车键切换，Ctrl 或 ⌘ 加滚轮缩放。
 - 用 `⌘/Ctrl K` 检索原标签、中文名、接受名、异名、IPNI 号、登记号、科目标签或记录 ID。对照名称只用于导航。按标签定位到全部匹配末端的最近共同祖先时，注意其他末端数。
 - [不同取样的比较](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?view=working&id=tbm014968&root=tbc969295fc8d3a1400f181&compare=tbm014968,tbm014969&dialog=1)列出最近共同祖先及路径，按完整后代集合检查跨树投影。文献示范树使用来源分类单元 ID。部分范围和多出成员不会替代所选分支。
-- [发表分歧案例](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n01605)逐对展示 XZ、XY、YZ 及未解票数比例。进入[位点不一致案例](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n16096)可查看反向证据。通过筛选和两面板同向的含义不同。
+- [G25 争议分支](https://xiaoyuzhao201-ops.github.io/TIBO/#review)在 469 个候选之间切换。逐项对照原 D 和两个近邻条件、同位点对照以及 [失去近邻的案例](https://xiaoyuzhao201-ops.github.io/TIBO/#review?id=i10-n06073)。在四区列表中导出所选范围的全部 Kew 样本编号。若 G25 已收缩，可回到 G10 候选查看旧范围。G24、G25 的分歧计入 Kew 及其他研究，G23 只计其他研究。
+- [G23 发表分歧案例](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n01605)逐对展示 XZ、XY、YZ 及未解票数比例。进入[位点不一致案例](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n16096)可查看反向证据。通过筛选和两面板同向的含义不同。
 - [海草事件](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=e02)、[家系内的单点变化](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=ath.change)和[未定坐标](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=willow.change)按 TEL 的状态与范围呈现。可查看原图、上下游关系、反例和定位记录。相关性不自动生成因果链。
 - [年代切面](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?view=ch18&ma=70)使用来源树和指定模型，切面按点年龄计算。末端是取样范围的后代标签，不能读成各个地质时期已经出现同名现生物种。H1 的[网络投影](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?view=h1&id=h1.pair&tab=facts)另绘一条次要继承边。最近共同祖先和导出的 Newick 采用主继承骨架。
 - 在任一视图点击语言切换按钮可分享带 `lang=en` 的英文地址。复制按钮保留当前焦点、树版、所选记录和比较范围。网页默认展示中文。
@@ -29,6 +30,9 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 | catalog | 30,770 条来源记录，依次为登记号、研究内标识、单位、研究、原名、参考科目、名称状态、唯一接受名 ID、问题标记、可提取的公开登记号、参考标签分歧。另含科目名索引和 TEL 物种名 |
 | names | WCVP 接受名 ID 下的种级用名。依次为名称 ID、学名、命名人、IPNI。第一个为接受名 |
 | vernacular.tsv、wikidata.tsv | 手工定位的植物志中名和同名检索提示。Wikidata 限 P225 严格匹配及 P105 为 species 的条目，附实体号与语言标签。排除本次检索有多个给名实体的情况 |
+| atlas25 | G24 与 G25 四个保留掩码。按 G10 非根内部节点顺序逐位取值，另附 469 行分歧与各入口条件 |
+| review | 3,580 个来源情境、问题编号、面板和控制。scores 中的同值向量可复用存储位置，观测仍由各自的范围与面板标识。引用来自 G25 的节点、对手和登记范围三者合取 |
+| regions | 按实际配对范围与 Kew 叶序列出的集合。问题行第 3 项是 D 的集合下标，负数按位取反表示从 X、Z、Y 外再排除该集合 |
 | g23 | G10 树、显示层掩码、原位点检验、322 个分歧候选。每行前三项为父标、记录或组 ID、Kew 叶序，内部组另含各筛选位、原门槛、分母、q₁、gCF、撤一最低、合并比例、必选次数、通过起点、外部检验值。字段对照由 views、gates、tests、votes 给出 |
 | evidence | 按 G10 分支号列出的主比较。x、z、y 指向 Kew 叶序，d 为余下登记材料数量。reused 标注与先前原四侧检验取样和计数完全相同的比较。其余比较也可能复用材料。细化处理及完整集合仍在 G23 研究输入内 |
 | g11 | 另一套重拟合记录、位点门槛及早期方案标识，另含 322 行比较记录 |
@@ -48,6 +52,7 @@ python3 -IB tools/export_site.py --public --output /tmp/tibo-public-tables
 python3 -IB tools/check_portal.py
 python3 -IB tools/check_papers.py --models
 node tests/portal_models.mjs
+node tests/portal_exterior.mjs
 node tests/portal_browser.cjs http://127.0.0.1:8000/
 ```
 

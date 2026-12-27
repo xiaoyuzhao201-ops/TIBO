@@ -2,7 +2,7 @@
 
 No network access. All group membership and statistical decisions must already
 exist before any name is read. Keep unobserved values distinct from zero.
-Run from the project root. --public rebuilds the G23 and G11 tables and repeat flags.
+Run from the project root. --public rebuilds the G11 and G23–25 tables, regions and repeat flags.
 """
 
 import argparse
@@ -11,6 +11,7 @@ import gzip
 import hashlib
 import json
 import re
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -411,13 +412,17 @@ def tel_examples(out, tel):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--public", action="store_true", help="rebuild public G23 and G11 tables")
+    parser.add_argument("--public", action="store_true", help="rebuild public G11 and G23–25 tables")
     parser.add_argument("--output", type=Path, default=PORTAL)
     args = parser.parse_args()
     out = args.output
     out.mkdir(parents=True, exist_ok=True)
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from tools.export_review import export
+
     scaffold(out)
     robustness(out)
+    export(out, emit, table, require)
     if args.public:
         return
     joint(out)

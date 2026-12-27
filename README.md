@@ -10,7 +10,8 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 
 ## 从一份材料开始
 
-- [浏览大叶藻](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?view=working&id=tbm014968)或查找学名、中文名、异名、登记号、分支与事件。28 个视图涵盖不同研究取样及筛选条件。用比较功能核对共同祖先、后代范围和跨树差异。
+- [浏览大叶藻](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?view=g25work&id=tbm014968)或查找学名、中文名、异名、登记号、分支与事件。32 个视图涵盖不同研究取样及筛选条件。用比较功能核对共同祖先、后代范围和跨树差异。
+- [近邻条件下的反向](https://xiaoyuzhao201-ops.github.io/TIBO/#review?id=i10-n28351&branch=z24-10eaced933a7658d&policy=literal_runs)、[仍与 Kew 原树分歧的五组](https://xiaoyuzhao201-ops.github.io/TIBO/#review?grade=kew)和[缺失近邻的对照](https://xiaoyuzhao201-ops.github.io/TIBO/#review?id=i10-n06073)可按材料范围和可测位点逐项核对。
 - [铃兰属的分歧](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n01605)与[反向证据](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n16096)展示如何检查两组冲突的解释。可逐项切换位点面板、取样条件与对手。
 - [海生转变](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=e01)和[暂未核准坐标的变化](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=willow.change)展示 TEL 如何区分事件、证据与缺口。
 

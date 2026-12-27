@@ -14,7 +14,7 @@ export class Explorer {
     const ancestor=tree.sameOrAncestor(p.id);
     this.collapsed=!node && ancestor ? p.id:null;
     this.invalid=p.id && !node && !ancestor;
-    const home=tree.key==="working" && !p.id && !p.root;
+    const home=["g25work","g24work","working"].includes(tree.key) && !p.id && !p.root;
     this.selected=node || ancestor || (home?tree.get(firstTip):null) || tree.get(p.root) || tree.root;
     const root=tree.get(p.root) || (home ? tree.get(firstRoot):null);
     this.root = root && !root.leaf && contains(root,this.selected) ? root : contextNode(this.selected);
@@ -267,7 +267,7 @@ listen() {
   locateRecord(r) {
     const node=this.tree.byRecord.get(r.id);
     if (node) this.locate(node);
-    else location.hash=treeLink(r.study==="kew4"?"working":r.study,r.id);
+    else location.hash=treeLink(r.study==="kew4"?"g25work":r.study,r.id);
   }
   locateRank(name,initial=false) {
     const tips=this.tree.byRank.get(name);
