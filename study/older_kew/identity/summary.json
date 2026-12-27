@@ -1,0 +1,91 @@
+{
+  "G34_visibility": {
+    "1234": {
+      "covered": 3,
+      "covered_without_corrected": 3,
+      "leaves": 1563,
+      "ordered_union": 27996,
+      "potential": 41973,
+      "potential_without_corrected": 41811,
+      "unordered_union": 27996
+    },
+    "134": {
+      "covered": 5,
+      "covered_without_corrected": 5,
+      "leaves": 1565,
+      "potential": 48291,
+      "potential_without_corrected": 48105
+    },
+    "234": {
+      "covered": 43,
+      "covered_without_corrected": 43,
+      "leaves": 6099,
+      "potential": 172730463,
+      "potential_without_corrected": 171801134
+    },
+    "34": {
+      "covered": 50,
+      "covered_without_corrected": 50,
+      "leaves": 7239,
+      "potential": 326915216,
+      "potential_without_corrected": 325378569
+    }
+  },
+  "first_only": [
+    8268,
+    19924
+  ],
+  "hold34_differences": {
+    "1.1": {
+      "audit_only": [],
+      "hold_only": []
+    },
+    "2.1": {
+      "audit_only": [],
+      "hold_only": []
+    }
+  },
+  "registrations": {
+    "1.1": {
+      "bundles": 0,
+      "corrections_matched": 6,
+      "distinct_tokens": 2374,
+      "eligible_identifier": 2374,
+      "embedded_rows": 0,
+      "rows": 3109,
+      "status": {
+        "absent": 655,
+        "accepted": 1565,
+        "nonrun": 735,
+        "partial": 153,
+        "terminal_missing": 1
+      },
+      "terminal": {
+        "missing": 1,
+        "unique": 3108
+      },
+      "tokens": 2374
+    },
+    "2.1": {
+      "bundles": 0,
+      "corrections_matched": 37,
+      "distinct_tokens": 8993,
+      "eligible_identifier": 8995,
+      "embedded_rows": 0,
+      "rows": 9833,
+      "status": {
+        "absent": 2208,
+        "accepted": 6099,
+        "nonrun": 838,
+        "partial": 684,
+        "repeated_set": 4
+      },
+      "terminal": {
+        "ambiguous": 4,
+        "missing": 91,
+        "unique": 9738
+      },
+      "tokens": 8995
+    }
+  }
+}
