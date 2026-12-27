@@ -1,0 +1,97 @@
+{
+  "extent": {
+    "previous": {
+      "compatible": 17,
+      "exact": 5752,
+      "split_unit": 31
+    },
+    "expanded": {
+      "compatible": 447,
+      "exact": 5752
+    }
+  },
+  "strict": {
+    "previous": {
+      "compatible": 6,
+      "exact": 3631,
+      "split_unit": 39
+    },
+    "expanded": {
+      "compatible": 244,
+      "crossing": 1,
+      "exact": 3631
+    }
+  },
+  "conditional": {
+    "previous": {
+      "compatible": 10,
+      "exact": 3772,
+      "split_unit": 186
+    },
+    "expanded": {
+      "compatible": 237,
+      "crossing": 11,
+      "exact": 3772
+    }
+  },
+  "compatible": {
+    "previous": {
+      "compatible": 9,
+      "exact": 5804,
+      "split_unit": 49
+    },
+    "expanded": {
+      "compatible": 444,
+      "crossing": 4,
+      "exact": 5804
+    }
+  },
+  "bundled": {
+    "previous": {
+      "compatible": 68,
+      "exact": 4107,
+      "split_unit": 191
+    },
+    "expanded": {
+      "compatible": 237,
+      "crossing": 11,
+      "exact": 4107
+    }
+  },
+  "guarded": {
+    "previous": {
+      "compatible": 68,
+      "exact": 4107,
+      "split_unit": 191
+    },
+    "expanded": {
+      "compatible": 237,
+      "crossing": 11,
+      "exact": 4107
+    }
+  },
+  "combined": {
+    "previous": {
+      "compatible": 20,
+      "exact": 6378,
+      "split_unit": 197
+    },
+    "expanded": {
+      "compatible": 530,
+      "crossing": 62,
+      "exact": 6378
+    }
+  },
+  "joint": {
+    "previous": {
+      "compatible": 11,
+      "exact": 7066,
+      "split_unit": 72
+    },
+    "expanded": {
+      "compatible": 538,
+      "crossing": 6,
+      "exact": 7066
+    }
+  }
+}

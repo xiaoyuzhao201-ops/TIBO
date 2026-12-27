@@ -1,0 +1,14 @@
+{
+  "records.tsv.gz": {
+    "sha256": "8cad7e94223177f121dc7db4e29ef331f138ea42a1dd65b8e1c8d1ad3c4f3e1e",
+    "bytes": 2246729
+  },
+  "clades.tsv.gz": {
+    "sha256": "f69120321a8d6c0513d636cf39fdcd0a280f386dbefd8816a5cd88b07611fee7",
+    "bytes": 4754601
+  },
+  "sources.tsv": {
+    "sha256": "1b42350c219b9e4306ba4b0acfdc0a80de6119e4a22845702efe7d67798994db",
+    "bytes": 2373
+  }
+}

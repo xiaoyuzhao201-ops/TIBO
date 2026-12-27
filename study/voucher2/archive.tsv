@@ -1,0 +1,10 @@
+accession	sample	project	label	institution	number	year	material	country
+SRR8844649	SAMN11334120	PRJNA492276	Tetracarpaea tasmannica					South Africa
+ERR4180176	SAMEA6863571	PRJEB38536	Tetracarpaea tasmannica	K	487	2008	K001275021	Australia
+ERR7618693	SAMEA11052167	PRJEB49293	Olax benthamiana	K	21378			
+ERR7621626	SAMEA11055275	PRJEB49299	Heisteria parvifolia	GC	251	2010		
+ERR7620769	SAMEA11054087	PRJEB49299	Sphenopholis obtusata	MO	43491	2018	MO-3044558	USA
+ERR7620881	SAMEA11054199	PRJEB49299	Triplasis purpurea	US	24420	2012	Unmounted	USA
+SRR16483075	SAMN22335630	PRJNA768260	Sphenopholis obtusata					not applicable
+GCA_013350335.1	SAMN13895404	PRJNA602413	Chimonanthus salicifolius					China
+SRR11109040	SAMN13895404	PRJNA602413	Chimonanthus salicifolius					China

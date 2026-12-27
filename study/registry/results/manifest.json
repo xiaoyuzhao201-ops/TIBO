@@ -1,0 +1,10 @@
+{
+  "comparisons.tsv.gz": {
+    "sha256": "5de8c0f83ecfc290c7bf02b22b3876dba738dfabadadcf82e2b6d6d72c0da48c",
+    "bytes": 7975926
+  },
+  "summary.json": {
+    "sha256": "a47761797f45d79e1325b8af5784f6d6c5de6baf8ef0c581fd790f9a770d0ff6",
+    "bytes": 1616
+  }
+}

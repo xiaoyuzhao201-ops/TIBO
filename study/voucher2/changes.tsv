@@ -1,0 +1,10 @@
+rule	study	sample	record	tip	expanded	scoped	unit_before	unit_after
+exact	kew4	k4-s04368	tbm019280	4368	biosample:SAMN13895404	assembly:GCA_013350335.1	tbuaa4eb26f7f38c0b7e60e	tbuaa4eb26f7f38c0b7e60e
+exact	kew4	k4-s04369	tbm019281	4369	biosample:SAMN13895404	run:SRR11109040	tbu0a1c0f8aa5fe0dcf7060	tbu34d4d46f76cace77e2b7
+exact	nuclear	s31858	tbm009489	9468	biosample:SAMN13895404	run:SRR11109040	tbue73e263a4aeb88a9b95f	tbu34d4d46f76cace77e2b7
+overlap	kew4	k4-s04368	tbm019280	4368	biosample:SAMN13895404	assembly:GCA_013350335.1	tbuaa4eb26f7f38c0b7e60e	tbuaa4eb26f7f38c0b7e60e
+overlap	kew4	k4-s04369	tbm019281	4369	biosample:SAMN13895404	run:SRR11109040	tbu0a1c0f8aa5fe0dcf7060	tbu34d4d46f76cace77e2b7
+overlap	nuclear	s31858	tbm009489	9468	biosample:SAMN13895404	run:SRR11109040	tbue73e263a4aeb88a9b95f	tbu34d4d46f76cace77e2b7
+joint	kew4	k4-s04368	tbm019280	4368	biosample:SAMN13895404	assembly:GCA_013350335.1	tbuaa4eb26f7f38c0b7e60e	tbuaa4eb26f7f38c0b7e60e
+joint	kew4	k4-s04369	tbm019281	4369	biosample:SAMN13895404	run:SRR11109040	tbu0a1c0f8aa5fe0dcf7060	tbu34d4d46f76cace77e2b7
+joint	nuclear	s31858	tbm009489	9468	biosample:SAMN13895404	run:SRR11109040	tbue73e263a4aeb88a9b95f	tbu34d4d46f76cace77e2b7

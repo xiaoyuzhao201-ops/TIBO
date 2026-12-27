@@ -1,0 +1,3 @@
+condition	records	exact	overlap	joint	singletons	pairs	triples	four	kew4_z24	same_runs	kew4_chen	kew4_onekp	z24_chen	z24_onekp	chen_onekp
+expanded	30770	22006	21950	22006	13638	7973	394	1	8123	7272	56	383	59	537	3
+scoped	30770	22005	21949	22005	13636	7974	394	1	8124	7273	56	383	59	537	3

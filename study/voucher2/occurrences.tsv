@@ -1,0 +1,16 @@
+gbif	dataset	kind	name	institution	collector_no	date	catalog	citation	cited_run	compared_sample	same_word	same_number	same_year	same_institution
+1258535337	7bd65a7a-f762-11e1-a439-00145eb45e9a	preservedspecimen	Tetracarpaea Hook.	MO	898	1997-12-23	1319112			SAMN11334120				
+2430743499	42301ebf-d36a-4e4f-a061-d37d778c2365	preservedspecimen	Tetracarpaea tasmannica	HO	487	2008-04-23	HO548358			SAMEA6863571	1	1	1	0
+4527468252	4195e042-b632-47ba-9545-32a5e3033ff7	materialcitation	Tetracarpaea tasmannica	K	487		K001275021	s03957	ERR4180176	SAMEA6863571	1	1		1
+4849421407	cd6e21c8-9e8a-493a-8a76-fbf7862069e5	preservedspecimen	Heisteria parvifolia	K	251	1992-05-18	K001412642			SAMEA11055275	0	1	0	0
+1840396370	b740eaa0-0679-41dc-acb7-990d562dfa37	preservedspecimen	Heisteria parvifolia Sm.	MeiseBG	251	1913	BR0000019333625			SAMEA11055275	0	1	0	0
+1840396440	b740eaa0-0679-41dc-acb7-990d562dfa37	preservedspecimen	Heisteria parvifolia Sm.	MeiseBG	251	1913	BR0000019333632			SAMEA11055275	0	1	0	0
+4527475404	4195e042-b632-47ba-9545-32a5e3033ff7	materialcitation	Heisteria parvifolia	GC	251			s16847	ERR7621626	SAMEA11055275	1	1		1
+5060801221	cd6e21c8-9e8a-493a-8a76-fbf7862069e5	preservedspecimen	Olax benthamiana	K	21378	2004-09-28	K005708656			SAMEA11052167	1	1		1
+2853654825	5a3b50fa-c882-4129-9405-38e54c0a73f3	preservedspecimen	Olax benthamiana	PERTH	21378	2004-09-28	PERTH 7002742			SAMEA11052167	1	1		0
+4527469078	4195e042-b632-47ba-9545-32a5e3033ff7	materialcitation	Olax benthamiana	K	21378			s06430	ERR7618693	SAMEA11052167	1	1		1
+2268946318	7bd65a7a-f762-11e1-a439-00145eb45e9a	preservedspecimen	Sphenopholis obtusata var. obtusata	MO	43491	2018-05-19	101049382			SAMEA11054087	1	1	1	1
+1320388722	821cc27a-e3bb-4bc5-ac34-89ada245069d	preservedspecimen	Triplasis purpurea	US	24420	2012-08-17				SAMEA11054199	1	1	1	1
+3028070313	26098c25-8f7f-4c71-97ac-1d3db181c65e	materialsample	Triplasis purpurea	US	24420	2012-08-17	AJ5RR36			SAMEA11054199	1	1	1	1
+4527468110	4195e042-b632-47ba-9545-32a5e3033ff7	materialcitation	Triplasis purpurea	MO	43491		MO-3044558	s13341	ERR7620881	SAMEA11054087	1	1		1
+4527476155	4195e042-b632-47ba-9545-32a5e3033ff7	materialcitation	Sphenopholis obtusata	US	24420		MO-3044558	s13113	ERR7620769	SAMEA11054199	1	1		1
