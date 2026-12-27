@@ -1,0 +1,125 @@
+{
+  "edition": "g20261227.36",
+  "results": {
+    "134": {
+      "tests": 50,
+      "measured": 5,
+      "old_opposed": 25,
+      "old_by_status": {
+        "missing": 22,
+        "retained": 2,
+        "lost": 1
+      },
+      "all_by_status": {
+        "missing": 45,
+        "not_opposed": 2,
+        "retained": 2,
+        "lost": 1
+      },
+      "early": {
+        "1.1": {
+          "3.0": 2
+        }
+      },
+      "withdrawal_changed_tests": null
+    },
+    "234": {
+      "tests": 50,
+      "measured": 43,
+      "old_opposed": 25,
+      "old_by_status": {
+        "retained": 20,
+        "lost": 3,
+        "missing": 2
+      },
+      "all_by_status": {
+        "not_opposed": 20,
+        "retained": 20,
+        "lost": 3,
+        "missing": 7
+      },
+      "early": {
+        "2.1": {
+          "3.0": 9,
+          "undecided": 11
+        }
+      },
+      "withdrawal_changed_tests": null
+    },
+    "1234": {
+      "tests": 50,
+      "measured": 3,
+      "old_opposed": 25,
+      "old_by_status": {
+        "missing": 24,
+        "lost": 1
+      },
+      "all_by_status": {
+        "missing": 47,
+        "not_opposed": 2,
+        "lost": 1
+      },
+      "early": {
+        "1.1": {},
+        "2.1": {}
+      },
+      "withdrawal_changed_tests": null
+    },
+    "234x": {
+      "tests": 50,
+      "measured": 43,
+      "old_opposed": 25,
+      "old_by_status": {
+        "retained": 20,
+        "lost": 3,
+        "missing": 2
+      },
+      "all_by_status": {
+        "not_opposed": 20,
+        "retained": 20,
+        "lost": 3,
+        "missing": 7
+      },
+      "early": {
+        "2.1": {
+          "3.0": 9,
+          "undecided": 11
+        }
+      },
+      "withdrawal_changed_tests": {
+        "lost_genes": 0,
+        "vote_changed": 0,
+        "half_changed": 0,
+        "xz_changed": 35,
+        "profile_changed": 35,
+        "minima_changed": 35
+      }
+    },
+    "1234x": {
+      "tests": 50,
+      "measured": 3,
+      "old_opposed": 25,
+      "old_by_status": {
+        "missing": 24,
+        "lost": 1
+      },
+      "all_by_status": {
+        "missing": 47,
+        "not_opposed": 2,
+        "lost": 1
+      },
+      "early": {
+        "1.1": {},
+        "2.1": {}
+      },
+      "withdrawal_changed_tests": {
+        "lost_genes": 0,
+        "vote_changed": 0,
+        "half_changed": 0,
+        "xz_changed": 2,
+        "profile_changed": 2,
+        "minima_changed": 2
+      }
+    }
+  }
+}

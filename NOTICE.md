@@ -50,6 +50,8 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 
 [G34](study/g34/README.md) 按上述 Kew 3.0 与 4.0 的公开数值树重算配对四叶联表和最小例，保留 CC BY 4.0 署名。[外部材料核查](study/hold34/README.md)引用 Meerow 等、Pérez-Escobar 等、Grass Phylogeny Working Group III、Baker 等、Zuntini 等及 ENA、GBIF 的登记事实。[逐项出处](study/hold34/sources.tsv)含版本定位和摘要，仅提供对应键、覆盖与核查结果。第三方工作簿、序列和标本影像不随项目发布。
 
+[G36 四版核对](study/g36/README.md)与[预先登记的反例筛查](docs/research/159-early-kew-protocol.md)另用 Board of Trustees of the Royal Botanic Gardens, Kew 的 [1.1 说明](https://sftp.kew.org/pub/paftol/releases/1.1/kew_tree_of_life_release_notes_1.1.txt)、[2.1 说明](https://sftp.kew.org/pub/paftol/releases/2.1/kew_tree_of_life_release_notes_2.1.txt)与[两版的 698 棵原树](study/g36/originals.tsv)。沿用上述 Baker 等出处及 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，按完整运行标识筛选、裁剪四版树、重编号、去除枝长和内部标签。原有多叉不拆分。另见[元数据对应](study/older_kew/identity/README.md)和[数值树投影](study/g36/inputs/source.json)。
+
 ## 禾本科同材料比较
 
 [覆盖调查](study/grass_scope/README.md)和 [G35](study/g35/README.md)使用 Grass Phylogeny Working Group III（Arthan 等）的[作者数据仓库 v3，2024-09-18](https://doi.org/10.5281/zenodo.13778480)及其[论文，New Phytologist 245, 818–834, 2025](https://doi.org/10.1111/nph.20263)。资料依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用。TIBO 节选材料标识、原名及作者处理名，仅保留单一对应叶，改用 G10 取样号，去除枝长和内部标签，保留原多叉。Kew 两版数值树同样按原署名和 CC BY 4.0 投影。以上三方资料的[来源与处理](study/g35/README.md)和 [ENA 对照定位](study/grass_scope/sources.tsv)应随有关数据保留。作者未对本项目的比较或解释作背书。

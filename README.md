@@ -18,6 +18,8 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 
 ## 按遗传证据检查竞争分支
 
+[G36](study/g36/README.md) 将 50 道题放回四版原树。3.0 与 4.0 在相同材料上方向相反的 25 题，限于 2.1 也实见的部分仍有 20 题相反，3 题不再同时过线，2 题缺材料。用 `python3 -m tibo.early i10-n20653 --mode 1234 --gene 5271` 可查同四份材料的原始方向和运行号。[逐题结果](study/g36/results/comparison.tsv.gz) · [数值树](study/g36/inputs/trees.tsv.gz) · [独立复算](study/g36/independent/README.md)
+
 [G35](study/g35/README.md) 把禾本科另一套研究接到相同材料上。11 个有覆盖的候选中，全部主问题都支持 `i10-n06054`，但这个判断依赖取样 3347。`i10-n07643` 再次出现反向，沿用上版收缩。查询 `python3 -m tibo.grass g33-ccd787eba5bf46743321 --remove 4039` 可以看到一份近外材料如何改变判断。[11 个候选](study/g35/results/covered.tsv) · [有序比较](study/g35/results/questions.tsv.gz)
 
 [G34](study/g34/README.md) 逐位点核对相同的四份材料。25 个两版稳健方向不一致的问题中，仅 1 个有过半组合从一边的优势方向直接转到另一边的优势方向。另有部分组合变为未解。[逐问题表](study/g34/results/queries.tsv) · [可定位首例](study/g34/inputs/witnesses.tsv) · [外部材料核查](study/hold34/README.md)
