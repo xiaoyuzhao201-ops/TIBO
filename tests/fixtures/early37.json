@@ -1,0 +1,12 @@
+[
+  ["xy","xy",1,1,0,0,0,"counter"],
+  ["yz","yz",1,1,0,0,0,"counter"],
+  ["xy","yz",0,1,0,1,0,"opposite"],
+  ["xz","xy",0,1,1,1,0,"opposite"],
+  ["xy","mixed",0,1,1,0,0,"one_scope"],
+  ["xy","missing",0,1,1,0,0,"one_scope"],
+  ["xz","xz",0,0,0,0,1,"supports"],
+  ["single","single",0,0,0,0,0,"insufficient"],
+  ["mixed","missing",0,0,0,0,0,"native_only"],
+  ["missing","missing",0,0,0,0,0,"uncovered"]
+]

@@ -1,0 +1,408 @@
+node	child	source	record	sample	left	scientific_name	ref_family	ref_order	accession	registered1	visible1	registered2	visible2	registered3	visible3	registered4	visible4
+i10-n36051	tbcfed1f1e61a305b8c03d8	i10-n36053	tbm033421	k4-s18509	18509	Montinia caryophyllacea	Montiniaceae	Solanales	SRR12034803	0		1	343	1	345	1	334
+i10-n36051	tbcfed1f1e61a305b8c03d8	i10-n36053	tbm033422	k4-s18510	18510	Grevea eggelingii	Montiniaceae	Solanales	ERR4180037	1	293	1	297	1	295	1	223
+i10-n36051	tbm033423	i10-n36057	tbm033423	k4-s18511	18511	Sphenoclea zeylanica	Sphenocleaceae	Solanales	SRR12034780	0		1	305	1	305	1	267
+i10-n36051	tbce1065dba97b9e6efbb7d	i10-n36058	tbm033424	k4-s18512	18512	Hydrolea sp.	Hydroleaceae	Solanales	ERR4180195	1	327	1	335	1	331	1	189
+i10-n36051	tbce1065dba97b9e6efbb7d	i10-n36058	tbm033425	k4-s18513	18513	Hydrolea spinosa	Hydroleaceae	Solanales	SRR11947067	0		0		1	266	1	243
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033426	k4-s18514	18514	Cuscuta europaea	Convolvulaceae	Solanales	GCA_945859875.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033427	k4-s18515	18515	Cuscuta epithymum	Convolvulaceae	Solanales	GCA_945859915.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033428	k4-s18516	18516	Cuscuta chinensis	Convolvulaceae	Solanales	SRR20012812	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033429	k4-s18517	18517	Cuscuta tasmanica	Convolvulaceae	Solanales	ERR14013147	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033430	k4-s18518	18518	Cuscuta australis	Convolvulaceae	Solanales	ERR7619223	0		1	293	1	289	1	276
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033431	k4-s18519	18519	Cuscuta pentagona	Convolvulaceae	Solanales	ERR2040623	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033432	k4-s18520	18520	Cuscuta campestris	Convolvulaceae	Solanales	GCA_900332095.2	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033433	k4-s18521	18521	Humbertia madagascariensis	Convolvulaceae	Solanales	ERR7621788	0		1	309	1	309	1	258
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033434	k4-s18522	18522	Erycibe griffithii	Convolvulaceae	Solanales	ERR7621790	0		1	219	1	216	1	52
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033435	k4-s18523	18523	Erycibe coccinea	Convolvulaceae	Solanales	ERR7599895	0		1	320	1	315	1	338
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033436	k4-s18524	18524	Erycibe tomentosa	Convolvulaceae	Solanales	SAMN39988788	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033437	k4-s18525	18525	Dinetus racemosus	Convolvulaceae	Solanales	ERR10978238	0		0		1	323	1	333
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033438	k4-s18526	18526	Duperreya sericea	Convolvulaceae	Solanales	ERR7599419	0		1	317	1	314	1	342
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033439	k4-s18527	18527	Tridynamia megalantha	Convolvulaceae	Solanales	ERR16912505	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033440	k4-s18528	18528	Tridynamia sinensis var. delavayi	Convolvulaceae	Solanales	ERR16912506	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033441	k4-s18529	18529	Cardiochlamys velutina	Convolvulaceae	Solanales	ERR16912473	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033442	k4-s18530	18530	Cordisepalum phalanthopetalum	Convolvulaceae	Solanales	ERR16912475	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033443	k4-s18531	18531	Poranopsis discifera	Convolvulaceae	Solanales	ERR16912501	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033444	k4-s18532	18532	Poranopsis paniculata	Convolvulaceae	Solanales	ERR16921667	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033445	k4-s18533	18533	Neuropeltis racemosa	Convolvulaceae	Solanales	SAMN39988629	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033446	k4-s18534	18534	Neuropeltis alnifolia	Convolvulaceae	Solanales	ERR16912497	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033447	k4-s18535	18535	Neuropeltis acuminata	Convolvulaceae	Solanales	ERR7621774	0		1	319	1	314	1	335
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033448	k4-s18536	18536	Maripa axilliflora	Convolvulaceae	Solanales	ERR16912495	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033449	k4-s18537	18537	Maripa scandens	Convolvulaceae	Solanales	ERR7621765	0		1	323	1	320	1	325
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033450	k4-s18538	18538	Maripa glabra	Convolvulaceae	Solanales	ERR16912482	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033451	k4-s18539	18539	Dicranostyles ampla	Convolvulaceae	Solanales	ERR16920739	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033452	k4-s18540	18540	Dicranostyles guianensis	Convolvulaceae	Solanales	ERR16912480	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033453	k4-s18541	18541	Lysiostyles scandens	Convolvulaceae	Solanales	ERR16912494	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033454	k4-s18542	18542	Jacquemontia paniculata	Convolvulaceae	Solanales	ERR7621792	0		1	310	1	309	1	328
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033455	k4-s18543	18543	Jacquemontia browniana	Convolvulaceae	Solanales	ERR7599420	0		1	316	1	316	1	333
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033456	k4-s18544	18544	Jacquemontia nodiflora	Convolvulaceae	Solanales	ERR16912492	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033457	k4-s18545	18545	Jacquemontia ochracea	Convolvulaceae	Solanales	ERR16922087	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033458	k4-s18546	18546	Wilsonia rotundifolia	Convolvulaceae	Solanales	ERR16912509	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033459	k4-s18547	18547	Wilsonia backhousei	Convolvulaceae	Solanales	ERR16912508	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033460	k4-s18548	18548	Rapona tiliifolia	Convolvulaceae	Solanales	ERR7621789	0		1	286	1	285	1	226
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033461	k4-s18549	18549	Dipteropeltis poranoides	Convolvulaceae	Solanales	ERR16912481	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033462	k4-s18550	18550	Dipteropeltis macrantha	Convolvulaceae	Solanales	ERR16912478	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033463	k4-s18551	18551	Calycobolus heudelotii	Convolvulaceae	Solanales	ERR10978176	0		0		1	325	1	338
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033464	k4-s18552	18552	Calycobolus campanulatus	Convolvulaceae	Solanales	ERR16912472	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033465	k4-s18553	18553	Metaporana obtusa	Convolvulaceae	Solanales	ERR16912496	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033466	k4-s18554	18554	Porana nutans	Convolvulaceae	Solanales	ERR16922182	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033467	k4-s18555	18555	Porana volubilis	Convolvulaceae	Solanales	ERR7621777	0		1	316	1	314	1	316
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033468	k4-s18556	18556	Petrogenia repens	Convolvulaceae	Solanales	ERR16912500	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033469	k4-s18557	18557	Falkia oblonga	Convolvulaceae	Solanales	ERR16912486	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033470	k4-s18558	18558	Nephrophyllum abyssinicum	Convolvulaceae	Solanales	ERR7621776	0		1	322	1	321	1	334
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033471	k4-s18559	18559	Tetralocularia pennellii	Convolvulaceae	Solanales	ERR16912504	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033472	k4-s18560	18560	Dichondra donelliana	Convolvulaceae	Solanales	ERR16912479	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033473	k4-s18561	18561	Dichondra repens	Convolvulaceae	Solanales	ERR7599762	0		1	321	1	318	1	333
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033474	k4-s18562	18562	Bonamia grandiflora	Convolvulaceae	Solanales	ERR16922180	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033475	k4-s18563	18563	Itzaea sericea	Convolvulaceae	Solanales	ERR16912491	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033476	k4-s18564	18564	Bonamia brevifolia	Convolvulaceae	Solanales	ERR16922179	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033477	k4-s18565	18565	Bonamia pannosa	Convolvulaceae	Solanales	ERR16922181	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033478	k4-s18566	18566	Bonamia media	Convolvulaceae	Solanales	ERR7599757	0		1	305	1	303	1	317
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033479	k4-s18567	18567	Evolvulus alsinoides	Convolvulaceae	Solanales	ERR7599763	0		1	313	1	315	1	324
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033480	k4-s18568	18568	Bonamia spectabilis	Convolvulaceae	Solanales	ERR7621887	0		1	309	1	309	1	311
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033481	k4-s18569	18569	Stylisma pickeringii	Convolvulaceae	Solanales	ERR7621810	0		1	290	1	287	1	281
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033482	k4-s18570	18570	Cressa cretica	Convolvulaceae	Solanales	ERR7621775	0		1	304	1	304	1	316
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033483	k4-s18571	18571	Cressa australis	Convolvulaceae	Solanales	ERR7599758	0		1	310	1	305	1	322
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033484	k4-s18572	18572	Evolvulus passerinoides	Convolvulaceae	Solanales	ERR16912484	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033485	k4-s18573	18573	Falkia canescens	Convolvulaceae	Solanales	ERR16912485	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033486	k4-s18574	18574	Evolvulus nummularius	Convolvulaceae	Solanales	ERR16912483	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033487	k4-s18575	18575	Seddera bagshawei	Convolvulaceae	Solanales	ERR10978179	0		0		1	320	1	342
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033488	k4-s18576	18576	Seddera schizantha	Convolvulaceae	Solanales	ERR16922176	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033489	k4-s18577	18577	Cladostigma dioicum	Convolvulaceae	Solanales	ERR16920759	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033490	k4-s18578	18578	Hildebrandtia africana	Convolvulaceae	Solanales	ERR16912488	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033491	k4-s18579	18579	Hildebrandtia sericea	Convolvulaceae	Solanales	ERR16920758	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033492	k4-s18580	18580	Cladostigma nigistiae	Convolvulaceae	Solanales	ERR16920756	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033493	k4-s18581	18581	Odonellia eriocephala	Convolvulaceae	Solanales	ERR16912498	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033494	k4-s18582	18582	Aniseia martinicensis	Convolvulaceae	Solanales	ERR7599910	0		1	324	1	315	1	316
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033495	k4-s18583	18583	Aniseia luxurians	Convolvulaceae	Solanales	ERR16912490	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033496	k4-s18584	18584	Aniseia argentina	Convolvulaceae	Solanales	ERR16912470	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033497	k4-s18585	18585	Remirema bracteata	Convolvulaceae	Solanales	ERR7621805	0		1	250	1	240	1	140
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033498	k4-s18586	18586	Rivea sp.	Convolvulaceae	Solanales	ERR16912503	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033521	k4-s18609	18609	Distimake macrocalyx	Convolvulaceae	Solanales	ERR10978232	0		0		1	330	1	336
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033522	k4-s18610	18610	Distimake davenportii	Convolvulaceae	Solanales	ERR14013309	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033523	k4-s18611	18611	Paralepistemon shirensis	Convolvulaceae	Solanales	ERR16912499	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033524	k4-s18612	18612	Decalobanthus discoidespermus	Convolvulaceae	Solanales	ERR16922178	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033525	k4-s18613	18613	Decalobanthus borneensis	Convolvulaceae	Solanales	ERR16912477	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033526	k4-s18614	18614	Decalobanthus peltatus	Convolvulaceae	Solanales	ERR10978246	0		0		1	300	1	258
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033527	k4-s18615	18615	Merremia incisa	Convolvulaceae	Solanales	ERR7599759	0		1	257	1	254	1	214
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033528	k4-s18616	18616	Daustinia montana	Convolvulaceae	Solanales	ERR16912476	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033529	k4-s18617	18617	Ipomoea stenosiphon	Convolvulaceae	Solanales	ERR16912507	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033530	k4-s18618	18618	Stictocardia queenslandica	Convolvulaceae	Solanales	ERR7599682	0		1	310	1	303	1	328
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033531	k4-s18619	18619	Lepistemon urceolatus	Convolvulaceae	Solanales	ERR7599800	0		1	323	1	316	1	341
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033532	k4-s18620	18620	Lepistemonopsis volkensii	Convolvulaceae	Solanales	ERR16912493	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033533	k4-s18621	18621	Lepistemon owariensis	Convolvulaceae	Solanales	ERR7621801	0		1	291	1	285	1	264
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033534	k4-s18622	18622	Rivea hypocrateriformis	Convolvulaceae	Solanales	ERR16912502	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033535	k4-s18623	18623	Argyreia nervosa	Convolvulaceae	Solanales	ERR7599883	0		1	307	1	309	1	331
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033536	k4-s18624	18624	Argyreia lycioides	Convolvulaceae	Solanales	ERR7621804	0		1	238	1	236	1	171
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033537	k4-s18625	18625	Argyreia splendens	Convolvulaceae	Solanales	ERR7621886	0		1	283	1	281	1	305
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033538	k4-s18626	18626	Argyreia pierreana	Convolvulaceae	Solanales	SRR7121792	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033539	k4-s18627	18627	Astripomoea malvacea	Convolvulaceae	Solanales	ERR16912471	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033540	k4-s18628	18628	Astripomoea lachnosperma	Convolvulaceae	Solanales	ERR7621763	0		1	306	1	303	1	309
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033541	k4-s18629	18629	Ipomoea longituba	Convolvulaceae	Solanales	ERR16922177	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033542	k4-s18630	18630	Ipomoea pes-caprae	Convolvulaceae	Solanales	SRR13367053	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033543	k4-s18631	18631	Ipomoea trifida	Convolvulaceae	Solanales	GCA_003576665.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033544	k4-s18632	18632	Ipomoea batatas	Convolvulaceae	Solanales	GCA_002525835.2	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033545	k4-s18633	18633	Ipomoea lacunosa	Convolvulaceae	Solanales	SRR15373680	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033546	k4-s18634	18634	Ipomoea cordatotriloba	Convolvulaceae	Solanales	SRR15373664	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033547	k4-s18635	18635	Ipomoea triloba	Convolvulaceae	Solanales	GCF_003576645.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033548	k4-s18636	18636	Ipomoea cynanchifolia	Convolvulaceae	Solanales	SRR14748297	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033549	k4-s18637	18637	Ipomoea tenuissima	Convolvulaceae	Solanales	SRR14748301	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033550	k4-s18638	18638	Ipomoea quamoclit	Convolvulaceae	Solanales	ALUC	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033551	k4-s18639	18639	Ipomoea coccinea	Convolvulaceae	Solanales	ERWT	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033552	k4-s18640	18640	Ipomoea lobata	Convolvulaceae	Solanales	IZNU	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033553	k4-s18641	18641	Ipomoea purpurea	Convolvulaceae	Solanales	ERR364392	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033554	k4-s18642	18642	Ipomoea pubescens	Convolvulaceae	Solanales	EMBR	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033555	k4-s18643	18643	Ipomoea lindheimeri	Convolvulaceae	Solanales	NAUM	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033556	k4-s18644	18644	Ipomoea indica	Convolvulaceae	Solanales	OQBM	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033557	k4-s18645	18645	Ipomoea hederacea	Convolvulaceae	Solanales	ERR2040615	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033558	k4-s18646	18646	Ipomoea nil	Convolvulaceae	Solanales	GCF_001879475.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033499	k4-s18587	18587	Polymeria calycina	Convolvulaceae	Solanales	ERR7599422	0		1	324	1	323	1	342
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033500	k4-s18588	18588	Polymeria ambigua	Convolvulaceae	Solanales	ERR7621761	0		1	324	1	320	1	317
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033501	k4-s18589	18589	Convolvulus angustissimus	Convolvulaceae	Solanales	ERR14013146	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033502	k4-s18590	18590	Convolvulus farinosus	Convolvulaceae	Solanales	ERR16912474	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033503	k4-s18591	18591	Convolvulus arvensis	Convolvulaceae	Solanales	GCA_964199945.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033504	k4-s18592	18592	Calystegia sepium	Convolvulaceae	Solanales	ERR14980678	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033505	k4-s18593	18593	Calystegia silvatica	Convolvulaceae	Solanales	ERR7599652	0		1	308	1	304	1	324
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033506	k4-s18594	18594	Calystegia soldanella	Convolvulaceae	Solanales	GCA_964235135.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033507	k4-s18595	18595	Calystegia collina	Convolvulaceae	Solanales	SRR10799655	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033508	k4-s18596	18596	Calystegia macrostegia	Convolvulaceae	Solanales	SRR10799641	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033509	k4-s18597	18597	Camonea umbellata	Convolvulaceae	Solanales	ERR10978237	0		0		1	293	1	169
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033510	k4-s18598	18598	Operculina turpethum	Convolvulaceae	Solanales	SRR12407104	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033511	k4-s18599	18599	Operculina aequisepala	Convolvulaceae	Solanales	ERR7599421	0		1	330	1	328	1	344
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033512	k4-s18600	18600	Xenostegia pinnata	Convolvulaceae	Solanales	ERR16912510	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033513	k4-s18601	18601	Xenostegia tridentata	Convolvulaceae	Solanales	ERR7599423	0		1	330	1	321	1	345
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033514	k4-s18602	18602	Merremia xanthophylla	Convolvulaceae	Solanales	ERR10978116	0		0		1	319	1	302
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033515	k4-s18603	18603	Hyalocystis viscosa	Convolvulaceae	Solanales	ERR7621795	0		1	322	1	314	1	298
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033516	k4-s18604	18604	Hyalocystis popovii	Convolvulaceae	Solanales	ERR16912489	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033517	k4-s18605	18605	Hewittia malabarica	Convolvulaceae	Solanales	ERR16912487	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033518	k4-s18606	18606	Merremia pterygocaulos	Convolvulaceae	Solanales	ERR10978117	0		0		1	323	1	316
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033519	k4-s18607	18607	Merremia verecunda	Convolvulaceae	Solanales	ERR10978119	0		0		1	329	1	328
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033520	k4-s18608	18608	Merremia palmata	Convolvulaceae	Solanales	ERR10978118	0		0		1	328	1	333
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033559	k4-s18647	18647	Schizanthus grahamii	Solanaceae	Solanales	SRR17263533	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033560	k4-s18648	18648	Schizanthus pinnatus	Solanaceae	Solanales	SRR18909609	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033561	k4-s18649	18649	Schizanthus litoralis	Solanaceae	Solanales	SRR18909655	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033562	k4-s18650	18650	Duckeodendron cestroides	Solanaceae	Solanales	ERR7619062	0		1	188	1	187	1	169
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033563	k4-s18651	18651	Tsoala sp.	Solanaceae	Solanales	ERR7619040	0		1	199	1	200	1	164
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033564	k4-s18652	18652	Metternichia principis	Solanaceae	Solanales	ERR5034101	1	259	1	261	1	258	1	277
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033565	k4-s18653	18653	Goetzea ekmanii	Solanaceae	Solanales	SRR18909661	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033566	k4-s18654	18654	Goetzea elegans	Solanaceae	Solanales	ERR7619039	0		1	225	1	223	1	227
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033567	k4-s18655	18655	Henoonia sp.	Solanaceae	Solanales	ERR7619036	0		1	192	1	191	1	169
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033568	k4-s18656	18656	Coeloneurum ferrugineum	Solanaceae	Solanales	ERR5034081	1	211	1	214	1	211	1	212
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033569	k4-s18657	18657	Espadaea sp.	Solanaceae	Solanales	ERR7619037	0		1	210	1	210	1	203
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033570	k4-s18658	18658	Melananthus guatemalensis	Solanaceae	Solanales	ERR16922578	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033571	k4-s18659	18659	Heteranthia decipiens	Solanaceae	Solanales	ERR7619084	0		1	112	1	109	1	81
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033572	k4-s18660	18660	Schwenckia americana	Solanaceae	Solanales	SRR18909679	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033573	k4-s18661	18661	Schwenckia sp.	Solanaceae	Solanales	ERR7619042	0		1	158	1	156	1	139
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033574	k4-s18662	18662	Benthamiella patagonica	Solanaceae	Solanales	ERR5034095	1	114	1	113	1	111	1	77
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033575	k4-s18663	18663	Combera paradoxa	Solanaceae	Solanales	ERR16920271	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033576	k4-s18664	18664	Salpiglossis sinuata	Solanaceae	Solanales	SRR2229601	0		1	339	1	341	1	349
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033577	k4-s18665	18665	Reyesia juniperoides	Solanaceae	Solanales	SRR18909678	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033578	k4-s18666	18666	Reyesia chilensis	Solanaceae	Solanales	SRR18909656	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033579	k4-s18667	18667	Protoschwenkia mandonii	Solanaceae	Solanales	ERR7619086	0		1	145	1	144	1	113
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033580	k4-s18668	18668	Streptosolen jamesonii	Solanaceae	Solanales	ERR5034089	1	101	1	106	1	106	1	75
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033581	k4-s18669	18669	Browallia abbreviata	Solanaceae	Solanales	ERR5034866	1	132	1	136	1	134	1	117
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033582	k4-s18670	18670	Browallia americana	Solanaceae	Solanales	SRR15175024	0		0		1	346	1	351
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033583	k4-s18671	18671	Vestia foetida	Solanaceae	Solanales	ERR5034169	1	170	1	177	1	171	1	80
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033584	k4-s18672	18672	Sessea stipulata	Solanaceae	Solanales	ERR5034088	1	97	1	98	1	96	1	56
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033585	k4-s18673	18673	Cestrum auriculatum	Solanaceae	Solanales	ERR5034867	1	82	1	81	1	82	1	62
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033586	k4-s18674	18674	Cestrum humboldtii	Solanaceae	Solanales	SRR28314212	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033587	k4-s18675	18675	Cestrum parqui	Solanaceae	Solanales	SRR18909644	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033588	k4-s18676	18676	Cestrum elegans	Solanaceae	Solanales	SRR9077158	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033589	k4-s18677	18677	Cestrum nocturnum	Solanaceae	Solanales	SRR9021302	0		0		1	340	1	339
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033590	k4-s18678	18678	Cestrum diurnum	Solanaceae	Solanales	SRR17263543	0		0		1	332	1	348
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033591	k4-s18679	18679	Petunia scheideana	Solanaceae	Solanales	SRR21570216	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033592	k4-s18680	18680	Petunia integrifolia	Solanaceae	Solanales	SRR1587151	0		1	347	1	347	1	352
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033593	k4-s18681	18681	Petunia axillaris	Solanaceae	Solanales	SRR21570256	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033594	k4-s18682	18682	Petunia secreta	Solanaceae	Solanales	GCA_029990175.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033595	k4-s18683	18683	Petunia exserta	Solanaceae	Solanales	SRR21570179	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033596	k4-s18684	18684	Calibrachoa parviflora	Solanaceae	Solanales	ERR5034100	1	215	1	220	1	215	1	214
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033597	k4-s18685	18685	Calibrachoa calycina	Solanaceae	Solanales	SRR15175037	0		0		1	346	1	347
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033598	k4-s18686	18686	Calibrachoa missionica	Solanaceae	Solanales	SRR21570273	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033599	k4-s18687	18687	Calibrachoa elegans	Solanaceae	Solanales	SRR21570269	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033600	k4-s18688	18688	Calibrachoa caesia	Solanaceae	Solanales	SRR21570201	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033601	k4-s18689	18689	Reyesia sp.	Solanaceae	Solanales	ERR5084302	1	177	1	183	1	179	1	154
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033602	k4-s18690	18690	Fabiana sp.	Solanaceae	Solanales	ERR7619076	0		1	187	1	182	1	181
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033603	k4-s18691	18691	Fabiana australis	Solanaceae	Solanales	SRR21570239	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033604	k4-s18692	18692	Fabiana viscosa	Solanaceae	Solanales	SRR15175042	0		0		1	339	1	339
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033605	k4-s18693	18693	Fabiana denudata	Solanaceae	Solanales	SRR21570208	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033606	k4-s18694	18694	Fabiana peckii	Solanaceae	Solanales	SRR21570210	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033607	k4-s18695	18695	Brunfelsia americana	Solanaceae	Solanales	SRR21570236	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033608	k4-s18696	18696	Brunfelsia plicata	Solanaceae	Solanales	SRR15175043	0		0		1	348	1	346
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033609	k4-s18697	18697	Brunfelsia pauciflora	Solanaceae	Solanales	SRR15175006	0		0		1	341	1	350
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033610	k4-s18698	18698	Brunfelsia cuneifolia	Solanaceae	Solanales	SRR21570180	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033611	k4-s18699	18699	Brunfelsia pilosa	Solanaceae	Solanales	SRR15175013	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033612	k4-s18700	18700	Leptoglossis linifolia	Solanaceae	Solanales	SRR21570255	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033613	k4-s18701	18701	Leptoglossis lomana	Solanaceae	Solanales	SRR21570289	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033614	k4-s18702	18702	Leptoglossis albiflora	Solanaceae	Solanales	SRR21570259	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033615	k4-s18703	18703	Leptoglossis schwenckioides	Solanaceae	Solanales	SRR21570246	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033616	k4-s18704	18704	Bouchetia erecta	Solanaceae	Solanales	SRR21570271	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033617	k4-s18705	18705	Bouchetia anomala	Solanaceae	Solanales	SRR21570231	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033618	k4-s18706	18706	Hunzikeria texana	Solanaceae	Solanales	SRR15175027	0		0		1	348	1	351
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033619	k4-s18707	18707	Plowmania nyctaginoides	Solanaceae	Solanales	SRR15175002	0		0		1	339	1	343
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033620	k4-s18708	18708	Nierembergia calycina	Solanaceae	Solanales	ERR5034102	1	192	1	194	1	194	1	190
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033621	k4-s18709	18709	Nierembergia graveolens	Solanaceae	Solanales	SRR21570243	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033622	k4-s18710	18710	Nierembergia scoparia	Solanaceae	Solanales	SRR21570226	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033623	k4-s18711	18711	Nierembergia browallioides	Solanaceae	Solanales	SRR21570279	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033624	k4-s18712	18712	Nierembergia pulchella	Solanaceae	Solanales	SRR15174983	0		0		1	341	1	344
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033625	k4-s18713	18713	Nicotiana tabacum	Solanaceae	Solanales	GCF_000715135.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033626	k4-s18714	18714	Nicotiana sylvestris	Solanaceae	Solanales	GCF_000393655.2	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033627	k4-s18715	18715	Nicotiana tomentosiformis	Solanaceae	Solanales	GCF_000390325.3	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033628	k4-s18716	18716	Nicotiana rustica	Solanaceae	Solanales	GCA_005239535.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033629	k4-s18717	18717	Nicotiana knightiana	Solanaceae	Solanales	GCA_005239525.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033630	k4-s18718	18718	Nicotiana cordifolia	Solanaceae	Solanales	SRR2106516	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033631	k4-s18719	18719	Symonanthus bancroftii	Solanaceae	Solanales	ERR5034094	1	132	1	128	1	127	1	100
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033632	k4-s18720	18720	Cyphanthera tasmanica	Solanaceae	Solanales	ERR7619063	0		1	143	1	142	1	120
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033633	k4-s18721	18721	Anthocercis sp.	Solanaceae	Solanales	ERR7619064	0		1	183	1	178	1	151
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033634	k4-s18722	18722	Anthotroche pannosa	Solanaceae	Solanales	ERR7619041	0		1	89	1	85	1	27
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033635	k4-s18723	18723	Grammosolen dixonii	Solanaceae	Solanales	ERR7619186	0		1	292	1	291	1	291
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033636	k4-s18724	18724	Crenidium spinescens	Solanaceae	Solanales	ERR7619187	0		1	286	1	287	1	259
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033637	k4-s18725	18725	Duboisia hopwoodii	Solanaceae	Solanales	ERR7619065	0		1	146	1	143	1	123
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033638	k4-s18726	18726	Cyphanthera albicans	Solanaceae	Solanales	ERR14013406	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033639	k4-s18727	18727	Duboisia myoporoides	Solanaceae	Solanales	ERR14013581	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033640	k4-s18728	18728	Latua pubiflora	Solanaceae	Solanales	ERR5034082	1	106	1	105	1	107	1	80
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033641	k4-s18729	18729	Jaborosa laciniata	Solanaceae	Solanales	SRR18909677	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033642	k4-s18730	18730	Jaborosa volkmannii	Solanaceae	Solanales	ERR5034098	1	121	1	126	1	129	1	98
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033643	k4-s18731	18731	Exodeconus prostratus	Solanaceae	Solanales	ERR7619043	0		1	169	1	166	1	159
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033644	k4-s18732	18732	Exodeconus integrifolius	Solanaceae	Solanales	SRR13316949	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033645	k4-s18733	18733	Sclerophylax spinescens	Solanaceae	Solanales	ERR7619055	0		1	158	1	162	1	134
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033646	k4-s18734	18734	Nolana paradoxa	Solanaceae	Solanales	SRR18909687	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033647	k4-s18735	18735	Nolana platyphylla	Solanaceae	Solanales	ERR5034868	1	168	1	177	1	174	1	153
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033648	k4-s18736	18736	Nolana crassulifolia	Solanaceae	Solanales	SRR18909691	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033649	k4-s18737	18737	Lycium ferocissimum	Solanaceae	Solanales	GCF_029784015.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033650	k4-s18738	18738	Lycium australe	Solanaceae	Solanales	ERR14013060	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033651	k4-s18739	18739	Lycium ruthenicum	Solanaceae	Solanales	GCA_041430385.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033652	k4-s18740	18740	Lycium sp.	Solanaceae	Solanales	ERR3487367	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033653	k4-s18741	18741	Lycium barbarum	Solanaceae	Solanales	GCF_019175385.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033654	k4-s18742	18742	Atropa sp.	Solanaceae	Solanales	ERR2040625	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033655	k4-s18743	18743	Atropa bella-donna	Solanaceae	Solanales	SRR30223045	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033656	k4-s18744	18744	Atropanthe sp.	Solanaceae	Solanales	ERR7619071	0		1	196	1	192	1	176
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033657	k4-s18745	18745	Hyoscyamus albus	Solanaceae	Solanales	ERR5034103	1	162	1	168	1	162	1	116
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033658	k4-s18746	18746	Hyoscyamus niger	Solanaceae	Solanales	SRR2231033	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033659	k4-s18747	18747	Scopolia carniolica	Solanaceae	Solanales	ERR7619056	0		1	174	1	169	1	149
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033660	k4-s18748	18748	Przewalskia tangutica	Solanaceae	Solanales	GCA_029844215.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033661	k4-s18749	18749	Physochlaina orientalis	Solanaceae	Solanales	SRR18909657	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033662	k4-s18750	18750	Physochlaina praealta	Solanaceae	Solanales	SRR18909675	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033663	k4-s18751	18751	Anisodus sp.	Solanaceae	Solanales	ERR7619038	0		1	200	1	194	1	187
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033664	k4-s18752	18752	Anisodus tanguticus	Solanaceae	Solanales	GCA_034509755.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033665	k4-s18753	18753	Anisodus acutangulus	Solanaceae	Solanales	SRR15559844	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033666	k4-s18754	18754	Anisodus stramoniifolius	Solanaceae	Solanales	SRR18909618	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033667	k4-s18755	18755	Mandragora caulescens	Solanaceae	Solanales	SRR22351880	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033668	k4-s18756	18756	Mandragora officinarum	Solanaceae	Solanales	SRR18909681	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033669	k4-s18757	18757	Mandragora turcomanica	Solanaceae	Solanales	ERR5034104	1	232	1	233	1	229	1	203
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033670	k4-s18758	18758	Solandra maxima	Solanaceae	Solanales	SRR28314233	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033671	k4-s18759	18759	Solandra grandiflora	Solanaceae	Solanales	SRR18909693	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033672	k4-s18760	18760	Solandra longiflora	Solanaceae	Solanales	SRR28314232	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033673	k4-s18761	18761	Solandra sp.	Solanaceae	Solanales	ERR5970512	0		1	179	1	171	1	153
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033674	k4-s18762	18762	Doselia lopezii	Solanaceae	Solanales	SRR28314217	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033675	k4-s18763	18763	Markea sp.	Solanaceae	Solanales	ERR7619083	0		1	203	1	197	1	184
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033676	k4-s18764	18764	Markea pilosa	Solanaceae	Solanales	SRR28314226	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033677	k4-s18765	18765	Trianaea sp.	Solanaceae	Solanales	ERR7619079	0		1	181	1	175	1	166
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033678	k4-s18766	18766	Juanulloa sp.	Solanaceae	Solanales	ERR7619052	0		1	182	1	178	1	171
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033679	k4-s18767	18767	Schultesianthus coriaceus	Solanaceae	Solanales	SRR28314229	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033680	k4-s18768	18768	Schultesianthus sp.	Solanaceae	Solanales	SRR28314231	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033682	k4-s18770	18770	Poortmannia sp.	Solanaceae	Solanales	ERR7619051	0		1	163	1	157	1	135
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033683	k4-s18771	18771	Doselia epifita	Solanaceae	Solanales	ERR16921744	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033684	k4-s18772	18772	Dyssochroma viridiflorum	Solanaceae	Solanales	ERR7619075	0		1	144	1	145	1	121
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033685	k4-s18773	18773	Markea formicarum	Solanaceae	Solanales	ERR16917194	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033686	k4-s18774	18774	Merinthopodium vogelii	Solanaceae	Solanales	ERR16917193	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033687	k4-s18775	18775	Merinthopodium neuranthum	Solanaceae	Solanales	ERR7619078	0		1	139	1	140	1	106
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033688	k4-s18776	18776	Hawkesiophyton ulei	Solanaceae	Solanales	ERR7619049	0		1	84	1	83	1	43
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033689	k4-s18777	18777	Hawkesiophyton ochraceum	Solanaceae	Solanales	SRR28314222	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033681	k4-s18769	18769	Juanulloa mexicana	Solanaceae	Solanales	SRR18909684	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033690	k4-s18778	18778	Nicandra physalodes	Solanaceae	Solanales	GCA_050231475.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033691	k4-s18779	18779	Trompettia cardenasiana	Solanaceae	Solanales	ERR5034170	1	247	1	253	1	252	1	202
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033692	k4-s18780	18780	Brugmansia sanguinea	Solanaceae	Solanales	ERR2040635	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033693	k4-s18781	18781	Brugmansia aurea	Solanaceae	Solanales	SRR28314191	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033694	k4-s18782	18782	Brugmansia versicolor	Solanaceae	Solanales	SRR30223051	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033695	k4-s18783	18783	Brugmansia suaveolens	Solanaceae	Solanales	SRR17272088	0		0		1	343	1	336
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033696	k4-s18784	18784	Datura stramonium	Solanaceae	Solanales	GCA_018107945.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033697	k4-s18785	18785	Datura metel	Solanaceae	Solanales	SRR21994161	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033698	k4-s18786	18786	Datura innoxia	Solanaceae	Solanales	SRR20722308	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033699	k4-s18787	18787	Datura wrightii	Solanaceae	Solanales	SRR30223043	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033700	k4-s18788	18788	Solanum hazenii	Solanaceae	Solanales	SRR28314236	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033701	k4-s18789	18789	Solanum pseudocapsicum	Solanaceae	Solanales	SRR28314186	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033702	k4-s18790	18790	Solanum wrightii	Solanaceae	Solanales	SRR20722179	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033703	k4-s18791	18791	Solanum stramoniifolium	Solanaceae	Solanales	SRR20722253	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033704	k4-s18792	18792	Solanum mammosum	Solanaceae	Solanales	SRR28314239	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033705	k4-s18793	18793	Solanum aculeatissimum	Solanaceae	Solanales	GCA_038996855.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033706	k4-s18794	18794	Solanum atropurpureum	Solanaceae	Solanales	SRR20722378	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033707	k4-s18795	18795	Solanum rostratum	Solanaceae	Solanales	GCA_029948455.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033708	k4-s18796	18796	Solanum marginatum	Solanaceae	Solanales	SRR28314240	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033709	k4-s18797	18797	Solanum melongena	Solanaceae	Solanales	ERR14710201	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033710	k4-s18798	18798	Solanum macrocarpon	Solanaceae	Solanales	SRR20722214	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033711	k4-s18799	18799	Solanum quadriloculatum	Solanaceae	Solanales	SRR18909613	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033712	k4-s18800	18800	Solanum clarkiae	Solanaceae	Solanales	GCA_011800125.2	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033713	k4-s18801	18801	Solanum heteropodium	Solanaceae	Solanales	SRR18909615	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033714	k4-s18802	18802	Solanum sejunctum	Solanaceae	Solanales	SRR18909612	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033715	k4-s18803	18803	Solanum rhaphiotes	Solanaceae	Solanales	SRR18909616	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033716	k4-s18804	18804	Solanum leopoldense	Solanaceae	Solanales	SRR18909614	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033717	k4-s18805	18805	Solanum ossicruentum	Solanaceae	Solanales	GCA_025774065.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033718	k4-s18806	18806	Solanum laciniatum	Solanaceae	Solanales	SRR20722236	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033719	k4-s18807	18807	Solanum dulcamara	Solanaceae	Solanales	GCF_947179165.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033720	k4-s18808	18808	Solanum lyratum	Solanaceae	Solanales	SRR20722278	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033721	k4-s18809	18809	Solanum septemlobum	Solanaceae	Solanales	SRR20722184	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033722	k4-s18810	18810	Solanum nigrum	Solanaceae	Solanales	GCA_964243065.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033723	k4-s18811	18811	Solanum americanum	Solanaceae	Solanales	GCA_030407385.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033724	k4-s18812	18812	Solanum scabrum	Solanaceae	Solanales	SRR20722196	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033725	k4-s18813	18813	Solanum retroflexum	Solanaceae	Solanales	SRR20722204	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033726	k4-s18814	18814	Solanum muricatum	Solanaceae	Solanales	SRR31947455	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033727	k4-s18815	18815	Solanum caripense	Solanaceae	Solanales	SRR2239273	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033728	k4-s18816	18816	Solanum appendiculatum	Solanaceae	Solanales	GCA_018342035.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033729	k4-s18817	18817	Solanum etuberosum	Solanaceae	Solanales	SRR31020514	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033730	k4-s18818	18818	Solanum juglandifolium	Solanaceae	Solanales	SRR28314238	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033731	k4-s18819	18819	Solanum lycopersicoides	Solanaceae	Solanales	GCA_022817965.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033732	k4-s18820	18820	Solanum sitiens	Solanaceae	Solanales	GCA_016801875.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033733	k4-s18821	18821	Solanum pennellii	Solanaceae	Solanales	GCF_001406875.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033734	k4-s18822	18822	Solanum chilense	Solanaceae	Solanales	GCA_032847665.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033735	k4-s18823	18823	Solanum peruvianum	Solanaceae	Solanales	SRR15566159	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033736	k4-s18824	18824	Solanum arcanum	Solanaceae	Solanales	GCA_027789145.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033737	k4-s18825	18825	Solanum chmielewskii	Solanaceae	Solanales	SRR15566160	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033738	k4-s18826	18826	Solanum neorickii	Solanaceae	Solanales	GCA_027704865.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033739	k4-s18827	18827	Solanum pimpinellifolium	Solanaceae	Solanales	GCA_034621305.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033740	k4-s18828	18828	Solanum lycopersicum	Solanaceae	Solanales	GCF_036512215.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033741	k4-s18829	18829	Solanum galapagense	Solanaceae	Solanales	GCA_027704825.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033742	k4-s18830	18830	Solanum malmeanum	Solanaceae	Solanales	SRR31020599	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033743	k4-s18831	18831	Solanum cajamarquense	Solanaceae	Solanales	SRR23225965	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033744	k4-s18832	18832	Solanum chiquidenum	Solanaceae	Solanales	SRR23225967	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033745	k4-s18833	18833	Solanum piurae	Solanaceae	Solanales	SRR23225948	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033746	k4-s18834	18834	Solanum paucissectum	Solanaceae	Solanales	SRR23225951	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033747	k4-s18835	18835	Solanum stoloniferum	Solanaceae	Solanales	SRR28082999	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033748	k4-s18836	18836	Solanum pinnatisectum	Solanaceae	Solanales	SRR26213668	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033749	k4-s18837	18837	Solanum bulbocastanum	Solanaceae	Solanales	SRR23225911	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033750	k4-s18838	18838	Solanum laxissimum	Solanaceae	Solanales	SRR31020575	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033751	k4-s18839	18839	Solanum ajanhuiri	Solanaceae	Solanales	SRR10153128	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033752	k4-s18840	18840	Solanum medians	Solanaceae	Solanales	GCA_029582525.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033753	k4-s18841	18841	Solanum tuberosum	Solanaceae	Solanales	GCF_000226075.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033754	k4-s18842	18842	Solanum doddsii	Solanaceae	Solanales	SRR31020609	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033755	k4-s18843	18843	Solanum acaule	Solanaceae	Solanales	GCA_046563305.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033756	k4-s18844	18844	Solanum okadae	Solanaceae	Solanales	GCA_036553675.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033757	k4-s18845	18845	Solanum commersonii	Solanaceae	Solanales	GCA_029007595.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033758	k4-s18846	18846	Solanum brevicaule	Solanaceae	Solanales	SRR23225939	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033759	k4-s18847	18847	Solanum verrucosum	Solanaceae	Solanales	GCF_900185275.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033761	k4-s18849	18849	Solanum gandarillasii	Solanaceae	Solanales	SRR23225944	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033762	k4-s18850	18850	Solanum berthaultii	Solanaceae	Solanales	SRR23225914	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033760	k4-s18848	18848	Solanum chacoense	Solanaceae	Solanales	SRR31020518	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033763	k4-s18851	18851	Salpichroa origanifolia	Solanaceae	Solanales	SRR18909642	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033764	k4-s18852	18852	Nectouxia formosa	Solanaceae	Solanales	ERR7619077	0		1	172	1	171	1	147
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033765	k4-s18853	18853	Salpichroa microloba	Solanaceae	Solanales	ERR5034870	1	91	1	97	1	95	1	73
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033766	k4-s18854	18854	Jaltomata procumbens	Solanaceae	Solanales	SRR17268322	0		0		1	349	1	351
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033767	k4-s18855	18855	Jaltomata bicolor	Solanaceae	Solanales	ERR5034099	1	187	1	188	1	185	1	188
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033768	k4-s18856	18856	Jaltomata grandibaccata	Solanaceae	Solanales	SRR5380892	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033769	k4-s18857	18857	Jaltomata biflora	Solanaceae	Solanales	SRR5380904	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033770	k4-s18858	18858	Jaltomata sinuosa	Solanaceae	Solanales	GCA_003996215.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033771	k4-s18859	18859	Lycianthes cuchumatanensis	Solanaceae	Solanales	SRR18909668	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033772	k4-s18860	18860	Lycianthes lysimachioides	Solanaceae	Solanales	ERR12712726	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033773	k4-s18861	18861	Lycianthes biflora	Solanaceae	Solanales	SRR20722146	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033774	k4-s18862	18862	Lycianthes lycioides	Solanaceae	Solanales	ERR7619045	0		1	213	1	206	1	205
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033775	k4-s18863	18863	Lycianthes fasciculata	Solanaceae	Solanales	SRR6470149	0		0		1	344	1	352
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033776	k4-s18864	18864	Lycianthes rantonnetii	Solanaceae	Solanales	SRR18909607	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033777	k4-s18865	18865	Cuatresia harlingiana	Solanaceae	Solanales	ERR7619188	0		1	274	1	266	1	271
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033778	k4-s18866	18866	Capsicum rhomboideum	Solanaceae	Solanales	GCA_031232105.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033779	k4-s18867	18867	Calliphysalis sp.	Solanaceae	Solanales	ERR7619072	0		1	118	1	123	1	99
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033780	k4-s18868	18868	Capsicum pubescens	Solanaceae	Solanales	GCA_030864215.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033781	k4-s18869	18869	Capsicum baccatum var. pendulum	Solanaceae	Solanales	GCA_030864225.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033782	k4-s18870	18870	Capsicum cardenasii	Solanaceae	Solanales	SRR12113867	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033783	k4-s18871	18871	Capsicum annuum	Solanaceae	Solanales	GCF_002878395.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033784	k4-s18872	18872	Cuatresia sp.	Solanaceae	Solanales	SRR28314214	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033785	k4-s18873	18873	Saracha punctata	Solanaceae	Solanales	ERR5034087	1	145	1	148	1	147	1	120
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033786	k4-s18874	18874	Dunalia sp.	Solanaceae	Solanales	SRR17263529	0		0		1	329	1	341
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033788	k4-s18876	18876	Iochroma gesnerioides	Solanaceae	Solanales	SRR15174997	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033789	k4-s18877	18877	Iochroma arborescens	Solanaceae	Solanales	SRR15174995	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033787	k4-s18875	18875	Vassobia breviflora	Solanaceae	Solanales	SRR18909665	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033790	k4-s18878	18878	Trozelia umbellata	Solanaceae	Solanales	ERR5034869	1	160	1	159	1	157	1	143
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033791	k4-s18879	18879	Dunalia obovata	Solanaceae	Solanales	ERR7619058	0		1	154	1	153	1	124
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033792	k4-s18880	18880	Eriolarynx australis	Solanaceae	Solanales	ERR7622024	0		1	281	1	276	1	287
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033793	k4-s18881	18881	Eriolarynx lorentzii	Solanaceae	Solanales	ERR7619046	0		1	187	1	184	1	168
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033794	k4-s18882	18882	Darcyanthus spruceanus	Solanaceae	Solanales	ERR16922414	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033795	k4-s18883	18883	Deprea parviflora	Solanaceae	Solanales	ERR5034086	1	136	1	130	1	133	1	115
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033796	k4-s18884	18884	Athenaea velutina	Solanaceae	Solanales	ERR5034871	1	118	1	124	1	122	1	82
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033797	k4-s18885	18885	Discopodium penninervium	Solanaceae	Solanales	ERR7619085	0		1	115	1	108	1	89
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033800	k4-s18888	18888	Nothocestrum latifolium	Solanaceae	Solanales	ERR7619068	0		1	236	1	233	1	197
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033801	k4-s18889	18889	Mellissia begoniifolia	Solanaceae	Solanales	ERR4179987	1	263	1	265	1	257	1	205
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033802	k4-s18890	18890	Withania frutescens	Solanaceae	Solanales	ERR7619184	0		1	192	1	187	1	130
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033803	k4-s18891	18891	Withania somnifera	Solanaceae	Solanales	GCA_965601375.1	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033804	k4-s18892	18892	Withania adpressa	Solanaceae	Solanales	ERR7619067	0		1	186	1	186	1	151
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033798	k4-s18886	18886	Tubocapsicum sp.	Solanaceae	Solanales	ERR7619033	0		1	116	1	114	1	90
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033799	k4-s18887	18887	Tubocapsicum anomalum	Solanaceae	Solanales	SRR20722175	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033805	k4-s18893	18893	Withania heterophylla	Solanaceae	Solanales	SRR18909676	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033806	k4-s18894	18894	Withania chamaesarachoides	Solanaceae	Solanales	SRR18909670	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033807	k4-s18895	18895	Oryctes nevadensis	Solanaceae	Solanales	ERR7619034	0		1	115	1	114	1	74
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033808	k4-s18896	18896	Leucophysalis nana	Solanaceae	Solanales	SRR18909628	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033809	k4-s18897	18897	Schraderanthus viscosus	Solanaceae	Solanales	ERR16921150	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033810	k4-s18898	18898	Tzeltalia amphitricha	Solanaceae	Solanales	ERR5034090	1	113	1	114	1	119	1	88
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033811	k4-s18899	18899	Witheringia nelsonii	Solanaceae	Solanales	ERR7619061	0		1	138	1	140	1	113
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033812	k4-s18900	18900	Witheringia meiantha	Solanaceae	Solanales	SRR18909636	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033813	k4-s18901	18901	Witheringia sp.	Solanaceae	Solanales	ERR7619057	0		1	119	1	116	1	94
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033814	k4-s18902	18902	Witheringia solanacea	Solanaceae	Solanales	SRR28314242	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033815	k4-s18903	18903	Cuatresia riparia	Solanaceae	Solanales	SRR18909637	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033816	k4-s18904	18904	Alkekengi officinarum	Solanaceae	Solanales	DRR048296	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033817	k4-s18905	18905	Capsicophysalis potosina	Solanaceae	Solanales	ERR7619082	0		1	123	1	125	1	101
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033818	k4-s18906	18906	Chamaesaracha rzedowskiana	Solanaceae	Solanales	ERR7619190	0		1	268	1	264	1	268
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033819	k4-s18907	18907	Cataracta microphysa	Solanaceae	Solanales	ERR16922428	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033820	k4-s18908	18908	Physalis sp.	Solanaceae	Solanales	ERR7619050	0		1	107	1	108	1	82
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033821	k4-s18909	18909	Quincula lobata	Solanaceae	Solanales	ERR7619080	0		1	128	1	131	1	96
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033822	k4-s18910	18910	Chamaesaracha coniodes	Solanaceae	Solanales	ERR7619059	0		1	148	1	147	1	128
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033823	k4-s18911	18911	Pantacantha ameghinoi	Solanaceae	Solanales	ERR5034084	1	148	1	152	1	149	1	114
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033824	k4-s18912	18912	Physalis pruinosa	Solanaceae	Solanales	SRR7066592	0		0		1	348	1	349
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033825	k4-s18913	18913	Physalis peruviana	Solanaceae	Solanales	DRR048298	0		0		1	297	1	238
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033826	k4-s18914	18914	Physalis pubescens	Solanaceae	Solanales	SRR9639623	0		0		0		0	
+i10-n36051	tbc87f93db88afcee9fa4b2	i10-n36061	tbm033827	k4-s18915	18915	Physalis angulata	Solanaceae	Solanales	SRR20722126	0		0		0		0	

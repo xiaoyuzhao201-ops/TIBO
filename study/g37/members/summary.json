@@ -1,0 +1,17 @@
+{
+  "i10-n36051": {
+    "ref_families": {
+      "Montiniaceae": 2,
+      "Sphenocleaceae": 1,
+      "Hydroleaceae": 2,
+      "Convolvulaceae": 133,
+      "Solanaceae": 269
+    },
+    "by_release": {
+      "1.1": 29,
+      "2.1": 116,
+      "3.0": 143,
+      "4.0": 143
+    }
+  }
+}

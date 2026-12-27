@@ -1,0 +1,14 @@
+{
+  "scores.tsv.gz": {
+    "sha256": "fd8c50382f00d8f87c8515ac12796971410644b0ccc12cd725e730ba8069bc0c",
+    "bytes": 3120421
+  },
+  "totals.tsv": {
+    "sha256": "5767ef7639cfb4fff85e890d878d41818a9ab6de3198f4c3efc70570823b1433",
+    "bytes": 1097
+  },
+  "summary.json": {
+    "sha256": "1eaffe450ea70736889a925f0587129a27833b75d4b0dd3ee728264ff858d6dc",
+    "bytes": 323
+  }
+}

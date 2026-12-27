@@ -18,6 +18,8 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 
 ## 按遗传证据检查竞争分支
 
+[G37](study/g37/README.md) 以早期版本的反例筛查 248 组。新增收起的 `i10-n36051` 涉及 407 份取样，七项反向都依赖同一份 *Hydrolea* 材料。锚点[工作树](study/g37/results/working.nwk)保留 11,734 个非根内组，[严格树](study/g37/results/strict.nwk)保留 2,753 个。[38 项严格层异议](study/g37/results/retained.tsv)分别标明是否有覆盖。[全材料工作树](study/g37/results/whole_working.nwk)和[全材料严格树](study/g37/results/whole_strict.nwk)未变。可用 `python3 -m tibo.early_screen i10-n36051` 查原题和分区方向。
+
 [G36](study/g36/README.md) 将 50 道题放回四版原树。3.0 与 4.0 在相同材料上方向相反的 25 题，限于 2.1 也实见的部分仍有 20 题相反，3 题不再同时过线，2 题缺材料。用 `python3 -m tibo.early i10-n20653 --mode 1234 --gene 5271` 可查同四份材料的原始方向和运行号。[逐题结果](study/g36/results/comparison.tsv.gz) · [数值树](study/g36/inputs/trees.tsv.gz) · [独立复算](study/g36/independent/README.md)
 
 [G35](study/g35/README.md) 把禾本科另一套研究接到相同材料上。11 个有覆盖的候选中，全部主问题都支持 `i10-n06054`，但这个判断依赖取样 3347。`i10-n07643` 再次出现反向，沿用上版收缩。查询 `python3 -m tibo.grass g33-ccd787eba5bf46743321 --remove 4039` 可以看到一份近外材料如何改变判断。[11 个候选](study/g35/results/covered.tsv) · [有序比较](study/g35/results/questions.tsv.gz)

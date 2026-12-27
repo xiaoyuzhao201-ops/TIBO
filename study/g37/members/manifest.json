@@ -1,0 +1,14 @@
+{
+  "members.tsv": {
+    "sha256": "cab0fc1890eb95be06d111e1f91f88aadf8b78cc625871186f84ec215ebba973",
+    "bytes": 57657
+  },
+  "roles.tsv": {
+    "sha256": "e21c8f8510d2e63a0d12e1073fe8e20e97b2718fa1fa6ae7ae3875c08eb2f706",
+    "bytes": 16763
+  },
+  "summary.json": {
+    "sha256": "fae64e17dba6d6bf50d53348fffe51c4b707ff01ce91f8cf6c23b8a6bb148477",
+    "bytes": 281
+  }
+}

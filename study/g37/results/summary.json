@@ -1,0 +1,132 @@
+{
+  "version": "g20261227.37",
+  "previous": "68113e5468ba34b1ce71d55e9b8926a17b67ef0fdd6d267c3832370dcaf61049",
+  "profiles": "189a02d21928132c9239d2f3fcc8f2bdd936e4ad7379fabe44c58f5852bb185d",
+  "questions": {
+    "1": {
+      "questions": 2746,
+      "native": 230,
+      "shared": 230,
+      "counter": 17,
+      "one": 2,
+      "opposite": 0,
+      "support": 97,
+      "stable_halves": 89,
+      "stable_counter": 16,
+      "same_counter_votes": {
+        "xy": 17
+      }
+    },
+    "2": {
+      "questions": 2746,
+      "native": 2410,
+      "shared": 2410,
+      "counter": 37,
+      "one": 17,
+      "opposite": 2,
+      "support": 1417,
+      "stable_halves": 1176,
+      "stable_counter": 30,
+      "same_counter_votes": {
+        "xy": 37
+      }
+    }
+  },
+  "nodes": 11764,
+  "challenges": 248,
+  "states": {
+    "not_challenged": 11516,
+    "partial": 168,
+    "uncovered": 43,
+    "counter": 12,
+    "insufficient": 17,
+    "supports": 2,
+    "one_scope": 4,
+    "opposite": 2
+  },
+  "by_release": {
+    "1": {
+      "uncovered": 207,
+      "partial": 15,
+      "counter": 6,
+      "insufficient": 17,
+      "supports": 2,
+      "one_scope": 1
+    },
+    "2": {
+      "insufficient": 134,
+      "supports": 42,
+      "uncovered": 44,
+      "partial": 11,
+      "counter": 11,
+      "one_scope": 4,
+      "opposite": 2
+    }
+  },
+  "old_disputes": {
+    "previous": 38,
+    "kept": 38,
+    "prior": 20,
+    "k3_states": {
+      "uncovered": 2,
+      "partial": 16
+    }
+  },
+  "counter": {
+    "total": 12,
+    "already_out": 11,
+    "new": [
+      "i10-n36051"
+    ]
+  },
+  "sensitivity": {
+    "working": 11734,
+    "strict": 2753,
+    "whole_working": 6241,
+    "whole_strict": 1081
+  },
+  "trees": {
+    "working": {
+      "terminals": 20475,
+      "root": "tbc61e59a6bc5ca733d081e",
+      "nonroot": 11734,
+      "removed": [
+        "i10-n36051"
+      ],
+      "parent_changes": 4,
+      "root_degree": 2,
+      "max_degree": 281,
+      "identical": false
+    },
+    "strict": {
+      "terminals": 20475,
+      "root": "tbc61e59a6bc5ca733d081e",
+      "nonroot": 2753,
+      "removed": [],
+      "parent_changes": 0,
+      "root_degree": 1233,
+      "max_degree": 1233,
+      "identical": true
+    },
+    "whole_working": {
+      "terminals": 22005,
+      "root": "tbg84197d88b8bbadc31288",
+      "nonroot": 6241,
+      "removed": [],
+      "parent_changes": 0,
+      "root_degree": 4039,
+      "max_degree": 4039,
+      "identical": true
+    },
+    "whole_strict": {
+      "terminals": 22005,
+      "root": "tbg84197d88b8bbadc31288",
+      "nonroot": 1081,
+      "removed": [],
+      "parent_changes": 0,
+      "root_degree": 9733,
+      "max_degree": 9733,
+      "identical": true
+    }
+  }
+}
