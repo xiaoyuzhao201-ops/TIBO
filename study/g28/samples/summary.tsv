@@ -1,0 +1,5 @@
+node	anchors	link_k	link_z	expanded	shared_run	same_runs	working	strict	restored	main_tests	g25
+i10-n28663	14827,14828,14829,14830,14831	tbm029740	tbm001363	tbuda9b2a9edb01d9841989	1	0	none	one	one	0	not_tested
+i10-n31549	16604,16605	tbm031516	tbm001405	tbu103044ff05a62257510e	1	0	none	absent	one	0	not_tested
+i10-n35504	17657,17658	tbm032568	tbm001524	tbu648f47b2aeed6a64ec7d	1	0	none	absent	one	1	open
+i10-n40515	4537,4538	tbm019450	tbm005925	tbuf9f1ff55282f2c0151b5	0	0	none	none		3	supports

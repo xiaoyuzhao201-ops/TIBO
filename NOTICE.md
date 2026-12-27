@@ -10,7 +10,7 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 |---|---|---|
 | Board of Trustees of the Royal Botanic Gardens, Kew · Plant and Fungal Trees of Life · [Baker et al. 2022, Systematic Biology 71, 301–319](https://doi.org/10.1093/sysbio/syab035) | [Kew Tree of Life Explorer 4.0](https://sftp.kew.org/pub/paftol/releases/4.0/kew_tree_of_life_release_notes_4.0.txt) · [数据目录](https://sftp.kew.org/pub/paftol/releases/4.0/tree/gene/) | 取样、数字化位点拓扑和再估计。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Zuntini, Carruthers et al. 2024 | [Nature](https://doi.org/10.1038/s41586-024-07324-0) · [作者数据](https://doi.org/10.5281/zenodo.10778207) | 对照发表树、位点拓扑和材料。归档数据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Chen et al. 2022 | [Molecular Biology and Evolution](https://doi.org/10.1093/molbev/msac079) · [Figshare v9](https://doi.org/10.6084/m9.figshare.16967767.v9) | 泽泻目比较及时间树。归档数据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原论文单独适用其许可 |
+| Chen et al. 2022 | [Molecular Biology and Evolution](https://doi.org/10.1093/molbev/msac079) · [Figshare v9](https://doi.org/10.6084/m9.figshare.16967767.v9) | 泽泻目比较及时间树。Figshare 归档数据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。论文图 1、2 的发表核树和图示定位、补充表 S1 的引用另据[原论文](https://academic.oup.com/mbe/article-pdf/39/5/msac079/43900133/msac079.pdf#page=1)，论文标示 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。TIBO 转记分支和标识，未附 S1 原表 |
 | One Thousand Plant Transcriptomes Initiative 2019 | [Nature](https://doi.org/10.1038/s41586-019-1693-2) · [CyVerse](https://doi.org/10.25739/8m7t-4e85) | 位点拓扑、材料和复制假说。CyVerse 数据 [ODC PDDL](https://opendatacommons.org/licenses/pddl/1-0/)，论文另计 |
 | Govaerts R. (ed.), Royal Botanic Gardens, Kew · WCVP v16 | [World Checklist of Vascular Plants](https://doi.org/10.34885/egs6-cp24) | 学名、异名及名称核查。2026-06-04 版本，选取并重排名称，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | Angiosperm Phylogeny Group | [APG V](https://doi.org/10.1111/jse.70096) | 参考科目名与检索范围，建树后比较 |
@@ -29,6 +29,10 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 ## 图版和早期网页
 
 [大叶藻图版 491](https://commons.wikimedia.org/wiki/File:Zostera_marina_nf_clean.jpg)出自 C. A. M. Lindman 的 *Bilder ur Nordens Flora*，数字编辑 Kilom691。Wikimedia Commons 标注为公有领域。`web/assets/lindman-491.jpg` 和 `site/assets/lindman-491.jpg` 为缩小的展示副本。图版不用于判断演化性状。`web/` 是早期 TEL 网页原型。
+
+## 跨登记取样凭证
+
+[G28 材料核对](study/g28/samples/README.md)另用 Zuntini 等在 GBIF 的[材料引用](https://doi.org/10.15468/4njn8b)及 Royal Botanic Gardens, Kew 的[标本记录](https://doi.org/10.15468/ly60bx)。两数据集均按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 摘取编号、名称、年份与配对事实，并和 [ENA](https://www.ebi.ac.uk/about/terms-of-use/) 登记对照。来源定位与转换见[逐条表](study/g28/samples/sources.tsv)。未附图像及原始库。
 
 ## 外部研究软件
 

@@ -1,0 +1,8 @@
+level	condition	removed	target	node	status	ways	low	high	shown
+working	2	previous_joint	tbc4586f8e34cccce683b83	i10-n35504	one	1	tbgc2ecea9beb2596c56e20	tbgc2ecea9beb2596c56e20	0
+working	2	previous_joint	tbc76617ddc0918fe9213bf	i10-n31549	one	1	tbg57600537bb28dbbd026c	tbg57600537bb28dbbd026c	1
+working	2	previous_joint	tbcf568d90d379b36242839	i10-n28663	one	1	tbga262dbefca5529b041c9	tbga262dbefca5529b041c9	1
+working	1	previous_joint	tbc4586f8e34cccce683b83	i10-n35504	one	1	tbgc2ecea9beb2596c56e20	tbgc2ecea9beb2596c56e20	0
+working	1	previous_joint	tbc76617ddc0918fe9213bf	i10-n31549	one	1	tbg57600537bb28dbbd026c	tbg57600537bb28dbbd026c	1
+working	1	previous_joint	tbcf568d90d379b36242839	i10-n28663	one	1	tbga262dbefca5529b041c9	tbga262dbefca5529b041c9	1
+strict	1	previous_joint	tbcf568d90d379b36242839	i10-n28663	one	1	tbga262dbefca5529b041c9	tbga262dbefca5529b041c9	1

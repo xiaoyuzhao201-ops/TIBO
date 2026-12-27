@@ -1,0 +1,5 @@
+level	condition	targets	feasible	distinct_extrema	shown_sets	upper_conflicting_pairs	upper_involved	distinct_width_profiles	max_free_scc
+working	2	11782	11659	17052	7947	335724	4512	47	102
+working	1	11782	11659	16848	7947	206589	4288	43	61
+strict	2	2795	2779	4465	2233	38559	1291	78	164
+strict	1	2795	2778	3728	2232	9733	768	32	60

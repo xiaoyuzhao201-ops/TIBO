@@ -1,0 +1,42 @@
+{
+  "claims.tsv.gz": {
+    "sha256": "f574b5a7f28b78d1959f0113564cfb60c7f572dddd61a3d7d941577dcba770a7",
+    "bytes": 2870131
+  },
+  "units.tsv.gz": {
+    "sha256": "4f1d9f77c14c10a759e84f666821a1340171ca0ecfe80ec624ae99dfb9b79ef3",
+    "bytes": 1096261
+  },
+  "sets.tsv.gz": {
+    "sha256": "c6eee2a61e3867392bc9866efe275a41e89a38cb6c1d18269f30a465b8b5807c",
+    "bytes": 1243681
+  },
+  "comparisons.tsv.gz": {
+    "sha256": "b00edd5289361f791f0f91c0c8c1037b6c047cacfb4d49035255e8efec327e32",
+    "bytes": 622002
+  },
+  "disputed.tsv": {
+    "sha256": "5023aff9d8413e3fbde8ebd4856db412e4f4057914cb4d95f4b0c44aba42727d",
+    "bytes": 37508
+  },
+  "summary.json": {
+    "sha256": "b8846047d6db346877027cf754fad08567392b70cd64ad9934389b0e2626a25b",
+    "bytes": 1867
+  },
+  "working.tsv.gz": {
+    "sha256": "34483e704cea7af8bc1a8139e2bd4bace37287e7c3e2d5fa024019c1f05075b4",
+    "bytes": 2189317
+  },
+  "working.nwk": {
+    "sha256": "e42cf1c54223c54f108161a926968fddabe4ad6c619ef1ba3f6e13a90fee47bc",
+    "bytes": 684796
+  },
+  "strict.tsv.gz": {
+    "sha256": "98e791a8c67bcc6f28c15279f5a5f0a15f76bd15f825b6c199ca044434996af7",
+    "bytes": 1744439
+  },
+  "strict.nwk": {
+    "sha256": "b92bf166169eca319ae31758fdaca7a85ab12e55db16f608c70c5da6512fc59b",
+    "bytes": 555471
+  }
+}

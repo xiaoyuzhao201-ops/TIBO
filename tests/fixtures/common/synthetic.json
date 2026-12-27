@@ -1,0 +1,636 @@
+{
+  "all_pairs": [
+    {
+      "anchors": 3,
+      "families": 171,
+      "impossible": 48,
+      "jointly_possible": 123,
+      "maxima_clash": 0,
+      "raw": 4,
+      "strict": false,
+      "targets": 171,
+      "targets_list": [
+        "ab"
+      ],
+      "trees": 18,
+      "unique": 113,
+      "variable": 10
+    },
+    {
+      "anchors": 3,
+      "families": 171,
+      "impossible": 48,
+      "jointly_possible": 123,
+      "maxima_clash": 0,
+      "raw": 4,
+      "strict": true,
+      "targets": 171,
+      "targets_list": [
+        "ab"
+      ],
+      "trees": 18,
+      "unique": 113,
+      "variable": 10
+    },
+    {
+      "anchors": 3,
+      "families": 21321,
+      "impossible": 10688,
+      "jointly_possible": 10633,
+      "maxima_clash": 0,
+      "raw": 5,
+      "strict": false,
+      "targets": 21321,
+      "targets_list": [
+        "ab"
+      ],
+      "trees": 206,
+      "unique": 9547,
+      "variable": 1086
+    },
+    {
+      "anchors": 3,
+      "families": 21321,
+      "impossible": 10688,
+      "jointly_possible": 10633,
+      "maxima_clash": 0,
+      "raw": 5,
+      "strict": true,
+      "targets": 21321,
+      "targets_list": [
+        "ab"
+      ],
+      "trees": 206,
+      "unique": 9547,
+      "variable": 1086
+    },
+    {
+      "anchors": 4,
+      "families": 5050,
+      "impossible": 1664,
+      "jointly_possible": 3386,
+      "maxima_clash": 0,
+      "raw": 5,
+      "strict": false,
+      "targets": 5050,
+      "targets_list": [
+        "ab"
+      ],
+      "trees": 100,
+      "unique": 3250,
+      "variable": 136
+    },
+    {
+      "anchors": 4,
+      "families": 253,
+      "impossible": 80,
+      "jointly_possible": 173,
+      "maxima_clash": 0,
+      "raw": 5,
+      "strict": true,
+      "targets": 253,
+      "targets_list": [
+        "ab"
+      ],
+      "trees": 22,
+      "unique": 163,
+      "variable": 10
+    },
+    {
+      "anchors": 4,
+      "families": 1176,
+      "impossible": 768,
+      "jointly_possible": 664,
+      "maxima_clash": 10,
+      "raw": 5,
+      "strict": false,
+      "targets": 2352,
+      "targets_list": [
+        "ab",
+        "cd"
+      ],
+      "trees": 48,
+      "unique": 1512,
+      "variable": 72
+    },
+    {
+      "anchors": 4,
+      "families": 1176,
+      "impossible": 768,
+      "jointly_possible": 664,
+      "maxima_clash": 10,
+      "raw": 5,
+      "strict": true,
+      "targets": 2352,
+      "targets_list": [
+        "ab",
+        "cd"
+      ],
+      "trees": 48,
+      "unique": 1512,
+      "variable": 72
+    },
+    {
+      "anchors": 4,
+      "families": 1176,
+      "impossible": 720,
+      "jointly_possible": 648,
+      "maxima_clash": 0,
+      "raw": 5,
+      "strict": false,
+      "targets": 2352,
+      "targets_list": [
+        "ab",
+        "abc"
+      ],
+      "trees": 48,
+      "unique": 1560,
+      "variable": 72
+    },
+    {
+      "anchors": 4,
+      "families": 1176,
+      "impossible": 720,
+      "jointly_possible": 648,
+      "maxima_clash": 0,
+      "raw": 5,
+      "strict": true,
+      "targets": 2352,
+      "targets_list": [
+        "ab",
+        "abc"
+      ],
+      "trees": 48,
+      "unique": 1560,
+      "variable": 72
+    }
+  ],
+  "examples": [
+    {
+      "anchors": "abc",
+      "joint_count": 0,
+      "label": "opposite_forces",
+      "records": "abcd",
+      "targets": {
+        "ab": {
+          "certificate": [
+            "T1 edge ad includes d",
+            "T2 edge cd excludes d"
+          ],
+          "count": 0,
+          "drop_one_counts": [
+            1,
+            1
+          ],
+          "witnesses": []
+        }
+      },
+      "trees": [
+        {
+          "edges": [
+            "ad"
+          ],
+          "units": []
+        },
+        {
+          "edges": [
+            "cd"
+          ],
+          "units": []
+        }
+      ]
+    },
+    {
+      "anchors": "abc",
+      "joint_count": 0,
+      "label": "pairwise_only",
+      "records": "abcde",
+      "targets": {
+        "ab": {
+          "certificate": [
+            "anchor includes a",
+            "T1 unit ad: a -> d",
+            "T2 edge abe: d -> e",
+            "T3 unit ce: e -> c",
+            "anchor excludes c"
+          ],
+          "count": 0,
+          "drop_one_counts": [
+            1,
+            1,
+            1
+          ],
+          "witnesses": []
+        }
+      },
+      "trees": [
+        {
+          "edges": [],
+          "units": [
+            "ad"
+          ]
+        },
+        {
+          "edges": [
+            "abe"
+          ],
+          "units": []
+        },
+        {
+          "edges": [],
+          "units": [
+            "ce"
+          ]
+        }
+      ]
+    },
+    {
+      "anchors": "abc",
+      "factorises": true,
+      "joint_count": 1,
+      "joint_max": true,
+      "joint_min": [
+        "abde"
+      ],
+      "label": "forced_unique",
+      "records": "abcde",
+      "targets": {
+        "ab": {
+          "count": 1,
+          "layers": [],
+          "max": "abde",
+          "min": "abde",
+          "witnesses": [
+            "abde"
+          ]
+        }
+      },
+      "trees": [
+        {
+          "edges": [],
+          "units": [
+            "ad"
+          ]
+        },
+        {
+          "edges": [
+            "abe"
+          ],
+          "units": []
+        }
+      ]
+    },
+    {
+      "anchors": "abc",
+      "factorises": true,
+      "joint_count": 4,
+      "joint_max": true,
+      "joint_min": [
+        "ab"
+      ],
+      "label": "crossed_equality",
+      "records": "abcdefg",
+      "targets": {
+        "ab": {
+          "count": 4,
+          "layers": [
+            [
+              "d"
+            ],
+            [
+              "ef"
+            ],
+            [
+              "g"
+            ]
+          ],
+          "max": "abdefg",
+          "min": "ab",
+          "witnesses": [
+            "ab",
+            "abd",
+            "abdef",
+            "abdefg"
+          ]
+        }
+      },
+      "trees": [
+        {
+          "edges": [
+            "abde"
+          ],
+          "units": []
+        },
+        {
+          "edges": [
+            "abdf"
+          ],
+          "units": []
+        }
+      ]
+    },
+    {
+      "anchors": "abc",
+      "factorises": true,
+      "joint_count": 6,
+      "joint_max": true,
+      "joint_min": [
+        "ab"
+      ],
+      "label": "rank_with_tie",
+      "records": "abcdefg",
+      "targets": {
+        "ab": {
+          "count": 6,
+          "layers": [
+            [
+              "d",
+              "e"
+            ],
+            [
+              "f"
+            ],
+            [
+              "g"
+            ]
+          ],
+          "max": "abdefg",
+          "min": "ab",
+          "witnesses": [
+            "ab",
+            "abd",
+            "abe",
+            "abde",
+            "abdef",
+            "abdefg"
+          ]
+        }
+      },
+      "trees": [
+        {
+          "edges": [
+            "abde"
+          ],
+          "units": []
+        },
+        {
+          "edges": [
+            "abdef"
+          ],
+          "units": []
+        }
+      ]
+    },
+    {
+      "anchors": "abc",
+      "factorises": true,
+      "joint_count": 2,
+      "joint_max": true,
+      "joint_min": [
+        "ab"
+      ],
+      "label": "extra_equality",
+      "records": "abcdef",
+      "targets": {
+        "ab": {
+          "count": 2,
+          "layers": [
+            [
+              "def"
+            ]
+          ],
+          "max": "abdef",
+          "min": "ab",
+          "witnesses": [
+            "ab",
+            "abdef"
+          ]
+        }
+      },
+      "trees": [
+        {
+          "edges": [
+            "de"
+          ],
+          "units": []
+        },
+        {
+          "edges": [],
+          "units": [
+            "ef"
+          ]
+        }
+      ]
+    },
+    {
+      "anchors": "abcd",
+      "factorises": false,
+      "joint_count": 3,
+      "joint_max": false,
+      "joint_min": [
+        "ab",
+        "cd"
+      ],
+      "label": "disjoint_maxima",
+      "records": "abcde",
+      "targets": {
+        "ab": {
+          "count": 2,
+          "layers": [
+            [
+              "e"
+            ]
+          ],
+          "max": "abe",
+          "min": "ab",
+          "witnesses": [
+            "ab",
+            "abe"
+          ]
+        },
+        "cd": {
+          "count": 2,
+          "layers": [
+            [
+              "e"
+            ]
+          ],
+          "max": "cde",
+          "min": "cd",
+          "witnesses": [
+            "cd",
+            "cde"
+          ]
+        }
+      },
+      "trees": [
+        {
+          "edges": [],
+          "units": []
+        },
+        {
+          "edges": [],
+          "units": []
+        }
+      ]
+    },
+    {
+      "anchors": "abcde",
+      "factorises": false,
+      "joint_count": 16,
+      "joint_max": false,
+      "joint_min": [
+        "ab",
+        "cd",
+        "abcd"
+      ],
+      "label": "nested_disjoint",
+      "records": "abcdefg",
+      "targets": {
+        "ab": {
+          "count": 4,
+          "layers": [
+            [
+              "f",
+              "g"
+            ]
+          ],
+          "max": "abfg",
+          "min": "ab",
+          "witnesses": [
+            "ab",
+            "abf",
+            "abg",
+            "abfg"
+          ]
+        },
+        "abcd": {
+          "count": 4,
+          "layers": [
+            [
+              "f",
+              "g"
+            ]
+          ],
+          "max": "abcdfg",
+          "min": "abcd",
+          "witnesses": [
+            "abcd",
+            "abcdf",
+            "abcdg",
+            "abcdfg"
+          ]
+        },
+        "cd": {
+          "count": 4,
+          "layers": [
+            [
+              "f",
+              "g"
+            ]
+          ],
+          "max": "cdfg",
+          "min": "cd",
+          "witnesses": [
+            "cd",
+            "cdf",
+            "cdg",
+            "cdfg"
+          ]
+        }
+      },
+      "trees": [
+        {
+          "edges": [],
+          "units": []
+        },
+        {
+          "edges": [],
+          "units": []
+        }
+      ]
+    },
+    {
+      "anchors": "abc",
+      "factorises": true,
+      "joint_count": 1,
+      "joint_max": true,
+      "joint_min": [
+        "abdef"
+      ],
+      "label": "incompatible_old_trees",
+      "records": "abcdef",
+      "targets": {
+        "ab": {
+          "count": 1,
+          "layers": [],
+          "max": "abdef",
+          "min": "abdef",
+          "witnesses": [
+            "abdef"
+          ]
+        }
+      },
+      "trees": [
+        {
+          "edges": [
+            "ade"
+          ],
+          "units": []
+        },
+        {
+          "edges": [
+            "adf"
+          ],
+          "units": []
+        }
+      ]
+    }
+  ],
+  "random": [
+    {
+      "families": 3000,
+      "impossible": 2008,
+      "jointly_possible": 992,
+      "maxima_clash": 0,
+      "raw": 4,
+      "seed": 27104,
+      "targets": 3000,
+      "unique": 989,
+      "variable": 3
+    },
+    {
+      "families": 3000,
+      "impossible": 3249,
+      "jointly_possible": 555,
+      "maxima_clash": 0,
+      "raw": 5,
+      "seed": 27105,
+      "targets": 4472,
+      "unique": 1219,
+      "variable": 4
+    },
+    {
+      "families": 3000,
+      "impossible": 4621,
+      "jointly_possible": 331,
+      "maxima_clash": 0,
+      "raw": 6,
+      "seed": 27106,
+      "targets": 6028,
+      "unique": 1400,
+      "variable": 7
+    },
+    {
+      "families": 3000,
+      "impossible": 5960,
+      "jointly_possible": 204,
+      "maxima_clash": 2,
+      "raw": 7,
+      "seed": 27107,
+      "targets": 7527,
+      "unique": 1553,
+      "variable": 14
+    }
+  ]
+}

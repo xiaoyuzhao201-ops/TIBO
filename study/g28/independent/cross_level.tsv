@@ -1,0 +1,10 @@
+condition	working	strict	targets	same_ways	same_extrema
+2	many	many	1051	337	337
+2	none	none	16	16	0
+2	none	one	1	0	0
+2	one	many	635	0	0
+2	one	one	1092	1092	1092
+1	many	many	950	950	950
+1	many	one	2	0	0
+1	none	none	17	17	0
+1	one	one	1826	1826	1826

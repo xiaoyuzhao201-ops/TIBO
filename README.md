@@ -6,7 +6,7 @@
 
 TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追到材料和证据的无等级分类。学名、科和目用于索引与事后检验。遇到与已发表系统树不同的分组，可以直接比较两种解释涉及的材料，并保留不确定性。
 
-[G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
+[G28 跨树成员](study/g28/README.md) · [G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.15.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
 
 ## 从一份材料开始
 
@@ -25,13 +25,18 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 
 [另行复核](study/audits/README.md)表明，这 31 组均与 Zuntini 等的核树有分歧。29 组在 Kew 4.0 原树已有相同成员，包括通过交替分半及 G11 位点复核的全部 16 组。各研究间可能复用材料。直接比较中还有 141 项与既往检验完全相同。
 
+[G28](study/g28/README.md)要求在 18 棵历史条件树上都能放入**完全相同的成员**。22,005 个登记单位中，[工作树](study/g28/results/working.nwk)显示 6,266 个成员唯一的分支，[严格树](study/g28/results/strict.nwk)显示 1,093 个。工作层另有 5,393 个多解、123 个无解。严格层 31 组发表树异议中有 8 组完整成员唯一，22 组多解，1 组无解。[最后一组的取样](study/g28/samples/README.md)保留了同一条码的两种鉴定记录。
+
 [G27](study/g27/README.md)核对一对蜡梅属取样后，严格层由 2,794 组增加到 [2,795 组](study/g27/g25/results/strict.nwk)，工作层不变。唯一新增的 `i10-n40169` 有 6 份 Kew 取样，其中两份在外部资料中可以一一配对。原始登记和之前各版结果都保留。
 
 [G26](study/g26/README.md)检查每个锚点分组在 18 棵全材料树中能有哪些表达。以 22,006 个单位的联合树为条件，[工作层](study/g26/results/expanded_joint.working.nwk)保留 7,574 个旧组，增加 82 个成员唯一的新组。另有 4,228 个未显示的锚点分组存在多解，可以按编号查询范围。[严格层](study/g26/results/expanded_joint.strict.nwk)保留 2,155 个旧组，增加 8 组。全材料位置依赖旧条件。
 
-在项目根目录核验 G23 至 G27 的树和对照结果，或逐条查看实测分支。以下命令仅需 Python 标准库。
+在项目根目录核验 G23 至 G28 的树和对照结果，或逐条查看实测分支。以下命令仅需 Python 标准库。
 
 ```sh
+python3 -m tibo.shared i10-n40515 --layer strict
+python3 -m tibo.shared --joint study/g28/conflicting.tsv
+python3 -m tibo.shared --verify
 python3 -m tibo.revision i10-n40169
 python3 -m tibo.revision --verify
 python3 -m tibo.bridge --verify
