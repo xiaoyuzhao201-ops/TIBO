@@ -50,6 +50,10 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 
 [G34](study/g34/README.md) 按上述 Kew 3.0 与 4.0 的公开数值树重算配对四叶联表和最小例，保留 CC BY 4.0 署名。[外部材料核查](study/hold34/README.md)引用 Meerow 等、Pérez-Escobar 等、Grass Phylogeny Working Group III、Baker 等、Zuntini 等及 ENA、GBIF 的登记事实。[逐项出处](study/hold34/sources.tsv)含版本定位和摘要，仅提供对应键、覆盖与核查结果。第三方工作簿、序列和标本影像不随项目发布。
 
+## 禾本科同材料比较
+
+[覆盖调查](study/grass_scope/README.md)和 [G35](study/g35/README.md)使用 Grass Phylogeny Working Group III（Arthan 等）的[作者数据仓库 v3，2024-09-18](https://doi.org/10.5281/zenodo.13778480)及其[论文，New Phytologist 245, 818–834, 2025](https://doi.org/10.1111/nph.20263)。资料依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用。TIBO 节选材料标识、原名及作者处理名，仅保留单一对应叶，改用 G10 取样号，去除枝长和内部标签，保留原多叉。Kew 两版数值树同样按原署名和 CC BY 4.0 投影。以上三方资料的[来源与处理](study/g35/README.md)和 [ENA 对照定位](study/grass_scope/sources.tsv)应随有关数据保留。作者未对本项目的比较或解释作背书。
+
 ## TEL 0.16 研究声明
 
 [公开 TEL 声明 p20261227.1](study/tel16/README.md) 汇合 G10、G11、G18 和 G20 至 G34 的研究记录。每条证据保留来源、版本、角色和关联研究。复用请附 [211 张表的目录](study/tel16/bindings.tsv)及相应研究的许可和署名。本文件开头的 MIT 条款只适用于原创软件及其软件文档。

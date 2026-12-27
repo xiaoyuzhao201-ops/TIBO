@@ -1,0 +1,116 @@
+{
+  "joint_and_native": {
+    "main": {
+      "measured": 12972,
+      "patterns": 3,
+      "quartets": 228816137,
+      "tests_by_tree": 21184
+    },
+    "matched": {
+      "measured": 5897,
+      "patterns": 36,
+      "quartets": 106741998,
+      "tests_by_tree": 20672
+    },
+    "reduced": {
+      "measured": 12589,
+      "patterns": 3,
+      "quartets": 217988421,
+      "tests_by_tree": 21184
+    },
+    "shared": {
+      "measured": 5562,
+      "patterns": 322,
+      "quartets": 100417031,
+      "tests_by_tree": 19648
+    },
+    "strict": {
+      "measured": 12347,
+      "patterns": 3,
+      "quartets": 218864032,
+      "tests_by_tree": 20160
+    },
+    "trio": {
+      "measured": 11913,
+      "patterns": 27,
+      "quartets": 210102063,
+      "tests_by_tree": 19648
+    }
+  },
+  "sensitivity": {
+    "main": {
+      "eligible_parts": {
+        "0": 62,
+        "1": 160,
+        "2": 34
+      },
+      "half_changes": [
+        [
+          "g33-aefa34974ce26953140b",
+          [
+            "xz",
+            "xz",
+            "xz"
+          ],
+          [
+            "xz",
+            "xz",
+            "mixed"
+          ]
+        ]
+      ],
+      "overall_changes": [
+        [
+          "g33-323c34eeb480917ea440",
+          "mixed",
+          "xz"
+        ]
+      ]
+    },
+    "reduced": {
+      "eligible_parts": {
+        "0": 62,
+        "1": 163,
+        "2": 31
+      },
+      "half_changes": [],
+      "overall_changes": []
+    },
+    "strict": {
+      "eligible_parts": {
+        "0": 62,
+        "1": 163,
+        "2": 31
+      },
+      "half_changes": [
+        [
+          "g33-aefa34974ce26953140b",
+          [
+            "xz",
+            "xz",
+            "xz"
+          ],
+          [
+            "xz",
+            "xz",
+            "mixed"
+          ]
+        ],
+        [
+          "g33-fac98472295ecc621a02",
+          [
+            "xz",
+            "xz",
+            "xz"
+          ],
+          [
+            "xz",
+            "mixed",
+            "xz"
+          ]
+        ]
+      ],
+      "overall_changes": []
+    }
+  }
+}

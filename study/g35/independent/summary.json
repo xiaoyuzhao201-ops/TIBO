@@ -1,0 +1,123 @@
+{
+  "trees_sha256": "5ac3d4a098b2520944a6accb4be300fd3cb120cfa81edc3d3ff990365bd0f05b",
+  "tests_sha256": "16cfefca90cb693caae27dcad087f1791cd45368fa4dab1e0886605c484dd469",
+  "counts_sha256": "42b77915d95ad729ce81093fe29b18ee080a944ca210327ef1e571def6d4effc",
+  "tests": 64,
+  "rows": 62720,
+  "panels": {
+    "main": {
+      "species": {
+        "trees": 1,
+        "rows": 64,
+        "measured": 64,
+        "tests": 64,
+        "missing": 0,
+        "cases": 26,
+        "nodes": 11,
+        "quartets": 1278194,
+        "unresolved": 0,
+        "xor_checks": 42
+      },
+      "single": {
+        "trees": 323,
+        "rows": 20672,
+        "measured": 12744,
+        "tests": 64,
+        "missing": 7928,
+        "cases": 26,
+        "nodes": 11,
+        "quartets": 225163539,
+        "unresolved": 0,
+        "xor_checks": 8025
+      },
+      "split": {
+        "trees": 8,
+        "rows": 512,
+        "measured": 228,
+        "tests": 64,
+        "missing": 284,
+        "cases": 26,
+        "nodes": 11,
+        "quartets": 3652598,
+        "unresolved": 0,
+        "xor_checks": 148
+      }
+    },
+    "strict": {
+      "species": {
+        "trees": 1,
+        "rows": 64,
+        "measured": 64,
+        "tests": 64,
+        "missing": 0,
+        "cases": 26,
+        "nodes": 11,
+        "quartets": 1278194,
+        "unresolved": 0,
+        "xor_checks": 42
+      },
+      "single": {
+        "trees": 307,
+        "rows": 19648,
+        "measured": 12122,
+        "tests": 64,
+        "missing": 7526,
+        "cases": 26,
+        "nodes": 11,
+        "quartets": 215269698,
+        "unresolved": 0,
+        "xor_checks": 7612
+      },
+      "split": {
+        "trees": 8,
+        "rows": 512,
+        "measured": 225,
+        "tests": 64,
+        "missing": 287,
+        "cases": 26,
+        "nodes": 11,
+        "quartets": 3594334,
+        "unresolved": 0,
+        "xor_checks": 146
+      }
+    },
+    "reduced": {
+      "species": {
+        "trees": 1,
+        "rows": 64,
+        "measured": 64,
+        "tests": 64,
+        "missing": 0,
+        "cases": 26,
+        "nodes": 11,
+        "quartets": 1274735,
+        "unresolved": 0,
+        "xor_checks": 42
+      },
+      "single": {
+        "trees": 323,
+        "rows": 20672,
+        "measured": 12364,
+        "tests": 64,
+        "missing": 8308,
+        "cases": 26,
+        "nodes": 11,
+        "quartets": 214454767,
+        "unresolved": 0,
+        "xor_checks": 7752
+      },
+      "split": {
+        "trees": 8,
+        "rows": 512,
+        "measured": 225,
+        "tests": 64,
+        "missing": 287,
+        "cases": 26,
+        "nodes": 11,
+        "quartets": 3533654,
+        "unresolved": 0,
+        "xor_checks": 146
+      }
+    }
+  }
+}

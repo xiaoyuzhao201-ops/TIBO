@@ -1,0 +1,18 @@
+{
+  "source.json": {
+    "sha256": "22cfa2ac4418be87e9a721d37e2a778e7932b4be253f87f63e350123598cdb19",
+    "bytes": 824
+  },
+  "trees.tsv.gz": {
+    "sha256": "5ac3d4a098b2520944a6accb4be300fd3cb120cfa81edc3d3ff990365bd0f05b",
+    "bytes": 2502265
+  },
+  "inventory.tsv.gz": {
+    "sha256": "22880678fb12e884e6f0fcfff736cc254c59dd247c6a1b26a2c79eeabcb325b7",
+    "bytes": 327331
+  },
+  "materials.tsv.gz": {
+    "sha256": "e8dd9b81ceb8ebf45109321a76d9609034d6f1d42fe64a55b40583316e4a2ca9",
+    "bytes": 56127
+  }
+}

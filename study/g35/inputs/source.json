@@ -1,0 +1,15 @@
+{
+  "version": "g20261227.35",
+  "archive": "10.5281/zenodo.13778480",
+  "authors": "Grass Phylogeny Working Group III",
+  "license": "CC BY 4.0",
+  "transformation": "Unique matched tips, original forks, lengths and labels removed.",
+  "source": {
+    "gpwgIII_samples_metadata_taxonomy.tsv": "3f7d8a11396ac15af5ffd18de4af7c541f5794987f391859b63a7329fdc6b070",
+    "astralpro_trees.zip": "e8544739490cb6e16d99b287b1b639ad4322246b12c4af2aaf48cbf83ce5b1ce",
+    "gene_trees_dataset1_main_final.zip": "981a752bb6802713fc8bf266ca9f778f86723c74dc8c67c7029651ece1bde12e",
+    "gene_trees_dataset2_strict_trimming_final.zip": "193e3851cf0f84461f5b82a0a366201c7ec48cbd5a5b1b54a276c6f500c3ba3a",
+    "gene_trees_dataset3_no_shotgun_final.zip": "8683b368d449d0adab0731a8f83c12e39f15b61b6d7148b0ae1246eab6491a9a"
+  },
+  "rows": 980
+}

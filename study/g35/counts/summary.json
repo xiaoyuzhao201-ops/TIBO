@@ -1,0 +1,52 @@
+{
+  "main": {
+    "tests": 21248,
+    "measured": 13036,
+    "quartets": 230094331
+  },
+  "strict": {
+    "tests": 20224,
+    "measured": 12411,
+    "quartets": 220142226
+  },
+  "reduced": {
+    "tests": 21248,
+    "measured": 12653,
+    "quartets": 219263156
+  },
+  "matched": {
+    "sides": [
+      "main",
+      "k4",
+      "k3"
+    ],
+    "genes": 323,
+    "tests": 20672,
+    "measured": 5897,
+    "quartets": 106741998
+  },
+  "trio": {
+    "sides": [
+      "main",
+      "strict",
+      "reduced"
+    ],
+    "genes": 307,
+    "tests": 19648,
+    "measured": 11913,
+    "quartets": 210102063
+  },
+  "shared": {
+    "sides": [
+      "main",
+      "strict",
+      "reduced",
+      "k4",
+      "k3"
+    ],
+    "genes": 307,
+    "tests": 19648,
+    "measured": 5562,
+    "quartets": 100417031
+  }
+}

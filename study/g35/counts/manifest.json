@@ -1,0 +1,14 @@
+{
+  "native.tsv.gz": {
+    "sha256": "42b77915d95ad729ce81093fe29b18ee080a944ca210327ef1e571def6d4effc",
+    "bytes": 3486294
+  },
+  "paired.tsv.gz": {
+    "sha256": "cceae622a9a8fe010d67db5654128eaeafcd4652e98d0ffb2e5de43007bbb625",
+    "bytes": 3596566
+  },
+  "summary.json": {
+    "sha256": "923301857aeaa89aadfd37718963df3b4449fdc0d55f29bce37e9bf041599817",
+    "bytes": 800
+  }
+}

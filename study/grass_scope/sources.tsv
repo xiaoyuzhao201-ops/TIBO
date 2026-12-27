@@ -1,0 +1,16 @@
+file	sha256	url
+ERR7620965.tsv	5939e317e5099e7ceee2ad796f9a3b60b146833312b0d0ee7b3d3188950007a4	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=ERR7620965&result=read_run&fields=run_accession,sample_accession,secondary_sample_accession,study_accession,scientific_name&format=tsv
+ERR7620972.tsv	20521127b3bec5f7abc5851669528a63a1aa02e690e1813530d25837b1130b35	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=ERR7620972&result=read_run&fields=run_accession,sample_accession,secondary_sample_accession,study_accession,scientific_name&format=tsv
+ERR7620975.tsv	3f2dd3535091c6b9e17ef932f9a8fd11bb3c6a6958045f9041eb14fa77f1fdf4	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=ERR7620975&result=read_run&fields=run_accession,sample_accession,secondary_sample_accession,study_accession,scientific_name&format=tsv
+SRR16103887.tsv	c8f712e293f8128f10053cc21f3427132c6ea924abe93a057943c90259d06df2	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRR16103887&result=read_run&fields=run_accession,sample_accession,secondary_sample_accession,study_accession,scientific_name&format=tsv
+astralpro_trees.zip	e8544739490cb6e16d99b287b1b639ad4322246b12c4af2aaf48cbf83ce5b1ce	https://zenodo.org/api/records/13778480/files/astralpro_trees.zip/content
+gene_trees_dataset1_main_final.zip	981a752bb6802713fc8bf266ca9f778f86723c74dc8c67c7029651ece1bde12e	https://zenodo.org/api/records/13778480/files/gene_trees_dataset1_main_final.zip/content
+gene_trees_dataset2_strict_trimming_final.zip	193e3851cf0f84461f5b82a0a366201c7ec48cbd5a5b1b54a276c6f500c3ba3a	https://zenodo.org/api/records/13778480/files/gene_trees_dataset2_strict_trimming_final.zip/content
+gene_trees_dataset3_no_shotgun_final.zip	8683b368d449d0adab0731a8f83c12e39f15b61b6d7148b0ae1246eab6491a9a	https://zenodo.org/api/records/13778480/files/gene_trees_dataset3_no_shotgun_final.zip/content
+gpwgIII_samples_metadata_taxonomy.tsv	3f7d8a11396ac15af5ffd18de4af7c541f5794987f391859b63a7329fdc6b070	https://zenodo.org/api/records/13778480/files/gpwgIII_samples_metadata_taxonomy.tsv/content
+k3.0-sequence_manifest.txt	7078b66b742cd8ed732fe46fe81927e484896ea76ae1030d4b85ef919d98e1af	https://sftp.kew.org/pub/paftol/releases/3.0/sequence_manifest.txt
+k4.0-sequence_manifest.txt	972b0fa4c4bd1ee3206167565ec697a3e765971a53014bd4208e2b249eaa7eb5	https://sftp.kew.org/pub/paftol/releases/4.0/sequence_manifest.txt
+SAMEA11054283.xml	96208fabb0bee5f8622dc4d253e12933c181d501855e2e5fe611a76bd25b76b9	https://www.ebi.ac.uk/ena/browser/api/xml/SAMEA11054283
+SAMEA11054290.xml	74b2ce6420700c1d72689e31ab4be42ca5987e454cc84a9a6ba272542f085607	https://www.ebi.ac.uk/ena/browser/api/xml/SAMEA11054290
+SAMEA11054293.xml	3cbe697e4ef66cc0563959962f2e80df3898b8489de12c290abc5db8ab19b092	https://www.ebi.ac.uk/ena/browser/api/xml/SAMEA11054293
+SAMN21886008.xml	929956aba73e1e03884578394b099c877baa6a989e1799be485b06796950ea3e	https://www.ebi.ac.uk/ena/browser/api/xml/SAMN21886008

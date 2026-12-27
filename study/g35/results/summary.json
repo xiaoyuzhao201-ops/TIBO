@@ -1,0 +1,180 @@
+{
+  "version": "g20261227.35",
+  "base": "g20261227.33",
+  "cases": 1064,
+  "topics": 64,
+  "classes": 45,
+  "primary": 60,
+  "primary_classes": 44,
+  "contexts": {
+    "base": 26,
+    "a": 20,
+    "b": 19,
+    "common": 11
+  },
+  "nodes": {
+    "not_challenged": 11516,
+    "uncovered": 237,
+    "partial": 7,
+    "insufficient": 2,
+    "supports": 1,
+    "counter": 1
+  },
+  "occupied": 11,
+  "context_decisions": {
+    "uncovered": 1038,
+    "insufficient": 6,
+    "partial": 10,
+    "supports": 8,
+    "counter": 2
+  },
+  "additional_contractions": [],
+  "shared_counters": [
+    "i10-n07643"
+  ],
+  "profiles": {
+    "native.main": {
+      "mixed": 12,
+      "xz": 48,
+      "xy": 4
+    },
+    "native.strict": {
+      "xz": 52,
+      "mixed": 8,
+      "xy": 4
+    },
+    "native.reduced": {
+      "mixed": 11,
+      "xz": 49,
+      "xy": 4
+    },
+    "grouped.main": {
+      "mixed": 11,
+      "xz": 49,
+      "xy": 4
+    },
+    "grouped.strict": {
+      "xz": 52,
+      "mixed": 8,
+      "xy": 4
+    },
+    "grouped.reduced": {
+      "mixed": 11,
+      "xz": 49,
+      "xy": 4
+    },
+    "matched.main": {
+      "mixed": 10,
+      "xz": 50,
+      "xy": 4
+    },
+    "matched.k4": {
+      "xz": 52,
+      "mixed": 7,
+      "xy": 5
+    },
+    "matched.k3": {
+      "mixed": 35,
+      "xz": 26,
+      "xy": 3
+    },
+    "trio.main": {
+      "mixed": 11,
+      "xz": 49,
+      "xy": 4
+    },
+    "trio.strict": {
+      "xz": 52,
+      "mixed": 8,
+      "xy": 4
+    },
+    "trio.reduced": {
+      "mixed": 10,
+      "xz": 50,
+      "xy": 4
+    },
+    "shared.main": {
+      "mixed": 11,
+      "xz": 49,
+      "xy": 4
+    },
+    "shared.strict": {
+      "mixed": 10,
+      "xz": 50,
+      "xy": 4
+    },
+    "shared.reduced": {
+      "mixed": 8,
+      "xz": 52,
+      "xy": 4
+    },
+    "shared.k4": {
+      "xz": 52,
+      "mixed": 7,
+      "xy": 5
+    },
+    "shared.k3": {
+      "mixed": 35,
+      "xz": 26,
+      "xy": 3
+    }
+  },
+  "views": {
+    "working": {
+      "groups": 11735,
+      "terminals": 20475,
+      "files": {
+        "study/g33/results/working.tsv.gz": {
+          "sha256": "d01213fa9eab90df330f1bf0e4070731080ad4f62bb73e5d3ee45464cb0daa3e",
+          "bytes": 1830286
+        },
+        "study/g33/results/working.nwk": {
+          "sha256": "66731f8b361b500b2542087172eda82fc2a7b2e03f3fbfd19a6bccb19e264342",
+          "bytes": 498151
+        }
+      }
+    },
+    "strict": {
+      "groups": 2753,
+      "terminals": 20475,
+      "files": {
+        "study/g33/results/strict.tsv.gz": {
+          "sha256": "ee3ee198ff702eabdfb30995da12db980f0c169fc5596f8632af9320f691d677",
+          "bytes": 1291366
+        },
+        "study/g33/results/strict.nwk": {
+          "sha256": "474ba22b24ef4c852d6625e2c93ddf74a1ffc893159b8560375135e9ddd87129",
+          "bytes": 273601
+        }
+      }
+    },
+    "whole_working": {
+      "groups": 6241,
+      "terminals": 22005,
+      "files": {
+        "study/g33/results/whole_working.tsv.gz": {
+          "sha256": "238ae315d6aba291bd03339578ab78f69e09cc251940919be36cdf7766f759db",
+          "bytes": 2187167
+        },
+        "study/g33/results/whole_working.nwk": {
+          "sha256": "6f96ab5640e50021d3bd90785938a3d184737edc2fbf898a09b2845d1afbae71",
+          "bytes": 684171
+        }
+      }
+    },
+    "whole_strict": {
+      "groups": 1081,
+      "terminals": 22005,
+      "files": {
+        "study/g33/results/whole_strict.tsv.gz": {
+          "sha256": "822b05e4b6eb8aee328ce92233b3b3cb27d5848bb7d34cfd3cd5782ed9847d6b",
+          "bytes": 1743407
+        },
+        "study/g33/results/whole_strict.nwk": {
+          "sha256": "b2114cb2b4a2e4c37420f6332e056111bd7800369b882b1001df4ce216373437",
+          "bytes": 555171
+        }
+      }
+    }
+  }
+}

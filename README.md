@@ -6,7 +6,7 @@
 
 TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追到材料和证据的无等级分类。学名、科和目用于索引与事后检验。遇到与已发表系统树不同的分组，可以直接比较两种解释涉及的材料，并保留不确定性。
 
-[TEL 0.16 公开实证资料](study/tel16/README.md) · [G34 同四叶改向](study/g34/README.md) · [G33 跨版分类](study/g33/README.md) · [G32 换样检验](study/g32/README.md) · [G31 观测范围](study/g31/README.md) · [G30 无患子科](study/g30/README.md) · [G29 海生转变](study/g29/README.md) · [G28 跨树成员](study/g28/README.md) · [G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.16.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
+[G35 禾本科复查](study/g35/README.md) · [TEL 0.16 公开实证资料](study/tel16/README.md) · [G34 同四叶改向](study/g34/README.md) · [G33 跨版分类](study/g33/README.md) · [G32 换样检验](study/g32/README.md) · [G31 观测范围](study/g31/README.md) · [G30 无患子科](study/g30/README.md) · [G29 海生转变](study/g29/README.md) · [G28 跨树成员](study/g28/README.md) · [G27 取样修订](study/g27/README.md) · [G26 全材料分类](study/g26/README.md) · [跨研究取样](study/registry/README.md) · [G25 近邻检验](study/g25/README.md) · [G24 直接检验 Kew 原树](study/g24/README.md) · [数字树与来源](study/topologies/README.md) · [材料溯源](study/material/README.md) · [G11 留出检验与跨版核对](study/g11/README.md) · [G23 研究结果与复算](study/g23/README.md) · [比较方案](docs/research/146-challenge-protocol.md) · [TEL 0.16.0](docs/tel/README.md) · [类型索引](docs/tel/type-index.md) · [理论模型](docs/theory/model.md) · [设计调研](docs/research/00-standards.md) · [许可及来源](NOTICE.md)
 
 ## 从一份材料开始
 
@@ -17,6 +17,8 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 - [海生转变](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=e01)和[暂未核准坐标的变化](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=willow.change)展示 TEL 如何区分事件、证据与缺口。
 
 ## 按遗传证据检查竞争分支
+
+[G35](study/g35/README.md) 把禾本科另一套研究接到相同材料上。11 个有覆盖的候选中，全部主问题都支持 `i10-n06054`，但这个判断依赖取样 3347。`i10-n07643` 再次出现反向，沿用上版收缩。查询 `python3 -m tibo.grass g33-ccd787eba5bf46743321 --remove 4039` 可以看到一份近外材料如何改变判断。[11 个候选](study/g35/results/covered.tsv) · [有序比较](study/g35/results/questions.tsv.gz)
 
 [G34](study/g34/README.md) 逐位点核对相同的四份材料。25 个两版稳健方向不一致的问题中，仅 1 个有过半组合从一边的优势方向直接转到另一边的优势方向。另有部分组合变为未解。[逐问题表](study/g34/results/queries.tsv) · [可定位首例](study/g34/inputs/witnesses.tsv) · [外部材料核查](study/hold34/README.md)
 

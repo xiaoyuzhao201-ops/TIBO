@@ -1,0 +1,14 @@
+{
+  "votes.tsv.gz": {
+    "sha256": "9eefe7c73a789234159d980a8dd361d6234c9c754be210538c1825a04c3cd2d6",
+    "bytes": 10151614
+  },
+  "vectors.tsv.gz": {
+    "sha256": "fc71916f86934f4035135967465a981c79f6410c4a8cbc1c9ea746ca9a9447ea",
+    "bytes": 6438
+  },
+  "reference.json": {
+    "sha256": "964af1b2c3013632557404e3e43285ff122ecf0df4d6503901181682ec107022",
+    "bytes": 329
+  }
+}

@@ -1,0 +1,12 @@
+node	id	strict_before	working_before	prior	disputed	opponents	covered_opponents	complete_opponents	slots	observed_slots	total	measured	distinct	xz	xy	yz	mixed	single	missing	state	working	strict	whole_working	whole_strict
+i10-n05748	tbc13c338b70725c9ed5f6c	0	1	insufficient	0	2	2	1	6	4	4	3	3	1	0	0	2	0	1	partial	1	0	0	0
+i10-n05958	tbc38195938f45bc1514072	0	1	insufficient	1	1	1	1	3	3	2	2	2	0	0	0	2	0	0	insufficient	1	0	0	0
+i10-n06054	tbcbd729209b072a97f05b0	0	1	insufficient	1	3	3	3	9	9	7	7	7	7	0	0	0	0	0	supports	1	0	0	0
+i10-n06367	tbc9ed9445c874f5543815d	0	1	insufficient	0	5	3	3	15	9	15	9	8	9	0	0	0	0	6	partial	1	0	0	0
+i10-n06371	tbc27bbb2395e0ed19d08bb	0	1	insufficient	1	7	3	1	21	7	21	7	6	7	0	0	0	0	14	partial	1	0	1	0
+i10-n06381	tbccd7f25d5c82a18547321	0	1	insufficient	0	2	2	0	6	4	6	4	2	4	0	0	0	0	2	partial	1	0	1	0
+i10-n06382	tbc65c3f7ff79c8855bbc96	0	1	insufficient	0	3	2	0	9	4	9	4	2	4	0	0	0	0	5	partial	1	0	1	0
+i10-n06871	tbc168aa97c943249cded96	0	1	insufficient	1	3	3	1	9	6	7	5	4	5	0	0	0	0	2	partial	1	0	0	0
+i10-n07074	tbc8b47c2c3386f4f5fc843	0	1	insufficient	1	1	1	0	3	1	2	1	1	1	0	0	0	0	1	partial	1	0	0	0
+i10-n07351	tbc085547d15d680cd92041	0	1	insufficient	1	2	2	2	6	6	6	6	6	2	0	0	4	0	0	insufficient	1	0	0	0
+i10-n07643	tbc38bc24a7cbd4d51b1769	0	0	counter	0	4	4	4	12	12	12	12	11	4	4	0	4	0	0	counter	0	0	0	0

@@ -1,0 +1,5 @@
+zone	left	gp_line	run	analysis_id	original	accepted	project	biosample	sample_id	alias
+X	4193	216	ERR7620972	PAFTOL_8426__Bhidea_fischeri	Bhidea fischeri	Bhidea fischeri	PRJEB49299	SAMEA11054290	ERS8703997	PAFTOL_Sample_008426
+Z	4196	1307	SRR16103887	Ischaemum_ciliare_Z16052__HM	Ischaemum indicum	Polytrias indica	PRJNA756291	SAMN21886008	SRS10359807	Z16052
+Y	4130	491	ERR7620965	PAFTOL_8417__Dimeria_lehmannii	Dimeria lehmannii	Dimeria lehmannii	PRJEB49299	SAMEA11054283	ERS8703990	PAFTOL_Sample_008417
+C	4202	93	ERR7620975	PAFTOL_8429__Andropterum_stolzii	Andropterum stolzii	Andropterum stolzii	PRJEB49299	SAMEA11054293	ERS8704000	PAFTOL_Sample_008429
