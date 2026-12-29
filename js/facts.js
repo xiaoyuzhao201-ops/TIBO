@@ -2,6 +2,8 @@ import {t,tx,lang,h,$,s,count,pct,dec,textLink,iconButton,stateText,studyName,
   reviewLink,caseLink,treeLink,eventLink,link,commons,repo,unique} from "./lib.js";
 import {viewName,ancestors} from "./models.js";
 
+import {disputeText,researchLink,memberLink} from "./layers.js";
+
 const fact = (name,value) => `<div class="fact"><dt>${name}</dt><dd>${value}</dd></div>`;
 const code = x => `<code>${h(x)}</code>`;
 const note = txt => `<p class="aside-note">${txt}</p>`;
@@ -93,6 +95,7 @@ function samplePanel(app,n,naming=false) {
   const r = n.records[0], k=tree.key;
   const tags = n.taxon?.family ? [lib.taxa.get(n.taxon.family)?.latin] : [];
   const selected = r && !tree.joint;
+  const unitView=tree.layer?.wholeKey || "joint";
   const item = n.records.map(rec=> {
     const warning = rec.flag || rec.refConflict;
     const issueText = rec.flag && rec.refConflict ? t("材料及标签待核","Material & label review") :
@@ -102,6 +105,7 @@ function samplePanel(app,n,naming=false) {
       /^[ESD]R[RS]\d+$/.test(acc) ? "https://www.ebi.ac.uk/ena/browser/view/"+acc : "";
     return `<dl class="sample-data">
       ${fact(t("取样","Sample"),`<a href="${treeLink(rec.study,rec.id)}">${h(studyName(rec.study))} · ${code(rec.sample)} ${s("arrow",12)}</a>`)}
+      ${tree.layer?fact(t("原记录","Original record"),code(rec.id)):""}
       ${acc?fact(t("登记号","Accession"),url?textLink(url,acc):code(acc)):""}
       ${n.records.length>1?fact(t("原标签","Label"),h(rec.name)):""}
       ${warning?fact(t("备注","Review"),`<span class="warn">${issueText}</span>`):""}
@@ -110,7 +114,7 @@ function samplePanel(app,n,naming=false) {
   let more="";
   if (selected) {
     more=`<div class="related-links">
-      <a href="${treeLink("joint",r.unit)}">${t("查看取样单位","View sampling unit")} ${s("right",15)}</a>
+      <a href="${treeLink(unitView,r.unit)}">${t("查看取样单位","View sampling unit")} ${s("right",15)}</a>
       ${lib.names.get(r.name).length > 1 ? `<button data-act="same" data-id="${h(r.name)}">${t("同名记录","Same label")} · ${lib.names.get(r.name).length} ${s("search",15)}</button>`:""}
     </div>`;
   }
@@ -138,6 +142,13 @@ function branchPanel(app,n) {
   const {tree,lib}=app;
   const info = n.data;
   const metadata = [];
+  if (tree.layer && n.parent) {
+    if (n.target) metadata.push(fact(t("锚点目标","Anchor target"),code(n.target)));
+    const status=n.status==="one"?t("唯一","Unique"):n.status==="none"?t("无解","Infeasible"):t("多解","Multiple");
+    metadata.push(fact(t("G28 完整成员","G28 full membership"),status));
+    if (tree.layer.study===40) metadata.push(fact(t("G40 条件成员","G40 conditional membership"),t("唯一","Unique")));
+    if (n.shown!=null) metadata.push(fact(t("历史树显示","Shown historically"),n.shown?t("是","Yes"):t("否","No")));
+  }
   if (n.code) metadata.push(fact(t("原枝号","Source node"),code(n.code)));
   if (n.loci!=null) metadata.push(fact(t("四侧可测位点","Usable loci"),count(n.loci)+" / 353"));
   if (n.views!=null) metadata.push(fact(t("全材料视图","Full-panel views"),n.views+" / 16"));
@@ -147,7 +158,20 @@ function branchPanel(app,n) {
     metadata.push(fact(t("撤一仍必选","Required after deletion"),n.forced+" / 353"));
   }
   let top = "";
-  if (tree.latest && n.review) {
+  if (tree.layer) {
+    if (n.dispute) top=`<a class="challenge-link" href="${h(researchLink(tree,n.code))}">
+      ${disputeText(n.dispute)} · G${tree.layer.study} ${s("arrow",16)}</a>`;
+    if (tree.layer.study===40) {
+      top+=note(tree.layer.strict?t("严格层按全部分半要求求解。","Strict layer with all split-half constraints."):
+        t("工作层有 19 对要求冲突。此树暂缓了 22 个冲突端点。","19 conflicting pairs. The working tree defers 22 endpoints."));
+      if (n.status==="many") top+=`<a class="more" href="${link("research",{study:66,node:n.code,layer:tree.layer.level})}">${t("撤去研究或参照","Withdraw a study or reference")} ${s("arrow",14)}</a>`;
+    } else if (tree.layer.study===37 && n.parent && !n.dispute) {
+      top+=`<a class="more" href="${h(researchLink(tree,n.code))}">${t("查看跨版判读","Track across releases")} ${s("arrow",14)}</a>`;
+    }
+    const dest=memberLink(tree,n);
+    if (dest) top+=`<a class="more" href="${h(dest)}">${tree.joint?t("查看锚点组","View anchors"):t("查看全登记组","View all units")} ${s("arrow",14)}</a>`;
+    if (!n.parent && tree.key==="g27work") top+=note(t("保留的锚点组与 G25 工作层相同，取样配对和证据已更新。","Same anchor clades as G25 working, with updated pairing and evidence."));
+  } else if (tree.latest && n.review) {
     top=`<a class="challenge-link" href="${reviewLink(n.code)}">
     ${t("比较近邻与全范围","Exterior comparison")} · ${n.review.contexts} ${t("项","tests")} ${s("arrow",16)}</a>`;
   } else if (n.case || n.conflicts) {
@@ -168,6 +192,12 @@ function factsPanel(app,n) {
   const {lib,tree} = app;
   const parts=[];
   const focus = n.leaf && n.parent ? n.parent : n;
+  if (tree.layer) {
+    if (focus.code && focus.parent) parts.push(`<a class="more" href="${h(researchLink(tree,focus.code))}">G${tree.layer.study} · ${h(focus.code)} ${s("arrow",14)}</a>`);
+    if (tree.layer.study===40) parts.push(note(t("G40 在 22,005 个登记单位中只画当前条件下完整成员唯一的组。原登记仍可查。","G40 displays groups with unique membership among all 22,005 registered units under the specified constraints.")));
+    else if (tree.joint) parts.push(note(t("G27 登记含 22,005 个单位、30,770 条原记录。内枝只显示在相应 G28 层和 18 棵历史树约束下完整成员唯一的锚点组。发表树分歧指向锚点。","The G27 registry has 22,005 units and 30,770 original records. Clades require unique full membership under the corresponding G28 layer and 18 historical trees. Published conflicts refer to anchors.")));
+    else parts.push(note(t("以下指标来自 G10 原枝和 G27 登记的原四侧复核。后续筛选结果另见相应研究。","The following metrics refer to the G10 edge and original four-side review under G27 registration. See the respective study for subsequent screens.")));
+  }
   if (tree.anchor && focus.parent) {
     if (focus!==n) parts.push(`<h4>${t("最近保留的上级分支","Nearest retained parent")}</h4>
       <button class="more" data-act="locate" data-id="${focus.id}">${h(focus.code)} · ${count(focus.size)} ${t("份取样","tips")} ${s("arrow",15)}</button>`);
@@ -186,7 +216,7 @@ function factsPanel(app,n) {
     if (focus.review) parts.push(`<a class="more" href="${reviewLink(focus.code)}">G25 · ${t("第四区与分歧","Exterior comparisons")} ${s("arrow",14)}</a>`);
     if (focus.case) parts.push(`<a class="more" href="${caseLink(focus.code)}">G23 · ${t("查看直接比较","See direct challenges")} ${s("arrow",14)}</a>`);
   }
-  if (tree.joint) {
+  if (tree.joint && !tree.layer) {
     parts.push(note(t("按严格登记映射 4 项研究的材料。稳定性用两套登记各 8 种位置处理的成员交集检验。",
       "Four nuclear panels are linked by registration. Stability uses two registries and eight placements per registry.")));
   }

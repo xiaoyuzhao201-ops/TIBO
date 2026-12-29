@@ -39,7 +39,7 @@ function shell(page) {
   $("#skip").textContent=t("跳至正文","Skip to content");
   $("#footer").innerHTML=`<div class="shell foot">
     <span>TIBO <i></i> Tree of Innovations and Biological Origins</span>
-    <span>G25 · TEL 0.15　<a href="${link("about")}">${t("资料与许可","Data and licenses")}</a>　${textLink(repo+"/issues",t("反馈","Feedback"))}</span></div>`;
+    <span>G37 · TEL 0.16　<a href="${link("about")}">${t("资料与许可","Data and licenses")}</a>　${textLink(repo+"/issues",t("反馈","Feedback"))}</span></div>`;
   document.title=(names[page] || names.review)+" · TIBO";
 }
 async function showPage() {
@@ -57,7 +57,7 @@ async function showPage() {
     if (signal.aborted) return;
     if (page==="tree") {
       if (p.view && !isView(p.view)) return unavailable("tree",p.view);
-      const tree=await lib.tree(p.view || "g25work");
+      const tree=await lib.tree(p.view || (p.id || p.root || p.compare ? "g25work" : "g37work"));
       if (!signal.aborted) new Explorer(lib,tree,p,signal).setup();
     } else {
       const module = page==="review" ? await import("./review.js") :

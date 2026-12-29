@@ -1,23 +1,27 @@
 import {t, tx, unique, fold, file, keyed, addTo, count, lang, studyName} from "./lib.js";
 
+import {layerFamilies,layerFamily,layerName,layerSpec,layerAnchors,layerWhole,LayerIndex} from "./layers.js";
+
 export const firstTip = "tbm014968";
 export const firstRoot = "tbc969295fc8d3a1400f181";
 export const firstOrder = "tbc9d3184c08f1ec0cb2caf";
 export const recentViews = ["g25work","g25strict","g24work","g24strict"];
-export const mainViews = [...recentViews,"working","replicated","challenged","local","published","genetic","both","candidate"];
-export const allViews = ["joint","stable","tested"];
+export const mainViews = [...layerAnchors,...recentViews,"working","replicated","challenged","local","published","genetic","both","candidate"];
+const legacyUnits = ["joint","stable","tested"];
+export const allViews = [...layerWhole,...legacyUnits];
 export const g11Views = ["g11loci","g11original"];
 export const papers = ["ma07","ma10","pa14","ch18","pa70","h0","h1","h2"];
 export const originals = ["kew4","nuclear","chen","onekp","dates"];
 export const timeViews = ["ch18","dates","pa70"];
 export const families = {
+  ...layerFamilies,
   g25:recentViews.slice(0,2), g24:recentViews.slice(2),
   g23:["working","challenged","replicated"],
   g22:["published","genetic","both","local","candidate"],
-  g11:g11Views, joint:allViews, source:originals.slice(0,4),
+  g11:g11Views, joint:legacyUnits, source:originals.slice(0,4),
   time:timeViews, tel:["ma07","ma10","pa14","figure","li23","h0","h1","h2"]
 };
-export const familyName = id => ({
+export const familyName = id => layerFamily(id) || ({
   g25:t("G25 · 近邻检验","G25 · Nearest exterior"),
   g24:t("G24 · 对照 Kew 原树","G24 · Kew comparison"),
   g23:t("G23 · 直接比较", "G23 · Direct challenges"),
@@ -28,7 +32,7 @@ export const familyName = id => ({
   time:t("年代树", "Time trees"),
   tel:t("TEL · 文献案例", "TEL · Study trees")
 }[id]);
-export const viewName = key => ({
+export const viewName = key => layerName(key) || ({
   g25work:t("G25 · 工作树","G25 · Working tree"),
   g25strict:t("G25 · 严格复核","G25 · Strict review"),
   g24work:t("G24 · 工作树","G24 · Working tree"),
@@ -168,7 +172,11 @@ export class Library {
   async tree(view) {
     if (!isView(view)) throw new Error("Unknown tree");
     if (this.cache.has(view)) return this.cache.get(view);
-    const input = g11Views.includes(view) ? await file("g11") : allViews.includes(view) ? await file("joint") :
+    if (layerSpec(view) && !this.layers) {
+      const data=await file("layers");
+      this.layers ??= new LayerIndex(this,data);
+    }
+    const input = layerSpec(view)?.study===40 ? await file("conditional") : g11Views.includes(view) ? await file("g11") : legacyUnits.includes(view) ? await file("joint") :
       originals.includes(view) ? await file(view) : null;
     const tree = new Tree(this,view,input);
     if (this.cache.size > 1) this.cache.delete(this.cache.keys().next().value);
@@ -196,10 +204,12 @@ export class Tree {
   constructor(lib,key,input) {
     this.lib = lib;
     this.key = key;
+    this.layer = layerSpec(key);
+    this.registry = this.layer ? lib.layers : lib;
     this.anchor = mainViews.includes(key);
     this.latest = recentViews.includes(key) || key==="candidate";
     const strict = key.startsWith("g24")?"g24strict":this.latest?"g25strict":"challenged";
-    this.strongMask = 1 << lib.anchor.views.indexOf(strict);
+    this.strongMask = this.layer?.strongMask ?? (1 << lib.anchor.views.indexOf(strict));
     this.joint = allViews.includes(key);
     this.g11 = g11Views.includes(key);
     this.dated = timeViews.includes(key);
@@ -213,6 +223,8 @@ export class Tree {
     this.leaves = [];
     if (this.anchor) this.makeAnchor();
     else if (this.g11) this.makeG11(input);
+    else if (this.layer?.study===40) this.registry.makeConditional(this,input);
+    else if (this.layer?.whole) this.registry.makeWhole(this);
     else if (this.joint) this.makeJoint(input);
     else if (this.study) this.makeStudy();
     else this.makePublished(input);
@@ -231,18 +243,21 @@ export class Tree {
 
   makeAnchor() {
     const {nodes,views,gates} = this.lib.anchor;
-    const mask = 1 << views.indexOf(this.key);
+    const mask = this.layer?.mask ?? (1 << views.indexOf(this.key));
     const idx = [];
     nodes.forEach((row,i) => {
-      const [p,id,ordinal,flags,gate,loci,q1,gcf,min,pooled,forced,starts,outside] = row;
+      const [p,id,ordinal,oldFlags,gate,loci,q1,gcf,min,pooled,forced,starts,oldOutside] = row;
+      const flags=this.layer ? this.registry.flags[i] : oldFlags;
+      const outside=this.layer ? this.registry.data.outside[i+1] ?? oldOutside : oldOutside;
       const parent = idx[p];
       if (p>=0 && !ordinal && this.key !== "candidate" && !(flags & mask)) {
         idx.push(parent);
         return;
       }
       const code = gcode(i);
-      const values = ordinal ? {records:[this.lib.records.get(id)],ordinal} :
-        {flags,gate:gates[gate],loci,q1,gcf,min,pooled,forced,starts,outside,case:this.lib.cases.get(code),review:this.lib.reviews.get(code)};
+      const values = ordinal ? {records:[this.registry.records.get(id)],ordinal} :
+        {flags,gate:gates[gate],loci,q1,gcf,min,pooled,forced,starts,outside,...(this.layer ? (p<0 ? {} : this.registry.metadata(this.layer,i+1)) :
+          {case:this.lib.cases.get(code),review:this.lib.reviews.get(code)})};
       idx.push(this.insert(parent,id,{code,...values}));
     });
   }
@@ -303,7 +318,7 @@ export class Tree {
       n.leaf = n.children.length === 0;
       n.events = lib.exactEvents.get(n.id) || [];
       n.eventCount = n.events.length;
-      n.conflict = this.latest ? n.review : n.case;
+      n.conflict = this.layer ? n.dispute : this.latest ? n.review : n.case;
       n.caseCount = n.conflict ? 1 : 0;
       if (n.leaf) {
         this.leaves.push(n);

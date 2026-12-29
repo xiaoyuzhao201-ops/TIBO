@@ -2,12 +2,18 @@ import {t,tx,h,s,$,$$,count,dec,clamp,iconButton,unique,bindClicks,replaceRoute,
   toast,copyLink,treeLink,download,link} from "./lib.js";
 import {firstTip,firstRoot,viewName,scopeText,families,familyName,isView,ancestors,contains,mrca,
   contextNode} from "./models.js";
+import {researchLink} from "./layers.js";
 import {Plot,initiallyOpen,legend,chartButtons} from "./plot.js";
 import {overview} from "./radial.js";
 import {Search,searchBox} from "./search.js";
 import {panel,plateDialog} from "./facts.js";
 import {Branches} from "./branches.js";
 import {matchMembers,compareDialog,versions} from "./compare.js";
+
+function libSource(tree,id) {
+  const code=tree.lib.anchors.get(id) || id;
+  return code && tree.lib.anchors.has(tree.lib.orig.get(code)) ? code : "";
+}
 
 export class Explorer {
   constructor(lib,tree,p,signal) {
@@ -16,7 +22,7 @@ export class Explorer {
     const ancestor=tree.sameOrAncestor(p.id);
     this.collapsed=!node && ancestor ? p.id:null;
     this.invalid=p.id && !node && !ancestor;
-    const home=["g25work","g24work","working"].includes(tree.key) && !p.id && !p.root;
+    const home=["g37work","g25work","g24work","working"].includes(tree.key) && !p.id && !p.root;
     this.selected=node || ancestor || (home?tree.get(firstTip):null) || tree.get(p.root) || tree.root;
     const root=tree.get(p.root) || (home ? tree.get(firstRoot):null);
     this.root = root && !root.leaf && contains(root,this.selected) ? root : contextNode(this.selected);
@@ -58,7 +64,7 @@ export class Explorer {
       <div class="intro-row">
         <div class="head-left"><div class="head-text">
           <h1>${h(title)}</h1><div class="view-wrap">
-            <button data-act="views" class="view-trigger" aria-haspopup="true" aria-expanded="false">${s("layers",17)}
+            <button data-act="views" class="view-trigger" aria-haspopup="true" aria-expanded="false" title="${h(viewName(view))}">${s("layers",17)}
             <span>${h(viewName(view))}</span> ${s("down",15)}</button>
             <div class="dropdown view-switch" hidden>${this.viewMenu()}</div></div>
         </div><p class="scope">${tree.study ? h(scopeText(tree)) : h(scopeText(tree))
@@ -84,6 +90,11 @@ export class Explorer {
         <span>${s("info",15)} ${t("点分叉看直接子支，逐层选择可沿分支向下探索。再点分叉可折叠。","Select a fork to follow its children. Select the fork again to collapse it.")}</span>
         <button class="text-btn" data-act="help">${t("操作说明","Controls")} ${s("right",14)}</button>
       </div>
+      ${["g37work","g37strict","g40wholework","g40wholestrict"].includes(view)?`<nav class="tree-research" aria-label="${t("研究入口","Research links")}">
+        <span>${t("追问这棵树","Questions behind the tree")}</span>
+        <a href="${link("research",{study:66})}">${t("47 个成员为什么变成 46 或 47 个？","Why can 47 members become 46 or 47?")} ${s("arrow",14)}</a>
+        <a href="${link("research",{study:65})}">${t("海生习性出现过几次？","How many times did marine life evolve?")} ${s("arrow",14)}</a>
+      </nav>`:""}
       </section>`;
     this.search=new Search(this);
     this.area=$("#canvas");
@@ -95,7 +106,11 @@ export class Explorer {
     if (p.rank && tree.byRank.has(p.rank)) this.locateRank(p.rank,true);
     if (this.collapsed) this.notice(t("该候选在此视图中已折叠，当前显示最近保留的上级。","Contracted here. Showing the closest retained ancestor."),
       `<a href="${treeLink("candidate",this.collapsed)}">${t("看原候选","View candidate")}</a>`);
-    if (this.invalid) this.notice(t("此视图没有该编号，已显示全树。","ID unavailable in this view. Showing the root."));
+    const source=libSource(tree,p.id);
+    if (this.invalid && tree.layer?.whole && source) {
+      this.notice(t("此层未显示该锚点组的完整成员。已回到全树。","No full group for this anchor is shown here. Showing the root."),
+        `<a href="${h(researchLink(tree,source))}">${h(source)} · ${t("查看研究","Research")}</a>`);
+    } else if (this.invalid) this.notice(t("此视图没有该编号，已显示全树。","ID unavailable in this view. Showing the root."));
     if (this.comparing.length>1 && p.dialog==="1") this.openCompare();
     if (p.find) this.searchFor(p.find);
   }
@@ -127,13 +142,17 @@ export class Explorer {
   viewMenu() {
     return Object.entries(families).map(([group,views])=> `<div class="view-group">
       <h4>${h(familyName(group))}</h4>
-      ${views.map(id=>`<button class="${id===this.view?"active":""}" data-act="switch" data-id="${id}">${h(viewName(id))}${id===this.view?s("check",15):""}</button>`).join("")}</div>`).join("");
+      ${views.map(id=>`<button class="${id===this.view?"active":""}" data-act="switch" data-id="${id}">${h(viewName(id))}${id==="g27work"?t("（同 G25 拓扑）"," (G25 topology)"):""}${id===this.view?s("check",15):""}</button>`).join("")}</div>`).join("");
   }
   async switchView(key) {
     if (!isView(key) || key===this.view) return;
     const dest=await this.lib.tree(key);
     if (this.signal.aborted) return;
     let next=dest.get(this.selected.id);
+    if (!next && dest.anchor && this.tree.layer?.whole) {
+      const target=this.selected.target || this.selected.records.find(r=>r.study==="kew4")?.id;
+      if (target) next=dest.get(target);
+    }
     const extra={};
     if (!next && dest.anchor && this.tree.anchor) {
       location.hash = treeLink(key,this.selected.id);
@@ -141,12 +160,17 @@ export class Explorer {
     }
     if (!next && !this.tree.study && !dest.study) {
       const projected=matchMembers(this.tree,this.selected,dest);
-      if (projected.matched===this.selected.size && projected.common?.size===projected.members.length) next=projected.common;
+      if (projected.exactRecords && projected.matched===this.selected.size && projected.common?.size===projected.members.length) next=projected.common;
     }
     if (next) {
       const present=dest.get(this.root.id);
       if (present && contains(present,next)) extra.root=present.id;
-      extra.compare=this.comparing.filter(id=>dest.get(id)).join(",");
+      // A projected tbc -> tbg or record -> unit is useful for location,
+      // but it does not certify the same comparison membership.
+      extra.compare=this.comparing.filter(id=>{
+        const n=dest.get(id);
+        return n && (!(dest.layer || this.tree.layer) || n.id===id);
+      }).join(",");
     }
     if (!next && this.selected!==this.tree.root) toast(t("此视图没有对应的完整取样组，已切至全树。","No complete membership match. Opening the full tree."));
     location.hash=treeLink(key,next?.id || dest.root.id,extra);
@@ -310,7 +334,7 @@ listen() {
   locateRank(name,initial=false) {
     const tips=this.tree.byRank.get(name);
     if (!tips) {
-      if (!initial) location.hash=treeLink("joint",null,{rank:name});
+      if (!initial) location.hash=treeLink(this.tree.layer?.wholeKey || "joint",null,{rank:name});
       return;
     }
     const ancestor=mrca(tips);

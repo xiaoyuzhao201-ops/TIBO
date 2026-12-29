@@ -37,6 +37,8 @@ export function legend(tree) {
       dot("cross",t("发表树分歧","Conflict")) :
     tree.dated ? dot("deep",t("分化节点","Divergence")) +
       dot("cut",t("穿越切面","At cut")) :
+    tree.layer?.whole ? dot("deep",t("严格层保留","Also strict"))+dot("empty",t("其他分支","Other clade"))+
+      dot("cross",t("锚点有分歧","Anchor conflict")) :
     tree.joint ? dot("deep",t("跨版稳定","Stable"))+dot("empty",t("其他分支","Other clade")) :
     tree.g11 ? dot("deep",t("留出稳定","Held-out")) + dot("cross",t("发表树分歧","Conflict")) :
     dot("deep",t("分支节点","Clade")) + (tree.root.eventCount ? dot("event",t("关联事件","Event")) : "");
@@ -333,7 +335,7 @@ export class Plot {
       }
       if (!visible(y)) return;
       if (joint) {
-        const high = tree.anchor ? n.flags & tree.strongMask : tree.joint ? n.stable : true;
+        const high = tree.anchor ? n.flags & tree.strongMask : tree.layer?.whole ? n.strict : tree.joint ? n.stable : true;
         const cross = n.conflict || n.disputed || n.conflicts;
         const cls = (cross ? "conflict" : high || !n.parent ? "strong" : "weak") +
           (sel ? " picked" : "") + (marked.has(n) ? " trace" : "");

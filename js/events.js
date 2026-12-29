@@ -199,6 +199,7 @@ class Events {
         <h2>${h(tx(e.title))}</h2>
         <div class="small">${titleOfLevel(e)}　/　${kinds()[e.kind]}${e.reportedAs?" · "+h(e.reportedAs):""}</div>
         <p class="claim">${h(tx(e.claim))}</p>
+        ${["e01","e02","e03"].includes(e.id)?`<a class="more" href="${link("research",{study:65})}">${t("比较海生转变的并列解释","Compare tied histories of marine transitions")} ${s("arrow",16)}</a>`:""}
         <div class="gap-note"><b>${t("证据边界","Limits")}</b><span>${h(tx(e.gap))}</span></div>
         ${e.times?e.times.map(tm=>`<p>${h(tm.model)} · <b>${tm.estimate} Ma</b>
           ${tm.interval?" · "+tm.interval+"　"+tm.younger+"–"+tm.older+" Ma":""}</p>`).join(""):""}
