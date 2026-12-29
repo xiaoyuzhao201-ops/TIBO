@@ -7,7 +7,7 @@ const z24=["z24-loci","z24-retained","z24-contracted","z24-raw"];
 const zPanel=k=>z24.includes(k)?k:"z24-loci";
 const selectors=["00496","08258","08415"];
 const names=()=>[["61",t("冲突图","Conflict graph")],["64",t("剩余记录","Residual conflicts")],
-  ["67",t("撤参照","References")],["70",t("旧版同叶","Matched leaves")],["73",t("排除与纳入","Exclusion and inclusion")],["76",t("外侧范围","Exterior layers")],["79",t("外侧权重","Exterior weights")],["82",t("同五叶","Five leaves")],["85",t("模拟暂缓","Deferrals")],["63","Eminium"]];
+  ["67",t("撤参照","References")],["70",t("旧版同叶","Matched leaves")],["73",t("排除与纳入","Exclusion and inclusion")],["76",t("外侧范围","Exterior layers")],["79",t("外侧权重","Exterior weights")],["82",t("同五叶","Five leaves")],["85",t("模拟暂缓","Deferrals")],["88",t("按记录暂缓","Record deferrals")],["91",t("联合成员","Joint choices")],["106",t("兰科换样","Orchid swaps")],["63","Eminium"]];
 const status=v=>v?h(label(v)):t("未过线","No call");
 const half=k=>k==="all"?t("全体","All"):k==="0"||k==="even"?t("偶半","Even"):t("奇半","Odd");
 const windowName=k=>({native:t("各自实见","Each observed set"),paired:t("同号同叶","Same loci and leaves"),

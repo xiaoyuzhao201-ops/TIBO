@@ -2,9 +2,9 @@ import {$,$$,t,h,s,link,treeLink,repo,fold,copyLink,unavailable,replaceRoute,tex
 import {ref, href, read} from "./journal.js";
 
 const sections=()=>[
-  [66,t("成员复查","Membership"),"members",[66,40,46,49,54,69]],
-  [65,t("海生转变","Marine histories"),"marine",[65,68,71,74,77,80,83,86,89,92,62,29]],
-  [61,t("冲突追踪","Conflicts"),"conflicts",[61,64,67,63,70,73,76,79,82,85]],
+  [66,t("成员复查","Membership"),"members",[66,40,46,49,54,69,72,75]],
+  [65,t("海生转变","Marine histories"),"marine",[65,68,71,74,77,80,83,86,89,92,95,98,101,104,107,110,62,29]],
+  [61,t("冲突追踪","Conflicts"),"conflicts",[61,64,67,63,70,73,76,79,82,85,88,91,94,97,100,103,106]],
   [37,t("跨版取样","Matched samples"),"screen",[37,33,34,35,36,38,27,28,31,30]],
   ["tel",t("TEL 证据","TEL evidence"),"ledger",["tel"]],
   ["index",t("研究目录","All studies"),"index",["index"]]
@@ -59,8 +59,10 @@ const titles=()=>[
   [69,"三项研究分别撤参照","Study-specific reference withdrawals"],
   [70,"相同运行、编号和四叶的旧版复测","Older releases on matched runs, loci and leaves"],
   [71,"根态与海生转变代价的临界点","Root states and marine transition costs"],
+  [72,"一并撤去同一小支的参照","Withholding all references in a small clade"],
   [73,"排除题和纳入题的旧版复测","Exclusion and inclusion in earlier releases"],
   [74,"撤去质体取样与代价区间","Withdrawing plastid matches across cost regimes"],
+  [75,"固定可测编号再比较四叶比例","Recounting quartets on matched loci"],
   [76,"外侧取多远才算通过","How far out should we sample?"],
   [77,"从成员变化到海生历史","From membership changes to marine histories"],
   [79,"外侧样本量与层位置","Exterior sample counts and distance"],
@@ -69,8 +71,21 @@ const titles=()=>[
   [83,"不借用同名性状时的海生历史","Marine histories without name-based states"],
   [85,"联合证据不足时暂缓哪一侧","Deferring demands without joint support"],
   [86,"恢复同名性状能找回哪些历史","Restoring individual borrowed states"],
+  [88,"按记录暂缓判读的附带影响","Consequences of deferring entire records"],
   [89,"两份 Posidonia 取样与性状来源","Two Posidonia samples and their trait sources"],
-  [92,"位置放宽后，哪些海生历史再次出现","Marine histories under different placements"]
+  [91,"哪些成员组合可以同时实现","Joint membership across 27 targets"],
+  [92,"位置放宽后，哪些海生历史再次出现","Marine histories under different placements"],
+  [94,"新增的可选位置之间有哪些限制","Constraints among newly optional positions"],
+  [95,"换样前后的核树证据","Nuclear evidence for alternative samples"],
+  [97,"整层有多少种相容的成员赋值","Counting compatible assignments across a layer"],
+  [98,"换样分歧与弱边收缩","Sample swaps and weakly supported branches"],
+  [100,"暂缓要求的数量与整层解数","Deferred demands and layer-wide counts"],
+  [101,"相同四叶在旧版上是否同向","Matched quartet directions in earlier releases"],
+  [103,"哪些位置取决于其他材料的归属","Dependence on other samples’ membership"],
+  [104,"能否确认 BYQM 的组装输入","Tracing BYQM assembly inputs"],
+  [106,"同组四份兰科材料的换样复查","Swapping four orchid samples within a group"],
+  [107,"同步撤参照与两次进入海洋的代价","Paired withdrawals and the cost of two marine gains"],
+  [110,"哪些树不允许最优两进","Trees that preclude two optimal gains"]
 ];
 function index(p) {
   const available=sections().flatMap(v=>v[3]);
@@ -100,6 +115,17 @@ function bindIndex(p) {
   input.oninput();
 }
 
+export async function studyModule(study) {
+  study=String(study);
+  const section=sections().find(v=>v[3].map(String).includes(study));
+  if (!section) throw new Error("Unknown study");
+  const key=section[2];
+  const moduleKey=["72","75"].includes(study)?"clades":
+    ["88","91","94","97","100","103","106"].includes(study)?"plans":
+    ["95","98","101","104","107","110"].includes(study)?"samples":key;
+  return moduleKey==="index"?null:await import("./journal-"+moduleKey+".js");
+}
+
 export async function render(lib,p,signal) {
   const pages=sections();
   const study=p.study || (p.node?"37":"66");
@@ -108,7 +134,7 @@ export async function render(lib,p,signal) {
   const [,title,key]=section;
   const heading=t("研究索引","Research index");
   document.title=title+" · "+heading+" · TIBO";
-  const mod=key==="index"?null:await import("./journal-"+key+".js");
+  const mod=await studyModule(study);
   if (signal.aborted) return;
   const main=$("#main");
   main.innerHTML=`<section class="shell journal">

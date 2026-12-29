@@ -157,6 +157,7 @@ export async function content(lib,p) {
       ${data.interventions.map(r=>`<a class="j-index-link" href="${h(ref(66,{layer:r.layer,node:r.node}))}" ${node===r.node&&layer===r.layer?'aria-current="true"':""}><span>${level(r.layer)} · ${h(r.node)}</span> ${s("arrow",16)}</a>`).join("")}
       ${note(t("这里的零只描述新增组在所有检验中的交集。原本已唯一的组没有纳入。","Zero describes the intersection for newly unique groups. Previously unique groups are excluded."))}</section></div>
     <p>${rec(69,t("三项研究分别撤参照","Vary one reference per study"),{layer,node})}　${rec(69,t("看双撤反例","Two-reference cases"))}</p>
+    <p>${rec(72,t("同一小支的参照一起撤去","Withdraw all matches in one clade"),{layer,node})}　${rec(75,t("固定可测编号再比较","Compare on shared loci"))}</p>
     ${query(lib,data,p,layer,node,item,masks)}
     <h3>${t("逐项撤去参照","Reference withdrawals")} · ${h(node)}</h3>
     <p>${t("每行保留固定的研究组合，再逐一撤去 20,475 个锚点的参照作用。无解时暂缓冲突两端，另列有多少次能满足全部要求。","For each study selection, withdraw each of 20,475 anchors as a reference. Infeasible cases defer both conflicting endpoints. The last column counts cases feasible with all constraints.")}</p>
