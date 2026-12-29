@@ -1,0 +1,11 @@
+{
+  "version": "g20261227.45",
+  "proofs": 33,
+  "variables": 33,
+  "profiles": 130,
+  "cells": 94708,
+  "by_mechanism": {
+    "implied": 14,
+    "excluded": 19
+  }
+}

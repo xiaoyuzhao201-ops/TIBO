@@ -1,0 +1,4 @@
+record	unit	sample	source	row	match	donor
+tbm000134	tbu826cec639b765995bbb1	s01033	ERR4180097	8793	same_name	tbm014217
+tbm014217	tbu61c274d9c75309fc1d76	c22-zmarina324		47	author_sample	tbm014217
+tbm014968	tbu04d1f5c4fa68c3899485	k4-s00056	GCA_001185155.1	20457	same_name	tbm014217

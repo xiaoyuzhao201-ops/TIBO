@@ -1,0 +1,10 @@
+{
+  "names.tsv.gz": {
+    "sha256": "99f9c1f219c1d6528be765885fddb87b8332d04b52e4214b43dd69ee25322a25",
+    "bytes": 918
+  },
+  "registers.tsv.gz": {
+    "sha256": "72a967af2ae0d02741a0fd46a0a2c034f68723c63c99a3e338675478dbd40118",
+    "bytes": 310
+  }
+}

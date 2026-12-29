@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "enumerated": 7968,
+    "domains": 480,
+    "changed": 0,
+    "old_controls": 864,
+    "tested_ratios": 10772,
+    "profiles": 500,
+    "point_only": 580
+  },
+  "rows": {
+    "frontiers": 28992,
+    "examples": 28992,
+    "thresholds": 1440,
+    "discrete": 32940,
+    "layouts": 532,
+    "intervals": 6716
+  }
+}

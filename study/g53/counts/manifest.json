@@ -1,0 +1,14 @@
+{
+  "ledger.tsv.gz": {
+    "sha256": "1b8ee859301c183e75aab5f23e5562bf4594687d018b15ae742a362d99ed27ef",
+    "bytes": 3676177
+  },
+  "partition.tsv.gz": {
+    "sha256": "cff7d77c2c2c8d05c0322e0420b5264c71a01886cfbb86d0de36b55986c76c0e",
+    "bytes": 564291
+  },
+  "summary.json": {
+    "sha256": "4549243260a347f72a98d317a69fe69da7f802b9014a7afffc97b0f83aa8b5d1",
+    "bytes": 510
+  }
+}

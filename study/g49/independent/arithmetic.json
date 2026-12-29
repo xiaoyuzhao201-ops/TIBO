@@ -1,0 +1,40 @@
+{
+  "sha256": "ecaaafb0f02e24947dcbd58a0bd27d977740efc2657e3745ff45d757d55809d4",
+  "by_panel": {
+    "z24-retained": {
+      "profiles": 272286,
+      "original_cells": 96116958,
+      "observed": 30783117,
+      "changed_rows": 136818,
+      "affected_profiles": 3168
+    },
+    "z24-contracted": {
+      "profiles": 272286,
+      "original_cells": 96116958,
+      "observed": 30943933,
+      "changed_rows": 148766,
+      "affected_profiles": 3340
+    },
+    "z24-raw": {
+      "profiles": 272286,
+      "original_cells": 96116958,
+      "observed": 30943933,
+      "changed_rows": 136857,
+      "affected_profiles": 3142
+    },
+    "onekp-uncontracted": {
+      "profiles": 42802,
+      "original_cells": 17548820,
+      "observed": 528484,
+      "changed_rows": 2011,
+      "affected_profiles": 33
+    },
+    "chen-contracted": {
+      "profiles": 4374,
+      "original_cells": 4395870,
+      "observed": 258291,
+      "changed_rows": 0,
+      "affected_profiles": 0
+    }
+  }
+}

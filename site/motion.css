@@ -33,13 +33,12 @@
 .board{transform-origin:0 0}
 .focus-ring{transform-box:fill-box;transform-origin:center}
 @media (prefers-reduced-motion:no-preference) {
-  .plot-surface{animation:unveil .57s var(--ease)}
+  .plot-surface{animation:appear .27s var(--ease)}
   .node-point .hit,.branch-text{transition:background-color .16s,fill .16s}
   .study-list li,.chapter:first-of-type .chapter-content,.reading .index-column{animation:rise .43s var(--ease) backwards}
   .study-list li:nth-child(2){animation-delay:40ms}
   .study-list li:nth-child(3){animation-delay:80ms}
   .study-list li:nth-child(n+4){animation-delay:120ms}
   .radial-map canvas{animation:fan-in .62s var(--ease)}
-  @keyframes unveil{from{clip-path:inset(0 95% 0 0);opacity:.2}to{clip-path:inset(0);opacity:1}}
   @keyframes fan-in{from{opacity:.35;transform:scale(.95) rotate(-4deg)}}
 }

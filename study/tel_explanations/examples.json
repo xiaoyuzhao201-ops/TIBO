@@ -1,0 +1,3182 @@
+{
+  "release": "p20261229.3",
+  "document": "ca2677b2a1ffc05d37ba40d016d2e433fbd28b36f522c079dc8b73196c46aa8c",
+  "examples": {
+    "infeasible": {
+      "argv": [
+        "joint",
+        "strict",
+        "7",
+        "tbm015165",
+        "i10-n09963"
+      ],
+      "facts": {
+        "intervention": {
+          "code": "withdrawal",
+          "value": "tbm015165",
+          "zh": "撤一份参照，零类仍算实际撤项。",
+          "en": "One reference withdrawn, even in cohort zero."
+        },
+        "conflicts": {
+          "code": "measured_positive",
+          "value": 2,
+          "zh": "整层冲突对数为 2。",
+          "en": "Layer-wide conflict count equals 2."
+        },
+        "layer": {
+          "code": "hard_infeasible",
+          "value": false,
+          "zh": "全层无解，只能查看暂缓诊断。",
+          "en": "Joint demands are infeasible. Only a deferred diagnostic is available."
+        },
+        "deferred_membership": {
+          "code": "same",
+          "value": "tbgeb18ff4a30ea3b3f7cfc",
+          "zh": "唯一成员集合保持。",
+          "en": "Unique membership retained."
+        },
+        "membership": {
+          "code": "undefined",
+          "value": null,
+          "zh": "全硬成员结果未定义。",
+          "en": "Hard membership is undefined."
+        }
+      },
+      "basis": [
+        {
+          "role": "g66.results.conditions",
+          "file": "study/g66/results/conditions.tsv",
+          "sha256": "4a9a7f0391b76bb8a1ba712a895adab74602d1bb728b6d5e60d0a78a612780c2",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "layer",
+            "mask"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "layer": "strict",
+              "mask": "7",
+              "cases": "20475",
+              "classes": "990",
+              "conflicts_zero": "0",
+              "hard_feasible": "20474",
+              "zero_same": "387",
+              "all_same": "122"
+            }
+          ]
+        },
+        {
+          "role": "g66.results.anchors",
+          "file": "study/g66/results/anchors.tsv.gz",
+          "sha256": "73bf6eaa716e823ccdca88b6d7e45677202622bb87e9fb688e043aa98b25c563",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "position"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "position": "19850",
+              "anchor": "tbuf8473715781a38cf67ec",
+              "kew": "tbm015165"
+            }
+          ]
+        },
+        {
+          "role": "g66.results.cohorts",
+          "file": "study/g66/results/cohorts.tsv.gz",
+          "sha256": "a2a1eb18261363ddd55ca302e973e71b49e0676ab4b8c410f726e8a394f7ee29",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "layer",
+            "mask",
+            "index"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "layer": "strict",
+              "mask": "7",
+              "index": "971",
+              "anchors": "19850",
+              "count": "1",
+              "requests": "39684",
+              "conflicts": "2",
+              "deferred": "3"
+            }
+          ]
+        },
+        {
+          "role": "g66.results.members",
+          "file": "study/g66/results/members.tsv.gz",
+          "sha256": "c08f94b112959c97980edf13d7c911029a2115828fb08075debd38230fbe6fd6",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "layer",
+            "mask",
+            "node"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "layer": "strict",
+              "mask": "7",
+              "node": "i10-n09963",
+              "original": "tbgeb18ff4a30ea3b3f7cfc",
+              "zero_same": "1",
+              "lost": "0",
+              "changed": "0",
+              "failed_hard_feasible": "0",
+              "first": "",
+              "loss_mask": "0",
+              "change_mask": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "two_memberships": {
+      "argv": [
+        "joint",
+        "strict",
+        "6",
+        "tbm021496",
+        "i10-n09963"
+      ],
+      "facts": {
+        "intervention": {
+          "code": "withdrawal",
+          "value": "tbm021496",
+          "zh": "撤一份参照，零类仍算实际撤项。",
+          "en": "One reference withdrawn, even in cohort zero."
+        },
+        "conflicts": {
+          "code": "measured_zero",
+          "value": 0,
+          "zh": "整层冲突对数为 0。",
+          "en": "Layer-wide conflict count equals 0."
+        },
+        "layer": {
+          "code": "hard_feasible",
+          "value": true,
+          "zh": "全层要求同时可行。",
+          "en": "All layer demands are jointly feasible."
+        },
+        "membership": {
+          "code": "not_unique",
+          "value": null,
+          "zh": "唯一性消失。",
+          "en": "Uniqueness was lost."
+        },
+        "witness": {
+          "code": "member_range",
+          "value": [
+            46,
+            47
+          ],
+          "zh": "见证的单位数上下界。",
+          "en": "Unit-count bounds in the witness."
+        },
+        "vote_tbm014709": {
+          "code": "no_observations",
+          "value": null,
+          "zh": "撤参照后此记录无可测编号。",
+          "en": "No measured markers for this record after withdrawal."
+        }
+      },
+      "basis": [
+        {
+          "role": "g66.results.conditions",
+          "file": "study/g66/results/conditions.tsv",
+          "sha256": "4a9a7f0391b76bb8a1ba712a895adab74602d1bb728b6d5e60d0a78a612780c2",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "layer",
+            "mask"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "layer": "strict",
+              "mask": "6",
+              "cases": "20475",
+              "classes": "68",
+              "conflicts_zero": "0",
+              "hard_feasible": "20475",
+              "zero_same": "13",
+              "all_same": "1"
+            }
+          ]
+        },
+        {
+          "role": "g66.results.anchors",
+          "file": "study/g66/results/anchors.tsv.gz",
+          "sha256": "73bf6eaa716e823ccdca88b6d7e45677202622bb87e9fb688e043aa98b25c563",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "position"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "position": "10029",
+              "anchor": "tbu7ce8abb114fdc25669a3",
+              "kew": "tbm021496"
+            }
+          ]
+        },
+        {
+          "role": "g66.results.cohorts",
+          "file": "study/g66/results/cohorts.tsv.gz",
+          "sha256": "a2a1eb18261363ddd55ca302e973e71b49e0676ab4b8c410f726e8a394f7ee29",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "layer",
+            "mask",
+            "index"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "layer": "strict",
+              "mask": "6",
+              "index": "38",
+              "anchors": "10029",
+              "count": "1",
+              "requests": "413",
+              "conflicts": "0",
+              "deferred": "0"
+            }
+          ]
+        },
+        {
+          "role": "g66.results.members",
+          "file": "study/g66/results/members.tsv.gz",
+          "sha256": "c08f94b112959c97980edf13d7c911029a2115828fb08075debd38230fbe6fd6",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "layer",
+            "mask",
+            "node"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "layer": "strict",
+              "mask": "6",
+              "node": "i10-n09963",
+              "original": "tbgeb18ff4a30ea3b3f7cfc",
+              "zero_same": "1",
+              "lost": "1",
+              "changed": "0",
+              "failed_hard_feasible": "1",
+              "first": "tbu7ce8abb114fdc25669a3",
+              "loss_mask": "4000000000",
+              "change_mask": "0"
+            }
+          ]
+        },
+        {
+          "role": "g66.witness.states",
+          "file": "study/g66/witness/states.tsv.gz",
+          "sha256": "1f7f8224c2af368aaa0cb72a7797071337a423efee2437d530f0f8dec30b6578",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "layer",
+            "node",
+            "anchor",
+            "mask",
+            "omit"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "layer": "strict",
+              "node": "i10-n09963",
+              "anchor": "tbu7ce8abb114fdc25669a3",
+              "kew": "tbm021496",
+              "mask": "6",
+              "omit": "1",
+              "conflicts": "0",
+              "deferred": "0",
+              "ways": "2",
+              "low": "tbgd44db19df71ff9ff3317",
+              "high": "tbgeb18ff4a30ea3b3f7cfc",
+              "min_units": "46",
+              "max_units": "47"
+            }
+          ]
+        },
+        {
+          "role": "g66.witness.votes",
+          "file": "study/g66/witness/votes.tsv.gz",
+          "sha256": "f3c433e2c9e17d454c7c90a45318b4bacd1fad81209bf354c4d86f037ff5e7ce",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "layer",
+            "node",
+            "anchor",
+            "block",
+            "question",
+            "panel",
+            "unit",
+            "record"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "layer": "strict",
+              "node": "i10-n09963",
+              "anchor": "tbu7ce8abb114fdc25669a3",
+              "kew": "tbm021496",
+              "block": "b584c69973532da4cb0bc",
+              "question": "I",
+              "panel": "onekp-loci",
+              "unit": "tbu88ff768e688799c38b3f",
+              "record": "tbm014709",
+              "role": "C",
+              "n": "133",
+              "vote": "B",
+              "n0": "65",
+              "even": "B",
+              "n1": "68",
+              "odd": "B",
+              "retained": "1",
+              "after_n": "0",
+              "after": "missing",
+              "after0": "missing",
+              "after1": "missing"
+            },
+            {
+              "layer": "strict",
+              "node": "i10-n09963",
+              "anchor": "tbu7ce8abb114fdc25669a3",
+              "kew": "tbm021496",
+              "block": "b584c69973532da4cb0bc",
+              "question": "I",
+              "panel": "z24-loci",
+              "unit": "tbu88ff768e688799c38b3f",
+              "record": "tbm005647",
+              "role": "C",
+              "n": "275",
+              "vote": "B",
+              "n0": "138",
+              "even": "B",
+              "n1": "137",
+              "odd": "B",
+              "retained": "0",
+              "after_n": "254",
+              "after": "B",
+              "after0": "B",
+              "after1": "B"
+            }
+          ]
+        }
+      ]
+    },
+    "control": {
+      "argv": [
+        "joint",
+        "strict",
+        "7",
+        "control",
+        "i10-n09963"
+      ],
+      "facts": {
+        "intervention": {
+          "code": "control",
+          "value": null,
+          "zh": "没有撤参照。",
+          "en": "No reference withdrawn."
+        },
+        "conflicts": {
+          "code": "measured_zero",
+          "value": 0,
+          "zh": "整层冲突对数为 0。",
+          "en": "Layer-wide conflict count equals 0."
+        },
+        "layer": {
+          "code": "hard_feasible",
+          "value": true,
+          "zh": "全层要求同时可行。",
+          "en": "All layer demands are jointly feasible."
+        },
+        "membership": {
+          "code": "same",
+          "value": "tbgeb18ff4a30ea3b3f7cfc",
+          "zh": "唯一成员集合保持。",
+          "en": "Unique membership retained."
+        }
+      },
+      "basis": [
+        {
+          "role": "g66.results.conditions",
+          "file": "study/g66/results/conditions.tsv",
+          "sha256": "4a9a7f0391b76bb8a1ba712a895adab74602d1bb728b6d5e60d0a78a612780c2",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "layer",
+            "mask"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "layer": "strict",
+              "mask": "7",
+              "cases": "20475",
+              "classes": "990",
+              "conflicts_zero": "0",
+              "hard_feasible": "20474",
+              "zero_same": "387",
+              "all_same": "122"
+            }
+          ]
+        },
+        {
+          "role": "g66.results.cohorts",
+          "file": "study/g66/results/cohorts.tsv.gz",
+          "sha256": "a2a1eb18261363ddd55ca302e973e71b49e0676ab4b8c410f726e8a394f7ee29",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "layer",
+            "mask",
+            "index"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "layer": "strict",
+              "mask": "7",
+              "index": "0",
+              "anchors": "",
+              "count": "18587",
+              "requests": "39704",
+              "conflicts": "0",
+              "deferred": "0"
+            }
+          ]
+        },
+        {
+          "role": "g66.results.members",
+          "file": "study/g66/results/members.tsv.gz",
+          "sha256": "c08f94b112959c97980edf13d7c911029a2115828fb08075debd38230fbe6fd6",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "layer",
+            "mask",
+            "node"
+          ],
+          "evidence": [
+            "ev16.g66"
+          ],
+          "rows": [
+            {
+              "layer": "strict",
+              "mask": "7",
+              "node": "i10-n09963",
+              "original": "tbgeb18ff4a30ea3b3f7cfc",
+              "zero_same": "1",
+              "lost": "0",
+              "changed": "0",
+              "failed_hard_feasible": "0",
+              "first": "",
+              "loss_mask": "0",
+              "change_mask": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "missing_arms": {
+      "argv": [
+        "quartet",
+        "2.1",
+        "z24-loci",
+        "i10-n00496",
+        "b49855e3ed099d2c17476",
+        "tbm002004"
+      ],
+      "facts": {
+        "omission": {
+          "code": "passed",
+          "value": "C",
+          "zh": "可测单撤均保持原要求。",
+          "en": "Testable omissions retained the original demand."
+        },
+        "coverage": {
+          "code": "missing_arm",
+          "value": [
+            "LC"
+          ],
+          "zh": "运行登记缺侧，未形成完整四叶。",
+          "en": "Run registration lacks required sides. No complete quartet."
+        },
+        "comparison": {
+          "code": "no_observations",
+          "value": null,
+          "zh": "无配对观测，方向未判。",
+          "en": "No paired observations. Direction not evaluated."
+        }
+      },
+      "basis": [
+        {
+          "role": "g67.results.records",
+          "file": "study/g67/results/records.tsv",
+          "sha256": "3bea6ba3f20b103cb9dbccdf7ba759fd28483c389f4f78539cf7b27582285b9d",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "panel",
+            "node",
+            "block",
+            "record"
+          ],
+          "evidence": [
+            "ev16.g67"
+          ],
+          "rows": [
+            {
+              "panel": "z24-loci",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "direction": "C",
+              "right": "4",
+              "testable": "4",
+              "structural": "2",
+              "status": "passed",
+              "failed": "",
+              "subset_failures": "0"
+            }
+          ]
+        },
+        {
+          "role": "g70.counts.coverage",
+          "file": "study/g70/counts/coverage.tsv",
+          "sha256": "ae087be9b4a65627ebd248cd2861922e4977fd97204bf3a4cc5d7e0f7264d9cf",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "node",
+            "block",
+            "record",
+            "R"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9137",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LC"
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9138",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LC"
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9139",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LC"
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9142",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LC"
+            }
+          ]
+        }
+      ]
+    },
+    "original_failed": {
+      "argv": [
+        "quartet",
+        "2.1",
+        "z24-loci",
+        "i10-n02923",
+        "b2e10813dc4f2518755a0",
+        "tbm001601"
+      ],
+      "facts": {
+        "omission": {
+          "code": "original_failed",
+          "value": null,
+          "zh": "原纳入要求已未通过。",
+          "en": "The original inclusion demand already failed."
+        },
+        "coverage": {
+          "code": "measured_positive",
+          "value": 173,
+          "zh": "实测共同四叶数为 173。",
+          "en": "Matched quartet count equals 173."
+        },
+        "native_K": {
+          "code": "threshold_failed",
+          "value": null,
+          "zh": "有观测，未过分半一致门槛。",
+          "en": "Measured but failed split agreement."
+        },
+        "native_Z": {
+          "code": "threshold_failed",
+          "value": null,
+          "zh": "有观测，未过分半一致门槛。",
+          "en": "Measured but failed split agreement."
+        },
+        "paired_K": {
+          "code": "threshold_failed",
+          "value": null,
+          "zh": "有观测，未过分半一致门槛。",
+          "en": "Measured but failed split agreement."
+        },
+        "paired_Z": {
+          "code": "direction",
+          "value": "B",
+          "zh": "全体与两半通过同一方向。",
+          "en": "Full panel and both halves agree."
+        },
+        "loci_K": {
+          "code": "threshold_failed",
+          "value": null,
+          "zh": "只限制到共同编号时未过门槛。",
+          "en": "Fails with common markers alone."
+        },
+        "loci_Z": {
+          "code": "direction",
+          "value": "B",
+          "zh": "只限制到共同编号时通过。",
+          "en": "Passes when restricted to common markers alone."
+        },
+        "comparison": {
+          "code": "Z_only",
+          "value": {
+            "Kew": null,
+            "Z24": "B"
+          },
+          "zh": "同号同叶比较。未通过不能认作相反方向。",
+          "en": "Matched markers and leaves. Failure does not imply the opposite direction."
+        }
+      },
+      "basis": [
+        {
+          "role": "g67.results.records",
+          "file": "study/g67/results/records.tsv",
+          "sha256": "3bea6ba3f20b103cb9dbccdf7ba759fd28483c389f4f78539cf7b27582285b9d",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "panel",
+            "node",
+            "block",
+            "record"
+          ],
+          "evidence": [
+            "ev16.g67"
+          ],
+          "rows": [
+            {
+              "panel": "z24-loci",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "direction": "",
+              "right": "5",
+              "testable": "5",
+              "structural": "2",
+              "status": "original_failed",
+              "failed": "",
+              "subset_failures": ""
+            }
+          ]
+        },
+        {
+          "role": "g70.counts.coverage",
+          "file": "study/g70/counts/coverage.tsv",
+          "sha256": "ae087be9b4a65627ebd248cd2861922e4977fd97204bf3a4cc5d7e0f7264d9cf",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "node",
+            "block",
+            "record",
+            "R"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8521",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8522",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8523",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8524",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8525",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            }
+          ]
+        },
+        {
+          "role": "g70.results.summary",
+          "file": "study/g70/results/summary.tsv",
+          "sha256": "964cfddce89fd95a5dabf6a4f3697321a878fed2e3da0ea4d01173c974cc9de8",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "panel",
+            "node",
+            "block",
+            "record"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "loci": "36",
+              "quartets": "173",
+              "changed": "96",
+              "resolved_change": "91",
+              "K": "",
+              "Z": "B",
+              "state": "Z_only"
+            }
+          ]
+        },
+        {
+          "role": "g70.results.profiles",
+          "file": "study/g70/results/profiles.tsv",
+          "sha256": "7db04d023942aabae0ae7497453fa4075c0cb0f8b8dc55c850ac6cd1cbc1d5fa",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "panel",
+            "node",
+            "block",
+            "record",
+            "window"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "window": "native",
+              "K_n": "95",
+              "K_vote": "mixed",
+              "K_n0": "51",
+              "K_half0": "mixed",
+              "K_n1": "44",
+              "K_half1": "mixed",
+              "K_direction": "",
+              "Z_n": "83",
+              "Z_vote": "B",
+              "Z_n0": "44",
+              "Z_half0": "mixed",
+              "Z_n1": "39",
+              "Z_half1": "B",
+              "Z_direction": ""
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "window": "paired",
+              "K_n": "36",
+              "K_vote": "mixed",
+              "K_n0": "20",
+              "K_half0": "mixed",
+              "K_n1": "16",
+              "K_half1": "mixed",
+              "K_direction": "",
+              "Z_n": "36",
+              "Z_vote": "B",
+              "Z_n0": "20",
+              "Z_half0": "B",
+              "Z_n1": "16",
+              "Z_half1": "B",
+              "Z_direction": "B"
+            }
+          ]
+        },
+        {
+          "role": "g70.contrast.limits",
+          "file": "study/g70/contrast/limits.tsv",
+          "sha256": "0edd33d45a964137d06520a4297fd17e40c2ad3abe3ccfbafb35d9f4ae06cc97",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "panel",
+            "node",
+            "block",
+            "record",
+            "source",
+            "window",
+            "half"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "source": "K",
+              "window": "loci",
+              "half": "all",
+              "n": "36",
+              "quartets": "174",
+              "disjoint_loci": "0",
+              "direction": "mixed",
+              "A": "691/2100",
+              "B": "227/700",
+              "C": "4/15"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "source": "K",
+              "window": "loci",
+              "half": "0",
+              "n": "20",
+              "quartets": "100",
+              "disjoint_loci": "0",
+              "direction": "mixed",
+              "A": "23/95",
+              "B": "6/19",
+              "C": "28/95"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "source": "K",
+              "window": "loci",
+              "half": "1",
+              "n": "16",
+              "quartets": "74",
+              "disjoint_loci": "0",
+              "direction": "mixed",
+              "A": "71/180",
+              "B": "29/100",
+              "C": "41/225"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "source": "Z",
+              "window": "loci",
+              "half": "all",
+              "n": "36",
+              "quartets": "179",
+              "disjoint_loci": "0",
+              "direction": "B",
+              "A": "34/175",
+              "B": "102/175",
+              "C": "4/25"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "source": "Z",
+              "window": "loci",
+              "half": "0",
+              "n": "20",
+              "quartets": "99",
+              "disjoint_loci": "0",
+              "direction": "B",
+              "A": "17/95",
+              "B": "3/5",
+              "C": "11/95"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "source": "Z",
+              "window": "loci",
+              "half": "1",
+              "n": "16",
+              "quartets": "80",
+              "disjoint_loci": "0",
+              "direction": "B",
+              "A": "4/25",
+              "B": "8/15",
+              "C": "4/25"
+            }
+          ]
+        }
+      ]
+    },
+    "retest_failed": {
+      "argv": [
+        "quartet",
+        "2.1",
+        "z24-contracted",
+        "i10-n08258",
+        "b5e0c163e91f7a5816aac",
+        "tbm008235"
+      ],
+      "facts": {
+        "omission": {
+          "code": "failed",
+          "value": "B",
+          "zh": "原要求成立，至少一次可测单撤未保持。",
+          "en": "A testable omission failed to retain the original demand."
+        },
+        "coverage": {
+          "code": "measured_positive",
+          "value": 42,
+          "zh": "实测共同四叶数为 42。",
+          "en": "Matched quartet count equals 42."
+        },
+        "native_K": {
+          "code": "direction",
+          "value": "A",
+          "zh": "全体与两半通过同一方向。",
+          "en": "Full panel and both halves agree."
+        },
+        "native_Z": {
+          "code": "direction",
+          "value": "B",
+          "zh": "全体与两半通过同一方向。",
+          "en": "Full panel and both halves agree."
+        },
+        "paired_K": {
+          "code": "direction",
+          "value": "A",
+          "zh": "全体与两半通过同一方向。",
+          "en": "Full panel and both halves agree."
+        },
+        "paired_Z": {
+          "code": "threshold_failed",
+          "value": null,
+          "zh": "有观测，未过分半一致门槛。",
+          "en": "Measured but failed split agreement."
+        },
+        "loci_K": {
+          "code": "direction",
+          "value": "A",
+          "zh": "只限制到共同编号时通过。",
+          "en": "Passes when restricted to common markers alone."
+        },
+        "loci_Z": {
+          "code": "threshold_failed",
+          "value": null,
+          "zh": "只限制到共同编号时未过门槛。",
+          "en": "Fails with common markers alone."
+        },
+        "comparison": {
+          "code": "K_only",
+          "value": {
+            "Kew": "A",
+            "Z24": null
+          },
+          "zh": "同号同叶比较。未通过不能认作相反方向。",
+          "en": "Matched markers and leaves. Failure does not imply the opposite direction."
+        }
+      },
+      "basis": [
+        {
+          "role": "g67.results.records",
+          "file": "study/g67/results/records.tsv",
+          "sha256": "3bea6ba3f20b103cb9dbccdf7ba759fd28483c389f4f78539cf7b27582285b9d",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "panel",
+            "node",
+            "block",
+            "record"
+          ],
+          "evidence": [
+            "ev16.g67"
+          ],
+          "rows": [
+            {
+              "panel": "z24-contracted",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "direction": "B",
+              "right": "2",
+              "testable": "2",
+              "structural": "2",
+              "status": "failed",
+              "failed": "8115",
+              "subset_failures": "1"
+            }
+          ]
+        },
+        {
+          "role": "g70.counts.coverage",
+          "file": "study/g70/counts/coverage.tsv",
+          "sha256": "ae087be9b4a65627ebd248cd2861922e4977fd97204bf3a4cc5d7e0f7264d9cf",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "node",
+            "block",
+            "record",
+            "R"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "L": "8110",
+              "R": "8114",
+              "e": "8466",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "L": "8110",
+              "R": "8115",
+              "e": "8466",
+              "C": "8113",
+              "missing": ""
+            }
+          ]
+        },
+        {
+          "role": "g70.results.summary",
+          "file": "study/g70/results/summary.tsv",
+          "sha256": "964cfddce89fd95a5dabf6a4f3697321a878fed2e3da0ea4d01173c974cc9de8",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "panel",
+            "node",
+            "block",
+            "record"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "panel": "z24-contracted",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "loci": "22",
+              "quartets": "42",
+              "changed": "21",
+              "resolved_change": "18",
+              "K": "A",
+              "Z": "",
+              "state": "K_only"
+            }
+          ]
+        },
+        {
+          "role": "g70.results.profiles",
+          "file": "study/g70/results/profiles.tsv",
+          "sha256": "7db04d023942aabae0ae7497453fa4075c0cb0f8b8dc55c850ac6cd1cbc1d5fa",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "panel",
+            "node",
+            "block",
+            "record",
+            "window"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "panel": "z24-contracted",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "window": "native",
+              "K_n": "66",
+              "K_vote": "A",
+              "K_n0": "35",
+              "K_half0": "A",
+              "K_n1": "31",
+              "K_half1": "A",
+              "K_direction": "A",
+              "Z_n": "79",
+              "Z_vote": "B",
+              "Z_n0": "42",
+              "Z_half0": "B",
+              "Z_n1": "37",
+              "Z_half1": "B",
+              "Z_direction": "B"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-contracted",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "window": "paired",
+              "K_n": "22",
+              "K_vote": "A",
+              "K_n0": "13",
+              "K_half0": "A",
+              "K_n1": "9",
+              "K_half1": "A",
+              "K_direction": "A",
+              "Z_n": "22",
+              "Z_vote": "mixed",
+              "Z_n0": "13",
+              "Z_half0": "mixed",
+              "Z_n1": "9",
+              "Z_half1": "mixed",
+              "Z_direction": ""
+            }
+          ]
+        },
+        {
+          "role": "g70.contrast.limits",
+          "file": "study/g70/contrast/limits.tsv",
+          "sha256": "0edd33d45a964137d06520a4297fd17e40c2ad3abe3ccfbafb35d9f4ae06cc97",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "panel",
+            "node",
+            "block",
+            "record",
+            "source",
+            "window",
+            "half"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "panel": "z24-contracted",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "source": "K",
+              "window": "loci",
+              "half": "all",
+              "n": "22",
+              "quartets": "43",
+              "disjoint_loci": "0",
+              "direction": "A",
+              "A": "31/42",
+              "B": "1/21",
+              "C": "5/42"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-contracted",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "source": "K",
+              "window": "loci",
+              "half": "0",
+              "n": "13",
+              "quartets": "26",
+              "disjoint_loci": "0",
+              "direction": "A",
+              "A": "17/24",
+              "B": "1/12",
+              "C": "1/24"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-contracted",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "source": "K",
+              "window": "loci",
+              "half": "1",
+              "n": "9",
+              "quartets": "17",
+              "disjoint_loci": "0",
+              "direction": "A",
+              "A": "3/4",
+              "B": "0",
+              "C": "1/8"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-contracted",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "source": "Z",
+              "window": "loci",
+              "half": "all",
+              "n": "22",
+              "quartets": "43",
+              "disjoint_loci": "0",
+              "direction": "mixed",
+              "A": "3/7",
+              "B": "3/7",
+              "C": "0"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-contracted",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "source": "Z",
+              "window": "loci",
+              "half": "0",
+              "n": "13",
+              "quartets": "26",
+              "disjoint_loci": "0",
+              "direction": "mixed",
+              "A": "1/3",
+              "B": "1/2",
+              "C": "0"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-contracted",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "source": "Z",
+              "window": "loci",
+              "half": "1",
+              "n": "9",
+              "quartets": "17",
+              "disjoint_loci": "0",
+              "direction": "mixed",
+              "A": "1/2",
+              "B": "1/4",
+              "C": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "no_observations": {
+      "argv": [
+        "panel",
+        "1.1",
+        "z24-loci"
+      ],
+      "facts": {
+        "complete": {
+          "code": "measured_zero",
+          "value": 0,
+          "zh": "能比较的节点与记录组合数为 0。",
+          "en": "Comparable node-record count equals 0."
+        },
+        "both": {
+          "code": "no_observations",
+          "value": null,
+          "zh": "无完整四叶，不能统计两树都通过的组合。",
+          "en": "No complete quartets. Joint passes cannot be evaluated."
+        }
+      },
+      "basis": [
+        {
+          "role": "g70.counts.coverage",
+          "file": "study/g70/counts/coverage.tsv",
+          "sha256": "ae087be9b4a65627ebd248cd2861922e4977fd97204bf3a4cc5d7e0f7264d9cf",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "node",
+            "block",
+            "record",
+            "R"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "1.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9137",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9138",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9139",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9142",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8521",
+              "e": "8046",
+              "C": "8519",
+              "missing": "LReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8522",
+              "e": "8046",
+              "C": "8519",
+              "missing": "LReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8523",
+              "e": "8046",
+              "C": "8519",
+              "missing": "LReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8524",
+              "e": "8046",
+              "C": "8519",
+              "missing": "LReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8525",
+              "e": "8046",
+              "C": "8519",
+              "missing": "LReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "L": "8110",
+              "R": "8114",
+              "e": "8466",
+              "C": "8113",
+              "missing": "LRe"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "L": "8110",
+              "R": "8115",
+              "e": "8466",
+              "C": "8113",
+              "missing": "Le"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "b9f762e6146f2b4b8524f",
+              "record": "tbm000017",
+              "L": "8110",
+              "R": "8114",
+              "e": "8419",
+              "C": "8113",
+              "missing": "LR"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "b9f762e6146f2b4b8524f",
+              "record": "tbm000017",
+              "L": "8110",
+              "R": "8115",
+              "e": "8419",
+              "C": "8113",
+              "missing": "L"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "bdef9feb29014f98d7f64",
+              "record": "tbm000084",
+              "L": "8110",
+              "R": "8114",
+              "e": "8547",
+              "C": "8113",
+              "missing": "LR"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "bdef9feb29014f98d7f64",
+              "record": "tbm000084",
+              "L": "8110",
+              "R": "8115",
+              "e": "8547",
+              "C": "8113",
+              "missing": "L"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006320",
+              "L": "8110",
+              "R": "8114",
+              "e": "8597",
+              "C": "8113",
+              "missing": "LRe"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006320",
+              "L": "8110",
+              "R": "8115",
+              "e": "8597",
+              "C": "8113",
+              "missing": "Le"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006383",
+              "L": "8110",
+              "R": "8114",
+              "e": "8596",
+              "C": "8113",
+              "missing": "LRe"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006383",
+              "L": "8110",
+              "R": "8115",
+              "e": "8596",
+              "C": "8113",
+              "missing": "Le"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006456",
+              "L": "8110",
+              "R": "8114",
+              "e": "8595",
+              "C": "8113",
+              "missing": "LRe"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006456",
+              "L": "8110",
+              "R": "8115",
+              "e": "8595",
+              "C": "8113",
+              "missing": "Le"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm008561",
+              "L": "8110",
+              "R": "8114",
+              "e": "8594",
+              "C": "8113",
+              "missing": "LRe"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm008561",
+              "L": "8110",
+              "R": "8115",
+              "e": "8594",
+              "C": "8113",
+              "missing": "Le"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006320",
+              "L": "8082",
+              "R": "8081",
+              "e": "8597",
+              "C": "8083",
+              "missing": "ReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006383",
+              "L": "8082",
+              "R": "8081",
+              "e": "8596",
+              "C": "8083",
+              "missing": "ReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006456",
+              "L": "8082",
+              "R": "8081",
+              "e": "8595",
+              "C": "8083",
+              "missing": "ReC"
+            },
+            {
+              "version": "1.1",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm008561",
+              "L": "8082",
+              "R": "8081",
+              "e": "8594",
+              "C": "8083",
+              "missing": "ReC"
+            }
+          ]
+        }
+      ]
+    },
+    "measured_zero": {
+      "argv": [
+        "panel",
+        "2.1",
+        "z24-loci"
+      ],
+      "facts": {
+        "complete": {
+          "code": "measured_positive",
+          "value": 12,
+          "zh": "能比较的节点与记录组合数为 12。",
+          "en": "Comparable node-record count equals 12."
+        },
+        "both": {
+          "code": "measured_zero",
+          "value": 0,
+          "zh": "两树均过分半门槛的组合数为 0。",
+          "en": "Count passing on both trees equals 0."
+        }
+      },
+      "basis": [
+        {
+          "role": "g70.counts.coverage",
+          "file": "study/g70/counts/coverage.tsv",
+          "sha256": "ae087be9b4a65627ebd248cd2861922e4977fd97204bf3a4cc5d7e0f7264d9cf",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "node",
+            "block",
+            "record",
+            "R"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9137",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LC"
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9138",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LC"
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9139",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LC"
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n00496",
+              "block": "b49855e3ed099d2c17476",
+              "record": "tbm002004",
+              "L": "9134",
+              "R": "9142",
+              "e": "9131",
+              "C": "9143",
+              "missing": "LC"
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8521",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8522",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8523",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8524",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8525",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "L": "8110",
+              "R": "8114",
+              "e": "8466",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "L": "8110",
+              "R": "8115",
+              "e": "8466",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "b9f762e6146f2b4b8524f",
+              "record": "tbm000017",
+              "L": "8110",
+              "R": "8114",
+              "e": "8419",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "b9f762e6146f2b4b8524f",
+              "record": "tbm000017",
+              "L": "8110",
+              "R": "8115",
+              "e": "8419",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "bdef9feb29014f98d7f64",
+              "record": "tbm000084",
+              "L": "8110",
+              "R": "8114",
+              "e": "8547",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "bdef9feb29014f98d7f64",
+              "record": "tbm000084",
+              "L": "8110",
+              "R": "8115",
+              "e": "8547",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006320",
+              "L": "8110",
+              "R": "8114",
+              "e": "8597",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006320",
+              "L": "8110",
+              "R": "8115",
+              "e": "8597",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006383",
+              "L": "8110",
+              "R": "8114",
+              "e": "8596",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006383",
+              "L": "8110",
+              "R": "8115",
+              "e": "8596",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006456",
+              "L": "8110",
+              "R": "8114",
+              "e": "8595",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006456",
+              "L": "8110",
+              "R": "8115",
+              "e": "8595",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm008561",
+              "L": "8110",
+              "R": "8114",
+              "e": "8594",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm008561",
+              "L": "8110",
+              "R": "8115",
+              "e": "8594",
+              "C": "8113",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006320",
+              "L": "8082",
+              "R": "8081",
+              "e": "8597",
+              "C": "8083",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006383",
+              "L": "8082",
+              "R": "8081",
+              "e": "8596",
+              "C": "8083",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006456",
+              "L": "8082",
+              "R": "8081",
+              "e": "8595",
+              "C": "8083",
+              "missing": ""
+            },
+            {
+              "version": "2.1",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm008561",
+              "L": "8082",
+              "R": "8081",
+              "e": "8594",
+              "C": "8083",
+              "missing": ""
+            }
+          ]
+        },
+        {
+          "role": "g70.results.summary",
+          "file": "study/g70/results/summary.tsv",
+          "sha256": "964cfddce89fd95a5dabf6a4f3697321a878fed2e3da0ea4d01173c974cc9de8",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "panel",
+            "node",
+            "block",
+            "record"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "loci": "36",
+              "quartets": "173",
+              "changed": "96",
+              "resolved_change": "91",
+              "K": "",
+              "Z": "B",
+              "state": "Z_only"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n08258",
+              "block": "b5e0c163e91f7a5816aac",
+              "record": "tbm008235",
+              "loci": "22",
+              "quartets": "42",
+              "changed": "21",
+              "resolved_change": "18",
+              "K": "A",
+              "Z": "",
+              "state": "K_only"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n08258",
+              "block": "b9f762e6146f2b4b8524f",
+              "record": "tbm000017",
+              "loci": "27",
+              "quartets": "51",
+              "changed": "23",
+              "resolved_change": "20",
+              "K": "",
+              "Z": "",
+              "state": "neither"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n08258",
+              "block": "bdef9feb29014f98d7f64",
+              "record": "tbm000084",
+              "loci": "42",
+              "quartets": "80",
+              "changed": "41",
+              "resolved_change": "33",
+              "K": "",
+              "Z": "",
+              "state": "neither"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006320",
+              "loci": "54",
+              "quartets": "101",
+              "changed": "53",
+              "resolved_change": "44",
+              "K": "",
+              "Z": "",
+              "state": "neither"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006383",
+              "loci": "55",
+              "quartets": "104",
+              "changed": "59",
+              "resolved_change": "51",
+              "K": "",
+              "Z": "",
+              "state": "neither"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006456",
+              "loci": "46",
+              "quartets": "87",
+              "changed": "40",
+              "resolved_change": "38",
+              "K": "",
+              "Z": "",
+              "state": "neither"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n08258",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm008561",
+              "loci": "35",
+              "quartets": "68",
+              "changed": "31",
+              "resolved_change": "27",
+              "K": "A",
+              "Z": "",
+              "state": "K_only"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006320",
+              "loci": "97",
+              "quartets": "97",
+              "changed": "71",
+              "resolved_change": "60",
+              "K": "",
+              "Z": "",
+              "state": "neither"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006383",
+              "loci": "106",
+              "quartets": "106",
+              "changed": "73",
+              "resolved_change": "61",
+              "K": "",
+              "Z": "",
+              "state": "neither"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006456",
+              "loci": "94",
+              "quartets": "94",
+              "changed": "64",
+              "resolved_change": "54",
+              "K": "",
+              "Z": "",
+              "state": "neither"
+            },
+            {
+              "version": "2.1",
+              "panel": "z24-loci",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm008561",
+              "loci": "69",
+              "quartets": "69",
+              "changed": "46",
+              "resolved_change": "42",
+              "K": "",
+              "Z": "C",
+              "state": "Z_only"
+            }
+          ]
+        }
+      ]
+    },
+    "missing_file": {
+      "argv": [
+        "site",
+        "2.1",
+        "i10-n02923",
+        "b2e10813dc4f2518755a0",
+        "tbm001601",
+        "8521",
+        "133"
+      ],
+      "facts": {
+        "quartet": {
+          "code": "missing_file",
+          "value": null,
+          "zh": "缺少该编号的树文件。",
+          "en": "Marker tree file absent."
+        }
+      },
+      "basis": [
+        {
+          "role": "g70.counts.quartets",
+          "file": "study/g70/counts/quartets.tsv.gz",
+          "sha256": "3c15734e741fb4a8aa853fae429e1e538033be06e9c824ab5d51548269ecc0eb",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "node",
+            "block",
+            "record",
+            "R",
+            "position"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8521",
+              "e": "8046",
+              "C": "8519",
+              "position": "133",
+              "locus": "5918",
+              "missing_file": "1",
+              "missing": "",
+              "vote": ""
+            }
+          ]
+        },
+        {
+          "role": "g70.counts.coverage",
+          "file": "study/g70/counts/coverage.tsv",
+          "sha256": "ae087be9b4a65627ebd248cd2861922e4977fd97204bf3a4cc5d7e0f7264d9cf",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "node",
+            "block",
+            "record",
+            "R"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8521",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            }
+          ]
+        }
+      ]
+    },
+    "missing_tip": {
+      "argv": [
+        "site",
+        "2.1",
+        "i10-n02923",
+        "b2e10813dc4f2518755a0",
+        "tbm001601",
+        "8521",
+        "0"
+      ],
+      "facts": {
+        "quartet": {
+          "code": "missing_tip",
+          "value": "eC",
+          "zh": "树存在，所需叶未齐。",
+          "en": "Tree present, required leaves absent."
+        }
+      },
+      "basis": [
+        {
+          "role": "g70.counts.quartets",
+          "file": "study/g70/counts/quartets.tsv.gz",
+          "sha256": "3c15734e741fb4a8aa853fae429e1e538033be06e9c824ab5d51548269ecc0eb",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "node",
+            "block",
+            "record",
+            "R",
+            "position"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8521",
+              "e": "8046",
+              "C": "8519",
+              "position": "0",
+              "locus": "4471",
+              "missing_file": "0",
+              "missing": "eC",
+              "vote": ""
+            }
+          ]
+        },
+        {
+          "role": "g70.counts.coverage",
+          "file": "study/g70/counts/coverage.tsv",
+          "sha256": "ae087be9b4a65627ebd248cd2861922e4977fd97204bf3a4cc5d7e0f7264d9cf",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "node",
+            "block",
+            "record",
+            "R"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "node": "i10-n02923",
+              "block": "b2e10813dc4f2518755a0",
+              "record": "tbm001601",
+              "L": "8516",
+              "R": "8521",
+              "e": "8046",
+              "C": "8519",
+              "missing": ""
+            }
+          ]
+        }
+      ]
+    },
+    "unresolved": {
+      "argv": [
+        "site",
+        "2.1",
+        "i10-n08415",
+        "bec33aea327491eb49449",
+        "tbm006456",
+        "8081",
+        "7"
+      ],
+      "facts": {
+        "quartet": {
+          "code": "unresolved",
+          "value": "U",
+          "zh": "四叶未解，保留在分母。",
+          "en": "Unresolved quartet retained in the denominator."
+        }
+      },
+      "basis": [
+        {
+          "role": "g70.counts.quartets",
+          "file": "study/g70/counts/quartets.tsv.gz",
+          "sha256": "3c15734e741fb4a8aa853fae429e1e538033be06e9c824ab5d51548269ecc0eb",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "node",
+            "block",
+            "record",
+            "R",
+            "position"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006456",
+              "L": "8082",
+              "R": "8081",
+              "e": "8595",
+              "C": "8083",
+              "position": "7",
+              "locus": "4796",
+              "missing_file": "0",
+              "missing": "",
+              "vote": "U"
+            }
+          ]
+        },
+        {
+          "role": "g70.counts.coverage",
+          "file": "study/g70/counts/coverage.tsv",
+          "sha256": "ae087be9b4a65627ebd248cd2861922e4977fd97204bf3a4cc5d7e0f7264d9cf",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "version",
+            "node",
+            "block",
+            "record",
+            "R"
+          ],
+          "evidence": [
+            "ev16.g70"
+          ],
+          "rows": [
+            {
+              "version": "2.1",
+              "node": "i10-n08415",
+              "block": "bec33aea327491eb49449",
+              "record": "tbm006456",
+              "L": "8082",
+              "R": "8081",
+              "e": "8595",
+              "C": "8083",
+              "missing": ""
+            }
+          ]
+        }
+      ]
+    },
+    "root_tie": {
+      "argv": [
+        "root",
+        "free",
+        "1"
+      ],
+      "facts": {
+        "every_optimum": {
+          "code": "empty_set",
+          "value": "-",
+          "zh": "无满足条件的正代价比。",
+          "en": "No positive cost ratio satisfies this condition."
+        },
+        "at_least_one": {
+          "code": "singleton",
+          "value": "[3,3]",
+          "zh": "仅此代价比满足条件。",
+          "en": "Only this cost ratio qualifies."
+        }
+      },
+      "basis": [
+        {
+          "role": "g71.results.summary",
+          "file": "study/g71/results/summary.tsv",
+          "sha256": "5991c0d9d5f35f6b92a69279d0337c4005bc3c7a43686296ab04582a89d399a1",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "case",
+            "root"
+          ],
+          "evidence": [
+            "ev16.g71"
+          ],
+          "rows": [
+            {
+              "case": "free",
+              "root": "1",
+              "fronts": "17982",
+              "windows": "87",
+              "some_allows_0": "[3,inf)",
+              "all_allows_0": "[25/2,inf)",
+              "some_allows_1": "[3,10]",
+              "all_allows_1": "-",
+              "some_allows_2": "[1/14,25/2]",
+              "all_allows_2": "[3,3]",
+              "some_only_2": "(1/14,25/2)",
+              "all_only_2": "-"
+            }
+          ]
+        }
+      ]
+    },
+    "empty_intersection": {
+      "argv": [
+        "rate",
+        "li23",
+        "drop.li23-s32"
+      ],
+      "facts": {
+        "matching": {
+          "code": "testable",
+          "value": "m13",
+          "zh": "当前对应可检验，不认证同一标本。",
+          "en": "Testable correspondence without specimen certification."
+        },
+        "every_optimum": {
+          "code": "empty_set",
+          "value": "-",
+          "zh": "无满足条件的正代价比。",
+          "en": "No positive cost ratio satisfies this condition."
+        },
+        "at_least_one": {
+          "code": "singleton",
+          "value": "[3,3]",
+          "zh": "仅此代价比满足条件。",
+          "en": "Only this cost ratio qualifies."
+        }
+      },
+      "basis": [
+        {
+          "role": "g74.results.summary",
+          "file": "study/g74/results/summary.tsv",
+          "sha256": "8fc98923af4827bfdaa2a1a2bb9a84e2b0aee5a6be3842daf17bd8a900474be5",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "source",
+            "case"
+          ],
+          "evidence": [
+            "ev16.g74"
+          ],
+          "rows": [
+            {
+              "source": "li23",
+              "case": "drop.li23-s32",
+              "profile": "m13",
+              "status": "testable",
+              "rules92": "2",
+              "rules114": "3",
+              "all_roots_only_2": "-",
+              "all_roots_allows_2": "[3,3]",
+              "root_0_only_2": "(3,7)",
+              "root_1_only_2": "-",
+              "root_free_only_2": "(3,4)",
+              "root_0_allows_1": "[16,inf)"
+            }
+          ]
+        },
+        {
+          "role": "g68.results.scenarios",
+          "file": "study/g68/results/scenarios.tsv",
+          "sha256": "cbcbc8386ae14a21d60fb7884332e354f13222aa0211c36a34ccbeb4d59146ce",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "source",
+            "case"
+          ],
+          "evidence": [
+            "ev16.g68"
+          ],
+          "rows": [
+            {
+              "source": "li23",
+              "case": "drop.li23-s32",
+              "status": "testable",
+              "rules92": "2",
+              "rules114": "3",
+              "local_pairs": "2527908958575",
+              "classes": "18",
+              "score3": "96451930575",
+              "excludes_two": "298349701650"
+            }
+          ]
+        }
+      ]
+    },
+    "untestable": {
+      "argv": [
+        "rate",
+        "li23",
+        "same_source"
+      ],
+      "facts": {
+        "matching": {
+          "code": "untestable",
+          "value": "m02",
+          "zh": "来源号不足，表内区间仅为无限制基线。",
+          "en": "Insufficient identifiers. Stored intervals are baseline only."
+        },
+        "every_optimum": {
+          "code": "not_evaluated",
+          "value": null,
+          "zh": "无可检验的对应约束。",
+          "en": "No testable matching constraint."
+        },
+        "at_least_one": {
+          "code": "not_evaluated",
+          "value": null,
+          "zh": "无可检验的对应约束。",
+          "en": "No testable matching constraint."
+        }
+      },
+      "basis": [
+        {
+          "role": "g74.results.summary",
+          "file": "study/g74/results/summary.tsv",
+          "sha256": "8fc98923af4827bfdaa2a1a2bb9a84e2b0aee5a6be3842daf17bd8a900474be5",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "source",
+            "case"
+          ],
+          "evidence": [
+            "ev16.g74"
+          ],
+          "rows": [
+            {
+              "source": "li23",
+              "case": "same_source",
+              "profile": "m02",
+              "status": "untestable",
+              "rules92": "0",
+              "rules114": "0",
+              "all_roots_only_2": "-",
+              "all_roots_allows_2": "[3,3]",
+              "root_0_only_2": "(3,7)",
+              "root_1_only_2": "-",
+              "root_free_only_2": "(3,4)",
+              "root_0_allows_1": "[16,inf)"
+            }
+          ]
+        },
+        {
+          "role": "g68.results.scenarios",
+          "file": "study/g68/results/scenarios.tsv",
+          "sha256": "cbcbc8386ae14a21d60fb7884332e354f13222aa0211c36a34ccbeb4d59146ce",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "source",
+            "case"
+          ],
+          "evidence": [
+            "ev16.g68"
+          ],
+          "rows": [
+            {
+              "source": "li23",
+              "case": "same_source",
+              "status": "untestable",
+              "rules92": "0",
+              "rules114": "0",
+              "local_pairs": "88476813550125",
+              "classes": "18",
+              "score3": "1899575803125",
+              "excludes_two": "4016245983750"
+            }
+          ]
+        },
+        {
+          "role": "g71.results.summary",
+          "file": "study/g71/results/summary.tsv",
+          "sha256": "5991c0d9d5f35f6b92a69279d0337c4005bc3c7a43686296ab04582a89d399a1",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "case",
+            "root"
+          ],
+          "evidence": [
+            "ev16.g71"
+          ],
+          "rows": [
+            {
+              "case": "free",
+              "root": "0",
+              "fronts": "1556",
+              "windows": "69",
+              "some_allows_0": "-",
+              "all_allows_0": "-",
+              "some_allows_1": "[7,inf)",
+              "all_allows_1": "[16,inf)",
+              "some_allows_2": "[1/14,16]",
+              "all_allows_2": "[3,7]",
+              "some_only_2": "(1/14,16)",
+              "all_only_2": "(3,7)"
+            },
+            {
+              "case": "free",
+              "root": "1",
+              "fronts": "17982",
+              "windows": "87",
+              "some_allows_0": "[3,inf)",
+              "all_allows_0": "[25/2,inf)",
+              "some_allows_1": "[3,10]",
+              "all_allows_1": "-",
+              "some_allows_2": "[1/14,25/2]",
+              "all_allows_2": "[3,3]",
+              "some_only_2": "(1/14,25/2)",
+              "all_only_2": "-"
+            },
+            {
+              "case": "free",
+              "root": "free",
+              "fronts": "7052",
+              "windows": "87",
+              "some_allows_0": "[4,inf)",
+              "all_allows_0": "[13,inf)",
+              "some_allows_1": "[5,10]",
+              "all_allows_1": "-",
+              "some_allows_2": "[1/14,13]",
+              "all_allows_2": "[3,4]",
+              "some_only_2": "(1/14,13)",
+              "all_only_2": "(3,4)"
+            }
+          ]
+        }
+      ]
+    },
+    "counterfactual": {
+      "argv": [
+        "rate",
+        "li23",
+        "counterfactual_Ruppia"
+      ],
+      "facts": {
+        "matching": {
+          "code": "counterfactual",
+          "value": "m08",
+          "zh": "假设替换，不是实测对应。",
+          "en": "Hypothetical substitution, not an observed match."
+        },
+        "every_optimum": {
+          "code": "interval",
+          "value": "(1,3)",
+          "zh": "按原括号保留端点。",
+          "en": "Endpoint inclusion follows the original brackets."
+        },
+        "at_least_one": {
+          "code": "interval",
+          "value": "[1,3]",
+          "zh": "按原括号保留端点。",
+          "en": "Endpoint inclusion follows the original brackets."
+        }
+      },
+      "basis": [
+        {
+          "role": "g74.results.summary",
+          "file": "study/g74/results/summary.tsv",
+          "sha256": "8fc98923af4827bfdaa2a1a2bb9a84e2b0aee5a6be3842daf17bd8a900474be5",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "source",
+            "case"
+          ],
+          "evidence": [
+            "ev16.g74"
+          ],
+          "rows": [
+            {
+              "source": "li23",
+              "case": "counterfactual_Ruppia",
+              "profile": "m08",
+              "status": "counterfactual",
+              "rules92": "16",
+              "rules114": "3",
+              "all_roots_only_2": "(1,3)",
+              "all_roots_allows_2": "[1,3]",
+              "root_0_only_2": "(1,7)",
+              "root_1_only_2": "(1,3)",
+              "root_free_only_2": "(1,4)",
+              "root_0_allows_1": "[15,inf)"
+            }
+          ]
+        },
+        {
+          "role": "g68.results.scenarios",
+          "file": "study/g68/results/scenarios.tsv",
+          "sha256": "cbcbc8386ae14a21d60fb7884332e354f13222aa0211c36a34ccbeb4d59146ce",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "source",
+            "case"
+          ],
+          "evidence": [
+            "ev16.g68"
+          ],
+          "rows": [
+            {
+              "source": "li23",
+              "case": "counterfactual_Ruppia",
+              "status": "testable",
+              "rules92": "16",
+              "rules114": "3",
+              "local_pairs": "40125539025",
+              "classes": "7",
+              "score3": "0",
+              "excludes_two": "0"
+            }
+          ]
+        }
+      ]
+    },
+    "open_interval": {
+      "argv": [
+        "rate",
+        "p21",
+        "full"
+      ],
+      "facts": {
+        "matching": {
+          "code": "testable",
+          "value": "m01",
+          "zh": "当前对应可检验，不认证同一标本。",
+          "en": "Testable correspondence without specimen certification."
+        },
+        "every_optimum": {
+          "code": "interval",
+          "value": "(1,3)",
+          "zh": "按原括号保留端点。",
+          "en": "Endpoint inclusion follows the original brackets."
+        },
+        "at_least_one": {
+          "code": "interval",
+          "value": "[1,3]",
+          "zh": "按原括号保留端点。",
+          "en": "Endpoint inclusion follows the original brackets."
+        }
+      },
+      "basis": [
+        {
+          "role": "g74.results.summary",
+          "file": "study/g74/results/summary.tsv",
+          "sha256": "8fc98923af4827bfdaa2a1a2bb9a84e2b0aee5a6be3842daf17bd8a900474be5",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "source",
+            "case"
+          ],
+          "evidence": [
+            "ev16.g74"
+          ],
+          "rows": [
+            {
+              "source": "p21",
+              "case": "full",
+              "profile": "m01",
+              "status": "testable",
+              "rules92": "16",
+              "rules114": "10",
+              "all_roots_only_2": "(1,3)",
+              "all_roots_allows_2": "[1,3]",
+              "root_0_only_2": "(1,7)",
+              "root_1_only_2": "(1,3)",
+              "root_free_only_2": "(1,4)",
+              "root_0_allows_1": "[15,inf)"
+            }
+          ]
+        },
+        {
+          "role": "g68.results.scenarios",
+          "file": "study/g68/results/scenarios.tsv",
+          "sha256": "cbcbc8386ae14a21d60fb7884332e354f13222aa0211c36a34ccbeb4d59146ce",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "source",
+            "case"
+          ],
+          "evidence": [
+            "ev16.g68"
+          ],
+          "rows": [
+            {
+              "source": "p21",
+              "case": "full",
+              "status": "testable",
+              "rules92": "16",
+              "rules114": "10",
+              "local_pairs": "4458393225",
+              "classes": "7",
+              "score3": "0",
+              "excludes_two": "0"
+            }
+          ]
+        },
+        {
+          "role": "g71.results.summary",
+          "file": "study/g71/results/summary.tsv",
+          "sha256": "5991c0d9d5f35f6b92a69279d0337c4005bc3c7a43686296ab04582a89d399a1",
+          "digestOf": "uncompressed_bytes",
+          "keys": [
+            "case",
+            "root"
+          ],
+          "evidence": [
+            "ev16.g71"
+          ],
+          "rows": [
+            {
+              "case": "p21",
+              "root": "0",
+              "fronts": "448",
+              "windows": "45",
+              "some_allows_0": "-",
+              "all_allows_0": "-",
+              "some_allows_1": "[7,inf)",
+              "all_allows_1": "[15,inf)",
+              "some_allows_2": "[1/5,15]",
+              "all_allows_2": "[1,7]",
+              "some_only_2": "(1/5,15)",
+              "all_only_2": "(1,7)"
+            },
+            {
+              "case": "p21",
+              "root": "1",
+              "fronts": "5068",
+              "windows": "65",
+              "some_allows_0": "[3,inf)",
+              "all_allows_0": "[12,inf)",
+              "some_allows_1": "[3,10]",
+              "all_allows_1": "-",
+              "some_allows_2": "[1/5,12]",
+              "all_allows_2": "[1,3]",
+              "some_only_2": "(1/5,12)",
+              "all_only_2": "(1,3)"
+            },
+            {
+              "case": "p21",
+              "root": "free",
+              "fronts": "1972",
+              "windows": "63",
+              "some_allows_0": "[4,inf)",
+              "all_allows_0": "[25/2,inf)",
+              "some_allows_1": "[5,10]",
+              "all_allows_1": "-",
+              "some_allows_2": "[1/5,25/2]",
+              "all_allows_2": "[1,4]",
+              "some_only_2": "(1/5,25/2)",
+              "all_only_2": "(1,4)"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "ev16.g66": "lit16.g66",
+    "ev16.g67": "lit16.g67",
+    "ev16.g70": "lit16.g70",
+    "ev16.g71": "lit16.g71",
+    "ev16.g74": "lit16.g74",
+    "ev16.g68": "lit16.g68"
+  },
+  "direct_sources": {
+    "lit16.g66": {
+      "authors": "TIBO contributors",
+      "dependsOn": [
+        "lit16.k4",
+        "lit16.z24",
+        "lit16.onek",
+        "lit16.chen",
+        "lit16.g28",
+        "lit16.g40",
+        "lit16.g46",
+        "lit16.g49",
+        "lit16.g54"
+      ],
+      "group": "tibo16",
+      "id": "lit16.g66",
+      "license": "Derived records. Source terms retained. See NOTICE.md.",
+      "locator": "urn:tibo:linked:g66",
+      "method": {
+        "en": "Keep the universe fixed. Separate hard feasibility, deferred conflicts and controls.",
+        "zh": "固定成员宇宙。逐组合区分全硬可行、冲突暂缓和零撤。"
+      },
+      "scope": {
+        "en": "Joint study and reference withdrawal",
+        "zh": "研究与参照同时撤回"
+      },
+      "title": "TIBO G66 · Joint study and reference withdrawal",
+      "url": "urn:tibo:linked:g66",
+      "version": "g20261229.66",
+      "year": 2026
+    },
+    "lit16.g67": {
+      "authors": "TIBO contributors",
+      "dependsOn": [
+        "lit16.z24",
+        "lit16.g43",
+        "lit16.g44",
+        "lit16.g61",
+        "lit16.g64"
+      ],
+      "group": "tibo16",
+      "id": "lit16.g67",
+      "license": "Derived records. Source terms retained. See NOTICE.md.",
+      "locator": "urn:tibo:linked:g67",
+      "method": {
+        "en": "Hold other demands fixed. Separate passing measurable omissions, requiring one, and all nonempty right subsets.",
+        "zh": "固定其他要求。区分可测单撤均过、至少可测一次及各非空右侧子集。"
+      },
+      "scope": {
+        "en": "Retesting inclusion demands",
+        "zh": "纳入要求的可复测性"
+      },
+      "title": "TIBO G67 · Retesting inclusion demands",
+      "url": "urn:tibo:linked:g67",
+      "version": "g20261228.67",
+      "year": 2026
+    },
+    "lit16.g70": {
+      "authors": "TIBO contributors",
+      "dependsOn": [
+        "lit16.k1",
+        "lit16.k2",
+        "lit16.z24",
+        "lit16.g36",
+        "lit16.g67"
+      ],
+      "group": "tibo16",
+      "id": "lit16.g70",
+      "license": "Derived records. Source terms retained. See NOTICE.md.",
+      "locator": "urn:tibo:linked:g70",
+      "method": {
+        "en": "Recheck inclusion on the same runs and common leaves. No exclusion follows from failure.",
+        "zh": "按同一运行和共同叶复核纳入方向。未过门槛不推导排除。"
+      },
+      "scope": {
+        "en": "Same-run inclusion tests on earlier trees",
+        "zh": "旧树相同运行的纳入题"
+      },
+      "title": "TIBO G70 · Same-run inclusion tests on earlier trees",
+      "url": "urn:tibo:linked:g70",
+      "version": "g20261228.70",
+      "year": 2026
+    },
+    "lit16.g71": {
+      "authors": "TIBO contributors",
+      "dependsOn": [
+        "lit16.li21",
+        "lit16.li23",
+        "lit16.chen",
+        "lit16.g62",
+        "lit16.g65",
+        "lit16.g68"
+      ],
+      "group": "tibo16",
+      "id": "lit16.g71",
+      "license": "Derived records. Source terms retained. See NOTICE.md.",
+      "locator": "urn:tibo:linked:g71",
+      "method": {
+        "en": "Distinguish at least one from every optimum having two gains on each tree. Keep boundary ties.",
+        "zh": "区分每棵树有一个与每一个最优解都恰好两进。保留断点。"
+      },
+      "scope": {
+        "en": "Continuous cost conditions for gain counts",
+        "zh": "进入次数的连续代价条件"
+      },
+      "title": "TIBO G71 · Continuous cost conditions for gain counts",
+      "url": "urn:tibo:linked:g71",
+      "version": "g20261228.71",
+      "year": 2026
+    },
+    "lit16.g74": {
+      "authors": "TIBO contributors",
+      "dependsOn": [
+        "lit16.li21",
+        "lit16.li23",
+        "lit16.chen",
+        "lit16.g65",
+        "lit16.g68",
+        "lit16.g71"
+      ],
+      "group": "tibo16",
+      "id": "lit16.g74",
+      "license": "Derived records. Source terms retained. See NOTICE.md.",
+      "locator": "urn:tibo:linked:g74",
+      "method": {
+        "en": "Intersect three root policies under omissions and common coverage. Separate untestable and counterfactual rows.",
+        "zh": "按三种根的交集重查删样和共同覆盖。单列不可测和反事实。"
+      },
+      "scope": {
+        "en": "Cost intervals under sample correspondence changes",
+        "zh": "删对应后的代价区间"
+      },
+      "title": "TIBO G74 · Cost intervals under sample correspondence changes",
+      "url": "urn:tibo:linked:g74",
+      "version": "g20261228.74",
+      "year": 2026
+    },
+    "lit16.g68": {
+      "authors": "TIBO contributors",
+      "dependsOn": [
+        "lit16.wcvp",
+        "lit16.li21",
+        "lit16.li23",
+        "lit16.onek",
+        "lit16.g62",
+        "lit16.g65"
+      ],
+      "group": "tibo16",
+      "id": "lit16.g68",
+      "license": "Derived records. Source terms retained. See NOTICE.md.",
+      "locator": "urn:tibo:linked:g68",
+      "method": {
+        "en": "Retain untestable strong matches. Separate common coverage and counterfactual substitutions.",
+        "zh": "严格同源缺三侧时保留不可测。共同覆盖和反事实换样分列。"
+      },
+      "scope": {
+        "en": "Sample matches and minimal triple conditions",
+        "zh": "取样对应与最小三叶条件"
+      },
+      "title": "TIBO G68 · Sample matches and minimal triple conditions",
+      "url": "urn:tibo:linked:g68",
+      "version": "g20261228.68",
+      "year": 2026
+    }
+  }
+}

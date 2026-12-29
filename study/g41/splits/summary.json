@@ -1,0 +1,65 @@
+{
+  "chen-loci -> chen-contracted": {
+    "exceptions": 0,
+    "gained": 0,
+    "left_only": 0,
+    "loci": 1005,
+    "lost": 6475,
+    "right_only": 0,
+    "same_leaves": 1005
+  },
+  "onekp-uncontracted -> onekp-loci": {
+    "exceptions": 0,
+    "gained": 0,
+    "left_only": 0,
+    "loci": 410,
+    "lost": 133919,
+    "right_only": 0,
+    "same_leaves": 410
+  },
+  "z24-contracted -> z24-loci": {
+    "exceptions": 0,
+    "gained": 0,
+    "left_only": 3563,
+    "loci": 353,
+    "lost": 0,
+    "right_only": 0,
+    "same_leaves": 9
+  },
+  "z24-raw -> z24-contracted": {
+    "exceptions": 0,
+    "gained": 0,
+    "left_only": 0,
+    "loci": 353,
+    "lost": 240410,
+    "right_only": 0,
+    "same_leaves": 353
+  },
+  "z24-raw -> z24-loci": {
+    "exceptions": 0,
+    "gained": 0,
+    "left_only": 3563,
+    "loci": 353,
+    "lost": 239987,
+    "right_only": 0,
+    "same_leaves": 9
+  },
+  "z24-raw -> z24-retained": {
+    "exceptions": 0,
+    "gained": 0,
+    "left_only": 3563,
+    "loci": 353,
+    "lost": 0,
+    "right_only": 0,
+    "same_leaves": 9
+  },
+  "z24-retained -> z24-loci": {
+    "exceptions": 0,
+    "gained": 0,
+    "left_only": 0,
+    "loci": 353,
+    "lost": 239987,
+    "right_only": 0,
+    "same_leaves": 353
+  }
+}

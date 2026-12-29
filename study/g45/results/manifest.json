@@ -1,0 +1,30 @@
+{
+  "branches.tsv": {
+    "sha256": "46a1ee9dcee216d51c25ac7c15121dc51aabaac621117ea0c7049232b0f58e5e",
+    "bytes": 2370
+  },
+  "panels.tsv": {
+    "sha256": "e9f6408d614ce03b73e62978c179c32cd817d0354e1ce2dfae0a019559cd2583",
+    "bytes": 1140
+  },
+  "digests.tsv": {
+    "sha256": "f4ab0315d823e9c3f5806d61a1e308853cb83cc51eeb7a0facf2c3d1943c6efb",
+    "bytes": 13521
+  },
+  "classes.tsv.gz": {
+    "sha256": "eff65d50d16f5d502e3b0bb22b41048e207be2cb85cc31dcfb75f9a9d1754abe",
+    "bytes": 22984935
+  },
+  "certificates.tsv.gz": {
+    "sha256": "13d131a6b1ac2f235c28037c90500f156e500cec89af77da20a5bd16372eebf7",
+    "bytes": 37957
+  },
+  "effects.tsv.gz": {
+    "sha256": "61419132435ef3d10be8d3950438c9dce8a93c6c1a1952eaae3b1af724804c95",
+    "bytes": 120369
+  },
+  "summary.json": {
+    "sha256": "e33cce8022c5d9a9d41d2bf61e3b72112097cdae8151f6ab4d41ae052be5ac4e",
+    "bytes": 232
+  }
+}

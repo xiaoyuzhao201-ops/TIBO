@@ -1,0 +1,12 @@
+{
+  "version": "g20261227.61",
+  "rows": {
+    "sources": 360,
+    "actions": 288,
+    "edges": 5046,
+    "variables": 9640,
+    "groups": 7880,
+    "focus": 522
+  },
+  "cases": 174
+}

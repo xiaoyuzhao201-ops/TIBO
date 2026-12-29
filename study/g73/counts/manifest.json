@@ -1,0 +1,14 @@
+{
+  "links.tsv.gz": {
+    "sha256": "72b463d6cfe51e86ab2bb3edbe4c5e7d6e1ec6fb619bb5b2147499a76a2b4668",
+    "bytes": 184487
+  },
+  "coverage.tsv": {
+    "sha256": "e0a04993ba3dcb0cf3b9b50e27003935c275965005ede2f58d7ef343355130ee",
+    "bytes": 1924
+  },
+  "cells.tsv.gz": {
+    "sha256": "b7c93175a337ab0fa4fc56b77cc10880fa1b7da5c3196b7b424c003ae42d833a",
+    "bytes": 2145256
+  }
+}

@@ -1,0 +1,43 @@
+source	node	parent	sample	scientific_name	code	table_row	BP	bs_unpart	pp_unpart	bs_part	pp_part	support_basis
+p21	p21-00431						100					
+p21	p21-00432	p21-00431	p21-s0215	Maundia triglochinoides	FC216_3	4591						
+p21	p21-00433	p21-00431					100					
+p21	p21-00434	p21-00433					100					
+p21	p21-00435	p21-00434	p21-s0216	Posidonia australis	BYQM	2354						
+p21	p21-00436	p21-00434					100					
+p21	p21-00437	p21-00436	p21-s0217	Cymodocea rotundata	LYC10	4438						
+p21	p21-00438	p21-00436	p21-s0218	Ruppia maritima	F1007	4426						
+p21	p21-00439	p21-00433					100					
+p21	p21-00440	p21-00439					100					
+p21	p21-00441	p21-00440	p21-s0219	Stuckenia pectinata	F783	4355						
+p21	p21-00442	p21-00440					100					
+p21	p21-00443	p21-00442	p21-s0220	Potamogeton wrightii	F613	4356						
+p21	p21-00444	p21-00442	p21-s0221	Potamogeton perfoliatus	F785	4354						
+p21	p21-00445	p21-00439					100					
+p21	p21-00446	p21-00445	p21-s0222	Phyllospadix iwatensis	ZXM07	4441						
+p21	p21-00447	p21-00445					100					
+p21	p21-00448	p21-00447	p21-s0223	Zostera japonica	ZXM08	4442						
+p21	p21-00449	p21-00447	p21-s0224	Zostera marina	NC_036014	1390						
+li23	li23-n21-32							100	1	100	1	caption
+li23	li23-n21-31	li23-n21-32						100	1	100	1	caption
+li23	li23-n21-26	li23-n21-31						100	1	100	1	caption
+li23	li23-n21-25	li23-n21-26						100	1	100	1	caption
+li23	li23-n21-24	li23-n21-25						100	1	100	1	caption
+li23	li23-n21-23	li23-n21-24						100	1	100	1	caption
+li23	li23-n21-22	li23-n21-23						46	0.76	46	0.64	printed
+li23	li23-s21	li23-n21-22	li23-s21	Cymodocea rotundata	N_001484962	15						not_assigned
+li23	li23-s22	li23-n21-22	li23-s22	Amphibolis antarctica	N_001484959	16						not_assigned
+li23	li23-s23	li23-n21-23	li23-s23	Syringodium isoetifolium	MZ325253.1	13						not_assigned
+li23	li23-s24	li23-n21-24	li23-s24	Halodule uninervis	N_001484965	14						not_assigned
+li23	li23-s25	li23-n21-25	li23-s25	Ruppia brevipedunculata	NC_051974.1	35						not_assigned
+li23	li23-s26	li23-n21-26	li23-s26	Posidonia australis	N_001484969	31						not_assigned
+li23	li23-n27-31	li23-n21-31						100	1	100	1	caption
+li23	li23-n27-29	li23-n27-31						100	1	100	1	caption
+li23	li23-n27-28	li23-n27-29						55	0.69	53	0.51	printed
+li23	li23-s27	li23-n27-28	li23-s27	Zannichellia palustris	N_001484974	32						not_assigned
+li23	li23-s28	li23-n27-28	li23-s28	Stuckenia pectinata	NC_057253.1	34						not_assigned
+li23	li23-s29	li23-n27-29	li23-s29	Potamogeton perfoliatus	NC_029814.1	33						not_assigned
+li23	li23-n30-31	li23-n27-31						100	1	100	1	caption
+li23	li23-s30	li23-n30-31	li23-s30	Zostera marina	NC_036014.1	37						not_assigned
+li23	li23-s31	li23-n30-31	li23-s31	Phyllospadix iwatensis	NC_058622.1	38						not_assigned
+li23	li23-s32	li23-n21-32	li23-s32	Maundia triglochinoides	N_001484967	30						not_assigned

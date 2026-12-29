@@ -1,0 +1,34 @@
+{
+  "table": {
+    "row": "8670",
+    "A": "s06714",
+    "H": "Eminium",
+    "I": "spiculatum",
+    "J": "Eminium spiculatum",
+    "P": "Hepper, F.N. 13130",
+    "Q": "K (K000400424)",
+    "R": "Kew DNA Bank (23760)",
+    "U": "ERR7618832"
+  },
+  "ena": {
+    "run_accession": "ERR7618832",
+    "sample_accession": "SAMEA11052306",
+    "secondary_sample_accession": "ERS8702016",
+    "study_accession": "PRJEB49293",
+    "scientific_name": "Eminium spiculatum",
+    "sample_alias": "PAFTOL_Sample_003850",
+    "experiment": "ERX7189412",
+    "study": "ERP133787",
+    "specimen_voucher": "Hepper, F.N.; Davies, P.S. 13130 (K); K000400424",
+    "bio_material": "K000400424",
+    "collection_date": "1999",
+    "collected_by": "Hepper, F.N.; Davies, P.S.",
+    "collectorNo": "13130",
+    "geographic location (country and/or sea)": "not provided",
+    "isolation_source": "K:Herbarium:K000400424"
+  },
+  "lookup": [
+    "4527472146",
+    "912335270"
+  ]
+}

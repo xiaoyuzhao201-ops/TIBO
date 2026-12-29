@@ -1,0 +1,10 @@
+{
+  "examples.tsv": {
+    "sha256": "4545e7cc5a045def509200a37071d4c886acbe869d88b99dc64c5698ce9608f4",
+    "bytes": 68331
+  },
+  "summary.json": {
+    "sha256": "84f07edb43dbc53da58eff1d3f8b5953b2e48990d2aba59b5675af5379e60b14",
+    "bytes": 261
+  }
+}

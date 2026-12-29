@@ -1,0 +1,58 @@
+{
+  "version": "g20261227.49",
+  "by_panel": {
+    "z24-retained": {
+      "profiles": 272286,
+      "cells": 96116958,
+      "measured_O": 18929899,
+      "affected_profiles": 3168,
+      "measured_I": 11853218,
+      "fallback": 395,
+      "unsettled": 6366,
+      "changed_O": 36633,
+      "changed_I": 100185
+    },
+    "z24-contracted": {
+      "profiles": 272286,
+      "cells": 96116958,
+      "measured_O": 19020246,
+      "affected_profiles": 3340,
+      "measured_I": 11923687,
+      "fallback": 324,
+      "unsettled": 5856,
+      "changed_O": 36236,
+      "changed_I": 112530
+    },
+    "z24-raw": {
+      "profiles": 272286,
+      "cells": 96116958,
+      "measured_O": 19020246,
+      "affected_profiles": 3142,
+      "measured_I": 11923687,
+      "fallback": 391,
+      "unsettled": 6533,
+      "changed_O": 36742,
+      "changed_I": 100115
+    },
+    "onekp-uncontracted": {
+      "profiles": 42802,
+      "cells": 17548820,
+      "measured_O": 393463,
+      "affected_profiles": 33,
+      "measured_I": 135021,
+      "fallback": 4,
+      "unsettled": 65,
+      "changed_O": 1400,
+      "changed_I": 611
+    },
+    "chen-contracted": {
+      "profiles": 4374,
+      "cells": 4395870,
+      "measured_O": 198087,
+      "affected_profiles": 0,
+      "measured_I": 60204,
+      "changed_O": 0,
+      "changed_I": 0
+    }
+  }
+}

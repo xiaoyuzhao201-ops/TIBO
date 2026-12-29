@@ -1,0 +1,81 @@
+policy	view	scope	drop	tree	quartets	n	vote	n_even	even	n_odd	odd	unanimous
+all	kew	literal	0	kew	4036625	157	C	80	C	77	C	C
+all	kew	code_only	0	kew	1355165	163	C	77	C	86	C	C
+all	kew	extended	0	kew	5391790	182	C	92	C	90	C	C
+all	kew	both_literal	0	kew	3499755	138	C	65	C	73	C	C
+all	kew	both_code	0	kew	1204564	138	C	65	C	73	C	C
+all	kew	both_extended	0	kew	4704319	138	C	65	C	73	C	C
+all	kew	gained_code	0	kew	150601	25	C	12	C	13	C	C
+all	z24	literal	0	z24	5135056	165	mixed	90	A	75	C	
+all	z24	code_only	0	z24	1873807	205	C	106	C	99	C	C
+all	z24	extended	0	z24	7008863	208	C	109	mixed	99	C	
+all	z24	both_literal	0	z24	5023588	162	mixed	87	A	75	C	
+all	z24	both_code	0	z24	1584205	162	C	87	mixed	75	C	
+all	z24	both_extended	0	z24	6607793	162	mixed	87	A	75	C	
+all	z24	gained_code	0	z24	289602	43	C	19	C	24	C	C
+all	paired	literal	0	kew	2259085	97	C	51	C	46	C	C
+all	paired	literal	0	z24	2259085	97	A	51	A	46	mixed	
+all	paired	code_only	0	kew	887140	118	C	57	C	61	C	C
+all	paired	code_only	0	z24	887140	118	C	57	mixed	61	C	
+all	paired	extended	0	kew	3146225	132	C	67	C	65	C	C
+all	paired	extended	0	z24	3146225	132	mixed	67	mixed	65	C	
+all	paired	both_literal	0	kew	1857317	83	C	41	mixed	42	C	
+all	paired	both_literal	0	z24	1857317	83	A	41	A	42	A	A
+all	paired	both_code	0	kew	674856	83	C	41	mixed	42	C	
+all	paired	both_code	0	z24	674856	83	mixed	41	mixed	42	mixed	
+all	paired	both_extended	0	kew	2532173	83	C	41	mixed	42	C	
+all	paired	both_extended	0	z24	2532173	83	A	41	mixed	42	A	
+all	paired	gained_code	0	kew	212284	35	C	16	C	19	C	C
+all	paired	gained_code	0	z24	212284	35	C	16	C	19	C	C
+all	paired	literal	231	kew	1013601	68	C	33	C	35	C	C
+all	paired	literal	231	z24	1013601	68	mixed	33	A	35	mixed	
+all	paired	literal	232	kew	1245484	92	C	49	C	43	C	C
+all	paired	literal	232	z24	1245484	92	A	49	A	43	A	A
+all	paired	literal	255	kew	1689374	95	C	50	C	45	C	C
+all	paired	literal	255	z24	1689374	95	A	50	A	45	mixed	
+all	paired	literal	260	kew	1585101	87	C	45	C	42	C	C
+all	paired	literal	260	z24	1585101	87	A	45	A	42	mixed	
+all	paired	literal	261	kew	1744155	94	C	49	C	45	C	C
+all	paired	literal	261	z24	1744155	94	A	49	A	45	mixed	
+all	paired	literal	262	kew	1758625	92	C	47	C	45	C	C
+all	paired	literal	262	z24	1758625	92	A	47	A	45	mixed	
+omit	kew	literal	0	kew	4015010	157	C	80	C	77	C	C
+omit	kew	code_only	0	kew	1348161	163	C	77	C	86	C	C
+omit	kew	extended	0	kew	5363171	182	C	92	C	90	C	C
+omit	kew	both_literal	0	kew	3481234	138	C	65	C	73	C	C
+omit	kew	both_code	0	kew	1198329	138	C	65	C	73	C	C
+omit	kew	both_extended	0	kew	4679563	138	C	65	C	73	C	C
+omit	kew	gained_code	0	kew	149832	25	C	12	C	13	C	C
+omit	z24	literal	0	z24	5103561	165	mixed	90	A	75	C	
+omit	z24	code_only	0	z24	1862862	205	C	106	C	99	C	C
+omit	z24	extended	0	z24	6966423	208	C	109	mixed	99	C	
+omit	z24	both_literal	0	z24	4992789	162	mixed	87	A	75	C	
+omit	z24	both_code	0	z24	1574627	162	C	87	mixed	75	C	
+omit	z24	both_extended	0	z24	6567416	162	mixed	87	A	75	C	
+omit	z24	gained_code	0	z24	288235	43	C	19	C	24	C	C
+omit	paired	literal	0	kew	2246661	97	C	51	C	46	C	C
+omit	paired	literal	0	z24	2246661	97	A	51	A	46	mixed	
+omit	paired	code_only	0	kew	882656	118	C	57	C	61	C	C
+omit	paired	code_only	0	z24	882656	118	C	57	mixed	61	C	
+omit	paired	extended	0	kew	3129317	132	C	67	C	65	C	C
+omit	paired	extended	0	z24	3129317	132	mixed	67	mixed	65	C	
+omit	paired	both_literal	0	kew	1847291	83	C	41	mixed	42	C	
+omit	paired	both_literal	0	z24	1847291	83	A	41	A	42	A	A
+omit	paired	both_code	0	kew	671245	83	C	41	mixed	42	C	
+omit	paired	both_code	0	z24	671245	83	mixed	41	mixed	42	mixed	
+omit	paired	both_extended	0	kew	2518536	83	C	41	mixed	42	C	
+omit	paired	both_extended	0	z24	2518536	83	A	41	mixed	42	A	
+omit	paired	gained_code	0	kew	211411	35	C	16	C	19	C	C
+omit	paired	gained_code	0	z24	211411	35	C	16	C	19	C	C
+omit	paired	literal	231	kew	1008000	68	C	33	C	35	C	C
+omit	paired	literal	231	z24	1008000	68	mixed	33	A	35	mixed	
+omit	paired	literal	232	kew	1238661	92	C	49	C	43	C	C
+omit	paired	literal	232	z24	1238661	92	A	49	A	43	A	A
+omit	paired	literal	255	kew	1680091	95	C	50	C	45	C	C
+omit	paired	literal	255	z24	1680091	95	A	50	A	45	mixed	
+omit	paired	literal	260	kew	1576328	87	C	45	C	42	C	C
+omit	paired	literal	260	z24	1576328	87	A	45	A	42	mixed	
+omit	paired	literal	261	kew	1734586	94	C	49	C	45	C	C
+omit	paired	literal	261	z24	1734586	94	A	49	A	45	mixed	
+omit	paired	literal	262	kew	1748978	92	C	47	C	45	C	C
+omit	paired	literal	262	z24	1748978	92	A	47	A	45	mixed	

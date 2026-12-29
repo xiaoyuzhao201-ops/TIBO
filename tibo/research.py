@@ -404,9 +404,9 @@ def linked(doc, base=ROOT):
 
 
 def verify_resources(doc, base=ROOT):
-    from .study_release import LOCAL, PUBLIC, verify_resources as check_studies
+    from .study_release import LOCAL, FOLDERS, verify_resources as check_studies
     study_counts={}
-    if doc["release"]==PUBLIC:
+    if doc["release"] in FOLDERS:
         return check_studies(doc,base)
     cache,matrices=linked(doc,base)
     if doc.get("researchBundles") or doc["release"]==LOCAL:

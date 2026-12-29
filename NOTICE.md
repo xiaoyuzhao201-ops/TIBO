@@ -1,5 +1,7 @@
 # 许可与来源 · Attribution and reuse
 
+G38–G63 及 p20261227.2–6 的[研究表](study/2026-12-27-review.md)沿用原研究授权。详见[数值拓扑来源](study/topologies/README.md)、[性状补表与复用限制](study/marine_inputs/README.md)、[Kew 原件](study/maundia/sources.tsv)、[凭证与许可](study/g60/README.md)。未随表重发 Chen 原工作簿或凭证原图。
+
 [MIT](LICENSE) applies to original TIBO software and its software documentation. It does not relicense source studies, databases, illustrations, article text or research records. Synthetic TEL fixtures are examples for testing. Research code, statistical decisions and biological claims have different scopes.
 
 ## 科学资料
@@ -59,6 +61,14 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 ## TEL 0.16 研究声明
 
 [公开 TEL 声明 p20261227.1](study/tel16/README.md) 汇合 G10、G11、G18 和 G20 至 G34 的研究记录。每条证据保留来源、版本、角色和关联研究。复用请附 [211 张表的目录](study/tel16/bindings.tsv)及相应研究的许可和署名。本文件开头的 MIT 条款只适用于原创软件及其软件文档。
+
+[后续声明 p20261229.6](study/tel_combinations/README.md) 等资料版在原记录和父版之上增补证据表。每份声明保留独立版本与摘要。复用时按[新登记的附件](study/tel_combinations/bindings.tsv)和父版清单定位上游研究。
+
+## 参照、外侧取样与海生性状的复核
+
+[本轮研究](study/2026-12-29-review.md)沿用上列 Kew、Zuntini 等、OneKP 与 Chen 等研究，另用 [Li 等资料的登记、来源及限制](study/marine_inputs/README.md)。[G66](study/g66/independent/material.md) 只附核对运行所需的四行 ENA 登记标识。G70、G73、G76、G79、G82、G85 的相同取样对比、取样分层、权重计算及五叶投影是本项目复算，部分历史版本和处理共用输入。
+
+[G80 来源与定位](study/g80/sources.tsv)及 [G89](study/g89/README.md) 附采集和标本对应所需的最少索引。涉及 Royal Botanic Gardens, Kew、Zuntini 等、GBIF 引证、ENA 及其各自的数据提供者，保留原出处与记录条款，覆盖范围见 [G80 的说明](study/g80/README.md)。相同研究所引的资料不视作第二份独立标本。未随研究再分发论文、标本图像或原工作簿。
 
 ## 外部研究软件
 

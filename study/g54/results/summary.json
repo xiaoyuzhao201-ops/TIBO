@@ -1,0 +1,15 @@
+{
+  "version": "g20261227.54",
+  "anchors": 20475,
+  "solutions_sha256": "c81de11f7cf7f3ba56a8b4078f85f8f4cdeeee2f8a4a10af68c88d7be822e0a4",
+  "rows": {
+    "conflicts": 258,
+    "variables": 31234,
+    "endpoints": 14658,
+    "identity": 1319,
+    "cohorts": 4295,
+    "index": 81904,
+    "solutions": 81904,
+    "summary.tsv": 4
+  }
+}

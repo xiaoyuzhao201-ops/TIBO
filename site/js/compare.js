@@ -1,24 +1,32 @@
 import {t, tx, h, $, s, count, pct, stateText, dec, eventLink, treeLink, iconButton, unique} from "./lib.js";
 import {viewName, mrca, ancestors, contextNode, mainViews, allViews, isView} from "./models.js";
+import {layerKeys} from "./layers.js";
 import {eventRows,related} from "./facts.js";
 
 export function matchMembers(from,node,to,allowUnits=false) {
   if (!node) return {members:[],matched:0,withUnits:false};
   const uniqueTips = new Set();
   let matched = 0, withUnits = false;
+  // A unit can split or merge across registrations. Do not complete an
+  // unmatched record with an association from another edition.
+  const needRecords = (from.layer || to.layer) && (from.joint || to.joint);
+  const records = new Set();
   const byTaxon = new Map(to.leaves.filter(n=>n.taxon).map(n=>[n.taxon.id,n]));
   for (let i=node.first;i<=node.last;i++) {
     const tip=from.leaves[i];
+    if (needRecords) for (const r of tip.records) records.add(r.id);
     const direct = unique(tip.records.map(r=>to.byRecord.get(r.id)));
     if (!direct.length && tip.taxon && byTaxon.has(tip.taxon.id)) direct.push(byTaxon.get(tip.taxon.id));
-    if (!direct.length && allowUnits) {
-      const alt = tip.records.flatMap(r=>from.lib.units.get(r.unit)).map(r=>to.byRecord.get(r.id)).filter(Boolean);
+    if (!direct.length && allowUnits && from.registry===to.registry) {
+      const alt = tip.records.flatMap(r=>from.registry.units.get(r.unit)).map(r=>to.byRecord.get(r.id)).filter(Boolean);
       if (alt.length) {withUnits=true;direct.push(...alt);}
     }
     if (direct.length) {matched++; direct.forEach(n=>uniqueTips.add(n));}
   }
   const members = [...uniqueTips];
-  return {members,matched,withUnits,common:mrca(members)};
+  const exactRecords=!needRecords || (records.size>0 && members.every(t=>t.records.every(r=>records.has(r.id))) &&
+    members.reduce((n,t)=>n+t.records.length,0)===records.size);
+  return {members,matched,withUnits,exactRecords,common:mrca(members)};
 }
 
 const entry = (app,n,ancestor) => {
@@ -88,25 +96,29 @@ export async function versions(app) {
   const items=app.comparing.map(id=>tree.get(id));
   const common=mrca(items);
   const choices=tree.study?["ma07","ma10","ch18","pa14","h0","h1","h2","pa70"]:
-    ["g25work","g25strict","g24work","g24strict","working","challenged","published","g11loci","kew4","nuclear","joint","stable","dates"];
+    [...layerKeys,"g25work","g25strict","g24work","g24strict","working","challenged","published","g11loci","kew4","nuclear","joint","stable","dates"];
   target.innerHTML = `<div class="review-rows"></div><p class="muted">${t(
-    "对照整个共同祖先范围。跨研究时按严格登记的取样单位对应。覆盖不足时不能确认同一分支。TEL 案例只按原有分类单元编号对应。",
-    "The whole source MRCA is projected. Studies are matched using registered units. Partial coverage cannot confirm a clade. TEL trees use their original taxon IDs.")}</p>`;
+    "投影整个共同祖先范围。同版可按登记单位对应，跨版只用原记录。涉及新全登记树时另核原记录集合。TEL 案例只按原分类单元编号对应。",
+    "Project the full MRCA. Unit matching stays within a registry. Across editions use original records only. New all-unit comparisons also check record sets. TEL trees use their taxon IDs.")}</p>`;
   const wrap=$(".review-rows",target);
   for (const key of choices) {
-    if (key===tree.key || app.signal.aborted || !target.isConnected) continue;
+    if (key===tree.key) continue;
+    if (app.signal.aborted || !target.isConnected) return;
+    if (tree.layer || layerKeys.includes(key)) await new Promise(resolve=>setTimeout(resolve,0));
+    if (app.signal.aborted || !target.isConnected) return;
     const dest=await lib.tree(key);
     const match=matchMembers(tree,common,dest,true);
     const n=match.common, extra=n?n.size-match.members.length:null;
     const coverage=count(match.matched)+"/"+count(common.size);
     const children=items.map(item=>matchMembers(tree,item,dest,true));
-    const intact=children.every((m,i)=>m.common && m.matched===items[i].size &&
+    const intact=children.every((m,i)=>m.common && m.exactRecords && m.matched===items[i].size &&
       m.common.size===m.members.length && m.members.length===items[i].size);
     const marks=children.map(m=>m.common?.id);
     const transferable=intact && unique(marks).length===items.length;
-    const kind=tree.study ? t("分类单元","Taxa") : t("登记单位","Units");
+    const kind=tree.study ? t("分类单元","Taxa") : t("来源末端","Source tips");
     const message=n?kind+" "+coverage+" · "+(extra?("+"+count(extra)+t(" 个额外末端"," extra tips")):
-      match.matched===common.size?t("共同范围完整","Full MRCA scope"):t("部分对应","Partial match"))+
+      match.matched===common.size && match.exactRecords?t("共同范围完整","Full MRCA scope"):t("部分对应","Partial match"))+
+      (match.exactRecords?"":t(" · 原记录集合不同"," · Different record sets"))+
       (transferable?"":t(" · 所选组未完整重现"," · Selected groups not recovered")):
       tree.study ? t("无同编号单元","No matching taxon IDs") : t("无共同材料","No shared records");
     const payload = transferable ? {compare:marks.join(","),dialog:1}: {};

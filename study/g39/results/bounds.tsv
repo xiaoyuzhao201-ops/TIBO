@@ -1,0 +1,9 @@
+layer	policy	treatment	in_blocks	out_blocks	conflict_blocks	undirected_blocks	ways	n_low	n_high	low	high	fixed_362
+working	split	all	0	75	0	6	64	362	368	tbg9001cf3c9c7a34b7321b	tbg97af5686e8b13f8fff66	optional
+working	split	defer_conflicts	0	75	0	6	64	362	368	tbg9001cf3c9c7a34b7321b	tbg97af5686e8b13f8fff66	optional
+working	full	all	0	75	0	6	64	362	368	tbg9001cf3c9c7a34b7321b	tbg97af5686e8b13f8fff66	optional
+working	full	defer_conflicts	0	75	0	6	64	362	368	tbg9001cf3c9c7a34b7321b	tbg97af5686e8b13f8fff66	optional
+strict	split	all	0	121	0	9	512	362	372	tbg9001cf3c9c7a34b7321b	tbg17d5d7be1ecd248cfa4d	optional
+strict	split	defer_conflicts	0	121	0	9	512	362	372	tbg9001cf3c9c7a34b7321b	tbg17d5d7be1ecd248cfa4d	optional
+strict	full	all	0	121	0	9	512	362	372	tbg9001cf3c9c7a34b7321b	tbg17d5d7be1ecd248cfa4d	optional
+strict	full	defer_conflicts	0	121	0	9	512	362	372	tbg9001cf3c9c7a34b7321b	tbg17d5d7be1ecd248cfa4d	optional

@@ -1,0 +1,14 @@
+{
+  "version": "g20261227.55",
+  "verified": {
+    "ledger.tsv.gz": "3d1dfe8abd470fa69aa3f53fc339ce283ac2441b8fb46b69c01df9078628385b",
+    "grades.tsv.gz": "9f40f999f1337e32dbac1b780f1189951273e38b762009e4742a039ed9371086"
+  },
+  "targets": {
+    "filtered": 8739,
+    "other_kept": 5739
+  },
+  "earlier": 5995,
+  "rows": 599756,
+  "adverse": 2132
+}

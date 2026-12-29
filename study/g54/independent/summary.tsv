@@ -1,0 +1,5 @@
+layer	policy	cases	requests	hard_feasible	base	stable	conditional	G49_both	root_impossible
+working	split	20476	1151	0	174	63	63	63	0
+working	whole	20476	1161	0	213	80	80		0
+strict	split	20476	990	20475	387	122	122	121	0
+strict	whole	20476	993	0	420	138	138		0

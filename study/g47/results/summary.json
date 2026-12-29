@@ -1,0 +1,15 @@
+{
+  "version": "g20261227.47",
+  "markers": 1768,
+  "independent_profiles": "2bde5346fca22637b882313039d81d1db73187bb46e67c9b8b99d9446d63f721",
+  "independent_solutions": "5c2c3d3440f200916e458ac6712efe95147c99cbf3816e16aaef187a80daaff7",
+  "rows": {
+    "conflicts": 56,
+    "variables": 672,
+    "endpoints": 1900,
+    "persistence": 2292,
+    "solutions": 3538,
+    "runs": 3538,
+    "summary.tsv": 8
+  }
+}

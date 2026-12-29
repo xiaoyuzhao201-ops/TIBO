@@ -1,0 +1,7 @@
+{
+  "nodes": [["p",null,"x"], ["q","p","x"], ["s",null,"y"], ["t",null,"z"],
+            ["m",null,"fgh"], ["a","m","f"], ["b","m","g"], ["w",null,"u"], ["v",null,"u"]],
+  "requests": [["p","x","in"], ["p","x","out"], ["t","z","in"],
+               ["a","f","out"], ["a","f","in"], ["b","g","in"], ["b","g","out"],
+               ["w","u","in"], ["v","u","in"]]
+}

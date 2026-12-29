@@ -1,0 +1,4 @@
+test	subsets	sufficient	minimal	smallest	largest_minimal
+score_above_3	65536	49152	2	1	1
+always_admits_two	65536	45024	44	3	4
+same_seven	65536	37392	36	3	4

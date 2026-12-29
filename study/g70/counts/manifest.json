@@ -1,0 +1,14 @@
+{
+  "registration.tsv": {
+    "sha256": "af045316460e8227614916f32afba671e4f337ca805698e572c3f6283214edee",
+    "bytes": 4195
+  },
+  "coverage.tsv": {
+    "sha256": "ae087be9b4a65627ebd248cd2861922e4977fd97204bf3a4cc5d7e0f7264d9cf",
+    "bytes": 3801
+  },
+  "quartets.tsv.gz": {
+    "sha256": "3c15734e741fb4a8aa853fae429e1e538033be06e9c824ab5d51548269ecc0eb",
+    "bytes": 659607
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "version": "g20261227.59",
+  "rows": {
+    "files": 25,
+    "registers": 245,
+    "scope": 148,
+    "deletions": 5,
+    "name_only": 36,
+    "ledger": 1416,
+    "occurrences": 8100,
+    "locations": 1062
+  },
+  "changed_labels": 0,
+  "metadata": "Board of Trustees of the Royal Botanic Gardens, Kew. CC BY 4.0. Released register and tree projections only."
+}

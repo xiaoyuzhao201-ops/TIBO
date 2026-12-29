@@ -1,0 +1,13 @@
+{
+  "markers": 410,
+  "pure": 410,
+  "removed_splits": 133919,
+  "added_splits": 0,
+  "assessed": 7384,
+  "positive_change_U": 4901,
+  "floor_blocked": 24,
+  "states": {
+    "B/mixed": 4,
+    "C/mixed": 20
+  }
+}

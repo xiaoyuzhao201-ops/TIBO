@@ -1,0 +1,13 @@
+layer	panel	common	extra	extras	n
+working	g40	47	0		8
+working	z24-retained	47	4	i10-n02923/b2e10813dc4f2518755a0/in,i10-n08258/b5e0c163e91f7a5816aac/in,i10-n08258/bdef9feb29014f98d7f64/in,i10-n08258/bec33aea327491eb49449/in	96
+working	z24-contracted	47	1	i10-n08258/b5e0c163e91f7a5816aac/in	16
+working	z24-raw	47	3	i10-n02923/b2e10813dc4f2518755a0/in,i10-n08258/b5e0c163e91f7a5816aac/in,i10-n08258/bdef9feb29014f98d7f64/in	64
+working	onekp-uncontracted	47	0		8
+working	chen-contracted	47	0		8
+strict	g40	0	0		1
+strict	z24-retained	0	0		1
+strict	z24-contracted	0	0		1
+strict	z24-raw	0	0		1
+strict	onekp-uncontracted	0	0		1
+strict	chen-contracted	0	0		1

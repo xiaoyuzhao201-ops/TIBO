@@ -1,0 +1,7 @@
+layer	policy	feasible_panels	locked	base_new	any_new	always_unique	always_identical
+working	split	0	6241				
+working	split_deferred	6	6241	174	215	172	172
+working	split_exclude	6	6241	138	167	136	136
+strict	split	6	1081	387	427	382	382
+strict	split_deferred	6	1081	387	427	382	382
+strict	split_exclude	6	1081	208	231	205	205

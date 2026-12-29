@@ -1,0 +1,34 @@
+{
+  "z24-retained.blocks.tsv.gz": {
+    "sha256": "5809bacf95400a43585ef7628f55397d6b67a680d51c011a609481ccff3b75b7",
+    "bytes": 7437964
+  },
+  "z24-contracted.blocks.tsv.gz": {
+    "sha256": "65d57e32b2f44ab56d770aa70a381913123d701f1c986ae53def6a4e26fd214c",
+    "bytes": 7437964
+  },
+  "z24-raw.blocks.tsv.gz": {
+    "sha256": "62a0518728f1e7cc34dd8a6a73bbdffaf0cfca545d438caa6f5ae7c86031762c",
+    "bytes": 7437964
+  },
+  "onekp-uncontracted.blocks.tsv.gz": {
+    "sha256": "94f9d9d196a2ff7e99b1bd1e9703f47bed61ffc6ecaa0cf58672cb6d972ae0a2",
+    "bytes": 7437964
+  },
+  "chen-contracted.blocks.tsv.gz": {
+    "sha256": "43826b3a11f18607539884c67d42f802e4f3bcf03f254c889ac38d6480e5addb",
+    "bytes": 7437964
+  },
+  "profiles.tsv.gz": {
+    "sha256": "82d3dc1187570108a210589b2b02919309e6af3495b0462f26314f2a049fcad3",
+    "bytes": 76422075
+  },
+  "differences.tsv.gz": {
+    "sha256": "2df4cd7a0f4639e60713f169628b60ed7051746355fefea2536f84c68486893b",
+    "bytes": 9571839
+  },
+  "summary.json": {
+    "sha256": "dad54c8a5ea09d60b1b824f99d181eece641744088d1d22c23b7233217eae493",
+    "bytes": 3110
+  }
+}

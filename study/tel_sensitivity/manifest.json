@@ -1,0 +1,36 @@
+{
+  "tel": "0.16.0",
+  "release": "p20261227.4",
+  "sha256": "cc95b9a3671c76ff86e8d601439e644758b3841a979428370fa69a8d1654b694",
+  "digestOf": "canonical_json_utf8",
+  "parent": {
+    "tel": "0.16.0",
+    "release": "p20261227.3",
+    "digest": "4010f4afe9124b1761756356b005a24102004f12ad7b4afd61b4372d8fb7b866"
+  },
+  "inventory": "8b850a4f7433db20c747b613d3f9ddfa79b64e321331523f6e15e955e771da89",
+  "additionalInventory": "25b9292f40f2d501c873dc1b5a756bbe65e92567ee93c0d118258a59b0dfa3a7",
+  "constraintInventory": "ce326808233159aa09b54c3f78fd8900cc6090ffe61e216431707bf1b2b53827",
+  "sensitivityInventory": "3790184c5ac5afd6d0db8da7cd9aa5f5c7d3bf7d8817958fd994613003f3985a",
+  "objects": 60408,
+  "references": 232451,
+  "tableRows": 11623595,
+  "tableBytes": 1110926053,
+  "counts": {
+    "sources": 39,
+    "evidence": 29,
+    "evidenceFiles": 415,
+    "registrations": 3,
+    "studyPlans": 29,
+    "classifications": 124,
+    "memberSets": 36498,
+    "reidentifications": 3471,
+    "quartetPanels": 2837,
+    "branchDecisions": 11764,
+    "quartetTransitions": 50,
+    "historyProfiles": 4212,
+    "formProfiles": 936,
+    "researchBundles": 1
+  },
+  "lines": "762f7134753e9cd7befd521a1d4bad5dd2d81efe75e0c607cca02560cb17a0c7"
+}

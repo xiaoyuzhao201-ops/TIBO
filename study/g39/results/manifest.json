@@ -1,0 +1,22 @@
+{
+  "profiles.tsv.gz": {
+    "sha256": "23824ab1683abf213be5712658996e6d0735a95c81976de00ce9f1d404fe63c6",
+    "bytes": 2309880
+  },
+  "bounds.tsv": {
+    "sha256": "c5e1fae03eafe6c6e8e8fa7c78622f2bb219964221bc5722ac75c77c9d26e0ec",
+    "bytes": 923
+  },
+  "members.tsv": {
+    "sha256": "1f64f93bf3e4b8f64f483051126212f92146a1253aa3e3b99357878dd54e96de",
+    "bytes": 52469
+  },
+  "contrasts.tsv.gz": {
+    "sha256": "ec33d5a1916df07f25710ea99921913e877b0ac5e68dddd118de9ca8e468e940",
+    "bytes": 262875
+  },
+  "summary.json": {
+    "sha256": "0634537dfe016c4058591070f3bba32c07b3825a1113db6199467ac8345c0ff2",
+    "bytes": 256
+  }
+}

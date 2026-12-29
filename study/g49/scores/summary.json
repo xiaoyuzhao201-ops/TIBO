@@ -1,0 +1,65 @@
+{
+  "version": "g20261227.49",
+  "flags": [
+    "split_in",
+    "split_out",
+    "all_in",
+    "all_out"
+  ],
+  "by_treatment": {
+    "g40": {
+      "positions": 1768,
+      "changed_positions": 587,
+      "blocks": 29768,
+      "working_split": 9133,
+      "working_all": 8791,
+      "strict_split": 5808,
+      "strict_all": 6036
+    },
+    "z24-retained": {
+      "positions": 1768,
+      "changed_positions": 587,
+      "blocks": 29998,
+      "working_split": 8806,
+      "working_all": 8890,
+      "strict_split": 6438,
+      "strict_all": 5864
+    },
+    "z24-contracted": {
+      "positions": 1768,
+      "changed_positions": 587,
+      "blocks": 30956,
+      "working_split": 9341,
+      "working_all": 9115,
+      "strict_split": 6456,
+      "strict_all": 6044
+    },
+    "z24-raw": {
+      "positions": 1768,
+      "changed_positions": 587,
+      "blocks": 30891,
+      "working_split": 9091,
+      "working_all": 8870,
+      "strict_split": 6670,
+      "strict_all": 6260
+    },
+    "onekp-uncontracted": {
+      "positions": 1768,
+      "changed_positions": 527,
+      "blocks": 29235,
+      "working_split": 9002,
+      "working_all": 8492,
+      "strict_split": 5746,
+      "strict_all": 5995
+    },
+    "chen-contracted": {
+      "positions": 1768,
+      "changed_positions": 587,
+      "blocks": 29768,
+      "working_split": 9133,
+      "working_all": 8791,
+      "strict_split": 5808,
+      "strict_all": 6036
+    }
+  }
+}

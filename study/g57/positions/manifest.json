@@ -1,0 +1,30 @@
+{
+  "trees.tsv.gz": {
+    "sha256": "9f6958c02d09649c79a77c2d59a100a0b83e1f435d9fd361e6c6d86eb49221e5",
+    "bytes": 591216
+  },
+  "profiles.tsv.gz": {
+    "sha256": "9b6229bc6112a6586ebaaa8a9f56a1e12d7e748f7ac6a5a16359f0200d1bfee0",
+    "bytes": 8099
+  },
+  "clades.tsv.gz": {
+    "sha256": "7a9e38ba27288d4fd402858fe5df8e81a0383603b8c97d51df06e12aad7f9bb0",
+    "bytes": 1554330
+  },
+  "regions.tsv.gz": {
+    "sha256": "c09949dacd691d45b44be2c8eb25eac11182edc55a50c968118069f2abebf4a7",
+    "bytes": 4411
+  },
+  "domains.tsv.gz": {
+    "sha256": "754bbe225b32de838163cdc120938ca2ac1691bbe2f482f678f83eabdb8ba28e",
+    "bytes": 532831
+  },
+  "index.tsv.gz": {
+    "sha256": "46b5592ebbfc6be21f4f9d0c65696b12c0f8077ab800e4ff7525d674c26377a6",
+    "bytes": 3011743
+  },
+  "summary.json": {
+    "sha256": "9a3e9e501d45c1d3d5baf23dde2eeb40b977d227091ea3173046a4c4668ecec3",
+    "bytes": 165
+  }
+}

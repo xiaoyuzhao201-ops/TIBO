@@ -1,0 +1,27 @@
+version	run	row	published_name	same_name_rows
+1.1	ERR5010320	32	Grevea eggelingii	2
+1.1	ERR4180195	122	Hydrolea sp.	1
+1.1	SRR7451105	172	Vahlia capensis	1
+1.1	ERR4180037	1079	Grevea eggelingii	2
+2.1	ERR5010320	4037	Grevea eggelingii	2
+2.1	ERR4180037	4038	Grevea eggelingii	2
+2.1	ERR4180195	4537	Hydrolea sp.	1
+2.1	SRR12034803	5938	Montinia caryophyllacea	1
+2.1	ERR4180212	8608	Sphenoclea zeylanica	2
+2.1	SRR12034780	8609	Sphenoclea zeylanica	2
+2.1	SRR7451105	9465	Vahlia capensis	2
+2.1	SRR11994212	9466	Vahlia capensis	2
+3.0	ERR4180037	4439	Grevea eggelingii	1
+3.0	ERR4180195	5006	Hydrolea sp.	1
+3.0	SRR11947067	5007	Hydrolea spinosa	1
+3.0	SRR12034803	6527	Montinia caryophyllacea	1
+3.0	ERR4180212	9375	Sphenoclea zeylanica	2
+3.0	SRR12034780	9376	Sphenoclea zeylanica	2
+3.0	SRR7451105	10329	Vahlia capensis	2
+3.0	SRR11994212	10330	Vahlia capensis	2
+4.0	ERR4180037	8375	Grevea eggelingii	1
+4.0	ERR4180195	9432	Hydrolea sp.	1
+4.0	SRR11947067	9433	Hydrolea spinosa	1
+4.0	SRR12034803	12414	Montinia caryophyllacea	1
+4.0	SRR12034780	18015	Sphenoclea zeylanica	1
+4.0	SRR11994212	19775	Vahlia capensis	1

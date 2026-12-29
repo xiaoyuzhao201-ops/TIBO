@@ -1,0 +1,13 @@
+{
+  "parents": {"r": null, "u": "r", "v": "r", "w": "u", "x": "v", "y": "v"},
+  "anchors": {"ha": "u", "hb": "r", "hc": "w", "hd": "x", "he": "y", "hf": "r"},
+  "blocks": {"a": ["ta"], "b": ["tb", "tc"], "c": ["td"], "d": ["te"], "e": ["tf"]},
+  "choices": {"a": ["r", "u", "v", "w", "x", "y"], "b": ["v", "x", "y"], "c": ["r", "u", "w"], "d": ["v", "y"], "e": ["u", "w"]},
+  "cases": {
+    "mixed": {"ha": 0, "hb": 1, "hc": 1, "hd": 0, "ta": 0, "tb": 1, "tc": 0, "td": 1, "te": 0},
+    "fixed_pure": {"ha": 1, "hb": 0, "hc": 1, "hd": 1, "he": 1, "ta": 1, "tb": 1, "tc": 1, "td": 1, "te": 1},
+    "optional_pure": {"hb": 0, "hf": 0, "ta": 1, "td": 1},
+    "zero": {"hb": 0, "hf": 0},
+    "empty": {}
+  }
+}

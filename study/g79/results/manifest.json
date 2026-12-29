@@ -1,0 +1,18 @@
+{
+  "profiles.tsv.gz": {
+    "sha256": "edd34312499e33b814700f38509952bccf90deaa32946764fe241f532b96d77e",
+    "bytes": 444214
+  },
+  "summary.tsv": {
+    "sha256": "2daecfbd6c2ada41d1b1d04b6b99a60a54813009c9e9350a1a4027d9c10ae316",
+    "bytes": 4487
+  },
+  "positions.tsv": {
+    "sha256": "dd368ca1958edeae8a3896c0494a79503c33f9574553a5ac5820b1b1d35ccf42",
+    "bytes": 103498
+  },
+  "differences.tsv": {
+    "sha256": "388a34469c8044506e0a535aca94a6d811c409b16010835247e025dec4af7b7c",
+    "bytes": 24664
+  }
+}

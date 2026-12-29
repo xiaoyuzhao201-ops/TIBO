@@ -1,0 +1,27 @@
+{
+  "version": "g20261227.63",
+  "rows": {
+    "sites": 8732,
+    "grades.tsv": 80,
+    "details": 240,
+    "paired.tsv": 78
+  },
+  "scopes": [
+    "literal",
+    "code_only",
+    "extended",
+    "both_literal",
+    "both_code",
+    "both_extended",
+    "gained_code"
+  ],
+  "drops": [
+    0,
+    231,
+    232,
+    255,
+    260,
+    261,
+    262
+  ]
+}

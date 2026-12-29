@@ -1,0 +1,105 @@
+{
+  "version": "g20261227.38",
+  "counts": "cc11647ecda69594b9544c61689ceeac54867f8fa5a882b4fd09d8d362b05d89",
+  "primary": {
+    "neither": 14,
+    "both_support": 15,
+    "one_support": 1
+  },
+  "half": {
+    "neither": 30,
+    "both_support": 27,
+    "one_support": 3
+  },
+  "main_triples": {
+    "34": 74047372454,
+    "34+z24-loci.literal_runs": 43420031566
+  },
+  "by_scope": {
+    "3.0": {
+      "neither": 6
+    },
+    "4.0": {
+      "both_support": 4,
+      "neither": 2
+    },
+    "z24-loci.literal_runs": {
+      "both_support": 6
+    },
+    "z24-loci.same_unit": {
+      "both_support": 6
+    },
+    "z24-raw.literal_runs": {
+      "both_support": 6
+    },
+    "z24-raw.same_unit": {
+      "both_support": 6
+    },
+    "z24-contracted.literal_runs": {
+      "both_support": 6
+    },
+    "z24-contracted.same_unit": {
+      "both_support": 6
+    },
+    "z24-retained.literal_runs": {
+      "both_support": 6
+    },
+    "z24-retained.same_unit": {
+      "both_support": 6
+    },
+    "34": {
+      "neither": 7,
+      "both_support": 4,
+      "one_support": 1
+    },
+    "34+z24-loci.literal_runs": {
+      "neither": 7,
+      "both_support": 11
+    },
+    "34+z24-loci.same_unit": {
+      "neither": 7,
+      "both_support": 11
+    },
+    "34+z24-raw.literal_runs": {
+      "neither": 7,
+      "both_support": 11
+    },
+    "34+z24-raw.same_unit": {
+      "neither": 7,
+      "both_support": 11
+    },
+    "34+z24-contracted.literal_runs": {
+      "neither": 7,
+      "both_support": 11
+    },
+    "34+z24-contracted.same_unit": {
+      "neither": 7,
+      "both_support": 11
+    },
+    "34+z24-retained.literal_runs": {
+      "neither": 7,
+      "both_support": 11
+    },
+    "34+z24-retained.same_unit": {
+      "neither": 7,
+      "both_support": 11
+    },
+    "34+z24-loci.literal_runs.large": {
+      "neither": 7,
+      "both_support": 11
+    },
+    "34+z24-loci.literal_runs.small": {
+      "neither": 6,
+      "both_support": 12
+    },
+    "34.large": {
+      "neither": 7,
+      "both_support": 4,
+      "one_support": 1
+    },
+    "34.small": {
+      "neither": 6,
+      "both_support": 6
+    }
+  }
+}

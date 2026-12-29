@@ -1,0 +1,23 @@
+sample	name	code	accepted	direct	via_name_id	same_source	onekp_code
+p21-s0215	Maundia triglochinoides	FC216_3	308217	tbuc596ab43cf23829a536d	tbuc596ab43cf23829a536d		
+p21-s0216	Posidonia australis	BYQM	308466	tbu5e59939b3b621540a4e7,tbuc985947af1fd7e8e7b8a	tbu5e59939b3b621540a4e7,tbuc985947af1fd7e8e7b8a		tbm014287
+p21-s0217	Cymodocea rotundata	LYC10	303790	tbu5b15f8699e3d972d03e5	tbu5b15f8699e3d972d03e5		
+p21-s0218	Ruppia maritima	F1007	308804	tbu857cb71ee9bc11cea8b1	tbu857cb71ee9bc11cea8b1		
+p21-s0219	Stuckenia pectinata	F783	309906	tbu77414fe2d8a53d2c133a	tbu77414fe2d8a53d2c133a		
+p21-s0220	Potamogeton wrightii	F613	308772	tbu400387c48119a8603b31	tbu400387c48119a8603b31		
+p21-s0221	Potamogeton perfoliatus	F785	308679	tbu5f211b986a19d38626e6	tbu5f211b986a19d38626e6		
+p21-s0222	Phyllospadix iwatensis	ZXM07	284458	tbu58aeca9b70144b22845b	tbu58aeca9b70144b22845b		
+p21-s0223	Zostera japonica	ZXM08	291822	tbu92fb945bad24bb172565	tbu92fb945bad24bb172565		
+p21-s0224	Zostera marina	NC_036014	309037	tbu04d1f5c4fa68c3899485,tbu61c274d9c75309fc1d76,tbu826cec639b765995bbb1	tbu04d1f5c4fa68c3899485,tbu61c274d9c75309fc1d76,tbu826cec639b765995bbb1		
+li23-s21	Cymodocea rotundata	N_001484962	303790	tbu5b15f8699e3d972d03e5	tbu5b15f8699e3d972d03e5		
+li23-s22	Amphibolis antarctica	N_001484959	299021	tbu655aa1191e6ea6bc3747	tbu655aa1191e6ea6bc3747		
+li23-s23	Syringodium isoetifolium	MZ325253.1	288222	tbu8ef26ea4288be3878977	tbu8ef26ea4288be3878977		
+li23-s24	Halodule uninervis	N_001484965	308064	tbua672d1aa1a6a63611e71	tbua672d1aa1a6a63611e71		
+li23-s25	Ruppia brevipedunculata	NC_051974.1	492822				
+li23-s26	Posidonia australis	N_001484969	308466	tbu5e59939b3b621540a4e7,tbuc985947af1fd7e8e7b8a	tbu5e59939b3b621540a4e7,tbuc985947af1fd7e8e7b8a		
+li23-s27	Zannichellia palustris	N_001484974	309015	tbua5a9bc886ed85c0e3bf5	tbua5a9bc886ed85c0e3bf5		
+li23-s28	Stuckenia pectinata	NC_057253.1	309906	tbu77414fe2d8a53d2c133a	tbu77414fe2d8a53d2c133a		
+li23-s29	Potamogeton perfoliatus	NC_029814.1	308679	tbu5f211b986a19d38626e6	tbu5f211b986a19d38626e6		
+li23-s30	Zostera marina	NC_036014.1	309037	tbu04d1f5c4fa68c3899485,tbu61c274d9c75309fc1d76,tbu826cec639b765995bbb1	tbu04d1f5c4fa68c3899485,tbu61c274d9c75309fc1d76,tbu826cec639b765995bbb1		
+li23-s31	Phyllospadix iwatensis	NC_058622.1	284458	tbu58aeca9b70144b22845b	tbu58aeca9b70144b22845b		
+li23-s32	Maundia triglochinoides	N_001484967	308217	tbuc596ab43cf23829a536d	tbuc596ab43cf23829a536d		

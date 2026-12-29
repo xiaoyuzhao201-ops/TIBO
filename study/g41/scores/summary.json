@@ -1,0 +1,135 @@
+{
+  "version": "g20261227.41",
+  "by_panel": {
+    "z24-retained": {
+      "O": {
+        "profiles": 136143,
+        "coverage_changed": 0,
+        "measured_both": 82610,
+        "measured_before": 82610,
+        "measured_after": 82610,
+        "changed_vote": 353,
+        "lost": 0,
+        "added": 296,
+        "switched": 0,
+        "kept": 74146
+      },
+      "I": {
+        "profiles": 136143,
+        "coverage_changed": 0,
+        "measured_both": 56063,
+        "measured_before": 56063,
+        "measured_after": 56063,
+        "changed_vote": 1308,
+        "lost": 0,
+        "added": 50,
+        "switched": 0,
+        "kept": 1883
+      }
+    },
+    "z24-contracted": {
+      "O": {
+        "profiles": 136143,
+        "coverage_changed": 40813,
+        "measured_both": 82610,
+        "measured_before": 82610,
+        "measured_after": 82610,
+        "changed_vote": 53,
+        "lost": 38,
+        "added": 17,
+        "switched": 0,
+        "kept": 74108
+      },
+      "I": {
+        "profiles": 136143,
+        "coverage_changed": 30482,
+        "measured_both": 56063,
+        "measured_before": 56063,
+        "measured_after": 56063,
+        "changed_vote": 184,
+        "lost": 3,
+        "added": 2,
+        "switched": 0,
+        "kept": 1880
+      }
+    },
+    "z24-raw": {
+      "O": {
+        "profiles": 136143,
+        "coverage_changed": 40813,
+        "measured_both": 82610,
+        "measured_before": 82610,
+        "measured_after": 82610,
+        "changed_vote": 346,
+        "lost": 20,
+        "added": 294,
+        "switched": 0,
+        "kept": 74126
+      },
+      "I": {
+        "profiles": 136143,
+        "coverage_changed": 30482,
+        "measured_both": 56063,
+        "measured_before": 56063,
+        "measured_after": 56063,
+        "changed_vote": 1273,
+        "lost": 1,
+        "added": 50,
+        "switched": 0,
+        "kept": 1882
+      }
+    },
+    "onekp-uncontracted": {
+      "O": {
+        "profiles": 21401,
+        "coverage_changed": 0,
+        "measured_both": 1398,
+        "measured_before": 1398,
+        "measured_after": 1398,
+        "changed_vote": 581,
+        "lost": 0,
+        "added": 535,
+        "switched": 0,
+        "kept": 523
+      },
+      "I": {
+        "profiles": 21401,
+        "coverage_changed": 0,
+        "measured_both": 489,
+        "measured_before": 489,
+        "measured_after": 489,
+        "changed_vote": 217,
+        "lost": 0,
+        "added": 46,
+        "switched": 0,
+        "kept": 21
+      }
+    },
+    "chen-contracted": {
+      "O": {
+        "profiles": 2187,
+        "coverage_changed": 0,
+        "measured_both": 228,
+        "measured_before": 228,
+        "measured_after": 228,
+        "changed_vote": 1,
+        "lost": 2,
+        "added": 0,
+        "switched": 0,
+        "kept": 149
+      },
+      "I": {
+        "profiles": 2187,
+        "coverage_changed": 0,
+        "measured_both": 72,
+        "measured_before": 72,
+        "measured_after": 72,
+        "changed_vote": 0,
+        "lost": 0,
+        "added": 0,
+        "switched": 0,
+        "kept": 24
+      }
+    }
+  }
+}

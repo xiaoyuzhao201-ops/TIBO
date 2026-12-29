@@ -1,0 +1,26 @@
+{
+  "sha256": "2bde5346fca22637b882313039d81d1db73187bb46e67c9b8b99d9446d63f721",
+  "by_panel": {
+    "z24-loci": {
+      "profiles": 272286,
+      "original_cells": 96116958,
+      "observed": 30783117,
+      "changed_rows": 147071,
+      "affected_profiles": 3352
+    },
+    "onekp-loci": {
+      "profiles": 42802,
+      "original_cells": 17548820,
+      "observed": 528484,
+      "changed_rows": 2520,
+      "affected_profiles": 40
+    },
+    "chen-loci": {
+      "profiles": 4374,
+      "original_cells": 4395870,
+      "observed": 258291,
+      "changed_rows": 161,
+      "affected_profiles": 1
+    }
+  }
+}

@@ -1,0 +1,97 @@
+version	panel	node	block	record	window	K_n	K_vote	K_n0	K_half0	K_n1	K_half1	K_direction	Z_n	Z_vote	Z_n0	Z_half0	Z_n1	Z_half1	Z_direction
+2.1	z24-loci	i10-n02923	b2e10813dc4f2518755a0	tbm001601	native	95	mixed	51	mixed	44	mixed		83	B	44	mixed	39	B	
+2.1	z24-loci	i10-n02923	b2e10813dc4f2518755a0	tbm001601	paired	36	mixed	20	mixed	16	mixed		36	B	20	B	16	B	B
+2.1	z24-retained	i10-n02923	b2e10813dc4f2518755a0	tbm001601	native	95	mixed	51	mixed	44	mixed		83	B	44	B	39	B	B
+2.1	z24-retained	i10-n02923	b2e10813dc4f2518755a0	tbm001601	paired	36	mixed	20	mixed	16	mixed		36	B	20	B	16	B	B
+2.1	z24-contracted	i10-n02923	b2e10813dc4f2518755a0	tbm001601	native	95	mixed	51	mixed	44	mixed		84	B	44	mixed	40	B	
+2.1	z24-contracted	i10-n02923	b2e10813dc4f2518755a0	tbm001601	paired	36	mixed	20	mixed	16	mixed		36	B	20	B	16	B	B
+2.1	z24-raw	i10-n02923	b2e10813dc4f2518755a0	tbm001601	native	95	mixed	51	mixed	44	mixed		84	B	44	B	40	B	B
+2.1	z24-raw	i10-n02923	b2e10813dc4f2518755a0	tbm001601	paired	36	mixed	20	mixed	16	mixed		36	B	20	B	16	B	B
+2.1	z24-loci	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	native	66	A	35	A	31	A	A	77	B	41	B	36	mixed	
+2.1	z24-loci	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	paired	22	A	13	A	9	A	A	22	mixed	13	mixed	9	mixed	
+2.1	z24-retained	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	native	66	A	35	A	31	A	A	77	B	41	B	36	B	B
+2.1	z24-retained	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	paired	22	A	13	A	9	A	A	22	mixed	13	mixed	9	A	
+2.1	z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	native	66	A	35	A	31	A	A	79	B	42	B	37	B	B
+2.1	z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	paired	22	A	13	A	9	A	A	22	mixed	13	mixed	9	mixed	
+2.1	z24-raw	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	native	66	A	35	A	31	A	A	79	B	42	B	37	B	B
+2.1	z24-raw	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	paired	22	A	13	A	9	A	A	22	mixed	13	mixed	9	A	
+2.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	native	63	A	30	A	33	mixed		72	B	32	B	40	B	B
+2.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	paired	27	A	15	A	12	mixed		27	mixed	15	mixed	12	mixed	
+2.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	native	63	A	30	A	33	mixed		72	B	32	B	40	B	B
+2.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	paired	27	A	15	A	12	mixed		27	mixed	15	mixed	12	mixed	
+2.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	native	63	A	30	A	33	mixed		73	B	33	B	40	B	B
+2.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	paired	27	A	15	A	12	mixed		27	mixed	15	mixed	12	mixed	
+2.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	native	63	A	30	A	33	mixed		73	B	33	B	40	B	B
+2.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	paired	27	A	15	A	12	mixed		27	mixed	15	mixed	12	mixed	
+2.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	native	86	A	45	A	41	mixed		102	B	51	B	51	mixed	
+2.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	paired	42	A	22	A	20	mixed		42	mixed	22	mixed	20	mixed	
+2.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	native	86	A	45	A	41	mixed		102	B	51	B	51	B	B
+2.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	paired	42	A	22	A	20	mixed		42	B	22	mixed	20	mixed	
+2.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	native	86	A	45	A	41	mixed		102	B	51	B	51	mixed	
+2.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	paired	42	A	22	A	20	mixed		42	mixed	22	mixed	20	mixed	
+2.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	native	86	A	45	A	41	mixed		102	B	51	B	51	B	B
+2.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	paired	42	A	22	A	20	mixed		42	B	22	mixed	20	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006320	native	133	A	65	A	68	mixed		88	mixed	42	mixed	46	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006320	paired	54	A	22	A	32	mixed		54	mixed	22	B	32	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006320	native	133	A	65	A	68	mixed		88	B	42	mixed	46	B	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006320	paired	54	A	22	A	32	mixed		54	B	22	B	32	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006320	native	133	A	65	A	68	mixed		88	mixed	42	mixed	46	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006320	paired	54	A	22	A	32	mixed		54	mixed	22	B	32	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006320	native	133	A	65	A	68	mixed		88	B	42	mixed	46	B	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006320	paired	54	A	22	A	32	mixed		54	B	22	B	32	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006383	native	132	A	65	A	67	A	A	91	mixed	45	B	46	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006383	paired	55	A	22	mixed	33	A		55	mixed	22	mixed	33	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006383	native	132	A	65	A	67	A	A	91	B	45	B	46	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006383	paired	55	A	22	mixed	33	A		55	mixed	22	mixed	33	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006383	native	132	A	65	A	67	A	A	91	mixed	45	B	46	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006383	paired	55	A	22	mixed	33	A		55	mixed	22	mixed	33	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006383	native	132	A	65	A	67	A	A	91	B	45	B	46	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006383	paired	55	A	22	mixed	33	A		55	mixed	22	mixed	33	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006456	native	121	A	57	A	64	A	A	82	B	38	mixed	44	B	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006456	paired	46	A	17	A	29	mixed		46	mixed	17	mixed	29	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006456	native	121	A	57	A	64	A	A	82	B	38	mixed	44	B	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006456	paired	46	A	17	A	29	mixed		46	mixed	17	mixed	29	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006456	native	121	A	57	A	64	A	A	82	B	38	mixed	44	B	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006456	paired	46	A	17	A	29	mixed		46	mixed	17	mixed	29	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006456	native	121	A	57	A	64	A	A	82	B	38	mixed	44	B	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006456	paired	46	A	17	A	29	mixed		46	mixed	17	mixed	29	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm008561	native	111	A	58	A	53	A	A	55	B	28	B	27	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm008561	paired	35	A	15	A	20	A	A	35	mixed	15	mixed	20	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm008561	native	111	A	58	A	53	A	A	55	B	28	B	27	B	B
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm008561	paired	35	A	15	A	20	A	A	35	mixed	15	mixed	20	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm008561	native	111	A	58	A	53	A	A	56	B	29	mixed	27	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm008561	paired	35	A	15	A	20	A	A	35	mixed	15	mixed	20	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm008561	native	111	A	58	A	53	A	A	56	B	29	mixed	27	B	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm008561	paired	35	A	15	A	20	A	A	35	mixed	15	mixed	20	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006320	native	208	mixed	108	mixed	100	mixed		136	mixed	69	mixed	67	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006320	paired	97	mixed	49	mixed	48	mixed		97	mixed	49	mixed	48	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006320	native	208	mixed	108	mixed	100	mixed		136	mixed	69	mixed	67	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006320	paired	97	mixed	49	mixed	48	mixed		97	mixed	49	mixed	48	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006320	native	208	mixed	108	mixed	100	mixed		136	mixed	69	mixed	67	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006320	paired	97	mixed	49	mixed	48	mixed		97	mixed	49	mixed	48	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006320	native	208	mixed	108	mixed	100	mixed		136	mixed	69	mixed	67	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006320	paired	97	mixed	49	mixed	48	mixed		97	mixed	49	mixed	48	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006383	native	216	mixed	109	mixed	107	mixed		149	mixed	79	mixed	70	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006383	paired	106	mixed	55	mixed	51	mixed		106	mixed	55	mixed	51	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006383	native	216	mixed	109	mixed	107	mixed		149	mixed	79	mixed	70	C	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006383	paired	106	mixed	55	mixed	51	mixed		106	mixed	55	mixed	51	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006383	native	216	mixed	109	mixed	107	mixed		149	mixed	79	mixed	70	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006383	paired	106	mixed	55	mixed	51	mixed		106	mixed	55	mixed	51	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006383	native	216	mixed	109	mixed	107	mixed		149	mixed	79	mixed	70	C	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006383	paired	106	mixed	55	mixed	51	mixed		106	mixed	55	mixed	51	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006456	native	197	mixed	100	mixed	97	mixed		130	mixed	70	mixed	60	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006456	paired	94	mixed	50	mixed	44	mixed		94	mixed	50	mixed	44	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006456	native	197	mixed	100	mixed	97	mixed		130	mixed	70	mixed	60	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006456	paired	94	mixed	50	mixed	44	mixed		94	mixed	50	mixed	44	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006456	native	197	mixed	100	mixed	97	mixed		130	mixed	70	mixed	60	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006456	paired	94	mixed	50	mixed	44	mixed		94	mixed	50	mixed	44	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006456	native	197	mixed	100	mixed	97	mixed		130	mixed	70	mixed	60	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006456	paired	94	mixed	50	mixed	44	mixed		94	mixed	50	mixed	44	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm008561	native	166	mixed	92	mixed	74	mixed		98	C	55	C	43	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm008561	paired	69	mixed	37	mixed	32	mixed		69	C	37	C	32	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm008561	native	166	mixed	92	mixed	74	mixed		98	C	55	C	43	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm008561	paired	69	mixed	37	mixed	32	mixed		69	C	37	C	32	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm008561	native	166	mixed	92	mixed	74	mixed		99	C	56	C	43	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm008561	paired	69	mixed	37	mixed	32	mixed		69	C	37	C	32	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm008561	native	166	mixed	92	mixed	74	mixed		99	C	56	C	43	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm008561	paired	69	mixed	37	mixed	32	mixed		69	C	37	C	32	C	C

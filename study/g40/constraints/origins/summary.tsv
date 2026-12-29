@@ -1,0 +1,5 @@
+layer	policy	pairs	local	ancestor_out	disjoint_in	requests	blocks	profiles	units	records	pairs_sharing_unit	pairs_sharing_record
+working	split	19	3	14	2	22	3	46	6	6	19	19
+working	all	174	25	134	15	175	20	224	25	25	174	174
+strict	split	0	0	0	0	0	0	0	0	0	0	0
+strict	all	10	3	7	0	8	1	8	1	1	10	10

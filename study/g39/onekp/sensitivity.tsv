@@ -1,0 +1,3 @@
+scenario	layer	policy	treatment	in_blocks	out_blocks	conflict_blocks	undirected_blocks	ways	n_low	n_high	low	high	fixed_362
+posthoc_replace_onekp	working	split	all	0	80	0	1	2	362	363	tbg9001cf3c9c7a34b7321b	tbgbe01cd0003370512edda	optional
+posthoc_replace_onekp	strict	split	all	0	129	0	1	2	362	363	tbg9001cf3c9c7a34b7321b	tbgbe01cd0003370512edda	optional

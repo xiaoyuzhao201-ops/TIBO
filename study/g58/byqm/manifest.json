@@ -1,0 +1,18 @@
+{
+  "ledger.tsv.gz": {
+    "sha256": "29b54e6a391bd70f397d32703002908a183dcbc01b882ef8392ae0f427b1f27e",
+    "bytes": 24301
+  },
+  "grades.tsv.gz": {
+    "sha256": "a64fcba2626b1479fa985448bb88392870aff1a6af718abe948ef8cfc4d7b659",
+    "bytes": 187
+  },
+  "details.tsv.gz": {
+    "sha256": "93ec61cf8b4f0a55f61c204ee512b7e0890ca5e0eb2f54646037466f015e28ce",
+    "bytes": 2021
+  },
+  "summary.json": {
+    "sha256": "1cd61fcb7a89c50c0519bb68e482cb36defc943bb1467914c353a96afa9ce94d",
+    "bytes": 324
+  }
+}

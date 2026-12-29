@@ -1,0 +1,12 @@
+{
+  "panels":{
+    "z24-loci":[0,1,0,1],
+    "onekp-loci":[0,0,0,0],
+    "chen-loci":[0,0,0,0],
+    "onekp-uncontracted":[0,1,0,1],
+    "z24-raw":[1,0,1,0],
+    "chen-contracted":[1,0,1,0]
+  },
+  "delete":[0,-1,0,-1],
+  "added":[1,0,1,0]
+}

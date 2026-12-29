@@ -1,0 +1,15 @@
+{
+  "node": "i10-n00065",
+  "profiles": 3834,
+  "subsets": 11502,
+  "member_rows": 478,
+  "bounds": 8,
+  "comparisons": 3772,
+  "contrasts": {
+    "missing": 84,
+    "mixed": 77,
+    "other_necessary": 1377,
+    "same": 1974,
+    "unregistered": 260
+  }
+}

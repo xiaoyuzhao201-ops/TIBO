@@ -1,0 +1,91 @@
+layer	policy	first	second	first_feasible	second_feasible	first_with_second_groups	second_with_first_groups	simultaneous	requests
+working	split	g40	z24-retained	0	0				
+working	split	g40	z24-contracted	0	0				
+working	split	g40	z24-raw	0	0				
+working	split	g40	onekp-uncontracted	0	0				
+working	split	g40	chen-contracted	0	0				
+working	split	z24-retained	z24-contracted	0	0				
+working	split	z24-retained	z24-raw	0	0				
+working	split	z24-retained	onekp-uncontracted	0	0				
+working	split	z24-retained	chen-contracted	0	0				
+working	split	z24-contracted	z24-raw	0	0				
+working	split	z24-contracted	onekp-uncontracted	0	0				
+working	split	z24-contracted	chen-contracted	0	0				
+working	split	z24-raw	onekp-uncontracted	0	0				
+working	split	z24-raw	chen-contracted	0	0				
+working	split	onekp-uncontracted	chen-contracted	0	0				
+working	split_deferred	g40	z24-retained	1	1	1	1	1	47151
+working	split_deferred	g40	z24-contracted	1	1	1	1	1	46906
+working	split_deferred	g40	z24-raw	1	1	1	1	1	47154
+working	split_deferred	g40	onekp-uncontracted	1	1	1	1	1	47050
+working	split_deferred	g40	chen-contracted	1	1	1	1	1	46890
+working	split_deferred	z24-retained	z24-contracted	1	1	1	1	1	47153
+working	split_deferred	z24-retained	z24-raw	1	1	1	1	1	47148
+working	split_deferred	z24-retained	onekp-uncontracted	1	1	1	1	1	47311
+working	split_deferred	z24-retained	chen-contracted	1	1	1	1	1	47151
+working	split_deferred	z24-contracted	z24-raw	1	1	1	1	1	47129
+working	split_deferred	z24-contracted	onekp-uncontracted	1	1	1	1	1	47066
+working	split_deferred	z24-contracted	chen-contracted	1	1	1	1	1	46906
+working	split_deferred	z24-raw	onekp-uncontracted	1	1	1	1	1	47314
+working	split_deferred	z24-raw	chen-contracted	1	1	1	1	1	47154
+working	split_deferred	onekp-uncontracted	chen-contracted	1	1	1	1	1	47050
+working	split_exclude	g40	z24-retained	1	1	1	1	1	45963
+working	split_exclude	g40	z24-contracted	1	1	1	1	1	45744
+working	split_exclude	g40	z24-raw	1	1	1	1	1	45965
+working	split_exclude	g40	onekp-uncontracted	1	1	1	1	1	45876
+working	split_exclude	g40	chen-contracted	1	1	1	1	1	45729
+working	split_exclude	z24-retained	z24-contracted	1	1	1	1	1	45972
+working	split_exclude	z24-retained	z24-raw	1	1	1	1	1	45980
+working	split_exclude	z24-retained	onekp-uncontracted	1	1	1	1	1	46110
+working	split_exclude	z24-retained	chen-contracted	1	1	1	1	1	45963
+working	split_exclude	z24-contracted	z24-raw	1	1	1	1	1	45947
+working	split_exclude	z24-contracted	onekp-uncontracted	1	1	1	1	1	45891
+working	split_exclude	z24-contracted	chen-contracted	1	1	1	1	1	45744
+working	split_exclude	z24-raw	onekp-uncontracted	1	1	1	1	1	46112
+working	split_exclude	z24-raw	chen-contracted	1	1	1	1	1	45965
+working	split_exclude	onekp-uncontracted	chen-contracted	1	1	1	1	1	45876
+strict	split	g40	z24-retained	1	1	1	1	1	39882
+strict	split	g40	z24-contracted	1	1	1	1	1	39712
+strict	split	g40	z24-raw	1	1	1	1	1	39883
+strict	split	g40	onekp-uncontracted	1	1	1	1	1	39929
+strict	split	g40	chen-contracted	1	1	1	1	1	39704
+strict	split	z24-retained	z24-contracted	1	1	1	1	1	39885
+strict	split	z24-retained	z24-raw	1	1	1	1	1	39893
+strict	split	z24-retained	onekp-uncontracted	1	1	1	1	1	40107
+strict	split	z24-retained	chen-contracted	1	1	1	1	1	39882
+strict	split	z24-contracted	z24-raw	1	1	1	1	1	39869
+strict	split	z24-contracted	onekp-uncontracted	1	1	1	1	1	39937
+strict	split	z24-contracted	chen-contracted	1	1	1	1	1	39712
+strict	split	z24-raw	onekp-uncontracted	1	1	1	1	1	40108
+strict	split	z24-raw	chen-contracted	1	1	1	1	1	39883
+strict	split	onekp-uncontracted	chen-contracted	1	1	1	1	1	39929
+strict	split_deferred	g40	z24-retained	1	1	1	1	1	39882
+strict	split_deferred	g40	z24-contracted	1	1	1	1	1	39712
+strict	split_deferred	g40	z24-raw	1	1	1	1	1	39883
+strict	split_deferred	g40	onekp-uncontracted	1	1	1	1	1	39929
+strict	split_deferred	g40	chen-contracted	1	1	1	1	1	39704
+strict	split_deferred	z24-retained	z24-contracted	1	1	1	1	1	39885
+strict	split_deferred	z24-retained	z24-raw	1	1	1	1	1	39893
+strict	split_deferred	z24-retained	onekp-uncontracted	1	1	1	1	1	40107
+strict	split_deferred	z24-retained	chen-contracted	1	1	1	1	1	39882
+strict	split_deferred	z24-contracted	z24-raw	1	1	1	1	1	39869
+strict	split_deferred	z24-contracted	onekp-uncontracted	1	1	1	1	1	39937
+strict	split_deferred	z24-contracted	chen-contracted	1	1	1	1	1	39712
+strict	split_deferred	z24-raw	onekp-uncontracted	1	1	1	1	1	40108
+strict	split_deferred	z24-raw	chen-contracted	1	1	1	1	1	39883
+strict	split_deferred	onekp-uncontracted	chen-contracted	1	1	1	1	1	39929
+strict	split_exclude	g40	z24-retained	1	1	1	1	1	38489
+strict	split_exclude	g40	z24-contracted	1	1	1	1	1	38355
+strict	split_exclude	g40	z24-raw	1	1	1	1	1	38490
+strict	split_exclude	g40	onekp-uncontracted	1	1	1	1	1	38561
+strict	split_exclude	g40	chen-contracted	1	1	1	1	1	38348
+strict	split_exclude	z24-retained	z24-contracted	1	1	1	1	1	38492
+strict	split_exclude	z24-retained	z24-raw	1	1	1	1	1	38499
+strict	split_exclude	z24-retained	onekp-uncontracted	1	1	1	1	1	38702
+strict	split_exclude	z24-retained	chen-contracted	1	1	1	1	1	38489
+strict	split_exclude	z24-contracted	z24-raw	1	1	1	1	1	38477
+strict	split_exclude	z24-contracted	onekp-uncontracted	1	1	1	1	1	38568
+strict	split_exclude	z24-contracted	chen-contracted	1	1	1	1	1	38355
+strict	split_exclude	z24-raw	onekp-uncontracted	1	1	1	1	1	38703
+strict	split_exclude	z24-raw	chen-contracted	1	1	1	1	1	38490
+strict	split_exclude	onekp-uncontracted	chen-contracted	1	1	1	1	1	38561

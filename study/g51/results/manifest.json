@@ -1,0 +1,38 @@
+{
+  "frontiers.tsv.gz": {
+    "sha256": "bb1b96b7ca1a6f3e15874a37de09e28a6701fb703df2361108584d5f4d4e0b52",
+    "bytes": 36190670
+  },
+  "intervals.tsv.gz": {
+    "sha256": "cf5a8d13fc8b37c5b279765582fbd84a34ba221485fe2ca89031de6407c7a750",
+    "bytes": 5033228
+  },
+  "owner_thresholds.tsv.gz": {
+    "sha256": "08901c9a116fde18952c78ada8e257ef25e99ec5062a93aff954f2aea2ef2658",
+    "bytes": 391850
+  },
+  "owner_equal.tsv.gz": {
+    "sha256": "d06b30cb4d7993ba4e9de0899150d91169fa4bb83158d08990eb28a5ce09f82d",
+    "bytes": 2866593
+  },
+  "owner_effects.tsv.gz": {
+    "sha256": "16a9c6bbfae4d183bc36730916aa078b3b24f5987c9259e32dc67dd702068d93",
+    "bytes": 549134
+  },
+  "domain_thresholds.tsv.gz": {
+    "sha256": "0655e81ef223f93b5b8dc4d91a1c176de89d0ab34850ce99b50838f896d743f9",
+    "bytes": 213141
+  },
+  "domain_equal.tsv.gz": {
+    "sha256": "e3c37ba39753329a6e73ae050e6c0d0af2c9d3bdb4e69937029e7e3c6fa710ce",
+    "bytes": 1209217
+  },
+  "domain_effects.tsv.gz": {
+    "sha256": "2199c9b08e3abe72d3c94cad96e090d3822447c781e5b11456443ab515ed8ee9",
+    "bytes": 536750
+  },
+  "summary.json": {
+    "sha256": "e95c184af56d537860e4da1eea9bcc49909cc4076b9f1329c9e935acf9c67599",
+    "bytes": 426
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "version": "g20261227.56",
+  "panels": [
+    "g40",
+    "z24-retained",
+    "z24-contracted",
+    "z24-raw",
+    "onekp-uncontracted",
+    "chen-contracted"
+  ],
+  "rows": {
+    "pairs": 13135,
+    "subsets": 126,
+    "support": 6592,
+    "edges": 50,
+    "vertices": 12,
+    "patterns": 206,
+    "prior": 2,
+    "delta": 1732,
+    "unique": 53156,
+    "bounds": 1028,
+    "joint": 9,
+    "roots": 4,
+    "domains": 6,
+    "positions": 291,
+    "effects": 226,
+    "whole_edges": 185,
+    "whole_choices": 364,
+    "whole_positive": 13112,
+    "whole": 9,
+    "whole_hist": 9,
+    "whole_coverage": 4,
+    "seven": 9,
+    "seven_delta": 3230,
+    "seven_unique": 53304,
+    "seven_bounds": 2596,
+    "seven_additional": 8,
+    "seven_overlap": 18,
+    "seven_roots": 4,
+    "seven_domains": 6,
+    "seven_positions": 291,
+    "additional_blocks": 81,
+    "additional_subsets": 127,
+    "sources": 2152
+  },
+  "six": [
+    {
+      "layer": "working",
+      "mask": 63,
+      "panels": "g40,z24-retained,z24-contracted,z24-raw,onekp-uncontracted,chen-contracted",
+      "total": 50331648,
+      "consistent": 8,
+      "local": 1572864,
+      "compatible": 8,
+      "maximum": 1,
+      "conflicts": 50,
+      "cross_only": 0,
+      "covering": "z24-retained"
+    },
+    {
+      "layer": "strict",
+      "mask": 63,
+      "panels": "g40,z24-retained,z24-contracted,z24-raw,onekp-uncontracted,chen-contracted",
+      "total": 1,
+      "consistent": 1,
+      "local": 1,
+      "compatible": 1,
+      "maximum": 1,
+      "conflicts": 0,
+      "cross_only": 0,
+      "covering": "g40,z24-retained,z24-contracted,z24-raw,onekp-uncontracted,chen-contracted"
+    }
+  ],
+  "joint": {
+    "working": 8,
+    "strict": 1
+  },
+  "roots": [
+    {
+      "layer": "working",
+      "id": "tbg9001cf3c9c7a34b7321b",
+      "core": 1,
+      "tuples": 8,
+      "domains": 2,
+      "prior": 29521635756859430496362299392000000000,
+      "placements": 25831431287252001684317011968000000000,
+      "lost": 3690204469607428812045287424000000000,
+      "fraction": "7/8",
+      "overlap": 0
+    },
+    {
+      "layer": "working",
+      "id": "tbgbe01cd0003370512edda",
+      "core": 0,
+      "tuples": 8,
+      "domains": 2,
+      "prior": 29521635756859430496362299392000000000,
+      "placements": 25831431287252001684317011968000000000,
+      "lost": 3690204469607428812045287424000000000,
+      "fraction": "7/8",
+      "overlap": 0
+    },
+    {
+      "layer": "strict",
+      "id": "tbg9001cf3c9c7a34b7321b",
+      "core": 1,
+      "tuples": 1,
+      "domains": 1,
+      "prior": 2293235712000,
+      "placements": 2293235712000,
+      "lost": 0,
+      "fraction": "1",
+      "overlap": 0
+    },
+    {
+      "layer": "strict",
+      "id": "tbgbe01cd0003370512edda",
+      "core": 0,
+      "tuples": 1,
+      "domains": 1,
+      "prior": 2293235712000,
+      "placements": 2293235712000,
+      "lost": 0,
+      "fraction": "1",
+      "overlap": 0
+    }
+  ]
+}

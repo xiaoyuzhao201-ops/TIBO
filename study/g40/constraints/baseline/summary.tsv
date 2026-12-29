@@ -1,0 +1,3 @@
+layer	policy	requests	conflicts	feasible	unique	newly_unique	forced_in	forced_out	open	tree_vertices	witness_vertices	root
+working	baseline	0	0	1	6241	0	0	0	106729	28247	33617	tbg84197d88b8bbadc31288
+strict	baseline	0	0	1	1081	0	0	0	46004	23087	24743	tbg84197d88b8bbadc31288

@@ -1,0 +1,10 @@
+{
+  "ledger.tsv.gz": {
+    "sha256": "3948a3ca42db8394ca0fa5086da93c2d3c10cdb71671e2de13a7cea940b53208",
+    "bytes": 5916242
+  },
+  "summary.json": {
+    "sha256": "fcdb752c6a071cca692e2e9f5daab645d28eaf3fb37cf8108e1c681ad563d404",
+    "bytes": 441
+  }
+}

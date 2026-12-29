@@ -1,0 +1,10 @@
+{
+  "partition.tsv.gz": {
+    "sha256": "fcfc0aec15006c19bb96e0774f5cb60f5a58b586c442fc71ea7b674abe13012a",
+    "bytes": 2615203
+  },
+  "summary.json": {
+    "sha256": "4102b23b31b2713f42f807e86c9b396373c456bd3fd4a9045cc2f227405ad7eb",
+    "bytes": 81
+  }
+}

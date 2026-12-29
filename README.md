@@ -1,5 +1,7 @@
 # TIBO · 演化分类系统
 
+**[本轮研究与复算](study/2026-12-29-review.md)**　·　[成员复查](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=66)　·　[海生转变](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=65)　·　[冲突追踪](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=82)　·　[TEL 证据表](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=tel)　·　[前期研究](study/2026-12-27-review.md)
+
 **[打开 TIBO 主页](https://xiaoyuzhao201-ops.github.io/TIBO/)**　·　[English](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?lang=en)　·　[版本与下载](https://github.com/xiaoyuzhao201-ops/TIBO/releases)　·　[离线与部署](docs/public/portal.md)　·　[参与](CONTRIBUTING.md)
 
 **Tree of Innovations and Biological Origins** is an open research project on genetic evidence for angiosperm relationships and the representation of evolutionary events.
@@ -11,10 +13,17 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 ## 从一份材料开始
 
 - 点分叉沿子支连续浏览，或从环形总览定位。也可查[研究索引](https://xiaoyuzhao201-ops.github.io/TIBO/#research)与[视觉说明](docs/public/visual-design.md)。
-- [浏览大叶藻](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?view=g25work&id=tbm014968)或查找学名、中文名、异名、登记号、分支与事件。32 个视图涵盖不同研究取样及筛选条件。用比较功能核对共同祖先、后代范围和跨树差异。
+- [浏览大叶藻](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?view=g37work&id=tbm014968)或查找学名、中文名、异名、登记号、分支与事件。50 个视图涵盖不同研究取样及筛选条件。用比较功能核对共同祖先、后代范围和跨树差异。
 - [近邻条件下的反向](https://xiaoyuzhao201-ops.github.io/TIBO/#review?id=i10-n28351&branch=z24-10eaced933a7658d&policy=literal_runs)、[仍与 Kew 原树分歧的五组](https://xiaoyuzhao201-ops.github.io/TIBO/#review?grade=kew)和[缺失近邻的对照](https://xiaoyuzhao201-ops.github.io/TIBO/#review?id=i10-n06073)可按材料范围和可测位点逐项核对。
 - [铃兰属的分歧](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n01605)与[反向证据](https://xiaoyuzhao201-ops.github.io/TIBO/#cases?id=i10-n16096)展示如何检查两组冲突的解释。可逐项切换位点面板、取样条件与对手。
 - [海生转变](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=e01)和[暂未核准坐标的变化](https://xiaoyuzhao201-ops.github.io/TIBO/#events?id=willow.change)展示 TEL 如何区分事件、证据与缺口。
+
+## 最新检验
+
+- 分类主页使用 [G37 工作层](study/g37/README.md)。[G40 条件树](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?view=g40wholestrict&id=i10-n09963)单列整层相容的成员。后续压力检验保留原分支与条件。
+- [G66](study/g66/README.md) 中，单独撤去一项研究或一份参照时都唯一的 47 个成员，在两者同时撤去后有 46 和 47 两种可行结果。[G69](study/g69/README.md) 固定研究资格，在三项研究中各至多撤一份，分别检验可行性与成员唯一性。
+- [G79](study/g79/README.md) 对照近处和远处的外侧取样。[G82](study/g82/README.md) 要求三项判断在相同五叶上同时出现，发现分开通过的两处都不能通过这项联合检验。[G85](study/g85/README.md) 给出不同冲突处置的敏感性。
+- [G71](study/g71/README.md) 给出保证两次海生进入的条件区间。[G77](study/g77/README.md) 和 [G92](study/g92/README.md) 将成员变化与历史比较连起来。不同条件都得到 41 类最优解释组合，其中只有 33 类相同。性状借用及标本对应限制见 [G80](study/g80/README.md)、[G83](study/g83/README.md) 与 [G89](study/g89/README.md)。
 
 ## 按遗传证据检查竞争分支
 
@@ -92,6 +101,18 @@ python3 -m venv .venv
 .venv/bin/python -m tibo.ledger g33-e951c44c1b2590d269b8 --gene 5271
 .venv/bin/python -m tibo.ledger --check
 ```
+
+[研究资料 p20261229.6](study/tel_combinations/README.md) 累计登记 69 项计划、711 份附件和 13,362,612 行数据。显式指定版本即可重放。研究编号和资料版独立，未登记的补充研究可从[目录](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=index)按各自原表复核。事件示例保留 TEL 0.15 历史摘录。
+
+```sh
+.venv/bin/python -B -m tibo.ledger --release p20261229.6 --check
+.venv/bin/python -B -m tibo.study_explain panel 1.1 z24-loci --sources
+.venv/bin/python -B -m tibo.study_explain panel 2.1 z24-loci --sources
+.venv/bin/python -SB -m tibo.role_query strict i10-n00092 --z24 tbm014955 --chen tbm014950
+.venv/bin/python -IB tools/check_public_tests.py
+```
+
+最后一条命令会打印缺少馆藏输入的测试清单。完整馆藏环境另运行 `.venv/bin/python -B -m unittest discover -s tests`、`.venv/bin/python -B -m tibo verify` 与 `.venv/bin/python -B -m tibo supplement --verify`。网站数据回放与浏览器检查见[离线说明](docs/public/portal.md)。
 
 下列合成例子用于练习语义校验与版本存储。
 

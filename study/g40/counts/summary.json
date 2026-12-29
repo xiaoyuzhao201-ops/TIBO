@@ -1,0 +1,56 @@
+{
+  "version": "g20261227.40",
+  "layers": {
+    "working": {
+      "kept_one": 6241,
+      "kept_many": 5370,
+      "kept_none": 123,
+      "removed_many": 23,
+      "removed_one": 25,
+      "blocks": 106729,
+      "units": 122957,
+      "ordered_steps": 130
+    },
+    "strict": {
+      "kept_one": 1081,
+      "kept_many": 1656,
+      "kept_none": 16,
+      "removed_many": 30,
+      "removed_one": 12,
+      "blocks": 46004,
+      "units": 52547,
+      "ordered_steps": 243
+    }
+  },
+  "targets": 5995,
+  "unit_pairs": 150352,
+  "panel_pairs": {
+    "z24-loci": 136143,
+    "onekp-loci": 21401,
+    "chen-loci": 2187
+  },
+  "columns": [
+    "x",
+    "z",
+    "y",
+    "d",
+    "xz",
+    "xy",
+    "yz",
+    "u"
+  ],
+  "format": "<4H4Q",
+  "blocks": 35970,
+  "cells": 118061648,
+  "by_panel": {
+    "z24-loci": 96116958,
+    "onekp-loci": 17548820,
+    "chen-loci": 4395870
+  },
+  "focus_cells": 117108,
+  "trees": {
+    "z24-loci": "489927ebcd8f74e35e4e64dfb815707c797948c276437a75f96a3d0ce2402f6f",
+    "onekp-loci": "32e4f07b9d3c751c086cb1567d1d8e78f7d5363f4a692256ff4ab859a1076107",
+    "chen-loci": "5a37dbe8cf83d68a15363f1a80f49350c70e26f46e9b396cae2d12acf816cbef"
+  }
+}

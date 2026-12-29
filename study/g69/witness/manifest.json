@@ -1,0 +1,14 @@
+{
+  "states.tsv.gz": {
+    "sha256": "f1e6267274bab8d7a961ebecc5d30f1fe61ead5e68c7882f5cbe37ded28267b2",
+    "bytes": 3618
+  },
+  "effects.tsv.gz": {
+    "sha256": "16b921465c26615a6ac906475cbd5f8619bb1baf6444e2aed6f665ab0b99c4f4",
+    "bytes": 1342
+  },
+  "votes.tsv.gz": {
+    "sha256": "fabb8f195103a8a7cf5a398fe83ec38787085c63cdec840ba6d5d9b3a97e6fd0",
+    "bytes": 4786
+  }
+}

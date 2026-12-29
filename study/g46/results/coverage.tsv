@@ -1,0 +1,13 @@
+panel	layer	requirements	only_z24	only_onekp	z24_onekp	only_chen	z24_chen	onekp_chen	all_three	shared_study	shared_record	shared_unit	shared_literal	shared_expanded	shared_catalog
+g40	working	46912	46621	106	106	76	3	0	0	109	0	109	6	109	3
+g40	strict	39704	39290	147	204	57	6	0	0	210	0	210	65	210	6
+z24-retained	working	47177	46886	106	106	76	3	0	0	109	0	109	6	109	3
+z24-retained	strict	39882	39468	145	206	57	6	0	0	212	0	212	66	212	6
+z24-contracted	working	46897	46606	106	106	76	3	0	0	109	0	109	6	109	3
+z24-contracted	strict	39685	39271	147	204	57	6	0	0	210	0	210	65	210	6
+z24-raw	working	47161	46870	106	106	76	3	0	0	109	0	109	6	109	3
+z24-raw	strict	39869	39455	146	205	57	6	0	0	211	0	211	66	211	6
+onekp-uncontracted	working	47072	46515	266	212	76	3	0	0	215	0	215	10	215	3
+onekp-uncontracted	strict	39929	39066	372	428	57	6	0	0	434	0	434	114	434	6
+chen-contracted	working	46911	46621	106	106	75	3	0	0	109	0	109	6	109	3
+chen-contracted	strict	39702	39290	147	204	55	6	0	0	210	0	210	65	210	6

@@ -1,0 +1,10 @@
+{
+  "quartets.tsv.gz": {
+    "sha256": "f182d000a2ec04fa498410dc9965c3f3939ba3dacdb4ed65e7b962731c1e55d6",
+    "bytes": 3300341
+  },
+  "materials.tsv": {
+    "sha256": "cf86a28a2893cecc1249f1e5b41e55221aa512a7e82c5c60916b666fa7461e80",
+    "bytes": 2661
+  }
+}

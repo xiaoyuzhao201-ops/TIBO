@@ -1,0 +1,16 @@
+{
+  "version": "g20261227.50",
+  "verified": {
+    "ledger.tsv.gz": "970ec43e5898643cb160414d4bd2b0611dcd63c35173f16dfa5ac551e7e87a6f",
+    "grades.tsv.gz": "d42167c495d94ec676a3d0fda736bfa2ea2401e8991a263eff97347603bb5b92"
+  },
+  "profiles": 423984,
+  "rows": {
+    "strata": 544,
+    "units": 8563,
+    "nodes": 71940,
+    "targets.tsv": 72,
+    "summary.tsv": 80,
+    "exceptions": 330
+  }
+}

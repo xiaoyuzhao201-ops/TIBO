@@ -1,0 +1,10 @@
+{
+  "switches.tsv.gz": {
+    "sha256": "335d10589d8af7339f42162660aefbeefe63eb87dcfc36283a14fd02ecb9a8f4",
+    "bytes": 11484591
+  },
+  "summary.json": {
+    "sha256": "2a70beffc1fe1540f62e34dec50af9288d933bb2a3391811b5bd0d1144b4b498",
+    "bytes": 9943
+  }
+}

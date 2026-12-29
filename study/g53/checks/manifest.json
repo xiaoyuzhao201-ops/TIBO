@@ -1,0 +1,18 @@
+{
+  "identity.tsv.gz": {
+    "sha256": "51504204c82cc3e37765718ab7779332ef8ed39dd2cfb7b9b996651908b41d95",
+    "bytes": 22425
+  },
+  "overlap.tsv.gz": {
+    "sha256": "febb4562841f9958b82652cd8632eb1a3c9e2c7ed3d8cb6a188f42a4c5dc7c89",
+    "bytes": 163
+  },
+  "g31.tsv.gz": {
+    "sha256": "5418143307f5cbfc784545b1bbd539e8b0c9efa2c249ce74ef68ec2cc4d53448",
+    "bytes": 807
+  },
+  "summary.json": {
+    "sha256": "8a2935d05a3dcf93199cac6d1ce66f09e57d66091e6d26924fca277bd0a5637e",
+    "bytes": 72
+  }
+}

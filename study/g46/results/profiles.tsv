@@ -1,0 +1,9 @@
+stage	source	study	profiles	positive_profiles	requests
+g40	chen-loci	chen	4374	175	93
+g40	onekp-loci	onekp	42802	544	448
+g40	z24-loci	nuclear	272286	76029	67742
+g41	chen-contracted	chen	4374	173	91
+g41	onekp-uncontracted	onekp	42802	1125	962
+g41	z24-contracted	nuclear	272286	76007	67721
+g41	z24-raw	nuclear	272286	76352	68046
+g41	z24-retained	nuclear	272286	76375	68068

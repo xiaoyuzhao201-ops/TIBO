@@ -1,0 +1,49 @@
+panel	node	block	window	dual	include	exclude	shared
+z24-loci	i10-n02923	b2e10813dc4f2518755a0	native	0		tbm001601	
+z24-loci	i10-n02923	b2e10813dc4f2518755a0	scope_only	0		tbm001601	
+z24-loci	i10-n02923	b2e10813dc4f2518755a0	shares_only	0		tbm001601	
+z24-loci	i10-n08258	b5e0c163e91f7a5816aac	native	0		tbm008235	
+z24-loci	i10-n08258	b5e0c163e91f7a5816aac	scope_only	0		tbm008235	
+z24-loci	i10-n08258	b5e0c163e91f7a5816aac	shares_only	0		tbm008235	
+z24-loci	i10-n08258	bdef9feb29014f98d7f64	native	0		tbm000084	
+z24-loci	i10-n08258	bdef9feb29014f98d7f64	scope_only	0		tbm000084	
+z24-loci	i10-n08258	bdef9feb29014f98d7f64	shares_only	0		tbm000084	
+z24-loci	i10-n08258	bec33aea327491eb49449	native	0		tbm006320,tbm006383,tbm006456,tbm008561	
+z24-loci	i10-n08258	bec33aea327491eb49449	scope_only	0		tbm006320,tbm006383,tbm006456,tbm008561	
+z24-loci	i10-n08258	bec33aea327491eb49449	shares_only	0		tbm006320,tbm006383,tbm006456,tbm008561	
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	native	1	tbm001601	tbm001601	tbm001601
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	scope_only	0		tbm001601	
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	shares_only	1	tbm001601	tbm001601	tbm001601
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	native	1	tbm008235	tbm008235	tbm008235
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	scope_only	0		tbm008235	
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	shares_only	1	tbm008235	tbm008235	tbm008235
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	native	1	tbm000084	tbm000084	tbm000084
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	scope_only	0		tbm000084	
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	shares_only	1	tbm000084	tbm000084	tbm000084
+z24-retained	i10-n08258	bec33aea327491eb49449	native	1	tbm008561	tbm006320,tbm006383,tbm006456,tbm008561	tbm008561
+z24-retained	i10-n08258	bec33aea327491eb49449	scope_only	0		tbm006320,tbm006383,tbm006456,tbm008561	
+z24-retained	i10-n08258	bec33aea327491eb49449	shares_only	1	tbm008561	tbm006320,tbm006383,tbm006456,tbm008561	tbm008561
+z24-contracted	i10-n02923	b2e10813dc4f2518755a0	native	0		tbm001601	
+z24-contracted	i10-n02923	b2e10813dc4f2518755a0	scope_only	0		tbm001601	
+z24-contracted	i10-n02923	b2e10813dc4f2518755a0	shares_only	0		tbm001601	
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	native	1	tbm008235	tbm008235	tbm008235
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	scope_only	1	tbm008235	tbm008235	tbm008235
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	shares_only	0		tbm008235	
+z24-contracted	i10-n08258	bdef9feb29014f98d7f64	native	0		tbm000084	
+z24-contracted	i10-n08258	bdef9feb29014f98d7f64	scope_only	0		tbm000084	
+z24-contracted	i10-n08258	bdef9feb29014f98d7f64	shares_only	0		tbm000084	
+z24-contracted	i10-n08258	bec33aea327491eb49449	native	0		tbm006320,tbm006383,tbm006456,tbm008561	
+z24-contracted	i10-n08258	bec33aea327491eb49449	scope_only	0		tbm006320,tbm006383,tbm006456,tbm008561	
+z24-contracted	i10-n08258	bec33aea327491eb49449	shares_only	0		tbm006320,tbm006383,tbm006456,tbm008561	
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	native	1	tbm001601	tbm001601	tbm001601
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	scope_only	0		tbm001601	
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	shares_only	1	tbm001601	tbm001601	tbm001601
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	native	1	tbm008235	tbm008235	tbm008235
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	scope_only	1	tbm008235	tbm008235	tbm008235
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	shares_only	1	tbm008235	tbm008235	tbm008235
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	native	1	tbm000084	tbm000084	tbm000084
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	scope_only	0		tbm000084	
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	shares_only	1	tbm000084	tbm000084	tbm000084
+z24-raw	i10-n08258	bec33aea327491eb49449	native	0		tbm006320,tbm006383,tbm006456,tbm008561	
+z24-raw	i10-n08258	bec33aea327491eb49449	scope_only	0		tbm006320,tbm006383,tbm006456,tbm008561	
+z24-raw	i10-n08258	bec33aea327491eb49449	shares_only	1	tbm008561	tbm006320,tbm006383,tbm006456,tbm008561	tbm008561

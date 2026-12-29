@@ -1,0 +1,7 @@
+panel	cases	feasible	minimum	minimum_cases	no_local_direct	unresolved_without_local_direct	deferred_classes	hard_unique	deferred_unique
+g40	29	2	0	2	2	0	8	6415	6415
+z24-retained	29	0	30	2	2	2	8		6431
+z24-contracted	29	0	7	2	2	2	8		6414
+z24-raw	29	0	22	2	2	2	8		6432
+onekp-uncontracted	29	2	0	2	2	0	8	6439	6439
+chen-contracted	29	2	0	2	2	0	8	6414	6414

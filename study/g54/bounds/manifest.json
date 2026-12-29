@@ -1,0 +1,14 @@
+{
+  "envelopes.tsv.gz": {
+    "sha256": "6b4b2bc06a60a9fe42dcde3372c2debe6baf2cb8707518badfca2910d9b5ea63",
+    "bytes": 20821457
+  },
+  "summary.tsv": {
+    "sha256": "c92b880b2d302cc9532b9a8ae452260d7b05bf2b354827d096f89de02ed9c374",
+    "bytes": 1199
+  },
+  "summary.json": {
+    "sha256": "ff8cb5b0688990d2a55896e620f8ac5a3907e9468e39a0b97696cbec8f0675c5",
+    "bytes": 72
+  }
+}

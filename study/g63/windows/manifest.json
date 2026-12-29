@@ -1,0 +1,18 @@
+{
+  "loci.tsv.gz": {
+    "sha256": "d616638f9e7596c90e1e2c0531e708225426ce6505f9f678876e2611b7ca3849",
+    "bytes": 1276967
+  },
+  "steps.tsv.gz": {
+    "sha256": "6dd5b4eef984152cce2eb34b35073e25fd7cc5b0d8d726957d9a4b8ba1255f71",
+    "bytes": 25856
+  },
+  "effects.tsv.gz": {
+    "sha256": "bdfcc0ab6e780e87946cc2012b507e9389ed0b5cd3b4ad4ae4d8298269c5d269",
+    "bytes": 868506
+  },
+  "summary.json": {
+    "sha256": "6cb4b10ab9cd2308cb63f0cfa7b0e10d438a98e1aaf2d56ae661911f873507e8",
+    "bytes": 106
+  }
+}

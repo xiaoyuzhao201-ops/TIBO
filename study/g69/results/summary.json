@@ -1,0 +1,20 @@
+{
+  "version": "g20261229.69",
+  "scenarios": 355680000,
+  "layers": {
+    "working": {
+      "original": 174,
+      "prior": 63,
+      "stable": 63,
+      "stable_prior": 63,
+      "hard": 0
+    },
+    "strict": {
+      "original": 387,
+      "prior": 121,
+      "stable": 122,
+      "stable_prior": 121,
+      "hard": 177818112
+    }
+  }
+}

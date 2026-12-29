@@ -1,0 +1,34 @@
+{
+  "g66": {
+    "hard": 245708,
+    "infeasible": 81908,
+    "settings": 327616,
+    "witnesses": 12
+  },
+  "g70": {
+    "combinations": 104,
+    "observed": 48,
+    "paths": {
+      "K - - -": 28,
+      "K - A -": 4,
+      "K A - -": 8,
+      "K A A A": 8,
+      "Z - - -": 30,
+      "Z - B B": 2,
+      "Z B - -": 10,
+      "Z B B B": 2,
+      "Z C C C": 4
+    },
+    "sites": {
+      "missing_file": 46,
+      "missing_tip": 5446,
+      "resolved": 2565,
+      "unresolved": 62
+    }
+  },
+  "ratios": {
+    "g71_values": 1238,
+    "g74_values": 4714,
+    "untestable": 2
+  }
+}

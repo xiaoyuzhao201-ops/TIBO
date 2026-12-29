@@ -1,0 +1,34 @@
+{
+  "conflicts.tsv.gz": {
+    "sha256": "d322ecc79373eaa55d90585c0acdac4ac7545beea7bf6598d245fb0e2a3f365b",
+    "bytes": 16271
+  },
+  "variables.tsv.gz": {
+    "sha256": "89132a62a7e4759a02d28f1e6f81acad8c2499e9ff409f50ab8e256719040db6",
+    "bytes": 218007
+  },
+  "endpoints.tsv.gz": {
+    "sha256": "b0b21eb445c237c97d6de46436a1fbb25f95f80917db1cfe45a657e9316d7e59",
+    "bytes": 670681
+  },
+  "persistence.tsv.gz": {
+    "sha256": "160006d9431c574e4446c54b16fc8c9b92e14c45964b7bcd38bbad481063f870",
+    "bytes": 171500
+  },
+  "solutions.tsv.gz": {
+    "sha256": "5c2c3d3440f200916e458ac6712efe95147c99cbf3816e16aaef187a80daaff7",
+    "bytes": 661458
+  },
+  "runs.tsv.gz": {
+    "sha256": "b52e5602a8b30b7ec5d6933b582d62d35dc46de50a41588b86f9a6ab7c47a58a",
+    "bytes": 204638
+  },
+  "summary.tsv": {
+    "sha256": "14f844d5779e852801e1481b0ada5a57565d0e1bfb24a54e1863edfc2dba6b9d",
+    "bytes": 604
+  },
+  "summary.json": {
+    "sha256": "2f5327d7351d41565444c84e3746c518ece257c3c96de86daa246b44d5ea6101",
+    "bytes": 410
+  }
+}

@@ -1,4 +1,4 @@
-import {t,tx,h,s,repo,paper,commons,textLink,treeLink,eventLink,caseLink,$,fold,reviewLink} from "./lib.js";
+import {t,tx,h,s,repo,paper,commons,textLink,treeLink,eventLink,caseLink,$,fold,reviewLink,link} from "./lib.js";
 import {viewName} from "./models.js";
 
 const raw=repo.replace("github.com","raw.githubusercontent.com")+"/main/study/g23/results/";
@@ -21,6 +21,26 @@ export function render(lib,p,signal) {
     ["刘冰等 2015 · 科属概览附图","https://www.biodiversity-science.net/fileup/PDF/w2015-052-3.pdf",t("参考标签","Reference labels")],
     ["Wikidata · P225","https://www.wikidata.org/wiki/Wikidata:Licensing","CC0"],
     ["C. A. M. Lindman · Bilder ur Nordens Flora · Pl. 491 · Kilom691",commons,"Public domain"]
+  ];
+  const supplements=[
+    ["g37work","11,734","414",t("默认工作树。在 G33 后续复核中，再收起一组受早期反证影响的候选。","The initial working tree. Earlier releases challenge one further clade after G33.")],
+    ["g37strict","2,753","38",t("早期版本没有再改变严格层。","Earlier-release challenges leave the strict tree unchanged.")],
+    ["g37wholework","6,241","177",t("延用 G28 的联动块，只保留成员集唯一的组。","Unique member sets with the linked blocks from G28.")],
+    ["g37wholestrict","1,081","10",t("G37 严格层对应的完整成员。","Full membership of G37 strict clades.")],
+    ["g40wholework","6,415","193",t("19 对要求相冲突，暂缓 22 条后求解。仅供诊断。","Defers 22 demands in 19 conflicting pairs. Diagnostic only.")],
+    ["g40wholestrict","1,468","15",t("整层求解，保留所有要求。","Jointly feasible with all demands retained.")],
+    ["g33work","11,735","415",t("加入 Kew 3.0 的反向检验。","Includes Kew 3.0 challenges.")],
+    ["g33strict","2,753","38",t("按同一批材料复核旧版分歧。","Tests earlier conflicts with matched samples.")],
+    ["g33wholework","6,241","177",t("G33 工作层的唯一成员。","Unique members in the G33 working layer.")],
+    ["g33wholestrict","1,081","10",t("G33 严格层的唯一成员。","Unique members in the G33 strict layer.")],
+    ["g31nwork","11,764","270",t("在各研究自身可见的范围内检验。","Compare each study on its own coverage.")],
+    ["g31nstrict","2,788","24",t("沿用各自可测范围，另加严格层条件。","Strict filter on study-specific coverage.")],
+    ["g31nwholework","6,256","104",t("G31 N 工作层的唯一成员。","Unique members in the G31 N working layer.")],
+    ["g31nwholestrict","1,090","5",t("G31 N 严格层的唯一成员。","Unique members in the G31 N strict layer.")],
+    ["g27work","11,782","288",t("新增蜡梅属登记配对后，工作树未变。","The new Chimonanthus match leaves the working tree unchanged.")],
+    ["g27strict","2,795","31",t("恢复可比较的一组。","One additional clade becomes comparable and passes.")],
+    ["g28wholework","6,266","114",t("在 18 棵树上检查联动块的完整成员。","Check full membership with linked blocks across 18 trees.")],
+    ["g28wholestrict","1,093","8",t("G27 严格层的唯一成员。","Unique members in the G27 strict layer.")]
   ];
   const views=[
     ["g25work","11,782","288",t("在 G24 工作树上，两棵树各选一组最近的外部取样。出现稳健反证即收缩。","From the G24 working tree, remove clades with robust contrary votes under either near exterior.")],
@@ -46,8 +66,10 @@ export function render(lib,p,signal) {
     ${section("02",t("分支保留条件","Branch filters"),`
       <p>${t("分支号对应实际后代记录集合。折叠表示没有通过该视图的保留条件，既不补画分叉，也不假设各支同时出现。表中不计根和末端。",
         "Clade IDs refer to exact descendant sets. Contracted relationships remain unresolved. Counts exclude roots and tips.")}</p>
+      <p>${t("G27 依据共同运行号修订了一对蜡梅属取样的对应关系。后续全登记树含 22,005 个单位。G37 默认显示锚点工作树。G40 另加整层成员条件，工作层需要暂缓冲突。点树名可直接对照。",
+        "G27 revises one Chimonanthus match using a shared run. Later expanded trees contain 22,005 units. G37 working anchors open by default. G40 also enforces layer-wide membership, with conflicts deferred in its working layer. Select any tree below.")}</p>
       <table class="method-table"><thead><tr><th>${t("树","Tree")}</th><th>${t("分支","Clades")}</th><th>${t("有分歧","Conflicts")}</th><th>${t("保留条件","Filter")}</th></tr></thead>
-        <tbody>${views.map(([v,n,d,label])=>`<tr><td><a href="${treeLink(v)}">${viewName(v)}</a></td>
+        <tbody>${[...supplements,...views].map(([v,n,d,label])=>`<tr><td><a href="${treeLink(v)}">${viewName(v)}</a></td>
           <td>${n}</td><td>${d}</td><td>${label}</td></tr>`).join("")}</tbody></table>
       <p>${t("G23 分歧只计其他研究，G24、G25 加入 Kew 原树。G25 的 31 个严格分歧组中，5 个与 Kew 原树交叉、27 个与其他研究交叉，重合 1 个。移除的 6 组中有 4 组位于根部的同一条路径或其下方，严格树根下直接分支从 18 增至 1,199。这表示大量关系尚未分清。",
         "G23 excludes Kew from the conflict count. G24 and G25 include it. Five strict G25 clades cross Kew and 27 cross other studies, with one overlap. Four contractions near the root take the number of immediate children from 18 to 1,199. This records unresolved relationships.")}</p>
@@ -82,7 +104,9 @@ export function render(lib,p,signal) {
     ${section("04",t("时间与事件","Time and events"),`
       <p>${t("年代树保留原研究的校准方案。154 Ma 与 247 Ma 是不同根年龄设置，不能当成同一个区间的端点。Chen 的 18 末端树另列 95% 最高后验密度区间。时间切面只计当前子树在所选模型下跨越该时点的边。",
         "Dated views preserve study calibrations. The 154 Ma and 247 Ma settings are different root assumptions. The 18-tip Chen tree includes 95% highest posterior density intervals. Time slices count branches in the focused subtree at the selected model’s point ages.")}</p>
-      <p>${t("TEL 0.15 将发生、文献叙述、观测、位置和模型分开。A 有明确的序列前后态和坐标。B 有遗传依据，解释仍不完整。C 缺少明确遗传解释。相同标签只提供查询入口。没有记录的环节保持空缺。",
+      <p>${t("研究附件使用 TEL 0.16。各资料版逐次登记，保留原表行键、父版和校验摘要。", "Research attachments use TEL 0.16. Each edition preserves row keys, its parent and content digests.")}
+      <a href="${link("research",{study:"tel"})}">${t("查证据表与实际案例","Explore evidence tables and examples")}</a></p>
+      <p>${t("事件示例沿用 TEL 0.15，分别将发生、文献叙述、观测、位置和模型分开。A 有明确的序列前后态和坐标。B 有遗传依据，解释仍不完整。C 缺少明确遗传解释。相同标签只提供查询入口。没有记录的环节保持空缺。",
         "TEL 0.15 separates occurrences, claims, observations, positions and model interpretations. A has mapped sequence states and coordinates. B has a partial genetic account. C lacks one. A matching label is a lookup aid. Missing links remain open.")}</p>
       <div class="paper-links"><a href="${treeLink("ch18")}">${t("试用时间切面","Explore time slices")}</a>
       <a href="${eventLink("e01")}">${t("海生起源","Marine origins")}</a>
@@ -120,7 +144,7 @@ python3 -m http.server 8000 --directory site</pre>
       <details class="plain-details bibliography"><summary>${t("TEL 外部来源索引","External TEL sources")} · ${citations.length} ${s("down",15)}</summary>
       ${citations.map(r=>`<p><strong>${h(r.id)} · ${r.year}</strong><br>${textLink(r.url,r.title)}
         <br><small>${h(r.authors)} · ${h(r.license)}</small></p>`).join("")}</details>
-      <p class="method-note">${t("研究资料版 r20261226.20 与 G23 至 G25 补充分析。项目使用 AI 辅助整理和计算，结论仍待独立复审。",
-        "Research edition r20261226.20 with G23–25 supplements. AI-assisted extraction and analysis await independent review.")}</p>`)}
+      <p class="method-note">${t("事件示例来自 r20261226.20。各项补充研究单独编号。项目使用 AI 辅助整理和计算，结论仍待独立复审。",
+        "Event examples use r20261226.20. Each subsequent study has its own identifier. AI-assisted extraction and analysis await independent review.")}</p>`)}
     </section>`;
 }

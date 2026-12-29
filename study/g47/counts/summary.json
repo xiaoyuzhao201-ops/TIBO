@@ -1,0 +1,30 @@
+{
+  "version": "g20261227.47",
+  "by_panel": {
+    "z24-loci": {
+      "profiles": 272286,
+      "cells": 96116958,
+      "measured_O": 18929899,
+      "measured_I": 11853218,
+      "changed_I": 111642,
+      "changed_O": 35429,
+      "fallback": 313,
+      "unsettled": 4944
+    },
+    "onekp-loci": {
+      "profiles": 42802,
+      "cells": 17548820,
+      "measured_O": 393463,
+      "measured_I": 135021,
+      "changed_O": 1737,
+      "changed_I": 783
+    },
+    "chen-loci": {
+      "profiles": 4374,
+      "cells": 4395870,
+      "measured_O": 198087,
+      "measured_I": 60204,
+      "changed_I": 161
+    }
+  }
+}

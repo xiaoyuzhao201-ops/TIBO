@@ -1,0 +1,62 @@
+{
+  "chen-loci": {
+    "I_A": 47,
+    "I_B": 11,
+    "I_C": 13,
+    "I_missing": 2115,
+    "I_mixed": 1,
+    "O_A": 75,
+    "O_B": 34,
+    "O_C": 117,
+    "O_missing": 1959,
+    "O_mixed": 2,
+    "cells": 4395870,
+    "profiles": 4374
+  },
+  "masks": {
+    "strict_0": 5951,
+    "strict_10": 38347,
+    "strict_13": 2,
+    "strict_14": 1,
+    "strict_4": 47,
+    "strict_5": 1354,
+    "strict_8": 302,
+    "working_0": 59251,
+    "working_10": 45706,
+    "working_13": 2,
+    "working_14": 20,
+    "working_15": 3,
+    "working_4": 37,
+    "working_5": 1178,
+    "working_8": 532
+  },
+  "onekp-loci": {
+    "I_A": 136,
+    "I_B": 10,
+    "I_C": 12,
+    "I_missing": 20912,
+    "I_mixed": 331,
+    "O_A": 114,
+    "O_B": 72,
+    "O_C": 476,
+    "O_missing": 20003,
+    "O_mixed": 736,
+    "cells": 17548820,
+    "profiles": 42802
+  },
+  "z24-loci": {
+    "I_A": 47267,
+    "I_B": 417,
+    "I_C": 1550,
+    "I_missing": 80080,
+    "I_mixed": 6829,
+    "O_A": 3193,
+    "O_B": 3795,
+    "O_C": 71002,
+    "O_missing": 53533,
+    "O_mixed": 4620,
+    "cells": 96116958,
+    "profiles": 272286,
+    "rational_fallback": 67
+  }
+}

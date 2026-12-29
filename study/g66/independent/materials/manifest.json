@@ -1,0 +1,14 @@
+{
+  "materials.tsv": {
+    "sha256": "67663fb5486f9f6e5171f8d022465f058ea21e5e39efaeaffa2d9cc456ce918c",
+    "bytes": 2506
+  },
+  "summary.tsv": {
+    "sha256": "5633487ae79da28190dede4191572ad37254777851a1dfaba9844b8671ade26c",
+    "bytes": 640
+  },
+  "presence.tsv.gz": {
+    "sha256": "01ede197259d0bdc30a3fb285391602c5ad7a9404bcf131db8b2042fc2f808f6",
+    "bytes": 318315
+  }
+}

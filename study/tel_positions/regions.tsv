@@ -1,0 +1,6 @@
+layer	policy	level	outer	inner	same	possible_in	placements	outer_total	new_positions
+working	split_deferred	0	z24-retained		z24-retained,z24-raw	g40,z24-retained,z24-contracted,z24-raw,onekp-uncontracted,chen-contracted	29521635756859430496362299392000000000	29521635756859430496362299392000000000	
+working	split_deferred	1	g40	z24-retained	g40,z24-contracted,onekp-uncontracted	g40,z24-contracted,onekp-uncontracted,chen-contracted	9840545252286476832120766464000000000	39362181009145907328483065856000000000	be2cac488b57d58b2d82c/i10-n00516
+working	split_deferred	2	chen-contracted	g40	chen-contracted	chen-contracted	39362181009145907328483065856000000000	78724362018291814656966131712000000000	b651e9a69b6e6eaf86eff/i10-n00145
+strict	split	0	g40		g40,z24-retained,z24-contracted,z24-raw,onekp-uncontracted	g40,z24-retained,z24-contracted,z24-raw,onekp-uncontracted,chen-contracted	2293235712000	2293235712000	
+strict	split	1	chen-contracted	g40	chen-contracted	chen-contracted	4586471424000	6879707136000	b02982849eb4feadb6bfd/i10-n00145,b651e9a69b6e6eaf86eff/i10-n00145

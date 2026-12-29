@@ -1,0 +1,13 @@
+{
+  "parent": {"r": null, "z": "r", "u": "z", "w": "u", "v": "z", "x": "r"},
+  "anchors": {"a": "z", "b": "v", "c": "w", "d": "x", "e": "x", "f": "r"},
+  "blocks": {"focus": ["focal"], "pair": ["left", "right"], "mobile": ["m"], "other": ["out"], "unknown": ["absent"]},
+  "choices": {
+    "focus": ["z", "u", "w", "v"],
+    "pair": ["z", "u", "w", "v"],
+    "mobile": ["r", "z", "u", "v"],
+    "other": ["r", "x"],
+    "unknown": ["r", "z", "u", "x"]
+  },
+  "traits": {"a": 0, "b": 0, "d": 1, "e": 0, "left": 0, "right": 0, "m": 0, "out": 1}
+}

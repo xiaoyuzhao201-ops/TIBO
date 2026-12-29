@@ -1,0 +1,7 @@
+layer	policy	requests	conflicts	feasible	unique	newly_unique	forced_in	forced_out	open	tree_vertices	witness_vertices	root
+working	split	47177	50	0								
+working	split_deferred	47126	0	1	6431	190	1412	84313	21004	28437	33617	tbg84197d88b8bbadc31288
+working	split_exclude	45963	0	1	6390	149	0	76914	29815	28396	33617	tbg84197d88b8bbadc31288
+strict	split	39882	0	1	1495	414	1458	39203	5343	23501	24743	tbg84197d88b8bbadc31288
+strict	split_deferred	39882	0	1	1495	414	1458	39203	5343	23501	24743	tbg84197d88b8bbadc31288
+strict	split_exclude	38489	0	1	1306	225	0	38546	7458	23312	24743	tbg84197d88b8bbadc31288

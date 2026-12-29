@@ -10,17 +10,25 @@ from .kew_prior import expand
 from .registry import Registration, hierarchy
 from .schema import collections_for
 from .study_challenges import decision_id
-from .study_files import Resources
 from .study_groups import records, tags
-from .study_release import EXPECTED, PUBLIC, load_public, publish, stats, verify_package
+from .study_release import (
+    EXPECTED,
+    FOLDERS,
+    PUBLIC,
+    RESOURCE_TYPES,
+    load_public,
+    publish,
+    stats,
+    verify_package,
+)
 from .systematics.tree import Index
 from .validate import require
 
 
 class Ledger:
-    def __init__(self, base=ROOT):
-        self.doc = load_public(base)
-        self.files = Resources(base)
+    def __init__(self, base=ROOT, release=PUBLIC):
+        self.doc = load_public(base, release)
+        self.files = RESOURCE_TYPES[release](base)
         self.index = {r["id"]: r for k in collections_for(self.doc["tel"]) for r in self.doc[k]}
         self.kinds = {r["id"]: k for k in collections_for(self.doc["tel"]) for r in self.doc[k]}
         self.decisions = {r["group"]: r for r in self.doc["branchDecisions"]}
@@ -42,11 +50,19 @@ class Ledger:
         """Composite keys must be supplied in their declared order."""
         role = key.removeprefix("file.")
         source = self.index.get("file." + role)
-        require(source and len(source["keys"]) == len(fields), "unknown table or wrong number of keys")
+        require(
+            source and source.get("keys") and len(source["keys"]) == len(fields),
+            "unknown table or wrong number of keys",
+        )
         value = dict(zip(source["keys"], fields, strict=True))
         for row in self.rows(role):
             if all(row[k] == v for k, v in value.items()):
-                return {"file": source["file"], "digest": source["digest"], "key": value, "row": row}
+                return {
+                    "file": source["file"],
+                    "digest": source["digest"],
+                    "key": value,
+                    "row": row,
+                }
         raise ValueError("row does not exist in " + role)
 
     @cached_property
@@ -83,11 +99,26 @@ class Ledger:
 
     def tree(self, view):
         name = "class." + view.removeprefix("class.")
+        if name not in self.kinds and "plan.g40" in self.index:
+            from .study_constraints_query import no_tree
+
+            no_tree(self, name)
         require(self.kinds.get(name) == "classifications", "unknown classification")
         item = self.index[name]
         data = self.rows(item["topology"].removeprefix("file."))
         reg = self.policies[self.index[item["registration"]]["policy"]]
-        if "membershipView" in item:
+        if item["study"] == "plan.g41":
+            from .study_sensitivity_views import membership_tree
+
+            tree = Index(
+                membership_tree(data, reg, self.index, item["layer"], item["membershipView"])
+            )
+            require(
+                tree.root == item["root"]
+                and len(tree.pre) == item["terminals"] + item["groups"] + 1,
+                "incorrect G41 classification extent",
+            )
+        elif "membershipView" in item:
             clades = {
                 r["id"]: reg.exact(frozenset(self.prior[r["id"]]))
                 for r in data
@@ -203,7 +234,9 @@ class Ledger:
         if members:
             table = {int(r["left"]): r for r in self.rows("kew3_pair.pairs")}
             arms = expand(self.row("g33.inputs.matrix", [key])["row"], table.keys())
-            result["arms"] = {z: [table[i]["record"] for i in sorted(ids)] for z, ids in arms.items()}
+            result["arms"] = {
+                z: [table[i]["record"] for i in sorted(ids)] for z, ids in arms.items()
+            }
         transition = self.index.get("move." + key)
         if transition:
             result["transition"] = transition
@@ -213,7 +246,7 @@ class Ledger:
                 "locus": first["locus"],
                 "records": {z: mapped[v] for z, v in zip("xzyd", first["runs"], strict=True)},
             }
-        if gene is not None:
+        if gene is not None and (transition or self.doc["release"] == PUBLIC):
             require(transition, "no G34 transition on this test")
             result["matched"] = self.row("g34.inputs.matched", [key, gene])
             result["change"] = self.row("g34.results.loci", [key, gene])
@@ -224,13 +257,17 @@ class Ledger:
         if members:
             seen = {e[k] for e in r["extensions"] for k in ("low", "high") if k in e}
             found["members"] = {k: self.index[k]["records"] for k in [r["group"], *sorted(seen)]}
-        found["counterexamples"] = [p for p in self.doc["quartetTransitions"] if r["id"] in p["claims"]]
+        found["counterexamples"] = [
+            p for p in self.doc["quartetTransitions"] if r["id"] in p["claims"]
+        ]
         for e in r["extensions"]:
             if "proof" in e:
                 found.setdefault("certificates", {})[e["layer"]] = [
                     s
                     for s in self.rows("g28.independent.certificates")
-                    if s["target"] == r["group"] and s["level"] == e["layer"] and s["condition"] == "2"
+                    if s["target"] == r["group"]
+                    and s["level"] == e["layer"]
+                    and s["condition"] == "2"
                 ]
         found["earlier"] = {
             role: self.row(role, [r["node"]])["row"]
@@ -281,7 +318,13 @@ class Ledger:
         if where:
             result = self.row(key, where)
             if sources:
-                result["sources"] = self.citation_chain(self.index["file." + key.removeprefix("file.")])
+                if key.removeprefix("file.") in ("g40.results.paths", "g41.results.paths"):
+                    from .study_constraints_query import origins
+
+                    result["direct"] = origins(self, [result["row"]])
+                result["sources"] = self.citation_chain(
+                    self.index["file." + key.removeprefix("file.")]
+                )
             return result
         if key.startswith("i10-n"):
             if decision_id(key) in self.index:
@@ -303,7 +346,9 @@ class Ledger:
         if ":" in key and key not in self.index:
             source, sample = key.split(":", 1)
             matches = [
-                k for k, v in self.materials.items() if (v["study"], v["sample"]) == (source, sample)
+                k
+                for k, v in self.materials.items()
+                if (v["study"], v["sample"]) == (source, sample)
             ]
             require(len(matches) == 1, "provide the recorded study and exact sample code")
             key = matches[0]
@@ -339,8 +384,31 @@ class Ledger:
             result = {"collection": self.kinds[key], "record": self.index[key]}
         else:
             raise ValueError("unknown key. Use an exact TEL ID, a G33 node or STUDY:SAMPLE")
+        if self.doc["release"] != PUBLIC:
+            from .study_followup_query import supplement
+
+            extra = supplement(self, key, result, gene)
+            if "plan.g40" in self.index:
+                from .study_constraints_query import supplement as constraints
+
+                extra.update(constraints(self, key, result, sources))
+            if "plan.g41" in self.index:
+                from .study_sensitivity_query import supplement as treatments
+
+                extra.update(treatments(self, key, result))
+            if "plan.g42" in self.index:
+                from .study_positions_query import supplement as placements
+
+                extra.update(placements(self, key, result))
+            if "plan.g43" in self.index:
+                from .study_conflicts_query import supplement as conflicts
+
+                extra.update(conflicts(self, key, result))
+            if extra:
+                result["followup"] = extra
         if sources:
             items = [self.index[key]] if key in self.index else []
+            items.extend(self.index[tag] for tag in result.get("followup", ()))
             if key.startswith(("tbm", "tbu")):
                 items.append(self.index["file.tel16.records"])
             if key.startswith("tbg") and key not in self.index:
@@ -356,6 +424,21 @@ class Ledger:
             result["sources"] = self.citation_chain(*items)
         return result
 
+    def placements(self, panel, layer, treatment, root="0", cost="1:1", sources=False):
+        from .study_positions_query import query
+
+        return query(self, panel, layer, treatment, root, cost, sources)
+
+    def choice(self, panel, layer, plan, sources=False):
+        from .study_conflicts_query import choice
+
+        return choice(self, panel, layer, plan, sources)
+
+    def subset(self, layer, treatment, mask, root="0", cost="1:1", sources=False):
+        from .study_conflicts_query import subset
+
+        return subset(self, layer, treatment, mask, root, cost, sources)
+
     def histories(self, view, trait, coverage, root, cost):
         selected = self.doc["formProfiles" if trait == "author_form" else "historyProfiles"]
         values = [
@@ -367,7 +450,8 @@ class Ledger:
             and (not root or root == r["root"])
             and (
                 not cost
-                or cost == (r["cost"] if "cost" in r else str(r["costGain"]) + ":" + str(r["costLoss"]))
+                or cost
+                == (r["cost"] if "cost" in r else str(r["costGain"]) + ":" + str(r["costLoss"]))
             )
         ]
         require(values, "no profile with these conditions")
@@ -382,16 +466,42 @@ def main():
     parser.add_argument(
         "--base", type=Path, default=ROOT, help="A checkout containing the study directory"
     )
+    parser.add_argument(
+        "--release",
+        choices=tuple(FOLDERS),
+        default=PUBLIC,
+        help="Use this research edition. The default remains %(default)s",
+    )
     action = parser.add_mutually_exclusive_group()
     action.add_argument(
-        "--check", action="store_true", help="Reconstruct and check every table and both serializations"
+        "--check",
+        action="store_true",
+        help="Reconstruct and check every table and both serializations",
     )
     action.add_argument(
         "--generate", type=Path, help="Write the verified TEL encodings to a new directory"
     )
     action.add_argument("--views", action="store_true")
     action.add_argument("--history", help="G29 observation view, e.g. g27_working_linked")
+    action.add_argument(
+        "--placements",
+        nargs=3,
+        metavar=("PANEL", "LAYER", "TREATMENT"),
+        help="G42 distribution, e.g. common strict native",
+    )
     action.add_argument("--view", help="Inspect this material or clade in one of --views")
+    action.add_argument(
+        "--choice",
+        nargs=3,
+        metavar=("PANEL", "LAYER", "PLAN"),
+        help="G44 maximal split plan, e.g. g40 working 0",
+    )
+    action.add_argument(
+        "--subset",
+        nargs=3,
+        metavar=("LAYER", "TREATMENT", "MASK"),
+        help="G45 subset of additional branches, e.g. strict native 0",
+    )
     action.add_argument(
         "--row", nargs="+", help="Values for the compound key of the table named by KEY"
     )
@@ -399,7 +509,7 @@ def main():
     parser.add_argument("--coverage", default="all")
     parser.add_argument("--root", choices=("free", "0", "1"))
     parser.add_argument("--cost")
-    parser.add_argument("--gene", help="G34 matched locus, with an ordered test ID")
+    parser.add_argument("--gene", help="Locus on a G34 transition or any follow-up test")
     parser.add_argument(
         "--members", action="store_true", help="Include the actual raw record identifiers"
     )
@@ -407,13 +517,52 @@ def main():
     args = parser.parse_args()
     try:
         if args.check or args.generate:
-            value = verify_package(args.base) if args.check else publish(args.generate, args.base)
+            value = (
+                verify_package(args.base, args.release)
+                if args.check
+                else publish(args.generate, args.base, args.release)
+            )
         else:
-            atlas = Ledger(args.base)
+            atlas = Ledger(args.base, args.release)
             if args.views:
                 value = atlas.doc["classifications"]
             elif args.history:
-                value = atlas.histories(args.history, args.trait, args.coverage, args.root, args.cost)
+                value = atlas.histories(
+                    args.history, args.trait, args.coverage, args.root, args.cost
+                )
+            elif args.placements:
+                require(
+                    not args.key
+                    and not args.gene
+                    and not args.members
+                    and args.trait == "marine"
+                    and args.coverage == "all",
+                    "--placements accepts a panel, layer, treatment, --root, --cost and --sources",
+                )
+                value = atlas.placements(
+                    *args.placements, args.root or "0", args.cost or "1:1", args.sources
+                )
+            elif args.choice or args.subset:
+                require(
+                    not (args.key or args.gene or args.members)
+                    and args.trait == "marine"
+                    and args.coverage == "all",
+                    "supply the three requested arguments and optionally --sources",
+                )
+                if args.choice:
+                    require(not (args.root or args.cost), "G44 is independent of trait models")
+                    panel, layer, plan = args.choice
+                    value = atlas.choice(panel, layer, int(plan), args.sources)
+                else:
+                    layer, treatment, mask = args.subset
+                    value = atlas.subset(
+                        layer,
+                        treatment,
+                        int(mask),
+                        args.root or "0",
+                        args.cost or "1:1",
+                        args.sources,
+                    )
             elif args.key:
                 value = atlas.query(
                     args.key,
@@ -428,7 +577,7 @@ def main():
                 value = stats(atlas.doc)
         print(
             json.dumps(
-                {"release": PUBLIC, "document": EXPECTED[PUBLIC], "result": value},
+                {"release": args.release, "document": EXPECTED[args.release], "result": value},
                 indent=2,
                 ensure_ascii=False,
             )

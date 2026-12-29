@@ -1,0 +1,30 @@
+{
+  "strata.tsv.gz": {
+    "sha256": "74591c82ebbd0070674e3105d73409d788ddcef159eff8c467225273f209d107",
+    "bytes": 52761
+  },
+  "units.tsv.gz": {
+    "sha256": "a336d491f85cd711cb52d4f468b15836e2faee1ce19defcd277ac8e20901a810",
+    "bytes": 761923
+  },
+  "nodes.tsv.gz": {
+    "sha256": "4163efda13f4c4b67257a348cc324795bd30809e0cf399ac899d25d79b52c8c3",
+    "bytes": 6620853
+  },
+  "targets.tsv": {
+    "sha256": "272e637f88ed198d1d92469c7c46e7aac3538535ee598449329fd531b6c5dd19",
+    "bytes": 7275
+  },
+  "summary.tsv": {
+    "sha256": "7588352812680ca9e301fe7c3bfc67b9a515196bba85b26aa8889c090e5eeb7b",
+    "bytes": 14448
+  },
+  "exceptions.tsv.gz": {
+    "sha256": "5a6dbd4877baa5e5c559e88bf42553e547d30095ecabcf226a0d4b5c6e5373a6",
+    "bytes": 41227
+  },
+  "summary.json": {
+    "sha256": "62f73000b394d079924c7627562fb56b145497e31a90eaa0740c8fe1b297a807",
+    "bytes": 395
+  }
+}

@@ -1,0 +1,17 @@
+layer	policy	anchor	hard_feasible	conflicts	deferred	root_feasible	group00124	group00092	group36204
+working	split		0	19	22	1			
+working	split	tbu58aeca9b70144b22845b	0	19	22	1			
+working	split	tbuc596ab43cf23829a536d	0	19	22	1			
+working	split	tbuf8473715781a38cf67ec	0	18	21	1			
+working	whole		0	174	175	1			
+working	whole	tbu58aeca9b70144b22845b	0	174	175	1			
+working	whole	tbuc596ab43cf23829a536d	0	174	175	1			
+working	whole	tbuf8473715781a38cf67ec	0	167	173	1			
+strict	split		1	0	0	1	tbg8b24364132e7b4b28768	tbg8a4af08eb80aea87cbad	tbg5927c72c735e9321ccc9
+strict	split	tbu58aeca9b70144b22845b	1	0	0	1		tbg8a4af08eb80aea87cbad	tbg5927c72c735e9321ccc9
+strict	split	tbuc596ab43cf23829a536d	1	0	0	1	tbg8b24364132e7b4b28768		tbg5927c72c735e9321ccc9
+strict	split	tbuf8473715781a38cf67ec	0	2	3	1	tbg8b24364132e7b4b28768	tbg8a4af08eb80aea87cbad	tbg5927c72c735e9321ccc9
+strict	whole		0	10	8	1	tbg8b24364132e7b4b28768	tbg8a4af08eb80aea87cbad	tbg5927c72c735e9321ccc9
+strict	whole	tbu58aeca9b70144b22845b	0	10	8	1		tbg8a4af08eb80aea87cbad	tbg5927c72c735e9321ccc9
+strict	whole	tbuc596ab43cf23829a536d	0	10	8	1	tbg8b24364132e7b4b28768		tbg5927c72c735e9321ccc9
+strict	whole	tbuf8473715781a38cf67ec	0	10	8	1	tbg8b24364132e7b4b28768	tbg8a4af08eb80aea87cbad	tbg5927c72c735e9321ccc9

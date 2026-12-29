@@ -1,0 +1,87 @@
+{
+  "version": "g20261227.40",
+  "profile_rows": 319462,
+  "blocks": 152733,
+  "focus_grades": 972,
+  "decisions": {
+    "z24-loci/O": {
+      "missing": 53533,
+      "split": 74146,
+      "observations": 18929899,
+      "B": 3795,
+      "A": 3193,
+      "mixed": 4620,
+      "C": 71002
+    },
+    "z24-loci/I": {
+      "missing": 80080,
+      "split": 1883,
+      "observations": 11853218,
+      "C": 1550,
+      "A": 47267,
+      "mixed": 6829,
+      "B": 417
+    },
+    "onekp-loci/O": {
+      "missing": 20003,
+      "split": 523,
+      "observations": 393463,
+      "mixed": 736,
+      "A": 114,
+      "C": 476,
+      "B": 72
+    },
+    "onekp-loci/I": {
+      "missing": 20912,
+      "split": 21,
+      "observations": 135021,
+      "mixed": 331,
+      "A": 136,
+      "C": 12,
+      "B": 10
+    },
+    "chen-loci/O": {
+      "A": 75,
+      "split": 151,
+      "observations": 198087,
+      "missing": 1959,
+      "B": 34,
+      "C": 117,
+      "mixed": 2
+    },
+    "chen-loci/I": {
+      "missing": 2115,
+      "split": 24,
+      "observations": 60204,
+      "C": 13,
+      "B": 11,
+      "A": 47,
+      "mixed": 1
+    }
+  },
+  "requirements": {
+    "working/split": {
+      "free": 59820,
+      "in": 1180,
+      "out": 45726,
+      "conflict": 3
+    },
+    "working/all": {
+      "free": 59251,
+      "in": 1215,
+      "out": 46238,
+      "conflict": 25
+    },
+    "strict/split": {
+      "out": 38348,
+      "free": 6300,
+      "in": 1356
+    },
+    "strict/all": {
+      "out": 38649,
+      "free": 5951,
+      "in": 1401,
+      "conflict": 3
+    }
+  }
+}

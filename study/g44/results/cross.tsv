@@ -1,0 +1,8 @@
+panel	scope	same	one_layer	different_members	crossing
+g40	split	1467	4949	0	0
+g40	all	1500	4955	0	0
+z24-retained	split	1494	4938	0	0
+z24-contracted	split	1463	4952	0	0
+z24-raw	split	1495	4938	0	0
+onekp-uncontracted	split	1478	4962	0	0
+chen-contracted	split	1466	4949	0	0

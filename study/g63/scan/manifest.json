@@ -1,0 +1,22 @@
+{
+  "coverage.tsv.gz": {
+    "sha256": "306484d4044438675bafb209a9ce018d15255415db8b4c79b04a847c2e6dbdd0",
+    "bytes": 11173
+  },
+  "trials.tsv.gz": {
+    "sha256": "bc60d4897de8b9cd7bc2b3dc4dd25fafba5d7de6604002c308bfb3596cfc3bf8",
+    "bytes": 4534549
+  },
+  "grades.tsv.gz": {
+    "sha256": "8802b8dfec1f21af24f00e5b7a95d4a447b2bb31398c0ff894d5cd6b3e40e833",
+    "bytes": 922
+  },
+  "extremes.tsv.gz": {
+    "sha256": "bcaa6024b613c55b9f16bcad8224d254fdb0d8dd5f79d34d7120210cb99fd7b7",
+    "bytes": 12718
+  },
+  "summary.json": {
+    "sha256": "ed8d49a5dfc356348eae96795e1962bf4a122e4765195c1d2ec4f66386cfb5d3",
+    "bytes": 144
+  }
+}

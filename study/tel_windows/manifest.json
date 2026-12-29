@@ -1,0 +1,41 @@
+{
+  "tel": "0.16.0",
+  "release": "p20261229.3",
+  "sha256": "ca2677b2a1ffc05d37ba40d016d2e433fbd28b36f522c079dc8b73196c46aa8c",
+  "digestOf": "canonical_json_utf8",
+  "parent": {
+    "tel": "0.16.0",
+    "release": "p20261229.2",
+    "digest": "a04c86d7fdb6c4846fdde68a91421be319964b85233b0ca0d3f9ac104a95bdec"
+  },
+  "inventory": "8b850a4f7433db20c747b613d3f9ddfa79b64e321331523f6e15e955e771da89",
+  "additionalInventory": "25b9292f40f2d501c873dc1b5a756bbe65e92567ee93c0d118258a59b0dfa3a7",
+  "constraintInventory": "ce326808233159aa09b54c3f78fd8900cc6090ffe61e216431707bf1b2b53827",
+  "sensitivityInventory": "3790184c5ac5afd6d0db8da7cd9aa5f5c7d3bf7d8817958fd994613003f3985a",
+  "positionInventory": "38bad14bed80dc70bcfd2c10825013d0ea89bf7ddb928f0519eae5ecfcfb25f3",
+  "conflictInventory": "6c36d1976f4d89f691d144d663c4ddaf9649709821fe748def243d250f7c0b5f",
+  "conditionInventory": "70f72aafff8256e83d4492fe54144130d9948ecf9b9fd41f2f0ffab14b01f83c",
+  "crosscheckInventory": "35fb7151e239090d7ac9402fbc304eea37a658878693fee18dcba1572b98b2fc",
+  "windowInventory": "20a0aafe63fcfb47ec04213a3a00441163d79e8606c1d98008cd3584fbc4fa4e",
+  "objects": 60754,
+  "references": 233510,
+  "tableRows": 13285893,
+  "tableBytes": 1404522710,
+  "counts": {
+    "sources": 73,
+    "evidence": 60,
+    "evidenceFiles": 665,
+    "registrations": 3,
+    "studyPlans": 60,
+    "classifications": 124,
+    "memberSets": 36498,
+    "reidentifications": 3471,
+    "quartetPanels": 2837,
+    "branchDecisions": 11764,
+    "quartetTransitions": 50,
+    "historyProfiles": 4212,
+    "formProfiles": 936,
+    "researchBundles": 1
+  },
+  "lines": "8bc30a5be22bcc162f2e2a74d4551efe652905496c5b908d3b2fdfb9819f8c7e"
+}

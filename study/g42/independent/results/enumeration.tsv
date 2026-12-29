@@ -1,0 +1,7 @@
+panel	layer	policy	computed_with	score	optima	measured_combinations	unknown_multiplier	placements
+g40	strict	split	g40	5	0,2,3	3317760	691200	2293235712000
+z24-retained	strict	split	g40	5	0,2,3	3317760	691200	2293235712000
+z24-contracted	strict	split	g40	5	0,2,3	3317760	691200	2293235712000
+z24-raw	strict	split	g40	5	0,2,3	3317760	691200	2293235712000
+onekp-uncontracted	strict	split	g40	5	0,2,3	3317760	691200	2293235712000
+chen-contracted	strict	split	chen-contracted	5	0,2,3	9953280	691200	6879707136000

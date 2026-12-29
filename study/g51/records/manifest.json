@@ -1,0 +1,14 @@
+{
+  "sample.json": {
+    "sha256": "996ee88b33f9f5b90e36b0dfa2320dff9f28932211fc79268e57394dc3741422",
+    "bytes": 955
+  },
+  "catalogue.tsv": {
+    "sha256": "e4ea5842aecde3e6465ebdbec2c83946778d83dc3061de002741ff6118461ad0",
+    "bytes": 695
+  },
+  "receipt.tsv": {
+    "sha256": "ebc102801149d14f2931ae23942b6f631a6754eebadac8b824b35c63d0fcd1ba",
+    "bytes": 1686
+  }
+}

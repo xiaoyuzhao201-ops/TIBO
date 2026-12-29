@@ -470,3 +470,8 @@ dialog.radial-dialog{max-width:min(94vw,1000px);border:0;max-height:94svh}
   .child-row:hover>.icon:last-child{transform:translateX(3px)}
   .canvas .step-list{animation:appear .21s var(--ease)}
 }
+.tree-research{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 28px;margin:18px 0 20px;padding:16px 0;border-top:1px solid var(--line);font-size:14px}
+.tree-research span{color:var(--muted)}
+.tree-research a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--green)}
+.tree-research a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:680px){.tree-research{display:grid;gap:12px}.tree-research a{justify-content:space-between}}

@@ -1,0 +1,34 @@
+{
+  "z24-contracted": {
+    "checked_O": 2118,
+    "measured_O": 871,
+    "checked_I": 2118,
+    "measured_I": 745,
+    "five_tuples": 8520983,
+    "joint_rows": 745
+  },
+  "z24-loci": {
+    "checked_O": 2118,
+    "measured_O": 867,
+    "checked_I": 2118,
+    "measured_I": 743,
+    "five_tuples": 8489280,
+    "joint_rows": 743
+  },
+  "z24-raw": {
+    "checked_O": 2118,
+    "measured_O": 871,
+    "checked_I": 2118,
+    "measured_I": 745,
+    "five_tuples": 8520983,
+    "joint_rows": 745
+  },
+  "z24-retained": {
+    "checked_O": 2118,
+    "measured_O": 867,
+    "checked_I": 2118,
+    "measured_I": 743,
+    "five_tuples": 8489280,
+    "joint_rows": 743
+  }
+}

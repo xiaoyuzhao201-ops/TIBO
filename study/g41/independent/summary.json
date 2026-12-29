@@ -1,0 +1,27 @@
+{
+  "z24-retained": {
+    "cells": 96116958,
+    "units": 136143,
+    "G39_matched": 97428
+  },
+  "z24-contracted": {
+    "cells": 96116958,
+    "units": 136143,
+    "G39_matched": 97428
+  },
+  "z24-raw": {
+    "cells": 96116958,
+    "units": 136143,
+    "G39_matched": 97428
+  },
+  "onekp-uncontracted": {
+    "cells": 17548820,
+    "units": 21401,
+    "G39_matched": 19680
+  },
+  "chen-contracted": {
+    "cells": 4395870,
+    "units": 2187,
+    "G39_matched": 0
+  }
+}

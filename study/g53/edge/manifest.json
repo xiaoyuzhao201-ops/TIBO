@@ -1,0 +1,10 @@
+{
+  "cells.tsv.gz": {
+    "sha256": "498d39a80feca5e42d684701f962672bb3933781ca6733f3b5cef7679e97b1b6",
+    "bytes": 112817
+  },
+  "scores.tsv.gz": {
+    "sha256": "0a791f0dcd19b9fd8ea2a6742865ec8c21df22b82171aad8ad9282b278a7df9a",
+    "bytes": 2642
+  }
+}

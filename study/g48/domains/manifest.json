@@ -1,0 +1,14 @@
+{
+  "plans.tsv.gz": {
+    "sha256": "02a4def08af166658eee8bf01289222bdfeafc9dff523993c105beca46158d8a",
+    "bytes": 19241
+  },
+  "domains.tsv.gz": {
+    "sha256": "191ff48cab35069a0467387ef79475c9a87dd1000f127435d1ad1d0581fd96f4",
+    "bytes": 8438
+  },
+  "summary.json": {
+    "sha256": "346f906129ab3e3e172cb14355c1d1c80ccfbb61ccc19ab92db19928af2e45ff",
+    "bytes": 85
+  }
+}

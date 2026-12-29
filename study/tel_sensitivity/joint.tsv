@@ -1,0 +1,7 @@
+layer	policy	feasible_panels	locked	all_compatible	requests	in_blocks	out_blocks	open_blocks	all_unique	any_unique	joint_unique	only_joint
+working	split	0	6241									
+working	split_deferred	6	6241	1	47330	1432	84748	20549	172	215	215	0
+working	split_exclude	6	6241	1	46127	0	77126	29603	136	167	167	0
+strict	split	6	1081	1	40118	1471	39438	5095	382	427	427	0
+strict	split_deferred	6	1081	1	40118	1471	39438	5095	382	427	427	0
+strict	split_exclude	6	1081	1	38712	0	38783	7221	205	231	231	0

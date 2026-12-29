@@ -10,6 +10,16 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 
 访问 [本机预览](http://127.0.0.1:8000/)。请通过 HTTP 提供文件，浏览器通常限制从本地文件 URL 发起的请求。
 
+## 研究索引与版本
+
+默认树是 G37 锚点工作层。G25 和历次对照仍可指定视图。G28 以后相应的全登记树采用 22,005 个单位，原 G21 视图仍为 22,006。G40 的工作层暂缓冲突端点，严格层满足全部要求。研究页保留所在分支、处理、撤项或观察区间，可直接复制链接。
+
+- [成员复查](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=66&node=i10-n09963&layer=strict&mask=6&anchor=tbm021496)可用记录、单位或名称查参照。[按来源分开撤项](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=69&node=i10-n00092&layer=strict&z24=tbm014955&chen=tbm014950)允许各研究选择不同的材料。G66 保留哪些研究和 G69 撤哪些参照是两个独立字段。
+- [跨版取样](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=31&node=i10-n00334)保留 338 个候选的 6,516 道复测题，包括 123 个未进入 G28 的候选。[较早版本](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=37&node=i10-n36051)可对照 G33 至 G38。[四叶数据](kew.md)及[性状与取样字段](histories.md)另列。
+- [冲突追踪](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=61)、[外侧取样](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=79)、[同五叶联合](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=82)逐步回查材料、可测范围和联合判读。
+- [海生转变](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=65)、[进入与退出代价](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=71)、[成员变化的影响](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=77)和[供值材料](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=92)分开展示假设与结论。区间端点、未知值、可选最优解均保留。
+- [TEL 证据](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=tel&example=measured_zero)可选资料版、研究和附件。16 个解释例锁定在原资料版。每个事实同时保存状态码、原值和两种语言的解释。研究编号和研究资料版的覆盖范围见[版本记录](../../study/2026-12-29-review.md)。
+
 ## 使用与链接
 
 - [被子植物工作树](https://xiaoyuzhao201-ops.github.io/TIBO/#tree)以大叶藻附近的 14 个末端为入口。点击路径向上查看，选分叉点检查分母和位点证据。点击三角形展开，滚动或拖动浏览。聚焦画布后可用方向键选择，回车键切换，Ctrl 或 ⌘ 加滚轮缩放。
@@ -51,10 +61,22 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 python3 -IB tools/export_site.py --public --output /tmp/tibo-public-tables
 python3 -IB tools/check_portal.py
 python3 -IB tools/check_papers.py --models
+python3 -IB tools/check_public_tests.py
+node tests/portal_layers.mjs
+node tests/portal_research.mjs
+node tests/portal_marine.mjs
+node tests/portal_states.mjs
+node tests/portal_conflicts.mjs
+node tests/portal_exterior_studies.mjs
 node tests/portal_models.mjs
 node tests/portal_exterior.mjs
 node tests/portal_browser.cjs http://127.0.0.1:8000/
+node tests/portal_research.cjs http://127.0.0.1:8000/
+node tests/portal_layers.cjs http://127.0.0.1:8000/
+node tests/portal_visual.cjs http://127.0.0.1:8000/
 ```
+
+`--public` 只写能够从公开研究表重建的数据集，输出目录不含旧馆藏的全部目录和事件表。可将每项输出与 `site/data` 同名文件比较。`tools/check_public_tests.py` 列出 [本地输入清单](../../tests/collection_inputs.tsv) 中确实缺失的文件和受影响测试。新依赖缺失、表格损坏及其余错误仍使检查失败。
 
 完整数据环境可使用 `python3 -IB tools/export_site.py` 从原表更新。该过程不会访问网络。已有检索名快照。需要更新 Wikidata 提示时在独立目录运行 [名称提取](../../tools/site_labels.py)，核查差异后更新 TSV 并重新导出。网上数据随时可能变化，旧研究版仍保留在 Git 历史中。
 

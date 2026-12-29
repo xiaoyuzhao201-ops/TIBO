@@ -1,0 +1,13 @@
+node	published	b_sha256	role	early	test	roles	primary	n_native	n_shared	native	shared	native0	native1	shared0	shared1	k3	k4	counter	either	one	opposite	stable_halves	support
+i10-n36051	r3-n04789	620ba302a4880049ef58da199461710260d0c91e19db132615c4a6d6b6ed8151	base	1	g33-68803cf8314542614b26	base	1	322	178	xy	xy	xy	xy	xy	xy	xy	xz	1	1	0	0	1	0
+i10-n36051	r3-n04789	620ba302a4880049ef58da199461710260d0c91e19db132615c4a6d6b6ed8151	a	1	g33-9a411836afb4cecdb63c	a,b,common	1	295	152	xy	xy	xy	xy	xy	xy	xy	xz	1	1	0	0	1	0
+i10-n36051	r3-n04789	620ba302a4880049ef58da199461710260d0c91e19db132615c4a6d6b6ed8151	b	1	g33-9a411836afb4cecdb63c	a,b,common	1	295	152	xy	xy	xy	xy	xy	xy	xy	xz	1	1	0	0	1	0
+i10-n36051	r3-n04789	620ba302a4880049ef58da199461710260d0c91e19db132615c4a6d6b6ed8151	common	1	g33-9a411836afb4cecdb63c	a,b,common	0	295	152	xy	xy	xy	xy	xy	xy	xy	xz	1	1	0	0	1	0
+i10-n36051	r3-n05513	9fe62421a562c210d1b848501613a91190cdb31f855a91dc8e15d4757d587c42	base	1	g33-2c1fdc03f45be2506236	base	1	0	0	missing	missing	missing	missing	missing	missing	missing	missing	0	0	0	0	0	0
+i10-n36051	r3-n05513	9fe62421a562c210d1b848501613a91190cdb31f855a91dc8e15d4757d587c42	a	1	g33-6b4a66428cb6432fefd0	a,b,common	1	0	0	missing	missing	missing	missing	missing	missing	missing	missing	0	0	0	0	0	0
+i10-n36051	r3-n05513	9fe62421a562c210d1b848501613a91190cdb31f855a91dc8e15d4757d587c42	b	1	g33-6b4a66428cb6432fefd0	a,b,common	1	0	0	missing	missing	missing	missing	missing	missing	missing	missing	0	0	0	0	0	0
+i10-n36051	r3-n05513	9fe62421a562c210d1b848501613a91190cdb31f855a91dc8e15d4757d587c42	common	1	g33-6b4a66428cb6432fefd0	a,b,common	0	0	0	missing	missing	missing	missing	missing	missing	missing	missing	0	0	0	0	0	0
+i10-n36051	r3-n05512	f72760436fec167d676f9e52cfccced1707a4c3bd1224edf32f199d822b172a6	base	1	g33-11bf80839b25ad5ae9eb	base	1	322	178	xy	xy	xy	xy	xy	xy	xy	xz	1	1	0	0	1	0
+i10-n36051	r3-n05512	f72760436fec167d676f9e52cfccced1707a4c3bd1224edf32f199d822b172a6	a	1	g33-e1e81dc10925cb462384	a,b,common	1	322	178	mixed	mixed	mixed	mixed	mixed	mixed	mixed	xz	0	0	0	0	0	0
+i10-n36051	r3-n05512	f72760436fec167d676f9e52cfccced1707a4c3bd1224edf32f199d822b172a6	b	1	g33-e1e81dc10925cb462384	a,b,common	1	322	178	mixed	mixed	mixed	mixed	mixed	mixed	mixed	xz	0	0	0	0	0	0
+i10-n36051	r3-n05512	f72760436fec167d676f9e52cfccced1707a4c3bd1224edf32f199d822b172a6	common	1	g33-e1e81dc10925cb462384	a,b,common	0	322	178	mixed	mixed	mixed	mixed	mixed	mixed	mixed	xz	0	0	0	0	0	0

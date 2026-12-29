@@ -1,0 +1,50 @@
+{
+  "version": "g20261227.42",
+  "known_G29_controls": 108,
+  "rows": {
+    "coverage": 96,
+    "effort": 288,
+    "controls": 864,
+    "limits": 864,
+    "spectrum": 5928,
+    "witnesses": 91,
+    "comparison": 144
+  },
+  "primary": [
+    {
+      "panel": "g40",
+      "layer": "working",
+      "policy": "split_deferred",
+      "treatment": "native",
+      "root": "0",
+      "cost": "1:1",
+      "classes": 6,
+      "min_cost": 4,
+      "max_cost": 5,
+      "all_vectors": "0,2,3|0,3,1|0,3,2|0,4,0|0,4,1|0,5,0",
+      "common_vectors": "",
+      "g29_cost": "some",
+      "g29_complete": "some",
+      "unique_complete": "some",
+      "one_gain": "none"
+    },
+    {
+      "panel": "g40",
+      "layer": "strict",
+      "policy": "split",
+      "treatment": "native",
+      "root": "0",
+      "cost": "1:1",
+      "classes": 1,
+      "min_cost": 5,
+      "max_cost": 5,
+      "all_vectors": "0,2,3",
+      "common_vectors": "0,2,3",
+      "g29_cost": "none",
+      "g29_complete": "none",
+      "unique_complete": "all",
+      "one_gain": "none"
+    }
+  ],
+  "by_treatment": []
+}

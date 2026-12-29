@@ -1,0 +1,18 @@
+{
+  "crossings.tsv": {
+    "sha256": "2b8dc3ac817c0c48d9ee061e8c160791d050105391567acf8bd8cefd7ad271f3",
+    "bytes": 2381
+  },
+  "examples.tsv.gz": {
+    "sha256": "895429258ed6fa776d0dafd4b9b3c2fdf7542b08c2d516560a7a553e1c0ab6f7",
+    "bytes": 37754
+  },
+  "support.tsv.gz": {
+    "sha256": "1ea9bd57ca6da2a0944404a77d1b631dd42091d1093f7f2eae6979a7faa55114",
+    "bytes": 1521641
+  },
+  "summary.json": {
+    "sha256": "e9c74e1f85469cc52ef926bbc3bfbbc7acc0bf600458c3b5aec3798529ec6539",
+    "bytes": 72
+  }
+}

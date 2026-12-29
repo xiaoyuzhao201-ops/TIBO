@@ -1,0 +1,12 @@
+{
+  "version": "g20261227.62",
+  "rows": {
+    "regions": 78,
+    "summary": 5328,
+    "primary.tsv": 74,
+    "spectrum": 75605,
+    "layouts": 72362,
+    "classes": 323,
+    "examples": 1227
+  }
+}

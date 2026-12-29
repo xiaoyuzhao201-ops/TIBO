@@ -36,7 +36,7 @@ if (process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH)
       console.log(width,"load tree");
       await jump("","[data-node=tbm014968] .branch-text");
       await seen("#details","大叶藻");
-      await seen(".view-trigger","G25");
+      await seen(".view-trigger","G37");
       assert.equal(await loc(".branch-text").count(),14);
       await act("plate");
       await p.waitForSelector("dialog[open] .plate-view");
@@ -95,6 +95,8 @@ if (process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH)
       await seen("#details","Zostera marina");
       await lookup("GCA_001185155.1","Zostera marina");
       await seen("#details","GCA_001185155.1");
+      await jump("#tree?view=g25work","#lookup");
+      await seen(".view-trigger","G25");
       await lookup("i10-n01605","直接比较");
       await seen("#case-body","Convallaria");
       console.log(width,"compare conflict cases");

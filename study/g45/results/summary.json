@@ -1,0 +1,13 @@
+{
+  "version": "g20261227.45",
+  "checks": 602,
+  "observed_subsets": 9441792,
+  "rows": {
+    "branches.tsv": 23,
+    "panels.tsv": 12,
+    "digests.tsv": 144,
+    "classes": 840,
+    "certificates": 864,
+    "effects": 1656
+  }
+}

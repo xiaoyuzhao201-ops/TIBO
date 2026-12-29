@@ -1,0 +1,12 @@
+{
+  "version": "g20261227.42",
+  "root": "i10-n00065",
+  "counts": {
+    "cases": 12,
+    "backbone": 1662,
+    "anchors": 3612,
+    "domains": 576,
+    "unique": 4798,
+    "views": 12
+  }
+}

@@ -1,0 +1,79 @@
+scope	drop	column	quartets	n	vote	n_even	even	n_odd	odd	unanimous
+early	0	x1	0	0	missing	0	missing	0	missing	
+v2	0	x2	163	44	C	25	C	19	C	C
+v3	0	x3	155	42	C	21	C	21	C	C
+original	0	s3	498	134	C	68	C	66	C	C
+release	0	x2	135	37	C	20	C	17	C	C
+release	0	x3	135	37	C	20	C	17	C	C
+replace	0	x3	155	42	C	21	C	21	C	C
+replace	0	s3	155	42	C	21	C	21	C	C
+endpoints	0	x2	158	43	C	24	C	19	C	C
+endpoints	0	s3	158	43	C	24	C	19	C	C
+triple	0	x2	135	37	C	20	C	17	C	C
+triple	0	x3	135	37	C	20	C	17	C	C
+triple	0	s3	135	37	C	20	C	17	C	C
+early	48	x1	0	0	missing	0	missing	0	missing	
+v2	48	x2	124	44	C	25	C	19	C	C
+v3	48	x3	118	42	C	21	C	21	C	C
+original	48	s3	377	134	C	68	C	66	C	C
+release	48	x2	103	37	C	20	C	17	C	C
+release	48	x3	103	37	C	20	C	17	C	C
+replace	48	x3	118	42	C	21	C	21	C	C
+replace	48	s3	118	42	C	21	C	21	C	C
+endpoints	48	x2	120	43	C	24	C	19	C	C
+endpoints	48	s3	120	43	C	24	C	19	C	C
+triple	48	x2	103	37	C	20	C	17	C	C
+triple	48	x3	103	37	C	20	C	17	C	C
+triple	48	s3	103	37	C	20	C	17	C	C
+early	50	x1	0	0	missing	0	missing	0	missing	
+v2	50	x2	122	44	C	25	C	19	C	C
+v3	50	x3	116	42	C	21	C	21	C	C
+original	50	s3	376	133	C	67	C	66	C	C
+release	50	x2	101	37	C	20	C	17	C	C
+release	50	x3	101	37	C	20	C	17	C	C
+replace	50	x3	116	42	C	21	C	21	C	C
+replace	50	s3	116	42	C	21	C	21	C	C
+endpoints	50	x2	118	43	C	24	C	19	C	C
+endpoints	50	s3	118	43	C	24	C	19	C	C
+triple	50	x2	101	37	C	20	C	17	C	C
+triple	50	x3	101	37	C	20	C	17	C	C
+triple	50	s3	101	37	C	20	C	17	C	C
+early	51	x1	0	0	missing	0	missing	0	missing	
+v2	51	x2	122	44	C	25	C	19	C	C
+v3	51	x3	116	42	C	21	C	21	C	C
+original	51	s3	373	133	C	68	C	65	C	C
+release	51	x2	101	37	C	20	C	17	C	C
+release	51	x3	101	37	C	20	C	17	C	C
+replace	51	x3	116	42	C	21	C	21	C	C
+replace	51	s3	116	42	C	21	C	21	C	C
+endpoints	51	x2	119	43	C	24	C	19	C	C
+endpoints	51	s3	119	43	C	24	C	19	C	C
+triple	51	x2	101	37	C	20	C	17	C	C
+triple	51	x3	101	37	C	20	C	17	C	C
+triple	51	s3	101	37	C	20	C	17	C	C
+early	52	x1	0	0	missing	0	missing	0	missing	
+v2	52	x2	121	44	C	25	C	19	C	C
+v3	52	x3	115	42	C	21	C	21	C	C
+original	52	s3	368	133	C	68	C	65	C	C
+release	52	x2	100	37	C	20	C	17	C	C
+release	52	x3	100	37	C	20	C	17	C	C
+replace	52	x3	115	42	C	21	C	21	C	C
+replace	52	s3	115	42	C	21	C	21	C	C
+endpoints	52	x2	117	43	C	24	C	19	C	C
+endpoints	52	s3	117	43	C	24	C	19	C	C
+triple	52	x2	100	37	C	20	C	17	C	C
+triple	52	x3	100	37	C	20	C	17	C	C
+triple	52	s3	100	37	C	20	C	17	C	C
+early	41	x1	0	0	missing	0	missing	0	missing	
+v2	41	x2	0	0	missing	0	missing	0	missing	
+v3	41	x3	0	0	missing	0	missing	0	missing	
+original	41	s3	0	0	missing	0	missing	0	missing	
+release	41	x2	0	0	missing	0	missing	0	missing	
+release	41	x3	0	0	missing	0	missing	0	missing	
+replace	41	x3	0	0	missing	0	missing	0	missing	
+replace	41	s3	0	0	missing	0	missing	0	missing	
+endpoints	41	x2	0	0	missing	0	missing	0	missing	
+endpoints	41	s3	0	0	missing	0	missing	0	missing	
+triple	41	x2	0	0	missing	0	missing	0	missing	
+triple	41	x3	0	0	missing	0	missing	0	missing	
+triple	41	s3	0	0	missing	0	missing	0	missing	

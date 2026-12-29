@@ -1,0 +1,82 @@
+{
+  "checked_profiles": 48,
+  "locus_rows": 33888,
+  "grades": 192,
+  "subsets": 576,
+  "blocks": 48,
+  "theory": 26,
+  "by_panel": {
+    "z24-contracted": {
+      "native": {
+        "both_blocks": 3,
+        "both_units": 3
+      },
+      "paired": {
+        "both_blocks": 2,
+        "both_units": 2
+      },
+      "balanced": {
+        "both_blocks": 2,
+        "both_units": 2
+      },
+      "base_A": {
+        "both_blocks": 0,
+        "both_units": 0
+      }
+    },
+    "z24-loci": {
+      "native": {
+        "both_blocks": 3,
+        "both_units": 3
+      },
+      "paired": {
+        "both_blocks": 2,
+        "both_units": 2
+      },
+      "balanced": {
+        "both_blocks": 2,
+        "both_units": 2
+      },
+      "base_A": {
+        "both_blocks": 0,
+        "both_units": 0
+      }
+    },
+    "z24-raw": {
+      "native": {
+        "both_blocks": 3,
+        "both_units": 3
+      },
+      "paired": {
+        "both_blocks": 2,
+        "both_units": 2
+      },
+      "balanced": {
+        "both_blocks": 2,
+        "both_units": 2
+      },
+      "base_A": {
+        "both_blocks": 0,
+        "both_units": 0
+      }
+    },
+    "z24-retained": {
+      "native": {
+        "both_blocks": 3,
+        "both_units": 3
+      },
+      "paired": {
+        "both_blocks": 2,
+        "both_units": 2
+      },
+      "balanced": {
+        "both_blocks": 2,
+        "both_units": 2
+      },
+      "base_A": {
+        "both_blocks": 0,
+        "both_units": 0
+      }
+    }
+  }
+}

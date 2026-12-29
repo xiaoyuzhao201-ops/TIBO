@@ -1,0 +1,100 @@
+{
+  "version": "g20261227.40",
+  "graph": {
+    "working": {
+      "variables": 106729,
+      "implications": 111768,
+      "exclusive_sets": 19096,
+      "exclusive_pairs": 1301435
+    },
+    "strict": {
+      "variables": 46004,
+      "implications": 46120,
+      "exclusive_sets": 5932,
+      "exclusive_pairs": 936557
+    }
+  },
+  "cross": {
+    "baseline": {
+      "jointly_testable": true,
+      "working_only": 5161,
+      "same": 1080,
+      "strict_only": 1
+    },
+    "split": {
+      "jointly_testable": false
+    },
+    "split_deferred": {
+      "jointly_testable": true,
+      "working_only": 4948,
+      "same": 1467,
+      "strict_only": 1
+    },
+    "split_exclude": {
+      "jointly_testable": true,
+      "working_only": 5091,
+      "same": 1288,
+      "strict_only": 1
+    },
+    "all": {
+      "jointly_testable": false
+    },
+    "all_deferred": {
+      "jointly_testable": true,
+      "working_only": 4954,
+      "same": 1500,
+      "strict_only": 1
+    },
+    "all_exclude": {
+      "jointly_testable": true,
+      "working_only": 5101,
+      "same": 1307,
+      "strict_only": 1
+    }
+  },
+  "rows": {
+    "targets": 14577,
+    "variables": 809669,
+    "members": 74477,
+    "marginals": 36786,
+    "trees": 282078,
+    "witness": 316543,
+    "summary": 14,
+    "conflicts": 203,
+    "paths": 203,
+    "deferred": 205,
+    "new": 2321,
+    "movements": 25358,
+    "cross": 25260
+  },
+  "independent": {
+    "summary.tsv": {
+      "rows": 14,
+      "sha256": "0f9f77a046e086db3280e92130bccf8d9cbc09723febe93d0e6ac59e7959ad69"
+    },
+    "conflicts.tsv": {
+      "rows": 203,
+      "sha256": "7dedc20602a99a748f9629eaf526ef5cbeed37bfb4657526f836be78e94d2d70"
+    },
+    "variables.tsv.gz": {
+      "rows": 809669,
+      "sha256": "e36516f70e292d99004f97cef0b11d760b2731daab49effa94cea4cee371a1df"
+    },
+    "members.tsv.gz": {
+      "rows": 74477,
+      "sha256": "aa056b4848b3781f1cb1b8fbcb6af1607ca00e558df8b7ed415e4c541cc2955c"
+    },
+    "trees.tsv.gz": {
+      "rows": 282078,
+      "sha256": "2ae0841d9898f8ab96b02a176fbeac57903bf769536420b5c48bce36003c4fc2"
+    },
+    "witness.tsv.gz": {
+      "rows": 316543,
+      "sha256": "a26e388cb893e862c6ab28e3927fbc468f22886fe46c1bc0f5486787d06ea566"
+    },
+    "cross.tsv.gz": {
+      "rows": 25260,
+      "sha256": "58789c0bc8ee44be5447b3f59bd7787c4f41dbf9ee1e489a218bc49c1060e2e5"
+    }
+  }
+}

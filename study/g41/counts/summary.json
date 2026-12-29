@@ -1,0 +1,19 @@
+{
+  "version": "g20261227.41",
+  "by_panel": {
+    "z24-retained": 96116958,
+    "z24-contracted": 96116958,
+    "z24-raw": 96116958,
+    "onekp-uncontracted": 17548820,
+    "chen-contracted": 4395870
+  },
+  "replacements": {
+    "z24-retained": "z24-loci",
+    "z24-contracted": "z24-loci",
+    "z24-raw": "z24-loci",
+    "onekp-uncontracted": "onekp-loci",
+    "chen-contracted": "chen-loci"
+  },
+  "cells": 310295564,
+  "blocks": 59950
+}

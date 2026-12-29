@@ -1,0 +1,20 @@
+{
+  "version": "g20261227.55",
+  "by_panel": [
+    {
+      "panel": "z24-loci",
+      "rows": 2303968,
+      "sha256": "90d908fa147f80f0a388ab05382165ae20f07ba27efa552db0e3aa1a95aed2a7"
+    },
+    {
+      "panel": "onekp-loci",
+      "rows": 90112,
+      "sha256": "664a15e0abbd41650755c3f4268cb1119459e4114ea1e4e97c0ab7b303c18a8b"
+    },
+    {
+      "panel": "chen-loci",
+      "rows": 4944,
+      "sha256": "272f44f85e1a3647e503145a895e642df7c841705c917d6c1dd7e448a960a4de"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+node	role	unit	study	tip	record	sample	name	accession	secondary
+i10-n00165	unit	tbu603c65cc4b7544b66054	chen	12	tbm014172	c22-limn2cly19018	Limnocharis flava	SRR18139176	
+i10-n00165	unit	tbu603c65cc4b7544b66054	nuclear	9225	tbm009094	s30943	Limnocharis flava	SRR18139176	
+i10-n00165	anchor	tbu8786d9e9599a78b87ae9	chen	10	tbm014195	c22-ranaros	Ranalisma rostratum	SRR18139156	
+i10-n00165	anchor	tbu8786d9e9599a78b87ae9	kew4	80	tbm014992	k4-s00080	Ranalisma rostrata	SRR18139156	
+i10-n00165	anchor	tbu8786d9e9599a78b87ae9	nuclear	9229	tbm009097	s30949	Ranalisma rostrata	SRR18139156	
+i10-n08591	unit	tbu05d4833e3c8d51b6d757	nuclear	133	tbm005624	s18009	Papaver somniferum	RQNK	
+i10-n08591	unit	tbu05d4833e3c8d51b6d757	onekp	548	tbm014684	1kp-RQNK	Papaver somniferum	ERS631097,ERS631100,ERS631101,ERS631099,ERS631098	
+i10-n08591	unit	tbu239fec80aac9a84e283f	nuclear	7	tbm005604	s17965	Euptelea pleiosperma	ERR2040156	ERS1829218
+i10-n08591	unit	tbu239fec80aac9a84e283f	onekp	529	tbm014662	1kp-QTJY	Euptelea pleiosperma	ERS1829218	
+i10-n08591	unit	tbu84803066303bf4c224b7	nuclear	132	tbm005654	s18079	Papaver bracteatum	SSDU	
+i10-n08591	unit	tbu84803066303bf4c224b7	onekp	546	tbm014716	1kp-SSDU	Papaver bracteatum	ERS1829229,ERS1829230,ERS1829231	
+i10-n08591	anchor	tbu9d6c3fb5cad28fdc0252	kew4	4797	tbm019709	k4-s04797	Sanguinaria canadensis	ERR2040161	ERS1829223
+i10-n08591	anchor	tbu9d6c3fb5cad28fdc0252	nuclear	135	tbm005762	s18357	Sanguinaria canadensis	ERR2040161	ERS1829223
+i10-n08591	anchor	tbu9d6c3fb5cad28fdc0252	onekp	543	tbm014844	1kp-XHKT	Sanguinaria canadensis	ERS1829223	
+i10-n08591	unit	tbud6d0a5b7797e7c548b20	onekp	549	tbm014650	1kp-QCOU	Papaver setigerum	ERS1829241,ERS1829237,ERS1829239,ERS1829238,ERS1829240	
+i10-n08591	unit	tbud8dd74d6205b242a3529	nuclear	134	tbm005294	s17067	Papaver rhoeas	BEKN	
+i10-n08591	unit	tbud8dd74d6205b242a3529	onekp	547	tbm014261	1kp-BEKN	Papaver rhoeas	ERS1829232,ERS1829233,ERS1829235,ERS1829236,ERS1829234	
+i10-n09963	anchor	tbu7ce8abb114fdc25669a3	kew4	6584	tbm021496	k4-s06584	Saxifraga stolonifera	ERR2040295	ERS1829357
+i10-n09963	anchor	tbu7ce8abb114fdc25669a3	nuclear	6346	tbm005389	s17319	Saxifraga stolonifera	ERR2040295	ERS1829357
+i10-n09963	anchor	tbu7ce8abb114fdc25669a3	onekp	217	tbm014381	1kp-FCBJ	Saxifraga stolonifera	ERS1829357	
+i10-n09963	unit	tbu88ff768e688799c38b3f	nuclear	6338	tbm005647	s18065	Tiarella polyphylla	ERR2040301	ERS1829363
+i10-n09963	unit	tbu88ff768e688799c38b3f	onekp	224	tbm014709	1kp-SLOI	Tiarella polyphylla	ERS1829363	

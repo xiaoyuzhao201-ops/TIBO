@@ -1,0 +1,88 @@
+{
+  "cells": 118061648,
+  "layers": {
+    "strict": {
+      "dropped_many": 30,
+      "dropped_one": 12,
+      "many": 1656,
+      "none": 16,
+      "one": 1081
+    },
+    "working": {
+      "dropped_many": 23,
+      "dropped_one": 25,
+      "many": 5370,
+      "none": 123,
+      "one": 6241
+    }
+  },
+  "nodes": 5995,
+  "panels": {
+    "chen-loci": {
+      "G39_matched": 0,
+      "I_without_side": 170,
+      "O_without_side": 149,
+      "both_groups": 1031,
+      "both_registered": 443,
+      "both_roles": 25152,
+      "cells": 4395870,
+      "empty_group_digests": 11620,
+      "empty_groups": 5810,
+      "outside_absent": 0,
+      "strict_groups": 1656,
+      "strict_registered": 476,
+      "strict_roles": 52547,
+      "union_groups": 5995,
+      "union_registered": 2187,
+      "union_roles": 150352,
+      "union_unregistered": 148165,
+      "working_groups": 5370,
+      "working_registered": 2154,
+      "working_roles": 122957
+    },
+    "onekp-loci": {
+      "G39_matched": 19680,
+      "I_without_side": 3843,
+      "O_without_side": 3713,
+      "both_groups": 1031,
+      "both_registered": 3260,
+      "both_roles": 25152,
+      "cells": 17548820,
+      "empty_group_digests": 4186,
+      "empty_groups": 2093,
+      "outside_absent": 3,
+      "strict_groups": 1656,
+      "strict_registered": 8711,
+      "strict_roles": 52547,
+      "union_groups": 5995,
+      "union_registered": 21401,
+      "union_roles": 150352,
+      "union_unregistered": 128951,
+      "working_groups": 5370,
+      "working_registered": 15950,
+      "working_roles": 122957
+    },
+    "z24-loci": {
+      "G39_matched": 97428,
+      "I_without_side": 3993,
+      "O_without_side": 2691,
+      "both_groups": 1031,
+      "both_registered": 22535,
+      "both_roles": 25152,
+      "cells": 96116958,
+      "empty_group_digests": 142,
+      "empty_groups": 71,
+      "outside_absent": 3,
+      "strict_groups": 1656,
+      "strict_registered": 47468,
+      "strict_roles": 52547,
+      "union_groups": 5995,
+      "union_registered": 136143,
+      "union_roles": 150352,
+      "union_unregistered": 14209,
+      "working_groups": 5370,
+      "working_registered": 111210,
+      "working_roles": 122957
+    }
+  }
+}

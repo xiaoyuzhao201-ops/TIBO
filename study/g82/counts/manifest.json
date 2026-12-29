@@ -1,0 +1,10 @@
+{
+  "trees.tsv": {
+    "sha256": "73eb86c19c7706ca682d7d708ba5cc76ca50bba4fc4319e4fa2d5f6354f8e57d",
+    "bytes": 241
+  },
+  "observed.tsv.gz": {
+    "sha256": "a08333d670007b254bf832680160ff9072f61bc3a5500d6b0de7f978ad6c9676",
+    "bytes": 1734046
+  }
+}

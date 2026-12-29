@@ -1,0 +1,14 @@
+{
+  "markers.tsv.gz": {
+    "sha256": "5ee0245a683aa5b870fa84c1a232b55557cbd4e52384d793f055acb55c715741",
+    "bytes": 12688332
+  },
+  "cases.tsv.gz": {
+    "sha256": "d1507bfe1a2a655aaa7e1a5f94fb67e37e497a02dfa367eb18043813db23c9ee",
+    "bytes": 38980
+  },
+  "scores.tsv.gz": {
+    "sha256": "8dcb25d2d3c75a31ea5bda851e902269d65306a4173ffd06cb7e41dbc43f037d",
+    "bytes": 1186228
+  }
+}

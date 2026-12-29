@@ -1,0 +1,235 @@
+panel	node	block	window	test	state	original	confirmed
+chen-contracted	i10-n00496	b49855e3ed099d2c17476	native	inner	retained	tbm002004	tbm002004
+chen-contracted	i10-n08258	b9f762e6146f2b4b8524f	native	inner	retained	tbm000017	tbm000017
+chen-contracted	i10-n08415	bec33aea327491eb49449	native	inner	retained	tbm008561	tbm008561
+chen-contracted	i10-n00496	b49855e3ed099d2c17476	native	marginal	not_retained	tbm002004	
+chen-contracted	i10-n08258	b9f762e6146f2b4b8524f	native	marginal	retained	tbm000017	tbm000017
+chen-contracted	i10-n08415	bec33aea327491eb49449	native	marginal	retained	tbm008561	tbm008561
+chen-contracted	i10-n00496	b49855e3ed099d2c17476	native	joined	not_retained	tbm002004	
+chen-contracted	i10-n08258	b9f762e6146f2b4b8524f	native	joined	not_retained	tbm000017	
+chen-contracted	i10-n08415	bec33aea327491eb49449	native	joined	not_retained	tbm008561	
+chen-contracted	i10-n00496	b49855e3ed099d2c17476	loci	inner	unavailable	tbm002004	
+chen-contracted	i10-n08258	b9f762e6146f2b4b8524f	loci	inner	not_retained	tbm000017	
+chen-contracted	i10-n08415	bec33aea327491eb49449	loci	inner	retained	tbm008561	tbm008561
+chen-contracted	i10-n00496	b49855e3ed099d2c17476	loci	marginal	unavailable	tbm002004	
+chen-contracted	i10-n08258	b9f762e6146f2b4b8524f	loci	marginal	not_retained	tbm000017	
+chen-contracted	i10-n08415	bec33aea327491eb49449	loci	marginal	retained	tbm008561	tbm008561
+chen-contracted	i10-n00496	b49855e3ed099d2c17476	loci	joined	unavailable	tbm002004	
+chen-contracted	i10-n08258	b9f762e6146f2b4b8524f	loci	joined	not_retained	tbm000017	
+chen-contracted	i10-n08415	bec33aea327491eb49449	loci	joined	not_retained	tbm008561	
+chen-contracted	i10-n00496	b49855e3ed099d2c17476	paired	inner	unavailable	tbm002004	
+chen-contracted	i10-n08258	b9f762e6146f2b4b8524f	paired	inner	not_retained	tbm000017	
+chen-contracted	i10-n08415	bec33aea327491eb49449	paired	inner	retained	tbm008561	tbm008561
+chen-contracted	i10-n00496	b49855e3ed099d2c17476	paired	marginal	unavailable	tbm002004	
+chen-contracted	i10-n08258	b9f762e6146f2b4b8524f	paired	marginal	not_retained	tbm000017	
+chen-contracted	i10-n08415	bec33aea327491eb49449	paired	marginal	retained	tbm008561	tbm008561
+chen-contracted	i10-n00496	b49855e3ed099d2c17476	paired	joined	unavailable	tbm002004	
+chen-contracted	i10-n08258	b9f762e6146f2b4b8524f	paired	joined	not_retained	tbm000017	
+chen-contracted	i10-n08415	bec33aea327491eb49449	paired	joined	not_retained	tbm008561	
+g40	i10-n00496	b49855e3ed099d2c17476	native	inner	retained	tbm002004	tbm002004
+g40	i10-n08258	b9f762e6146f2b4b8524f	native	inner	retained	tbm000017	tbm000017
+g40	i10-n08415	bec33aea327491eb49449	native	inner	retained	tbm008561	tbm008561
+g40	i10-n00496	b49855e3ed099d2c17476	native	marginal	not_retained	tbm002004	
+g40	i10-n08258	b9f762e6146f2b4b8524f	native	marginal	retained	tbm000017	tbm000017
+g40	i10-n08415	bec33aea327491eb49449	native	marginal	retained	tbm008561	tbm008561
+g40	i10-n00496	b49855e3ed099d2c17476	native	joined	not_retained	tbm002004	
+g40	i10-n08258	b9f762e6146f2b4b8524f	native	joined	not_retained	tbm000017	
+g40	i10-n08415	bec33aea327491eb49449	native	joined	not_retained	tbm008561	
+g40	i10-n00496	b49855e3ed099d2c17476	loci	inner	unavailable	tbm002004	
+g40	i10-n08258	b9f762e6146f2b4b8524f	loci	inner	not_retained	tbm000017	
+g40	i10-n08415	bec33aea327491eb49449	loci	inner	retained	tbm008561	tbm008561
+g40	i10-n00496	b49855e3ed099d2c17476	loci	marginal	unavailable	tbm002004	
+g40	i10-n08258	b9f762e6146f2b4b8524f	loci	marginal	not_retained	tbm000017	
+g40	i10-n08415	bec33aea327491eb49449	loci	marginal	retained	tbm008561	tbm008561
+g40	i10-n00496	b49855e3ed099d2c17476	loci	joined	unavailable	tbm002004	
+g40	i10-n08258	b9f762e6146f2b4b8524f	loci	joined	not_retained	tbm000017	
+g40	i10-n08415	bec33aea327491eb49449	loci	joined	not_retained	tbm008561	
+g40	i10-n00496	b49855e3ed099d2c17476	paired	inner	unavailable	tbm002004	
+g40	i10-n08258	b9f762e6146f2b4b8524f	paired	inner	not_retained	tbm000017	
+g40	i10-n08415	bec33aea327491eb49449	paired	inner	retained	tbm008561	tbm008561
+g40	i10-n00496	b49855e3ed099d2c17476	paired	marginal	unavailable	tbm002004	
+g40	i10-n08258	b9f762e6146f2b4b8524f	paired	marginal	not_retained	tbm000017	
+g40	i10-n08415	bec33aea327491eb49449	paired	marginal	retained	tbm008561	tbm008561
+g40	i10-n00496	b49855e3ed099d2c17476	paired	joined	unavailable	tbm002004	
+g40	i10-n08258	b9f762e6146f2b4b8524f	paired	joined	not_retained	tbm000017	
+g40	i10-n08415	bec33aea327491eb49449	paired	joined	not_retained	tbm008561	
+onekp-uncontracted	i10-n00496	b49855e3ed099d2c17476	native	inner	retained	tbm002004	tbm002004
+onekp-uncontracted	i10-n08258	b9f762e6146f2b4b8524f	native	inner	retained	tbm000017	tbm000017
+onekp-uncontracted	i10-n08415	bec33aea327491eb49449	native	inner	retained	tbm008561	tbm008561
+onekp-uncontracted	i10-n00496	b49855e3ed099d2c17476	native	marginal	not_retained	tbm002004	
+onekp-uncontracted	i10-n08258	b9f762e6146f2b4b8524f	native	marginal	retained	tbm000017	tbm000017
+onekp-uncontracted	i10-n08415	bec33aea327491eb49449	native	marginal	retained	tbm008561	tbm008561
+onekp-uncontracted	i10-n00496	b49855e3ed099d2c17476	native	joined	not_retained	tbm002004	
+onekp-uncontracted	i10-n08258	b9f762e6146f2b4b8524f	native	joined	not_retained	tbm000017	
+onekp-uncontracted	i10-n08415	bec33aea327491eb49449	native	joined	not_retained	tbm008561	
+onekp-uncontracted	i10-n00496	b49855e3ed099d2c17476	loci	inner	unavailable	tbm002004	
+onekp-uncontracted	i10-n08258	b9f762e6146f2b4b8524f	loci	inner	not_retained	tbm000017	
+onekp-uncontracted	i10-n08415	bec33aea327491eb49449	loci	inner	retained	tbm008561	tbm008561
+onekp-uncontracted	i10-n00496	b49855e3ed099d2c17476	loci	marginal	unavailable	tbm002004	
+onekp-uncontracted	i10-n08258	b9f762e6146f2b4b8524f	loci	marginal	not_retained	tbm000017	
+onekp-uncontracted	i10-n08415	bec33aea327491eb49449	loci	marginal	retained	tbm008561	tbm008561
+onekp-uncontracted	i10-n00496	b49855e3ed099d2c17476	loci	joined	unavailable	tbm002004	
+onekp-uncontracted	i10-n08258	b9f762e6146f2b4b8524f	loci	joined	not_retained	tbm000017	
+onekp-uncontracted	i10-n08415	bec33aea327491eb49449	loci	joined	not_retained	tbm008561	
+onekp-uncontracted	i10-n00496	b49855e3ed099d2c17476	paired	inner	unavailable	tbm002004	
+onekp-uncontracted	i10-n08258	b9f762e6146f2b4b8524f	paired	inner	not_retained	tbm000017	
+onekp-uncontracted	i10-n08415	bec33aea327491eb49449	paired	inner	retained	tbm008561	tbm008561
+onekp-uncontracted	i10-n00496	b49855e3ed099d2c17476	paired	marginal	unavailable	tbm002004	
+onekp-uncontracted	i10-n08258	b9f762e6146f2b4b8524f	paired	marginal	not_retained	tbm000017	
+onekp-uncontracted	i10-n08415	bec33aea327491eb49449	paired	marginal	retained	tbm008561	tbm008561
+onekp-uncontracted	i10-n00496	b49855e3ed099d2c17476	paired	joined	unavailable	tbm002004	
+onekp-uncontracted	i10-n08258	b9f762e6146f2b4b8524f	paired	joined	not_retained	tbm000017	
+onekp-uncontracted	i10-n08415	bec33aea327491eb49449	paired	joined	not_retained	tbm008561	
+z24-contracted	i10-n00496	b49855e3ed099d2c17476	native	inner	retained	tbm002004	tbm002004
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	native	inner	retained	tbm008235	tbm008235
+z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	native	inner	retained	tbm000017	tbm000017
+z24-contracted	i10-n08415	bec33aea327491eb49449	native	inner	retained	tbm008561	tbm008561
+z24-contracted	i10-n00496	b49855e3ed099d2c17476	native	marginal	not_retained	tbm002004	
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	native	marginal	retained	tbm008235	tbm008235
+z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	native	marginal	retained	tbm000017	tbm000017
+z24-contracted	i10-n08415	bec33aea327491eb49449	native	marginal	retained	tbm008561	tbm008561
+z24-contracted	i10-n00496	b49855e3ed099d2c17476	native	joined	not_retained	tbm002004	
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	native	joined	not_retained	tbm008235	
+z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	native	joined	not_retained	tbm000017	
+z24-contracted	i10-n08415	bec33aea327491eb49449	native	joined	not_retained	tbm008561	
+z24-contracted	i10-n00496	b49855e3ed099d2c17476	loci	inner	unavailable	tbm002004	
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	loci	inner	not_retained	tbm008235	
+z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	loci	inner	not_retained	tbm000017	
+z24-contracted	i10-n08415	bec33aea327491eb49449	loci	inner	retained	tbm008561	tbm008561
+z24-contracted	i10-n00496	b49855e3ed099d2c17476	loci	marginal	unavailable	tbm002004	
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	loci	marginal	not_retained	tbm008235	
+z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	loci	marginal	not_retained	tbm000017	
+z24-contracted	i10-n08415	bec33aea327491eb49449	loci	marginal	retained	tbm008561	tbm008561
+z24-contracted	i10-n00496	b49855e3ed099d2c17476	loci	joined	unavailable	tbm002004	
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	loci	joined	not_retained	tbm008235	
+z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	loci	joined	not_retained	tbm000017	
+z24-contracted	i10-n08415	bec33aea327491eb49449	loci	joined	not_retained	tbm008561	
+z24-contracted	i10-n00496	b49855e3ed099d2c17476	paired	inner	unavailable	tbm002004	
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	paired	inner	not_retained	tbm008235	
+z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	paired	inner	not_retained	tbm000017	
+z24-contracted	i10-n08415	bec33aea327491eb49449	paired	inner	retained	tbm008561	tbm008561
+z24-contracted	i10-n00496	b49855e3ed099d2c17476	paired	marginal	unavailable	tbm002004	
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	paired	marginal	not_retained	tbm008235	
+z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	paired	marginal	not_retained	tbm000017	
+z24-contracted	i10-n08415	bec33aea327491eb49449	paired	marginal	retained	tbm008561	tbm008561
+z24-contracted	i10-n00496	b49855e3ed099d2c17476	paired	joined	unavailable	tbm002004	
+z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	paired	joined	not_retained	tbm008235	
+z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	paired	joined	not_retained	tbm000017	
+z24-contracted	i10-n08415	bec33aea327491eb49449	paired	joined	not_retained	tbm008561	
+z24-raw	i10-n00496	b49855e3ed099d2c17476	native	inner	retained	tbm002004	tbm002004
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	native	inner	retained	tbm001601	tbm001601
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	native	inner	retained	tbm008235	tbm008235
+z24-raw	i10-n08258	b9f762e6146f2b4b8524f	native	inner	retained	tbm000017	tbm000017
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	native	inner	retained	tbm000084	tbm000084
+z24-raw	i10-n08415	bec33aea327491eb49449	native	inner	retained	tbm008561	tbm008561
+z24-raw	i10-n00496	b49855e3ed099d2c17476	native	marginal	not_retained	tbm002004	
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	native	marginal	retained	tbm001601	tbm001601
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	native	marginal	retained	tbm008235	tbm008235
+z24-raw	i10-n08258	b9f762e6146f2b4b8524f	native	marginal	retained	tbm000017	tbm000017
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	native	marginal	retained	tbm000084	tbm000084
+z24-raw	i10-n08415	bec33aea327491eb49449	native	marginal	retained	tbm008561	tbm008561
+z24-raw	i10-n00496	b49855e3ed099d2c17476	native	joined	not_retained	tbm002004	
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	native	joined	not_retained	tbm001601	
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	native	joined	not_retained	tbm008235	
+z24-raw	i10-n08258	b9f762e6146f2b4b8524f	native	joined	not_retained	tbm000017	
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	native	joined	not_retained	tbm000084	
+z24-raw	i10-n08415	bec33aea327491eb49449	native	joined	not_retained	tbm008561	
+z24-raw	i10-n00496	b49855e3ed099d2c17476	loci	inner	unavailable	tbm002004	
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	loci	inner	retained	tbm001601	tbm001601
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	loci	inner	not_retained	tbm008235	
+z24-raw	i10-n08258	b9f762e6146f2b4b8524f	loci	inner	not_retained	tbm000017	
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	loci	inner	not_retained	tbm000084	
+z24-raw	i10-n08415	bec33aea327491eb49449	loci	inner	retained	tbm008561	tbm008561
+z24-raw	i10-n00496	b49855e3ed099d2c17476	loci	marginal	unavailable	tbm002004	
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	loci	marginal	retained	tbm001601	tbm001601
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	loci	marginal	not_retained	tbm008235	
+z24-raw	i10-n08258	b9f762e6146f2b4b8524f	loci	marginal	not_retained	tbm000017	
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	loci	marginal	not_retained	tbm000084	
+z24-raw	i10-n08415	bec33aea327491eb49449	loci	marginal	retained	tbm008561	tbm008561
+z24-raw	i10-n00496	b49855e3ed099d2c17476	loci	joined	unavailable	tbm002004	
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	loci	joined	not_retained	tbm001601	
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	loci	joined	not_retained	tbm008235	
+z24-raw	i10-n08258	b9f762e6146f2b4b8524f	loci	joined	not_retained	tbm000017	
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	loci	joined	not_retained	tbm000084	
+z24-raw	i10-n08415	bec33aea327491eb49449	loci	joined	not_retained	tbm008561	
+z24-raw	i10-n00496	b49855e3ed099d2c17476	paired	inner	unavailable	tbm002004	
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	paired	inner	retained	tbm001601	tbm001601
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	paired	inner	not_retained	tbm008235	
+z24-raw	i10-n08258	b9f762e6146f2b4b8524f	paired	inner	not_retained	tbm000017	
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	paired	inner	not_retained	tbm000084	
+z24-raw	i10-n08415	bec33aea327491eb49449	paired	inner	retained	tbm008561	tbm008561
+z24-raw	i10-n00496	b49855e3ed099d2c17476	paired	marginal	unavailable	tbm002004	
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	paired	marginal	retained	tbm001601	tbm001601
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	paired	marginal	not_retained	tbm008235	
+z24-raw	i10-n08258	b9f762e6146f2b4b8524f	paired	marginal	not_retained	tbm000017	
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	paired	marginal	not_retained	tbm000084	
+z24-raw	i10-n08415	bec33aea327491eb49449	paired	marginal	retained	tbm008561	tbm008561
+z24-raw	i10-n00496	b49855e3ed099d2c17476	paired	joined	unavailable	tbm002004	
+z24-raw	i10-n02923	b2e10813dc4f2518755a0	paired	joined	not_retained	tbm001601	
+z24-raw	i10-n08258	b5e0c163e91f7a5816aac	paired	joined	not_retained	tbm008235	
+z24-raw	i10-n08258	b9f762e6146f2b4b8524f	paired	joined	not_retained	tbm000017	
+z24-raw	i10-n08258	bdef9feb29014f98d7f64	paired	joined	not_retained	tbm000084	
+z24-raw	i10-n08415	bec33aea327491eb49449	paired	joined	not_retained	tbm008561	
+z24-retained	i10-n00496	b49855e3ed099d2c17476	native	inner	retained	tbm002004	tbm002004
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	native	inner	retained	tbm001601	tbm001601
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	native	inner	retained	tbm008235	tbm008235
+z24-retained	i10-n08258	b9f762e6146f2b4b8524f	native	inner	retained	tbm000017	tbm000017
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	native	inner	retained	tbm000084	tbm000084
+z24-retained	i10-n08258	bec33aea327491eb49449	native	inner	retained	tbm008561	tbm008561
+z24-retained	i10-n08415	bec33aea327491eb49449	native	inner	retained	tbm008561	tbm008561
+z24-retained	i10-n00496	b49855e3ed099d2c17476	native	marginal	not_retained	tbm002004	
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	native	marginal	retained	tbm001601	tbm001601
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	native	marginal	retained	tbm008235	tbm008235
+z24-retained	i10-n08258	b9f762e6146f2b4b8524f	native	marginal	retained	tbm000017	tbm000017
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	native	marginal	retained	tbm000084	tbm000084
+z24-retained	i10-n08258	bec33aea327491eb49449	native	marginal	retained	tbm008561	tbm008561
+z24-retained	i10-n08415	bec33aea327491eb49449	native	marginal	retained	tbm008561	tbm008561
+z24-retained	i10-n00496	b49855e3ed099d2c17476	native	joined	not_retained	tbm002004	
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	native	joined	not_retained	tbm001601	
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	native	joined	not_retained	tbm008235	
+z24-retained	i10-n08258	b9f762e6146f2b4b8524f	native	joined	not_retained	tbm000017	
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	native	joined	not_retained	tbm000084	
+z24-retained	i10-n08258	bec33aea327491eb49449	native	joined	not_retained	tbm008561	
+z24-retained	i10-n08415	bec33aea327491eb49449	native	joined	not_retained	tbm008561	
+z24-retained	i10-n00496	b49855e3ed099d2c17476	loci	inner	unavailable	tbm002004	
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	loci	inner	retained	tbm001601	tbm001601
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	loci	inner	not_retained	tbm008235	
+z24-retained	i10-n08258	b9f762e6146f2b4b8524f	loci	inner	not_retained	tbm000017	
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	loci	inner	not_retained	tbm000084	
+z24-retained	i10-n08258	bec33aea327491eb49449	loci	inner	not_retained	tbm008561	
+z24-retained	i10-n08415	bec33aea327491eb49449	loci	inner	retained	tbm008561	tbm008561
+z24-retained	i10-n00496	b49855e3ed099d2c17476	loci	marginal	unavailable	tbm002004	
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	loci	marginal	retained	tbm001601	tbm001601
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	loci	marginal	not_retained	tbm008235	
+z24-retained	i10-n08258	b9f762e6146f2b4b8524f	loci	marginal	not_retained	tbm000017	
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	loci	marginal	not_retained	tbm000084	
+z24-retained	i10-n08258	bec33aea327491eb49449	loci	marginal	not_retained	tbm008561	
+z24-retained	i10-n08415	bec33aea327491eb49449	loci	marginal	retained	tbm008561	tbm008561
+z24-retained	i10-n00496	b49855e3ed099d2c17476	loci	joined	unavailable	tbm002004	
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	loci	joined	not_retained	tbm001601	
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	loci	joined	not_retained	tbm008235	
+z24-retained	i10-n08258	b9f762e6146f2b4b8524f	loci	joined	not_retained	tbm000017	
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	loci	joined	not_retained	tbm000084	
+z24-retained	i10-n08258	bec33aea327491eb49449	loci	joined	not_retained	tbm008561	
+z24-retained	i10-n08415	bec33aea327491eb49449	loci	joined	not_retained	tbm008561	
+z24-retained	i10-n00496	b49855e3ed099d2c17476	paired	inner	unavailable	tbm002004	
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	paired	inner	retained	tbm001601	tbm001601
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	paired	inner	not_retained	tbm008235	
+z24-retained	i10-n08258	b9f762e6146f2b4b8524f	paired	inner	not_retained	tbm000017	
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	paired	inner	not_retained	tbm000084	
+z24-retained	i10-n08258	bec33aea327491eb49449	paired	inner	not_retained	tbm008561	
+z24-retained	i10-n08415	bec33aea327491eb49449	paired	inner	retained	tbm008561	tbm008561
+z24-retained	i10-n00496	b49855e3ed099d2c17476	paired	marginal	unavailable	tbm002004	
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	paired	marginal	retained	tbm001601	tbm001601
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	paired	marginal	not_retained	tbm008235	
+z24-retained	i10-n08258	b9f762e6146f2b4b8524f	paired	marginal	not_retained	tbm000017	
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	paired	marginal	not_retained	tbm000084	
+z24-retained	i10-n08258	bec33aea327491eb49449	paired	marginal	not_retained	tbm008561	
+z24-retained	i10-n08415	bec33aea327491eb49449	paired	marginal	retained	tbm008561	tbm008561
+z24-retained	i10-n00496	b49855e3ed099d2c17476	paired	joined	unavailable	tbm002004	
+z24-retained	i10-n02923	b2e10813dc4f2518755a0	paired	joined	not_retained	tbm001601	
+z24-retained	i10-n08258	b5e0c163e91f7a5816aac	paired	joined	not_retained	tbm008235	
+z24-retained	i10-n08258	b9f762e6146f2b4b8524f	paired	joined	not_retained	tbm000017	
+z24-retained	i10-n08258	bdef9feb29014f98d7f64	paired	joined	not_retained	tbm000084	
+z24-retained	i10-n08258	bec33aea327491eb49449	paired	joined	not_retained	tbm008561	
+z24-retained	i10-n08415	bec33aea327491eb49449	paired	joined	not_retained	tbm008561	

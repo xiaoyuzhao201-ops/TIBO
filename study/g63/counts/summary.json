@@ -1,0 +1,14 @@
+{
+  "version": "g20261227.63",
+  "rows": {
+    "material": 4,
+    "arms": 12,
+    "mapping": 5821,
+    "coverage": 2118,
+    "own": 4684,
+    "joint": 1262,
+    "files": 353
+  },
+  "literal": 5819,
+  "corrections": 37
+}

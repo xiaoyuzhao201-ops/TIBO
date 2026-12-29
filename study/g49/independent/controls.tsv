@@ -1,0 +1,13 @@
+treatment	layer	cases	hard_feasible	distinct_requests	replayed	both00496	both08258	both08415	exact00124	exact00092
+g40	working	1769	0	362	0	1769	1733	1769	0	0
+g40	strict	1769	1769	365	0	0	0	0	1769	1769
+z24-retained	working	1769	0	362	0	1769	1733	1769	0	0
+z24-retained	strict	1769	1728	364	41	0	0	0	1769	1769
+z24-contracted	working	1769	0	363	0	1769	1749	1769	0	0
+z24-contracted	strict	1769	1769	365	50	0	0	0	1769	1769
+z24-raw	working	1769	0	362	0	1769	1749	1769	0	0
+z24-raw	strict	1769	1769	364	0	0	0	0	1769	1769
+onekp-uncontracted	working	1769	0	354	0	1769	1733	1769	0	0
+onekp-uncontracted	strict	1769	1769	356	0	0	0	0	1769	1769
+chen-contracted	working	1769	0	362	0	1769	1733	1769	0	0
+chen-contracted	strict	1769	1769	365	0	0	0	0	1769	1769

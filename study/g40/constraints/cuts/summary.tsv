@@ -1,0 +1,16 @@
+layer	cost	unique_removal	targets
+working	1	1	63
+working	10	1	2
+working	2	1	21
+working	3	1	7
+working	4	1	4
+working	5	1	6
+working	6	1	8
+working	7	1	1
+working	9	1	1
+working	hard_conflict		10
+strict	1	1	8
+strict	10	1	1
+strict	2	1	4
+strict	4	1	1
+strict	hard_conflict		2

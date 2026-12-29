@@ -1,0 +1,10 @@
+{
+  "layers.tsv": {
+    "sha256": "97b8fbaaebbf9ffa7c03b746a5a132169552c056ee3a4149af3b0e23058993ca",
+    "bytes": 96323
+  },
+  "observed.tsv.gz": {
+    "sha256": "b1ac350e96171695f965d5495379fd09f46a9d47ed7d43f3f483f9cafabdbcf2",
+    "bytes": 3939168
+  }
+}

@@ -1,0 +1,401 @@
+version	panel	node	block	record	window	question	source	n	vote	n0	half0	n1	half1	direction
+1.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	K	46	C	27	C	19	C	C
+1.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	Z	46	C	27	C	19	C	C
+1.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	K	90	C	51	C	39	C	C
+1.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	Z	90	C	51	C	39	C	C
+1.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	K	46	C	27	C	19	C	C
+1.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	Z	46	C	27	C	19	C	C
+1.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	K	90	C	51	C	39	C	C
+1.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	Z	90	C	51	C	39	C	C
+1.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	K	46	C	27	C	19	C	C
+1.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	Z	46	C	27	C	19	C	C
+1.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	K	90	C	51	C	39	C	C
+1.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	Z	90	C	51	C	39	C	C
+1.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	K	46	C	27	C	19	C	C
+1.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	Z	46	C	27	C	19	C	C
+1.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	K	90	C	51	C	39	C	C
+1.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	Z	90	C	51	C	39	C	C
+2.1	z24-contracted	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	O	K	56	C	32	C	24	C	C
+2.1	z24-contracted	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	O	Z	56	C	32	C	24	C	C
+2.1	z24-contracted	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	I	K	36	mixed	20	mixed	16	mixed	
+2.1	z24-contracted	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	I	Z	36	B	20	B	16	B	B
+2.1	z24-contracted	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	O	K	36	C	20	C	16	C	C
+2.1	z24-contracted	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	O	Z	36	C	20	C	16	C	C
+2.1	z24-contracted	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	I	K	36	mixed	20	mixed	16	mixed	
+2.1	z24-contracted	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	I	Z	36	B	20	B	16	B	B
+2.1	z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	O	K	43	C	24	C	19	C	C
+2.1	z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	O	Z	43	C	24	C	19	C	C
+2.1	z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	I	K	22	A	13	A	9	A	A
+2.1	z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	I	Z	22	mixed	13	mixed	9	mixed	
+2.1	z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	O	K	22	C	13	C	9	C	C
+2.1	z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	O	Z	22	C	13	C	9	C	C
+2.1	z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	I	K	22	A	13	A	9	A	A
+2.1	z24-contracted	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	I	Z	22	mixed	13	mixed	9	mixed	
+2.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	K	47	C	27	C	20	C	C
+2.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	Z	47	C	27	C	20	C	C
+2.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	I	K	27	A	15	A	12	mixed	
+2.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	I	Z	27	mixed	15	mixed	12	mixed	
+2.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	O	K	27	C	15	C	12	C	C
+2.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	O	Z	27	C	15	C	12	C	C
+2.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	I	K	27	A	15	A	12	mixed	
+2.1	z24-contracted	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	I	Z	27	mixed	15	mixed	12	mixed	
+2.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	K	87	C	52	C	35	C	C
+2.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	Z	87	C	52	C	35	C	C
+2.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	I	K	42	A	22	A	20	mixed	
+2.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	I	Z	42	mixed	22	mixed	20	mixed	
+2.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	O	K	42	C	22	C	20	C	C
+2.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	O	Z	42	C	22	C	20	C	C
+2.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	I	K	42	A	22	A	20	mixed	
+2.1	z24-contracted	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	I	Z	42	mixed	22	mixed	20	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006320	own	O	K	133	C	65	C	68	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006320	own	O	Z	133	C	65	C	68	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006320	own	I	K	54	A	22	A	32	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006320	own	I	Z	54	mixed	22	B	32	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006320	both	O	K	54	C	22	C	32	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006320	both	O	Z	54	C	22	C	32	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006320	both	I	K	54	A	22	A	32	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006320	both	I	Z	54	mixed	22	B	32	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006383	own	O	K	146	C	70	C	76	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006383	own	O	Z	146	C	70	C	76	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006383	own	I	K	55	A	22	mixed	33	A	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006383	own	I	Z	55	mixed	22	mixed	33	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006383	both	O	K	55	C	22	C	33	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006383	both	O	Z	55	C	22	C	33	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006383	both	I	K	55	A	22	mixed	33	A	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006383	both	I	Z	55	mixed	22	mixed	33	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006456	own	O	K	130	C	64	C	66	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006456	own	O	Z	130	C	64	C	66	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006456	own	I	K	46	A	17	A	29	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006456	own	I	Z	46	mixed	17	mixed	29	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006456	both	O	K	46	C	17	C	29	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006456	both	O	Z	46	C	17	C	29	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006456	both	I	K	46	A	17	A	29	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm006456	both	I	Z	46	mixed	17	mixed	29	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm008561	own	O	K	96	C	48	C	48	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm008561	own	O	Z	96	C	48	C	48	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm008561	own	I	K	35	A	15	A	20	A	A
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm008561	own	I	Z	35	mixed	15	mixed	20	mixed	
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm008561	both	O	K	35	C	15	C	20	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm008561	both	O	Z	35	C	15	C	20	C	C
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm008561	both	I	K	35	A	15	A	20	A	A
+2.1	z24-contracted	i10-n08258	bec33aea327491eb49449	tbm008561	both	I	Z	35	mixed	15	mixed	20	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006320	own	O	K	111	C	58	C	53	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006320	own	O	Z	111	C	58	C	53	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006320	own	I	K	97	mixed	49	mixed	48	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006320	own	I	Z	97	mixed	49	mixed	48	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006320	both	O	K	97	C	49	C	48	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006320	both	O	Z	97	C	49	C	48	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006320	both	I	K	97	mixed	49	mixed	48	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006320	both	I	Z	97	mixed	49	mixed	48	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006383	own	O	K	120	C	63	C	57	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006383	own	O	Z	120	C	63	C	57	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006383	own	I	K	106	mixed	55	mixed	51	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006383	own	I	Z	106	mixed	55	mixed	51	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006383	both	O	K	106	C	55	C	51	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006383	both	O	Z	106	C	55	C	51	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006383	both	I	K	106	mixed	55	mixed	51	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006383	both	I	Z	106	mixed	55	mixed	51	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006456	own	O	K	105	C	56	C	49	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006456	own	O	Z	105	C	56	C	49	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006456	own	I	K	94	mixed	50	mixed	44	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006456	own	I	Z	94	mixed	50	mixed	44	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006456	both	O	K	94	C	50	C	44	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006456	both	O	Z	94	C	50	C	44	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006456	both	I	K	94	mixed	50	mixed	44	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm006456	both	I	Z	94	mixed	50	mixed	44	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm008561	own	O	K	78	C	44	C	34	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm008561	own	O	Z	78	C	44	C	34	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm008561	own	I	K	69	mixed	37	mixed	32	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm008561	own	I	Z	69	C	37	C	32	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm008561	both	O	K	69	C	37	C	32	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm008561	both	O	Z	69	C	37	C	32	C	C
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm008561	both	I	K	69	mixed	37	mixed	32	mixed	
+2.1	z24-contracted	i10-n08415	bec33aea327491eb49449	tbm008561	both	I	Z	69	C	37	C	32	C	C
+2.1	z24-loci	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	O	K	56	C	32	C	24	C	C
+2.1	z24-loci	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	O	Z	56	C	32	C	24	C	C
+2.1	z24-loci	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	I	K	36	mixed	20	mixed	16	mixed	
+2.1	z24-loci	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	I	Z	36	B	20	B	16	B	B
+2.1	z24-loci	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	O	K	36	C	20	C	16	C	C
+2.1	z24-loci	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	O	Z	36	C	20	C	16	C	C
+2.1	z24-loci	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	I	K	36	mixed	20	mixed	16	mixed	
+2.1	z24-loci	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	I	Z	36	B	20	B	16	B	B
+2.1	z24-loci	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	O	K	38	C	20	C	18	C	C
+2.1	z24-loci	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	O	Z	38	C	20	C	18	C	C
+2.1	z24-loci	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	I	K	22	A	13	A	9	A	A
+2.1	z24-loci	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	I	Z	22	mixed	13	mixed	9	mixed	
+2.1	z24-loci	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	O	K	22	C	13	C	9	C	C
+2.1	z24-loci	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	O	Z	22	C	13	C	9	C	C
+2.1	z24-loci	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	I	K	22	A	13	A	9	A	A
+2.1	z24-loci	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	I	Z	22	mixed	13	mixed	9	mixed	
+2.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	K	47	C	27	C	20	C	C
+2.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	Z	47	C	27	C	20	C	C
+2.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	I	K	27	A	15	A	12	mixed	
+2.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	I	Z	27	mixed	15	mixed	12	mixed	
+2.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	O	K	27	C	15	C	12	C	C
+2.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	O	Z	27	C	15	C	12	C	C
+2.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	I	K	27	A	15	A	12	mixed	
+2.1	z24-loci	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	I	Z	27	mixed	15	mixed	12	mixed	
+2.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	K	87	C	52	C	35	C	C
+2.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	Z	87	C	52	C	35	C	C
+2.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	I	K	42	A	22	A	20	mixed	
+2.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	I	Z	42	mixed	22	mixed	20	mixed	
+2.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	O	K	42	C	22	C	20	C	C
+2.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	O	Z	42	C	22	C	20	C	C
+2.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	I	K	42	A	22	A	20	mixed	
+2.1	z24-loci	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	I	Z	42	mixed	22	mixed	20	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006320	own	O	K	133	C	65	C	68	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006320	own	O	Z	133	C	65	C	68	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006320	own	I	K	54	A	22	A	32	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006320	own	I	Z	54	mixed	22	B	32	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006320	both	O	K	54	C	22	C	32	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006320	both	O	Z	54	C	22	C	32	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006320	both	I	K	54	A	22	A	32	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006320	both	I	Z	54	mixed	22	B	32	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006383	own	O	K	146	C	70	C	76	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006383	own	O	Z	146	C	70	C	76	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006383	own	I	K	55	A	22	mixed	33	A	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006383	own	I	Z	55	mixed	22	mixed	33	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006383	both	O	K	55	C	22	C	33	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006383	both	O	Z	55	C	22	C	33	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006383	both	I	K	55	A	22	mixed	33	A	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006383	both	I	Z	55	mixed	22	mixed	33	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006456	own	O	K	130	C	64	C	66	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006456	own	O	Z	130	C	64	C	66	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006456	own	I	K	46	A	17	A	29	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006456	own	I	Z	46	mixed	17	mixed	29	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006456	both	O	K	46	C	17	C	29	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006456	both	O	Z	46	C	17	C	29	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006456	both	I	K	46	A	17	A	29	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm006456	both	I	Z	46	mixed	17	mixed	29	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm008561	own	O	K	96	C	48	C	48	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm008561	own	O	Z	96	C	48	C	48	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm008561	own	I	K	35	A	15	A	20	A	A
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm008561	own	I	Z	35	mixed	15	mixed	20	mixed	
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm008561	both	O	K	35	C	15	C	20	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm008561	both	O	Z	35	C	15	C	20	C	C
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm008561	both	I	K	35	A	15	A	20	A	A
+2.1	z24-loci	i10-n08258	bec33aea327491eb49449	tbm008561	both	I	Z	35	mixed	15	mixed	20	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006320	own	O	K	111	C	58	C	53	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006320	own	O	Z	111	C	58	C	53	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006320	own	I	K	97	mixed	49	mixed	48	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006320	own	I	Z	97	mixed	49	mixed	48	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006320	both	O	K	97	C	49	C	48	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006320	both	O	Z	97	C	49	C	48	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006320	both	I	K	97	mixed	49	mixed	48	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006320	both	I	Z	97	mixed	49	mixed	48	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006383	own	O	K	120	C	63	C	57	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006383	own	O	Z	120	C	63	C	57	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006383	own	I	K	106	mixed	55	mixed	51	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006383	own	I	Z	106	mixed	55	mixed	51	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006383	both	O	K	106	C	55	C	51	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006383	both	O	Z	106	C	55	C	51	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006383	both	I	K	106	mixed	55	mixed	51	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006383	both	I	Z	106	mixed	55	mixed	51	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006456	own	O	K	105	C	56	C	49	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006456	own	O	Z	105	C	56	C	49	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006456	own	I	K	94	mixed	50	mixed	44	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006456	own	I	Z	94	mixed	50	mixed	44	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006456	both	O	K	94	C	50	C	44	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006456	both	O	Z	94	C	50	C	44	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006456	both	I	K	94	mixed	50	mixed	44	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm006456	both	I	Z	94	mixed	50	mixed	44	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm008561	own	O	K	78	C	44	C	34	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm008561	own	O	Z	78	C	44	C	34	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm008561	own	I	K	69	mixed	37	mixed	32	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm008561	own	I	Z	69	C	37	C	32	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm008561	both	O	K	69	C	37	C	32	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm008561	both	O	Z	69	C	37	C	32	C	C
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm008561	both	I	K	69	mixed	37	mixed	32	mixed	
+2.1	z24-loci	i10-n08415	bec33aea327491eb49449	tbm008561	both	I	Z	69	C	37	C	32	C	C
+2.1	z24-raw	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	O	K	56	C	32	C	24	C	C
+2.1	z24-raw	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	O	Z	56	C	32	C	24	C	C
+2.1	z24-raw	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	I	K	36	mixed	20	mixed	16	mixed	
+2.1	z24-raw	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	I	Z	36	B	20	B	16	B	B
+2.1	z24-raw	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	O	K	36	C	20	C	16	C	C
+2.1	z24-raw	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	O	Z	36	C	20	C	16	C	C
+2.1	z24-raw	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	I	K	36	mixed	20	mixed	16	mixed	
+2.1	z24-raw	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	I	Z	36	B	20	B	16	B	B
+2.1	z24-raw	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	O	K	43	C	24	C	19	C	C
+2.1	z24-raw	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	O	Z	43	C	24	C	19	C	C
+2.1	z24-raw	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	I	K	22	A	13	A	9	A	A
+2.1	z24-raw	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	I	Z	22	mixed	13	mixed	9	A	
+2.1	z24-raw	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	O	K	22	C	13	C	9	C	C
+2.1	z24-raw	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	O	Z	22	C	13	C	9	C	C
+2.1	z24-raw	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	I	K	22	A	13	A	9	A	A
+2.1	z24-raw	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	I	Z	22	mixed	13	mixed	9	A	
+2.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	K	47	C	27	C	20	C	C
+2.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	Z	47	C	27	C	20	C	C
+2.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	I	K	27	A	15	A	12	mixed	
+2.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	I	Z	27	mixed	15	mixed	12	mixed	
+2.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	O	K	27	C	15	C	12	C	C
+2.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	O	Z	27	C	15	C	12	C	C
+2.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	I	K	27	A	15	A	12	mixed	
+2.1	z24-raw	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	I	Z	27	mixed	15	mixed	12	mixed	
+2.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	K	87	C	52	C	35	C	C
+2.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	Z	87	C	52	C	35	C	C
+2.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	I	K	42	A	22	A	20	mixed	
+2.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	I	Z	42	B	22	mixed	20	mixed	
+2.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	O	K	42	C	22	C	20	C	C
+2.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	O	Z	42	C	22	C	20	C	C
+2.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	I	K	42	A	22	A	20	mixed	
+2.1	z24-raw	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	I	Z	42	B	22	mixed	20	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006320	own	O	K	133	C	65	C	68	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006320	own	O	Z	133	C	65	C	68	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006320	own	I	K	54	A	22	A	32	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006320	own	I	Z	54	B	22	B	32	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006320	both	O	K	54	C	22	C	32	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006320	both	O	Z	54	C	22	C	32	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006320	both	I	K	54	A	22	A	32	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006320	both	I	Z	54	B	22	B	32	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006383	own	O	K	146	C	70	C	76	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006383	own	O	Z	146	C	70	C	76	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006383	own	I	K	55	A	22	mixed	33	A	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006383	own	I	Z	55	mixed	22	mixed	33	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006383	both	O	K	55	C	22	C	33	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006383	both	O	Z	55	C	22	C	33	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006383	both	I	K	55	A	22	mixed	33	A	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006383	both	I	Z	55	mixed	22	mixed	33	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006456	own	O	K	130	C	64	C	66	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006456	own	O	Z	130	C	64	C	66	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006456	own	I	K	46	A	17	A	29	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006456	own	I	Z	46	mixed	17	mixed	29	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006456	both	O	K	46	C	17	C	29	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006456	both	O	Z	46	C	17	C	29	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006456	both	I	K	46	A	17	A	29	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm006456	both	I	Z	46	mixed	17	mixed	29	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm008561	own	O	K	96	C	48	C	48	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm008561	own	O	Z	96	C	48	C	48	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm008561	own	I	K	35	A	15	A	20	A	A
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm008561	own	I	Z	35	mixed	15	mixed	20	mixed	
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm008561	both	O	K	35	C	15	C	20	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm008561	both	O	Z	35	C	15	C	20	C	C
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm008561	both	I	K	35	A	15	A	20	A	A
+2.1	z24-raw	i10-n08258	bec33aea327491eb49449	tbm008561	both	I	Z	35	mixed	15	mixed	20	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006320	own	O	K	111	C	58	C	53	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006320	own	O	Z	111	C	58	C	53	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006320	own	I	K	97	mixed	49	mixed	48	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006320	own	I	Z	97	mixed	49	mixed	48	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006320	both	O	K	97	C	49	C	48	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006320	both	O	Z	97	C	49	C	48	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006320	both	I	K	97	mixed	49	mixed	48	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006320	both	I	Z	97	mixed	49	mixed	48	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006383	own	O	K	120	C	63	C	57	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006383	own	O	Z	120	C	63	C	57	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006383	own	I	K	106	mixed	55	mixed	51	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006383	own	I	Z	106	mixed	55	mixed	51	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006383	both	O	K	106	C	55	C	51	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006383	both	O	Z	106	C	55	C	51	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006383	both	I	K	106	mixed	55	mixed	51	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006383	both	I	Z	106	mixed	55	mixed	51	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006456	own	O	K	105	C	56	C	49	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006456	own	O	Z	105	C	56	C	49	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006456	own	I	K	94	mixed	50	mixed	44	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006456	own	I	Z	94	mixed	50	mixed	44	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006456	both	O	K	94	C	50	C	44	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006456	both	O	Z	94	C	50	C	44	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006456	both	I	K	94	mixed	50	mixed	44	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm006456	both	I	Z	94	mixed	50	mixed	44	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm008561	own	O	K	78	C	44	C	34	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm008561	own	O	Z	78	C	44	C	34	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm008561	own	I	K	69	mixed	37	mixed	32	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm008561	own	I	Z	69	C	37	C	32	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm008561	both	O	K	69	C	37	C	32	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm008561	both	O	Z	69	C	37	C	32	C	C
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm008561	both	I	K	69	mixed	37	mixed	32	mixed	
+2.1	z24-raw	i10-n08415	bec33aea327491eb49449	tbm008561	both	I	Z	69	C	37	C	32	C	C
+2.1	z24-retained	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	O	K	56	C	32	C	24	C	C
+2.1	z24-retained	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	O	Z	56	C	32	C	24	C	C
+2.1	z24-retained	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	I	K	36	mixed	20	mixed	16	mixed	
+2.1	z24-retained	i10-n02923	b2e10813dc4f2518755a0	tbm001601	own	I	Z	36	B	20	B	16	B	B
+2.1	z24-retained	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	O	K	36	C	20	C	16	C	C
+2.1	z24-retained	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	O	Z	36	C	20	C	16	C	C
+2.1	z24-retained	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	I	K	36	mixed	20	mixed	16	mixed	
+2.1	z24-retained	i10-n02923	b2e10813dc4f2518755a0	tbm001601	both	I	Z	36	B	20	B	16	B	B
+2.1	z24-retained	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	O	K	38	C	20	C	18	C	C
+2.1	z24-retained	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	O	Z	38	C	20	C	18	C	C
+2.1	z24-retained	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	I	K	22	A	13	A	9	A	A
+2.1	z24-retained	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	own	I	Z	22	mixed	13	mixed	9	A	
+2.1	z24-retained	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	O	K	22	C	13	C	9	C	C
+2.1	z24-retained	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	O	Z	22	C	13	C	9	C	C
+2.1	z24-retained	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	I	K	22	A	13	A	9	A	A
+2.1	z24-retained	i10-n08258	b5e0c163e91f7a5816aac	tbm008235	both	I	Z	22	mixed	13	mixed	9	A	
+2.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	K	47	C	27	C	20	C	C
+2.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	O	Z	47	C	27	C	20	C	C
+2.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	I	K	27	A	15	A	12	mixed	
+2.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	own	I	Z	27	mixed	15	mixed	12	mixed	
+2.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	O	K	27	C	15	C	12	C	C
+2.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	O	Z	27	C	15	C	12	C	C
+2.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	I	K	27	A	15	A	12	mixed	
+2.1	z24-retained	i10-n08258	b9f762e6146f2b4b8524f	tbm000017	both	I	Z	27	mixed	15	mixed	12	mixed	
+2.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	K	87	C	52	C	35	C	C
+2.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	O	Z	87	C	52	C	35	C	C
+2.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	I	K	42	A	22	A	20	mixed	
+2.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	own	I	Z	42	B	22	mixed	20	mixed	
+2.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	O	K	42	C	22	C	20	C	C
+2.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	O	Z	42	C	22	C	20	C	C
+2.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	I	K	42	A	22	A	20	mixed	
+2.1	z24-retained	i10-n08258	bdef9feb29014f98d7f64	tbm000084	both	I	Z	42	B	22	mixed	20	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006320	own	O	K	133	C	65	C	68	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006320	own	O	Z	133	C	65	C	68	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006320	own	I	K	54	A	22	A	32	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006320	own	I	Z	54	B	22	B	32	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006320	both	O	K	54	C	22	C	32	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006320	both	O	Z	54	C	22	C	32	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006320	both	I	K	54	A	22	A	32	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006320	both	I	Z	54	B	22	B	32	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006383	own	O	K	146	C	70	C	76	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006383	own	O	Z	146	C	70	C	76	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006383	own	I	K	55	A	22	mixed	33	A	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006383	own	I	Z	55	mixed	22	mixed	33	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006383	both	O	K	55	C	22	C	33	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006383	both	O	Z	55	C	22	C	33	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006383	both	I	K	55	A	22	mixed	33	A	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006383	both	I	Z	55	mixed	22	mixed	33	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006456	own	O	K	130	C	64	C	66	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006456	own	O	Z	130	C	64	C	66	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006456	own	I	K	46	A	17	A	29	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006456	own	I	Z	46	mixed	17	mixed	29	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006456	both	O	K	46	C	17	C	29	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006456	both	O	Z	46	C	17	C	29	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006456	both	I	K	46	A	17	A	29	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm006456	both	I	Z	46	mixed	17	mixed	29	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm008561	own	O	K	96	C	48	C	48	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm008561	own	O	Z	96	C	48	C	48	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm008561	own	I	K	35	A	15	A	20	A	A
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm008561	own	I	Z	35	mixed	15	mixed	20	mixed	
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm008561	both	O	K	35	C	15	C	20	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm008561	both	O	Z	35	C	15	C	20	C	C
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm008561	both	I	K	35	A	15	A	20	A	A
+2.1	z24-retained	i10-n08258	bec33aea327491eb49449	tbm008561	both	I	Z	35	mixed	15	mixed	20	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006320	own	O	K	111	C	58	C	53	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006320	own	O	Z	111	C	58	C	53	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006320	own	I	K	97	mixed	49	mixed	48	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006320	own	I	Z	97	mixed	49	mixed	48	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006320	both	O	K	97	C	49	C	48	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006320	both	O	Z	97	C	49	C	48	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006320	both	I	K	97	mixed	49	mixed	48	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006320	both	I	Z	97	mixed	49	mixed	48	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006383	own	O	K	120	C	63	C	57	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006383	own	O	Z	120	C	63	C	57	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006383	own	I	K	106	mixed	55	mixed	51	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006383	own	I	Z	106	mixed	55	mixed	51	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006383	both	O	K	106	C	55	C	51	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006383	both	O	Z	106	C	55	C	51	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006383	both	I	K	106	mixed	55	mixed	51	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006383	both	I	Z	106	mixed	55	mixed	51	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006456	own	O	K	105	C	56	C	49	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006456	own	O	Z	105	C	56	C	49	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006456	own	I	K	94	mixed	50	mixed	44	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006456	own	I	Z	94	mixed	50	mixed	44	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006456	both	O	K	94	C	50	C	44	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006456	both	O	Z	94	C	50	C	44	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006456	both	I	K	94	mixed	50	mixed	44	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm006456	both	I	Z	94	mixed	50	mixed	44	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm008561	own	O	K	78	C	44	C	34	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm008561	own	O	Z	78	C	44	C	34	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm008561	own	I	K	69	mixed	37	mixed	32	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm008561	own	I	Z	69	C	37	C	32	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm008561	both	O	K	69	C	37	C	32	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm008561	both	O	Z	69	C	37	C	32	C	C
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm008561	both	I	K	69	mixed	37	mixed	32	mixed	
+2.1	z24-retained	i10-n08415	bec33aea327491eb49449	tbm008561	both	I	Z	69	C	37	C	32	C	C

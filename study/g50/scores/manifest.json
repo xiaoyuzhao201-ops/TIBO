@@ -1,0 +1,14 @@
+{
+  "profiles.tsv.gz": {
+    "sha256": "45716de948228e6b2167d941a31a7f6e6e81c651ebd938dea0e611785fd7e415",
+    "bytes": 77046885
+  },
+  "grades.tsv.gz": {
+    "sha256": "d42167c495d94ec676a3d0fda736bfa2ea2401e8991a263eff97347603bb5b92",
+    "bytes": 262
+  },
+  "summary.json": {
+    "sha256": "4495a5506890d75336fb6cbdb78c0539323f49f6554806a51dcf1fb0154e805f",
+    "bytes": 488
+  }
+}

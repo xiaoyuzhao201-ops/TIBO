@@ -1,0 +1,17 @@
+{
+  "version": "g20261227.48",
+  "curves": 500,
+  "domains": 119,
+  "rows": {
+    "frontiers": 28992,
+    "witnesses": 28992,
+    "thresholds": 1440,
+    "one_gain": 26328,
+    "spectrum": 32940,
+    "comparison": 3456,
+    "intervals": 6716,
+    "examples": 532
+  },
+  "changed_classes": 0,
+  "changed_distribution": 0
+}

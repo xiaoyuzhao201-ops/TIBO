@@ -1,0 +1,11 @@
+{
+  "version": "g20261227.62",
+  "rows": {
+    "summary": 592,
+    "spectrum": 75605,
+    "intervals": 29391,
+    "one_gain": 25028
+  },
+  "unique_inputs": 462,
+  "measure": "pairs"
+}

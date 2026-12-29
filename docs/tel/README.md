@@ -1,6 +1,22 @@
 # TIBO Event Language · TEL 0.16.0
 
+[p20261229.6 的声明与附件](../../study/tel_combinations/README.md) · [在线逐表查阅](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=tel) · [16 个具体例子](../../study/tel_explanations/README.md) · [逐号分层查询](../../study/tel_layers/README.md)
+
+公开实例的文法保持 0.16.0。研究资料版以 `--release` 显式选择。例子解释器固定 p20261229.3，分层解释器固定 p20261229.5。`python3 -B -m tibo.ledger --release p20261229.6 --check` 校对证据文件、键、对象关系和两种序列化。登记数不代表独立生物学重复。
+
 TEL 记录可以追溯的演化断言。读者应能区分某研究观测到什么、作者解释了什么、哪条入边可能承载这件事，以及本项目在什么条件下算出了哪些结果。分类与证据可以分别修订。
+
+研究快照 [p20261229.1](../../study/tel_conditions/README.md)、[p20261229.2](../../study/tel_crosschecks/README.md)、[p20261229.3](../../study/tel_windows/README.md)、[p20261229.4](../../study/tel_retests/README.md)、[p20261229.5](../../study/tel_layers/README.md)、[p20261229.6](../../study/tel_combinations/README.md) 分别登记 G46–G63、G64–G68、G70/G71/G74、G73/G77、G76/G79/G80/G83、G69/G82/G86。查看[版本差异与重播范围](../../study/tel_combinations/README.md)。从根目录运行 `.venv/bin/python -B -m tibo.study_distribution p20261229.6 --replay` 可核最后一次增量，全链用 `.venv/bin/python -B -m tibo.ledger --release p20261229.6 --check`。默认查询版本不变。
+
+研究增补 [p20261227.2](../../study/tel_followup/README.md) 沿用 0.16.0。用 `python3 -m tibo.ledger --release p20261227.2 i10-n36051` 查 G35、G37、G38 对同一分支的不同观察。G39 的成员边界单列。原始取样、分类判读和生物学事件分开保存。未指定 `--release` 时仍查首版。
+
+[p20261227.3](../../study/tel_constraints/README.md) 另查 G40 的全层相容性。用 `python3 -m tibo.ledger --release p20261227.3 i10-n00065` 对照单组与整层的边界。无解组合只列冲突，可行解实例与成员唯一的分类分开。
+
+[p20261227.4](../../study/tel_sensitivity/README.md) 比较 G41 的六种研究处理。用 `python3 -m tibo.ledger --release p20261227.4 i10-n27057 --view g41.z24-contracted.strict.split` 查原成员仍可选、但已失去唯一性的例子。历史显示、替换后稳定与共同赋值分开报告。
+
+[p20261227.5](../../study/tel_positions/README.md) 追查 G42 的固定取样位置与完整同分解释。用 `python3 -m tibo.ledger --release p20261227.5 --placements common working native` 核对工作层各面先暂缓冲突之后的共同位置。新增第 363 个单位只查结构。
+
+[p20261227.6](../../study/tel_conflicts/README.md) 区分 G43 的局部可测范围、G44 的整层相容要求和 G45 的内部枝收缩。用 `python3 -m tibo.ledger --release p20261227.6 --choice g40 working 0` 查一组极大相容方案及其保留的歧义。
 
 [公开实证文档与查询](../../study/tel16/README.md) · [行式 TEL](../../study/tel16/public.tel.gz) · [规范 JSON](../../study/tel16/public.tel.json.gz) · 当前实例（本地 `build/research/current.tel`） · 等价 JSON（本地 `build/research/current.tel.json`） · [合成实例](../../tests/fixtures/modern.tel) · [结构规范](tel.schema.json) · [0.1 档案](legacy.md) · [设计依据](../research/00-standards.md)
 

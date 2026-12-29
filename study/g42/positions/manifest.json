@@ -1,0 +1,30 @@
+{
+  "cases.tsv.gz": {
+    "sha256": "146a8f736ce588a80f89a11c249c1826acfa891ee84892302cbd50d2cea11320",
+    "bytes": 984
+  },
+  "backbone.tsv.gz": {
+    "sha256": "039354d52f981bb425ec501597362f06291bc2b530164057849675c797122b5f",
+    "bytes": 91636
+  },
+  "anchors.tsv.gz": {
+    "sha256": "7882b49b01570f755f2a8be905ef50df67bb5f00f507e0d15fe9c57ab9a7ae83",
+    "bytes": 236617
+  },
+  "domains.tsv.gz": {
+    "sha256": "eb1bd93d56195afe26989b47089d61a357ec6be93a298da17a07d1c68e9569ec",
+    "bytes": 115687
+  },
+  "unique.tsv.gz": {
+    "sha256": "508c7bd1fcd43e0ef723d9d0a9a2925f800ab2737bdc8a8e0945ddf850495f44",
+    "bytes": 733509
+  },
+  "views.tsv.gz": {
+    "sha256": "bf2e4d393f67bcbe4c193a95df976a8777535e9e67b2f433d26e3a6df1b8ac89",
+    "bytes": 2707
+  },
+  "summary.json": {
+    "sha256": "5496c520378c043a6b0c13e75dd691759c5c7ce22a3a1c10af5de59451f8426a",
+    "bytes": 191
+  }
+}

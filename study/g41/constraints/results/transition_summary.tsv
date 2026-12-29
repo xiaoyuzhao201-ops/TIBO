@@ -1,0 +1,31 @@
+panel	layer	policy	base_feasible	feasible	same	different	lost_unique	new_unique
+z24-retained	working	split	0	0				
+z24-retained	working	split_deferred	1	1	174	0	0	16
+z24-retained	working	split_exclude	1	1	138	0	0	11
+z24-retained	strict	split	1	1	387	0	0	27
+z24-retained	strict	split_deferred	1	1	387	0	0	27
+z24-retained	strict	split_exclude	1	1	208	0	0	17
+z24-contracted	working	split	0	0				
+z24-contracted	working	split_deferred	1	1	173	0	1	0
+z24-contracted	working	split_exclude	1	1	137	0	1	0
+z24-contracted	strict	split	1	1	383	0	4	0
+z24-contracted	strict	split_deferred	1	1	383	0	4	0
+z24-contracted	strict	split_exclude	1	1	205	0	3	0
+z24-raw	working	split	0	0				
+z24-raw	working	split_deferred	1	1	174	0	0	17
+z24-raw	working	split_exclude	1	1	138	0	0	12
+z24-raw	strict	split	1	1	386	0	1	29
+z24-raw	strict	split_deferred	1	1	386	0	1	29
+z24-raw	strict	split_exclude	1	1	207	0	1	19
+onekp-uncontracted	working	split	0	0				
+onekp-uncontracted	working	split_deferred	1	1	174	0	0	24
+onekp-uncontracted	working	split_exclude	1	1	138	0	0	17
+onekp-uncontracted	strict	split	1	1	387	0	0	11
+onekp-uncontracted	strict	split_deferred	1	1	387	0	0	11
+onekp-uncontracted	strict	split_exclude	1	1	208	0	0	4
+chen-contracted	working	split	0	0				
+chen-contracted	working	split_deferred	1	1	173	0	1	0
+chen-contracted	working	split_exclude	1	1	137	0	1	0
+chen-contracted	strict	split	1	1	386	0	1	0
+chen-contracted	strict	split_deferred	1	1	386	0	1	0
+chen-contracted	strict	split_exclude	1	1	208	0	0	0

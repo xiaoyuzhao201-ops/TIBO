@@ -1,0 +1,8 @@
+record	unit	study	tip	sample	row	scientific_name	source	accession	voucher	herbarium
+tbm000084	tbub335111ebe18d841e6a2	nuclear	8547	s00896	9091	Angraecum eburneum	PAFTOL	ERR5006159		K
+tbm001601	tbu4366be25cae3766f917d	nuclear	8046	s06106	7370	Calyptrocalyx awa	PAFTOL	ERR7618592	Dowe 721	K
+tbm006320	tbu815655739e131c5d7435	nuclear	8597	s20139	9132	Cephalanthera damasonium	SRA	SRR7030599		
+tbm006383	tbucea37c005139f1b3e4fc	nuclear	8596	s20341	9216	Epipactis purpurata	SRA	SRR7030605		
+tbm006456	tbu644bf10eb5578f650a00	nuclear	8595	s20587	9265	Limodorum abortivum	SRA	SRR12850909		
+tbm008235	tbu3aa6e44bf3d3b3f429c8	nuclear	8466	s27765	9205	Drymoanthus minutus	GAP	ERR7599280	Gray, B. 8308	CANB (CANB 571836)
+tbm008561	tbu999188becb580c7f4046	nuclear	8594	s28849	9295	Neottia nidus-avis	SRA	SRR11805806		

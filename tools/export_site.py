@@ -2,7 +2,7 @@
 
 No network access. All group membership and statistical decisions must already
 exist before any name is read. Keep unobserved values distinct from zero.
-Run from the project root. --public rebuilds the G11 and G23–25 tables, regions and repeat flags.
+Run from the project root. --public rebuilds the reviewed research tables, including the TEL index, regions and repeat flags.
 """
 
 import argparse
@@ -412,7 +412,7 @@ def tel_examples(out, tel):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--public", action="store_true", help="rebuild public G11 and G23–25 tables")
+    parser.add_argument("--public", action="store_true", help="rebuild public reviewed research tables, including the TEL index")
     parser.add_argument("--output", type=Path, default=PORTAL)
     args = parser.parse_args()
     out = args.output
@@ -423,7 +423,17 @@ def main():
     scaffold(out)
     robustness(out)
     export(out, emit, table, require)
+    from tools.export_layers import export as export_layers
+    from tools.export_histories import export as export_histories
+    from tools.export_kew_profiles import export as export_kew
+    emit(out, "layers", export_layers())
+    for produce in (export_histories, export_kew):
+        for stem, payload in produce().items():
+            emit(out, stem, payload)
+    from tools.export_research import write as write_research
+    write_research(out, emit)
     if args.public:
+        checksums(out)
         return
     joint(out)
     trees(out)
@@ -431,6 +441,10 @@ def main():
     tel = json.loads(gzip.decompress(Path("data/history/r20261226.20.tel.json.gz").read_bytes()))
     tel_examples(out, tel)
     catalog(out, tel)
+    checksums(out)
+
+
+def checksums(out):
     checks = []
     for path in sorted(out.iterdir()):
         if path.name.endswith((".json.gz", ".tsv")):

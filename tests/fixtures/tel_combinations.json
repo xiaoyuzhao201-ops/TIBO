@@ -1,0 +1,13 @@
+[
+  ["g69.results.groups", ["strict", "i10-n00092"], "min_axes", "2", "1", "G69 minimum axes"],
+  ["g69.results.groups", ["working", "i10-n00156"], "hard_same", "", "0", "G69 hard membership"],
+  ["g69.results.groups", ["strict", "i10-n00092"], "failed_masks", "5,7", "7", "G69 failed masks"],
+  ["g69.results.groups", ["working", "i10-n00142"], "min_axes", "", "0", "G69 minimum axes"],
+  ["g69.results.members", ["working", "i10-n00142", "0"], "hard", "", "0", "G69 no first failure"],
+  ["g69.witness.states", ["strict", "i10-n00092", "5", "tbm014955", "", "tbm014950", "5"], "ways", "2", "4", "G69 witness range"],
+  ["g69.witness.votes", ["working", "i10-n00156", "5", "tbm014987", "", "tbm014987", "b651e9a69b6e6eaf86eff", "i10-n00156", "b651e9a69b6e6eaf86eff", "out", "chen-loci", "tbu603c65cc4b7544b66054", "tbm014172", "O", "A"], "after", "missing", "B", "G69 witness lacks votes"],
+  ["g69.witness.votes", ["working", "i10-n00156", "5", "tbm014987", "", "tbm014987", "b651e9a69b6e6eaf86eff", "i10-n00156", "b651e9a69b6e6eaf86eff", "out", "chen-loci", "tbu603c65cc4b7544b66054", "tbm014172", "O", "A"], "after_n", "0", "", "G69 witness lacks votes"],
+  ["g82.independent.withdrawals", ["2.1", "z24-loci", "i10-n02923", "b2e10813dc4f2518755a0", "tbm001601", "Z", "full", "BCC", "1"], "drop_locus", "6401", "6405", "G82 withdrawal location"],
+  ["g82.results.profiles", ["2.1", "z24-loci", "i10-n02923", "b2e10813dc4f2518755a0", "tbm001601", "Z", "full"], "left", "C", "", "G82 marginal direction"],
+  ["g86.results.changes", ["no_same_name", "tbu5e59939b3b621540a4e7", "restore"], "exact_counts", "0", "1", "G86 histogram equality"]
+]

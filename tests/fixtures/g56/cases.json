@@ -1,0 +1,19 @@
+{
+  "cycle": {
+    "panels": {"p":"ab","q":"cd","r":"ef"},
+    "edges": ["ab","cd","ef","ad","bc","cf","de","ae","bf"]
+  },
+  "disjoint": {"panels": {"p":"a","q":"b"}, "edges": ["ab"]},
+  "maximal_only": {"panels": {"p":"a","q":"abc"}, "edges": ["ab","ac"]},
+  "extension": {
+    "panels": {"p":"abc","q":"abcd"},
+    "edges": ["ab","ac","bd","cd"]
+  },
+  "root": {"p":"ab","q":"bc","r":"ac"},
+  "whole": {
+    "pieces": {"p":"ab","q":"cde"},
+    "edges": ["ab","cd","ce","xa","xc","yb","yd","ye","zf"],
+    "fixed": "f",
+    "conditions": ["x","y","z"]
+  }
+}

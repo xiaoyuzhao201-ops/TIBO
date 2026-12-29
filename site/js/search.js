@@ -1,4 +1,5 @@
 import {t,tx,h,fold,s,lang,studyName,count,treeLink,eventLink,reviewLink,caseLink,$,addTo,unique,toast} from "./lib.js";
+import {researchLink,disputeText} from "./layers.js";
 import {firstTip,viewName,mrca,firstOrder} from "./models.js";
 
 export function searchBox() {
@@ -88,8 +89,9 @@ export class Search {
 
   prepare() {
     const lib = this.lib;
-    if (!lib.searchIndex) {
-      lib.searchIndex = [...lib.records.values()].map(r=> {
+    const registry=this.app.tree.registry;
+    if (!registry.searchIndex) {
+      registry.searchIndex = [...registry.records.values()].map(r=> {
         const labels = lib.vernacular(r.name).aliases;
         return {rec:r, name:fold(r.name), aliases:labels.map(fold),
           ids:[r.id,r.sample,r.unit,r.accession,r.accepted].filter(Boolean).map(fold)};
@@ -117,12 +119,14 @@ export class Search {
     };
     const key = q.trim().toLowerCase();
     const node = tree.get(key);
-    if (node) matches.push({node,score:-4,main:tree.label(node,true),info:node.id,kind:viewName(tree.key)});
+    if (node) matches.push({node,score:tree.layer?-6:-4,main:tree.label(node,true),info:node.id,kind:viewName(tree.key)});
     const suggested = lib.orig.get(key) || (lib.base.has(key) && key);
     if (!node && suggested && !tree.get(suggested)) matches.push({score:-3,main:key,
       kind:t("候选分支","Candidate"),info:viewName("candidate"),href:treeLink("candidate",suggested)});
-    if (lib.units.has(key)) matches.push({score:-3,main:unique(lib.units.get(key).map(r=>r.name)).join(" / "),
-      kind:t("取样单位","Unit"),info:key,href:treeLink("joint",key)});
+    if (node?.dispute) matches.push({score:-5.5,main:disputeText(node.dispute),info:node.code,
+      kind:"G"+tree.layer.study,href:researchLink(tree,node.code)});
+    if (tree.registry.units.has(key)) matches.push({score:-3,main:unique(tree.registry.units.get(key).map(r=>r.name)).join(" / "),
+      kind:t("取样单位","Unit"),info:key,href:treeLink(tree.layer?.wholeKey || "joint",key)});
     for (const rank of lib.ranks.values()) {
       const matched = Math.min(quality(fold(rank.name),q),quality(fold(rank.zh),q));
       if (matched>=10) continue;
@@ -132,7 +136,7 @@ export class Search {
         kind:rank.level==="family"?t("科名","Family"):t("目名","Order"),
         info:count(size) + (inView ? t(" 个末端"," tips"):t(" 条来源记录"," records"))});
     }
-    for (const row of lib.searchIndex) {
+    for (const row of tree.registry.searchIndex) {
       const {rec, name, aliases, ids} = row;
       let score = quality(name,q);
       let via = "";
@@ -170,9 +174,9 @@ export class Search {
       if (m<10) matches.push({main:tx(row.title),info:row.id,kind:"TEL",score:m+.6,href:eventLink(row.id)});
     }
     const recent=lib.reviews.get(lib.anchors.get(key) || key);
-    if (recent) matches.push({main:t("近邻检验","Nearest exterior")+" · "+recent.node,
+    if (recent && !tree.layer) matches.push({main:t("近邻检验","Nearest exterior")+" · "+recent.node,
       info:recent.contexts+t(" 项比较"," comparisons"),kind:"G25",score:-4.9,href:reviewLink(recent.node)});
-    if (lib.cases.has(key)) matches.push({main:t("直接比较","Direct comparisons")+" · "+key,
+    if (!tree.layer && lib.cases.has(key)) matches.push({main:t("直接比较","Direct comparisons")+" · "+key,
       info:verdict(lib.cases.get(key)),kind:"G23",score:-5,href:caseLink(key)});
     for (const n of tree.study ? tree.nodes : []) {
       if (n!==node && n.data.label && [n.data.label.zh,n.data.label.en,n.name,n.id].some(x=>fold(x)===q))

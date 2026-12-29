@@ -1,0 +1,25 @@
+file	kind	url	member	sha256
+ERR4180097.xml	live	https://www.ebi.ac.uk/ena/browser/api/xml/ERR4180097		7332c1e0b86add9032becc78b03f8dc1a1f6bd84e5156af7a5db22e93c38842a
+ERX4143521.xml	live	https://www.ebi.ac.uk/ena/browser/api/xml/ERX4143521		d5004c25c38aaf44f37b1e752c1247a45cc733c3375607e087673b91b7b6a815
+ERS4591070.xml	live	https://www.ebi.ac.uk/ena/browser/api/xml/ERS4591070		c54be0da11296b3b478185958c12daadacc89d4f3855c1adf50c4d74143db421
+SAMEA6863493.xml	live	https://www.ebi.ac.uk/ena/browser/api/xml/SAMEA6863493		c54be0da11296b3b478185958c12daadacc89d4f3855c1adf50c4d74143db421
+assembly.xml	live	https://www.ebi.ac.uk/ena/browser/api/xml/GCA_001185155.1		4e9a234bfc67db8a8b391632b38541ba2d61548c30ed858eaef3ccf75526c6a6
+SAMN00991190.raw	live	https://www.ebi.ac.uk/ena/browser/api/xml/SAMN00991190		0209995b68e2d10142efb40135714912b0e5c2a9b561a6cca84e4b6bed2efbb2
+4527476640.raw	live	https://api.gbif.org/v1/occurrence/4527476640		2bbc87a1ea4f7674ef8d8130541a3ea6488d966f5e172d23d8167d51155cd606
+2428981450.raw	live	https://api.gbif.org/v1/occurrence/2428981450		8111b371e1018b9d9ee01b001a39496927ad1095c7a198f58b5dedd14fb23209
+4195e042-b632-47ba-9545-32a5e3033ff7.raw	live	https://api.gbif.org/v1/dataset/4195e042-b632-47ba-9545-32a5e3033ff7		8e17604c5b206f79b18aa5499aaecbf12d93b44be7b0186163db811d0347ecd2
+gbif1.json	live	https://api.gbif.org/v1/occurrence/search?scientificName=Zostera%20marina&recordedBy=Savolainen%2C%20V.&limit=300		d92f18b6e88c8eb0e3e2c372637536d51c3af928c84c45f459664a54780d3822
+gbif2.json	live	https://api.gbif.org/v1/occurrence/search?scientificName=Zostera%20marina&institutionCode=K&country=FR&limit=300		2d9b73c91430618d86926516778532ca0fee6617b3686a0b44e1c650570d07f4
+gbif3.json	live	https://api.gbif.org/v1/occurrence/search?scientificName=Zostera%20marina&recordNumber=98%2F3&limit=300		d92f18b6e88c8eb0e3e2c372637536d51c3af928c84c45f459664a54780d3822
+gbif4.json	live	https://api.gbif.org/v1/occurrence/search?scientificName=Zostera%20marina&recordNumber=VS98%2F3&limit=300		895e98c4fc942ab7d7a88a36b939ef457d89aa6b53c9aed51a7fd67ff354269a
+seagrass.html	live	https://farallones.noaa.gov/eco/tomales/seagrass.html		70862998d36c359ee2f00c82cc96019e3a0c04dcb62a79941cbda8e84018c730
+k1.1-sequence_manifest.txt	release	https://sftp.kew.org/pub/paftol/releases/1.1/sequence_manifest.txt		a5a960dc134418fc1466e7f2821e8119d011b715fcef712ffcb461640c0e9f8a
+k1.1-specimen_manifest.txt	release	https://sftp.kew.org/pub/paftol/releases/1.1/specimen_manifest.txt		0332134929e0310441794c65fd1f67d99d0d532dcd13f7a43086714758da2bfb
+k2.1-sequence_manifest.txt	release	https://sftp.kew.org/pub/paftol/releases/2.1/sequence_manifest.txt		9abf3a9463062dc534405f709164f3a1bbd9db88de4524bae437e0cc55b5e329
+k2.1-specimen_manifest.txt	release	https://sftp.kew.org/pub/paftol/releases/2.1/specimen_manifest.txt		185edbc8f89827204fc45a3e05ae484baeb8e62e591cba9435d39901682c0919
+k3.0-sequence_manifest.txt	release	https://sftp.kew.org/pub/paftol/releases/3.0/sequence_manifest.txt		7078b66b742cd8ed732fe46fe81927e484896ea76ae1030d4b85ef919d98e1af
+k3.0-specimen_manifest.txt	release	https://sftp.kew.org/pub/paftol/releases/3.0/specimen_manifest.txt		d51c21c316a2d5905b0a1897b1d4b76bccd96bf14aef8a8f6260e7aa59ecb4fc
+k4.0-sequence_manifest.txt	release	https://sftp.kew.org/pub/paftol/releases/4.0/sequence_manifest.txt		972b0fa4c4bd1ee3206167565ec697a3e765971a53014bd4208e2b249eaa7eb5
+k4.0-specimen_manifest.txt	release	https://sftp.kew.org/pub/paftol/releases/4.0/specimen_manifest.txt		9836d93eb194cbbfefc413d70e524b666b647cfcf08a65a93a94287184feb4e9
+z24.xlsx	release	https://zenodo.org/records/10778207/files/Figures_tables_files.zip	Figures_tables_files/Supplementary_Tables.xlsx	4c395acc3d2bae8105a1294680ce1ab6b059a5918f7a11af47fe1846cb6c4bbf
+chen.xlsx	release	https://pmc-oa-opendata.s3.amazonaws.com/PMC9070837.1/msac079_supplementary_data.zip	Supplementary Tables S1-8.xlsx	f82f3957f4f7752407f663fad65870dc386cbe56ed30a3e2ef11a68e55cc6772

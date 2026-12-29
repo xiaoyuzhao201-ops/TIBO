@@ -1,0 +1,44 @@
+{
+  "node": "i10-n33620",
+  "panel": "z24-loci",
+  "withheld_tip": 674,
+  "present": 324,
+  "remaining": 555,
+  "before": {
+    "measured": {
+      "o": 555,
+      "i": 555,
+      "co": 555,
+      "ci": 555
+    },
+    "directions": {
+      "C -A-A": 6,
+      "C -ABA": 1,
+      "C BABA": 26,
+      "D CACA": 86,
+      "L A-A-": 31,
+      "L ABAB": 374,
+      "L ACAC": 31
+    }
+  },
+  "after": {
+    "measured": {
+      "o": 555,
+      "i": 0,
+      "co": 0,
+      "ci": 0
+    },
+    "directions": {
+      "C ----": 7,
+      "C B---": 26,
+      "D C---": 86,
+      "L A---": 436
+    }
+  },
+  "outer_changed_split": 0,
+  "outer_changed_full": 0,
+  "after_hashes": {
+    "O": "343f884732f51b5947e52bb2e8d0708997a0431e95cd5c04d96394138bd2590a",
+    "I": "7014e241b5837733e505b8cc2bd50e7bdcae3bb72d2320811f2e095ad71c45e7"
+  }
+}

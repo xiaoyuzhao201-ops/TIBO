@@ -1,0 +1,19 @@
+{
+  "version": "g20261227.51",
+  "unit": "tbubbdab3d5f01568cf441b",
+  "record": "tbm002004",
+  "block": "b49855e3ed099d2c17476",
+  "frontiers": 4578,
+  "by_owner": 648,
+  "by_domain": 360,
+  "tables": {
+    "frontiers": 285600,
+    "intervals": 74640,
+    "owner_thresholds": 1944,
+    "owner_equal": 26568,
+    "owner_effects": 9252,
+    "domain_thresholds": 1080,
+    "domain_equal": 11016,
+    "domain_effects": 9252
+  }
+}

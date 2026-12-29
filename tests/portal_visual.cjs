@@ -71,7 +71,8 @@ async function check(browser,width,height,reducedMotion) {
     await show("#tree?view=ch18",".at-cut");
     assert.equal(await loc(".overview-btn").count(),0);
     assert.equal(await loc(".key-dot.cut").count(),1);
-    await show("#research",".study-list");
+    await show("#research",".j-states");
+    await show("#research?study=index",".study-list");
     await loc("#language").click();
     await page.getByRole("heading",{name:"Research index",exact:true}).waitFor();
     await overflow();

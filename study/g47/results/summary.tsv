@@ -1,0 +1,9 @@
+layer	panel	removals	hard_feasible	min_conflicts	max_conflicts	min_new	max_new	base_new	invariant	both_checks	lost_at_least_once	different_once	new_at_least_once
+working	z24-loci	353	0	11	40	173	177	174	171	170	3	0	6
+working	onekp-loci	410	0	19	19	174	185	174	174	172	0	0	11
+working	chen-loci	1005	0	19	19	174	174	174	174	172	0	0	0
+working	any	1768	0	11	40	173	185	174	171	170	3	0	17
+strict	z24-loci	353	353	0	0	382	389	387	377	376	10	0	6
+strict	onekp-loci	410	410	0	0	386	388	387	386	381	1	0	1
+strict	chen-loci	1005	1005	0	0	387	387	387	387	382	0	0	0
+strict	any	1768	1768	0	0	382	389	387	376	375	11	0	7

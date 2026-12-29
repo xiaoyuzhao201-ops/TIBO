@@ -1,0 +1,18 @@
+{
+  "version": "g20261227.49",
+  "original_profiles": "2bde5346fca22637b882313039d81d1db73187bb46e67c9b8b99d9446d63f721",
+  "alternate_profiles": "ecaaafb0f02e24947dcbd58a0bd27d977740efc2657e3745ff45d757d55809d4",
+  "independent_solutions": "3647053de532143f8e73d1a28986445d29734c951e9847312c38b1ff380ae410",
+  "rows": {
+    "conflicts": 399,
+    "variables": 4266,
+    "endpoints": 11947,
+    "persistence": 14202,
+    "solutions": 21228,
+    "runs": 21228,
+    "summary.tsv": 48,
+    "identity": 561,
+    "joint.tsv": 2,
+    "interaction": 50
+  }
+}

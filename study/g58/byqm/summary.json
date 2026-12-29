@@ -1,0 +1,23 @@
+{
+  "version": "g20261227.58",
+  "scope": "OneKP-code-only",
+  "positions": 353,
+  "gene_transfers": {
+    "AA": 141,
+    "AB": 0,
+    "AC": 0,
+    "AU": 0,
+    "BA": 0,
+    "BB": 170,
+    "BC": 0,
+    "BU": 0,
+    "CA": 0,
+    "CB": 0,
+    "CC": 1025,
+    "CU": 0,
+    "UA": 0,
+    "UB": 0,
+    "UC": 0,
+    "UU": 26
+  }
+}

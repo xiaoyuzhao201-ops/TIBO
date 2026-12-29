@@ -1,0 +1,9 @@
+layer	mask	base	reference	studies	separate	joint	with_g49
+working	3	174	63	172	63	63	63
+working	5	174	63	157	61	61	61
+working	6	174	63	5	2	0	0
+working	all	174	63	3	2	0	0
+strict	3	387	122	379	120	120	119
+strict	5	387	122	372	122	122	121
+strict	6	387	122	13	2	1	1
+strict	all	387	122	4	1	0	0

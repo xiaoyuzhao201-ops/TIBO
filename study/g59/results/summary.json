@@ -1,0 +1,51 @@
+{
+  "version": "g20261227.59",
+  "rows": {
+    "contrasts": 192,
+    "joint": 3072,
+    "grades.tsv": 78,
+    "details": 234,
+    "transitions": 2009,
+    "arm_check": 700
+  },
+  "axes": {
+    "early": [
+      "x1"
+    ],
+    "v2": [
+      "x2"
+    ],
+    "v3": [
+      "x3"
+    ],
+    "original": [
+      "s3"
+    ],
+    "release": [
+      "x2",
+      "x3"
+    ],
+    "replace": [
+      "x3",
+      "s3"
+    ],
+    "endpoints": [
+      "x2",
+      "s3"
+    ],
+    "triple": [
+      "x2",
+      "x3",
+      "s3"
+    ]
+  },
+  "withdrawals": [
+    0,
+    48,
+    50,
+    51,
+    52,
+    41
+  ],
+  "unchanged_without_corrections": true
+}
