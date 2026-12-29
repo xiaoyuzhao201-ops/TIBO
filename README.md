@@ -22,6 +22,8 @@ TIBO 从被子植物的遗传取样和已发表的基因树出发，建立可追
 
 - 分类主页使用 [G37 工作层](study/g37/README.md)。[G40 条件树](https://xiaoyuzhao201-ops.github.io/TIBO/#tree?view=g40wholestrict&id=i10-n09963)单列整层相容的成员。后续压力检验保留原分支与条件。
 - [G66](study/g66/README.md) 中，单独撤去一项研究或一份参照时都唯一的 47 个成员，在两者同时撤去后有 46 和 47 两种可行结果。[G69](study/g69/README.md) 固定研究资格，在三项研究中各至多撤一份，分别检验可行性与成员唯一性。
+- [G72 小支撤参照](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=72)在同一小支内同时撤去多份参照。工作层原有 63 个组、严格层 121 个组分别通过三项先前检验。在 14,871 个小支条件下始终保持原完整成员的分别为 19 和 24 个。[G75](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=75)将两次测量限制到相同编号，可逐号查看比例变化。
+- [G91 联合选择](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=91)显示两个目标哪些取法能共存。[G97](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=97)另计整层成员赋值。树的细化和赋值数分别在不同范围比较。[G110](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=110)可查看三种海生历史条件下同一批反例树。
 - [G79](study/g79/README.md) 对照近处和远处的外侧取样。[G82](study/g82/README.md) 要求三项判断在相同五叶上同时出现，发现分开通过的两处都不能通过这项联合检验。[G85](study/g85/README.md) 给出不同冲突处置的敏感性。
 - [G71](study/g71/README.md) 给出保证两次海生进入的条件区间。[G77](study/g77/README.md) 和 [G92](study/g92/README.md) 将成员变化与历史比较连起来。不同条件都得到 41 类最优解释组合，其中只有 33 类相同。性状借用及标本对应限制见 [G80](study/g80/README.md)、[G83](study/g83/README.md) 与 [G89](study/g89/README.md)。
 
@@ -102,10 +104,10 @@ python3 -m venv .venv
 .venv/bin/python -m tibo.ledger --check
 ```
 
-[研究资料 p20261229.6](study/tel_combinations/README.md) 累计登记 69 项计划、711 份附件和 13,362,612 行数据。显式指定版本即可重放。研究编号和资料版独立，未登记的补充研究可从[目录](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=index)按各自原表复核。事件示例保留 TEL 0.15 历史摘录。
+[研究资料 p20261229.8](study/tel_memberships/README.md) 累计登记 76 项计划、758 份附件和 14,286,028 行数据。显式指定版本即可重放。研究编号和资料版独立，未登记的补充研究可从[目录](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=index)按各自原表复核。事件示例保留 TEL 0.15 历史摘录。
 
 ```sh
-.venv/bin/python -B -m tibo.ledger --release p20261229.6 --check
+.venv/bin/python -B -m tibo.ledger --release p20261229.8 --check
 .venv/bin/python -B -m tibo.study_explain panel 1.1 z24-loci --sources
 .venv/bin/python -B -m tibo.study_explain panel 2.1 z24-loci --sources
 .venv/bin/python -SB -m tibo.role_query strict i10-n00092 --z24 tbm014955 --chen tbm014950

@@ -1,0 +1,26 @@
+{
+  "summary.tsv": {
+    "sha256": "83deb4b148d1bd64a0eb73915971da757e02d4a77d509652c5bef84272a859c2",
+    "bytes": 9683
+  },
+  "plans.tsv": {
+    "sha256": "20c15b07c2170003574d98e3f2e41fcc8999de7d28709850c32c58f4bf687d29",
+    "bytes": 105158
+  },
+  "effects.tsv": {
+    "sha256": "39d16818052b3fb3a2bdd87b6e11037f4c579685eac90ee280a7b2682d175515",
+    "bytes": 46455
+  },
+  "comparisons.tsv.gz": {
+    "sha256": "51ecc7f2bb1ac9ecc919f72a00bef8a87b6fcb5859bca374320b60ac36de4730",
+    "bytes": 663908
+  },
+  "components.tsv.gz": {
+    "sha256": "bb63e04e871f1903717be3278b7b10fcbbdf0a20d006bfc8527f4f1fadcb4862",
+    "bytes": 178376
+  },
+  "separation.tsv.gz": {
+    "sha256": "b509d10aa6fab413077fc4fb4549a861f223e96068399e103de5563b41d20fce",
+    "bytes": 357746
+  }
+}

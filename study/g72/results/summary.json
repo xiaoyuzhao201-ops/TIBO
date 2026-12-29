@@ -1,0 +1,16 @@
+{
+  "version": "g20261229.72",
+  "clades": 14871,
+  "rows": {
+    "groups.tsv": 561,
+    "counterexamples.tsv": 295,
+    "summary.tsv": 16,
+    "alignment.tsv": 2,
+    "conflicts": 23,
+    "variables": 22724,
+    "endpoints": 9378,
+    "identity": 634,
+    "cohorts": 3192,
+    "index": 29744
+  }
+}

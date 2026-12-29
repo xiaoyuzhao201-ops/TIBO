@@ -1,0 +1,17 @@
+layer	stratum	clades	feasible	original	same	prior	retained	hard_retained
+working	all	14871	0	174	23	63	19	
+working	2	6371	0	174	84	63	48	
+working	3-4	4975	0	174	63	63	41	
+working	5-8	3525	0	174	67	63	35	
+working	none	4740	0	174	174	63	63	
+working	one	4776	0	174	87	63	63	
+working	many_separate	13	0	174	172	63	63	
+working	many_same	5342	0	174	50	63	19	
+strict	all	14871	14868	387	32	121	24	24
+strict	2	6371	6370	387	166	121	90	90
+strict	3-4	4975	4973	387	139	121	70	70
+strict	5-8	3525	3525	387	121	121	58	58
+strict	none	4740	4740	387	387	121	121	121
+strict	one	4776	4773	387	181	121	121	121
+strict	many_separate	13	13	387	385	121	121	121
+strict	many_same	5342	5342	387	87	121	24	24

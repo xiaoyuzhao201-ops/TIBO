@@ -1,0 +1,10 @@
+{
+  "observed.tsv.gz": {
+    "sha256": "e483e6c0e19c261fdf0458cdb929c48bdadbd6a6daa6464bbf5e7fd930e2930b",
+    "bytes": 186938
+  },
+  "arms.tsv": {
+    "sha256": "38f8d091f0e5fdedd184e7c7b479b0791b16a223e3ce72c776bc10d22d5390dc",
+    "bytes": 141
+  }
+}

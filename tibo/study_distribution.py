@@ -14,6 +14,10 @@ from .study_followup_scope import PANELS
 from .study_release import (
     ADDITIONS, FOLDERS, JSON_FILE, LINES_FILE, RESOURCE_TYPES, load_public, stats,
 )
+from .study_memberships import MEMBERSHIPS
+from .study_memberships import REUSED as MEMBERSHIP_INPUTS
+from .study_projections import PROJECTIONS
+from .study_projections import REUSED as PROJECTION_INPUTS
 from .study_combinations import COMBINATIONS
 from .study_combinations import REUSED as COMBINATION_INPUTS
 from .study_layers import LAYERS
@@ -25,7 +29,8 @@ from .study_windows import WINDOWS
 from .validate import loads, require
 
 INPUTS = {CONDITIONS: CONDITION_INPUTS, CROSSCHECKS: CROSSCHECK_INPUTS, WINDOWS: WINDOW_INPUTS,
-          RETESTS: RETEST_INPUTS, LAYERS: LAYER_INPUTS, COMBINATIONS: COMBINATION_INPUTS}
+          RETESTS: RETEST_INPUTS, LAYERS: LAYER_INPUTS, COMBINATIONS: COMBINATION_INPUTS,
+          PROJECTIONS: PROJECTION_INPUTS, MEMBERSHIPS: MEMBERSHIP_INPUTS}
 
 
 def roles(release):

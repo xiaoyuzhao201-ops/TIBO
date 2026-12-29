@@ -6,6 +6,7 @@ import {createHash} from "node:crypto";
 import {Library} from "../site/js/models.js";
 import {file,setLang,treeLink,h} from "../site/js/lib.js";
 import {content,clear} from "../site/js/journal-conflicts.js";
+import {studyModule} from "../site/js/study-index.js";
 import {ref,label} from "../site/js/journal.js";
 
 globalThis.fetch=async url=>new Response(await readFile(new URL("../site/"+url,import.meta.url)));
@@ -81,7 +82,7 @@ async function render(study,p={},expected=[]){
       assert.ok((await lib.tree(args.view)).get(args.id),url);
       checkedTrees.add(args.id);
     }else if(page==="#research"){
-      const target=await content(lib,args);
+      const target=await (await studyModule(args.study)).content(lib,args);
       assertIn(target,["<span>G"+args.study+"</span>"]);
       assert.doesNotMatch(target,/undefined|NaN|>null</);
     }else assert.fail(url);

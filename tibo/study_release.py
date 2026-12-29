@@ -31,12 +31,18 @@ from .study_positions import POSITIONS, PositionResources, extend_positions
 from .study_retests import RETESTS, RetestResources, extend_retests
 from .study_layers import LAYERS, LayerResources, extend_layers
 from .study_combinations import COMBINATIONS, CombinationResources, extend_combinations
+from .study_projections import PROJECTIONS, ProjectionResources, extend_projections
+from .study_memberships import MEMBERSHIPS, MembershipResources, extend_memberships
 from .study_retests import FOLDER as RETEST_FOLDER
 from .study_layers import FOLDER as LAYER_FOLDER
 from .study_combinations import FOLDER as COMBINATION_FOLDER
+from .study_projections import FOLDER as PROJECTION_FOLDER
+from .study_memberships import FOLDER as MEMBERSHIP_FOLDER
 from .study_retests import INVENTORY_HASH as RETEST_INVENTORY
 from .study_layers import INVENTORY_HASH as LAYER_INVENTORY
 from .study_combinations import INVENTORY_HASH as COMBINATION_INVENTORY
+from .study_projections import INVENTORY_HASH as PROJECTION_INVENTORY
+from .study_memberships import INVENTORY_HASH as MEMBERSHIP_INVENTORY
 from .study_schema import KINDS
 from .study_sensitivity import FOLDER as SENSITIVITY_FOLDER
 from .study_sensitivity import INVENTORY_HASH as SENSITIVITY_INVENTORY
@@ -61,6 +67,8 @@ FOLDERS = {
     RETESTS: RETEST_FOLDER,
     LAYERS: LAYER_FOLDER,
     COMBINATIONS: COMBINATION_FOLDER,
+    PROJECTIONS: PROJECTION_FOLDER,
+    MEMBERSHIPS: MEMBERSHIP_FOLDER,
 }
 RESOURCE_TYPES = {
     PUBLIC: Resources,
@@ -75,6 +83,8 @@ RESOURCE_TYPES = {
     RETESTS: RetestResources,
     LAYERS: LayerResources,
     COMBINATIONS: CombinationResources,
+    PROJECTIONS: ProjectionResources,
+    MEMBERSHIPS: MembershipResources,
 }
 ADDITIONS = {
     FOLLOWUP: (PUBLIC, append_studies),
@@ -88,6 +98,8 @@ ADDITIONS = {
     RETESTS: (WINDOWS, extend_retests),
     LAYERS: (RETESTS, extend_layers),
     COMBINATIONS: (LAYERS, extend_combinations),
+    PROJECTIONS: (COMBINATIONS, extend_projections),
+    MEMBERSHIPS: (PROJECTIONS, extend_memberships),
 }
 INVENTORIES = {
     FOLLOWUP: ("additionalInventory", NEXT_INVENTORY),
@@ -101,6 +113,8 @@ INVENTORIES = {
     RETESTS: ("retestInventory", RETEST_INVENTORY),
     LAYERS: ("layerInventory", LAYER_INVENTORY),
     COMBINATIONS: ("combinationInventory", COMBINATION_INVENTORY),
+    PROJECTIONS: ("projectionInventory", PROJECTION_INVENTORY),
+    MEMBERSHIPS: ("membershipInventory", MEMBERSHIP_INVENTORY),
 }
 JSON_FILE = "public.tel.json.gz"
 LINES_FILE = "public.tel.gz"
@@ -117,6 +131,8 @@ EXPECTED = {
     RETESTS: "0253479c37f281bd20dc502980f82083280e8aa31e7ff82d6159af48cad9150a",
     LAYERS: "24c74990b657ad101a84a68b200ff3d6234d2cb31dee69e5c806bc360028f431",
     COMBINATIONS: "35dfc204dd40294cfcb44cba3023ec6bcad76a405106e8fc2d2df6149c194953",
+    PROJECTIONS: "f7da98ed378d0e2c2ace1e9a060f994b3e8bdfba69504fefd7d049f946643542",
+    MEMBERSHIPS: "c3e099d1dfdf8b898aa2510ac55abb83662223da642ad3da7e3eb7bf0eefe889",
     LOCAL: "b8d3ba5044d5f604e23a68ea365fc7567d58aa14840591f71d12ef58cf9b9c7c",
 }
 

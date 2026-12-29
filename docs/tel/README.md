@@ -1,12 +1,14 @@
 # TIBO Event Language · TEL 0.16.0
 
-[p20261229.6 的声明与附件](../../study/tel_combinations/README.md) · [在线逐表查阅](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=tel) · [16 个具体例子](../../study/tel_explanations/README.md) · [逐号分层查询](../../study/tel_layers/README.md)
+[p20261229.8 的声明与附件](../../study/tel_memberships/README.md) · [在线逐表查阅](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=tel) · [16 个具体例子](../../study/tel_explanations/README.md) · [逐号分层查询](../../study/tel_layers/README.md)
 
-公开实例的文法保持 0.16.0。研究资料版以 `--release` 显式选择。例子解释器固定 p20261229.3，分层解释器固定 p20261229.5。`python3 -B -m tibo.ledger --release p20261229.6 --check` 校对证据文件、键、对象关系和两种序列化。登记数不代表独立生物学重复。
+公开实例的文法保持 0.16.0。研究资料版以 `--release` 显式选择。例子解释器固定 p20261229.3，分层解释器固定 p20261229.5。`python3 -B -m tibo.ledger --release p20261229.8 --check` 校对证据文件、键、对象关系和两种序列化。登记数不代表独立生物学重复。
 
 TEL 记录可以追溯的演化断言。读者应能区分某研究观测到什么、作者解释了什么、哪条入边可能承载这件事，以及本项目在什么条件下算出了哪些结果。分类与证据可以分别修订。
 
-研究快照 [p20261229.1](../../study/tel_conditions/README.md)、[p20261229.2](../../study/tel_crosschecks/README.md)、[p20261229.3](../../study/tel_windows/README.md)、[p20261229.4](../../study/tel_retests/README.md)、[p20261229.5](../../study/tel_layers/README.md)、[p20261229.6](../../study/tel_combinations/README.md) 分别登记 G46–G63、G64–G68、G70/G71/G74、G73/G77、G76/G79/G80/G83、G69/G82/G86。查看[版本差异与重播范围](../../study/tel_combinations/README.md)。从根目录运行 `.venv/bin/python -B -m tibo.study_distribution p20261229.6 --replay` 可核最后一次增量，全链用 `.venv/bin/python -B -m tibo.ledger --release p20261229.6 --check`。默认查询版本不变。
+研究快照 [p20261229.1](../../study/tel_conditions/README.md)、[p20261229.2](../../study/tel_crosschecks/README.md)、[p20261229.3](../../study/tel_windows/README.md)、[p20261229.4](../../study/tel_retests/README.md)、[p20261229.5](../../study/tel_layers/README.md)、[p20261229.6](../../study/tel_combinations/README.md)、[p20261229.7](../../study/tel_projections/README.md)、[p20261229.8](../../study/tel_memberships/README.md) 分别登记 G46–G63、G64–G68、G70/G71/G74、G73/G77、G76/G79/G80/G83、G69/G82/G86、G85/G89/G92、G72/G88/G91/G94。查看[版本差异与重播范围](../../study/tel_memberships/README.md)。从根目录运行 `.venv/bin/python -B -m tibo.study_distribution p20261229.8 --replay` 可核最后一次增量，全链用 `.venv/bin/python -B -m tibo.ledger --release p20261229.8 --check`。默认查询版本不变。
+
+[两目标联查](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=91&pair=i10-n00037%2Fi10-n00038&a=1&b=0)将 G91 选择数与 G94 可选位置的组合数分开列出。执行 `python3 -IB study/tel_memberships/extend.py --choose i10-n00037 1 --choose i10-n00038 0 --sources` 可查各块的可选位置、对应掩码和原表。
 
 研究增补 [p20261227.2](../../study/tel_followup/README.md) 沿用 0.16.0。用 `python3 -m tibo.ledger --release p20261227.2 i10-n36051` 查 G35、G37、G38 对同一分支的不同观察。G39 的成员边界单列。原始取样、分类判读和生物学事件分开保存。未指定 `--release` 时仍查首版。
 

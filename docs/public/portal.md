@@ -18,6 +18,9 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 - [跨版取样](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=31&node=i10-n00334)保留 338 个候选的 6,516 道复测题，包括 123 个未进入 G28 的候选。[较早版本](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=37&node=i10-n36051)可对照 G33 至 G38。[四叶数据](kew.md)及[性状与取样字段](histories.md)另列。
 - [冲突追踪](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=61)、[外侧取样](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=79)、[同五叶联合](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=82)逐步回查材料、可测范围和联合判读。
 - [海生转变](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=65)、[进入与退出代价](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=71)、[成员变化的影响](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=77)和[供值材料](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=92)分开展示假设与结论。区间端点、未知值、可选最优解均保留。
+- [整支撤参照](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=72&layer=strict&node=i10-n36866&clade=i10-n36987)保留原树和研究资格，按完整小支选择撤下的参照。[逐号复查](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=75&case=m10&locus=5460)比较同一批可测编号上各方向的整数计数。
+- [暂缓六份记录](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=88)与[两个目标联合取值](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=91)分别展示冲突处置的附带影响，以及逐个目标均能取得的成员是否能共存。[全层解数](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=97)可展开精确整数。
+- [海生研究换样](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=95)保留原始的材料缺口。[跨版同叶](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=101)区分运行和组装的证据强度。[反例树](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=110)检查三种条件下不容许最优两进的树是否相同。
 - [TEL 证据](https://xiaoyuzhao201-ops.github.io/TIBO/#research?study=tel&example=measured_zero)可选资料版、研究和附件。16 个解释例锁定在原资料版。每个事实同时保存状态码、原值和两种语言的解释。研究编号和研究资料版的覆盖范围见[版本记录](../../study/2026-12-29-review.md)。
 
 ## 使用与链接

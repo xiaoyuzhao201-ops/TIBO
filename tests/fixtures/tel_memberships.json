@@ -1,0 +1,13 @@
+[
+  ["g72.results.index",["working",""],"index","0","1","G72 control"],
+  ["g72.results.summary",["working","all"],"hard_retained","","0","G72 inconsistent hard_retained"],
+  ["g72.results.groups",["working","i10-n00142"],"first","i10-n00143","i10-n00142","G72 inconsistent first"],
+  ["g72.independent.materials.markers",["z24-loci","i10-n39912","tbue3906f52620d6032fcb9","O","972,973,974","0"],"after_a","199","198","G72 inconsistent vectors_sha256"],
+  ["g72.witness.votes",["working","i10-n00142","i10-n00143","b651e9a69b6e6eaf86eff","i10-n00142","b651e9a69b6e6eaf86eff","I","z24-loci","tbu603c65cc4b7544b66054"],"coverage","empty_role","measured","G72 inconsistent coverage"],
+  ["g88.results.options",["record","0"],"off_graph","1222","0","membership mismatch off_graph"],
+  ["g88.results.summary",["demand"],"solutions","1","96","membership mismatch solutions"],
+  ["g91.results.pairs",["i10-n00037","i10-n00038"],"impossible","0,1","1,0","membership mismatch impossible"],
+  ["g91.results.summary",["27"],"joint","614656","324518553658426726783156020576256","membership mismatch joint"],
+  ["g94.results.patterns",["b2e10813dc4f2518755a0",""],"option","0","1","membership mismatch option"],
+  ["g94.results.histogram",["137"],"configurations","279841","279842","G94 extension distribution"]
+]

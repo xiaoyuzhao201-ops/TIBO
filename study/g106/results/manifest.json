@@ -1,0 +1,14 @@
+{
+  "profiles.tsv.gz": {
+    "sha256": "75881a04d077d5df92435759fab49fcce997b5352e0c8d8a1cabaf9ced28b088",
+    "bytes": 99049
+  },
+  "changes.tsv": {
+    "sha256": "255490ef4f4419edc855aadadb139384ba277966b33797628f7217c285d5934e",
+    "bytes": 11552
+  },
+  "conditions.tsv": {
+    "sha256": "a1c3e1171ec1c8c937ac3cbf7d8938a2151bffef768f828464709b896d55187e",
+    "bytes": 2818
+  }
+}

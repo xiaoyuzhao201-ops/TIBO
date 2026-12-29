@@ -62,7 +62,7 @@ TIBO 使用已发表的研究资料，区分论文、作者数据与本项目重
 
 [公开 TEL 声明 p20261227.1](study/tel16/README.md) 汇合 G10、G11、G18 和 G20 至 G34 的研究记录。每条证据保留来源、版本、角色和关联研究。复用请附 [211 张表的目录](study/tel16/bindings.tsv)及相应研究的许可和署名。本文件开头的 MIT 条款只适用于原创软件及其软件文档。
 
-[后续声明 p20261229.6](study/tel_combinations/README.md) 等资料版在原记录和父版之上增补证据表。每份声明保留独立版本与摘要。复用时按[新登记的附件](study/tel_combinations/bindings.tsv)和父版清单定位上游研究。
+[后续声明 p20261229.8](study/tel_memberships/README.md) 等资料版在原记录和父版之上增补证据表。每份声明保留独立版本与摘要。复用时按[新登记的附件](study/tel_memberships/bindings.tsv)和父版清单定位上游研究。
 
 ## 参照、外侧取样与海生性状的复核
 

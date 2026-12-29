@@ -10,7 +10,7 @@ const rangeTitle=r=>r.lo===r.hi?"r = "+r.lo:r.lo==="0"?"0 < r < "+r.hi:r.hi==="i
 export const clear=(k,p)=>({policy:p?.study==="86"?["unit"]:["terminal"],node:["phase"],source:["sample","window"],root:["window"],sample:["window"],panel:["withdraw"],layer:["withdraw"],view:["cost"]}[k]||[]);
 function nav(id) {
   return `<div class="j-sub">${[["65",t("并列历史","Tied histories")],["71",t("根与代价","Roots and costs")],["74",t("撤去对应","Withdraw matches")],
-    ["77",t("联合撤除","Joint withdrawals")],["80",t("凭证追溯","Vouchers")],["83",t("撤去借值","State transfers")],["86",t("单项恢复","Restore one")],["92",t("供值单位","Donor units")],["62",t("位置与细化","Placements")],["29",t("原树对照","Earlier trees")]].map(([i,k])=>href(ref(i),k,id===i?"active":"")).join("")}</div>`;
+    ["77",t("联合撤除","Joint withdrawals")],["80",t("凭证追溯","Vouchers")],["83",t("撤去借值","State transfers")],["86",t("单项恢复","Restore one")],["92",t("供值单位","Donor units")],["95",t("换样复查","Sample swaps")],["107",t("同步撤参照","Paired withdrawals")],["62",t("位置与细化","Placements")],["29",t("原树对照","Earlier trees")]].map(([i,k])=>href(ref(i),k,id===i?"active":"")).join("")}</div>`;
 }
 function spectrum(data,p) {
   const source=pick(p.source, Object.keys(names()),"p21");

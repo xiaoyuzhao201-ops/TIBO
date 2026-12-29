@@ -1,0 +1,10 @@
+{
+  "profiles.tsv": {
+    "sha256": "28e12c3a634f0f99c09ab44f7f6b6aeb170b897cf51e69e1454fa6c13c0de607",
+    "bytes": 82634
+  },
+  "markers.tsv.gz": {
+    "sha256": "932560c66e006eceb91f5c0d9f20d1e8d1ba487d0f064f624ac5b96c3cac9351",
+    "bytes": 352885
+  }
+}

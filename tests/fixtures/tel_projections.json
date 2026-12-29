@@ -1,0 +1,14 @@
+[
+  ["g85.results.profiles", ["z24-loci", "i10-n00496", "b49855e3ed099d2c17476", "tbm002004", "paired"], "joined", "", "0", "G85 unavailable versus zero"],
+  ["g85.results.profiles", ["z24-loci", "i10-n00496", "b49855e3ed099d2c17476", "tbm002004", "native"], "joined", "0", "", "G85 unavailable versus zero"],
+  ["g85.results.profiles", ["z24-loci", "i10-n00496", "b49855e3ed099d2c17476", "tbm002004", "native"], "I_A", "95/432", "0", "G85 exposure and bounds"],
+  ["g85.results.summary", ["g40", "native", "joined", "in"], "remaining", "0", "1", "G85 graph counts"],
+  ["g85.results.decisions", ["g40", "i10-n00496", "b49855e3ed099d2c17476", "loci", "joined"], "state", "unavailable", "not_retained", "G85 retained demands"],
+  ["g89.results.links", ["tbm014956"], "match", "same_name", "author_sample", "G89 coding route"],
+  ["g89.results.links", ["tbm014287"], "source", "ERS1829767", "ERR2040705", "G89 missing matrix"],
+  ["g89.results.links", ["tbm014287"], "donor", "", "tbm014186", "G89 coding route"],
+  ["g92.results.cases", ["tbm014955", "tbm014950", "5"], "domain", "d4-080.092", "d5-092.101", "G92 witness projection"],
+  ["g92.results.histories", ["d4-080.092", "native", "1", "11"], "overlap", "15", "23", "G92 union bounds"],
+  ["g92.results.histories", ["d4-092", "direct", "?", "00"], "target", "0", "1", "G92 original spectrum"],
+  ["g92.results.histories", ["d4-080.092", "no_same_name", "?", "00"], "restore", "00", "11", "G92 condition grid"]
+]

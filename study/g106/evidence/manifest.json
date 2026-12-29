@@ -1,0 +1,10 @@
+{
+  "materials.tsv": {
+    "sha256": "999d0305a2d99e2786c36fe755ee3bba68d1b312bc792a7857b87e602134d3b4",
+    "bytes": 724
+  },
+  "sources.tsv": {
+    "sha256": "d4648dd70364d4820234d4a9e09f465c4365604f85cb4d2d76f8589587a7449c",
+    "bytes": 1954
+  }
+}

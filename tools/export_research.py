@@ -8,6 +8,7 @@ from collections import defaultdict
 from hashlib import sha256
 from pathlib import Path
 
+from tools.export_clades import clades, matched
 from tools.export_exterior_studies import export as exteriors
 from tools.export_layers import check, number, prove, registry
 
@@ -511,6 +512,8 @@ TEL_SERIES = (
     "tel_retests",
     "tel_layers",
     "tel_combinations",
+    "tel_projections",
+    "tel_memberships",
 )
 
 
@@ -587,7 +590,23 @@ def marine_states():
     return export()
 
 
+def plans():
+    from tools.export_plans import export
+
+    return export()
+
+
+def samples():
+    from tools.export_samples import export
+
+    return export()
+
+
 EXPORTS = {
+    "plans": plans,
+    "samples": samples,
+    "clades": clades,
+    "matched": matched,
     "roles": roles,
     "marine-states": marine_states,
     "exteriors": exteriors,

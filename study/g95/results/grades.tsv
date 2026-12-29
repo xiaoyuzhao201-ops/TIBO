@@ -1,0 +1,17 @@
+batch	mode	scope	n	vote	n_even	even	n_odd	odd	unanimous
+full	base	own	282	C	143	C	139	C	C
+full	base	joint	53	C	24	C	29	C	C
+full	change_L	own	60	C	30	C	30	C	C
+full	change_L	joint	53	C	24	C	29	C	C
+full	change_e	own	227	C	116	C	111	C	C
+full	change_e	joint	53	C	24	C	29	C	C
+full	both	own	59	C	27	C	32	C	C
+full	both	joint	53	C	24	C	29	C	C
+without_chen_links	base	own	207	C	106	C	101	C	C
+without_chen_links	base	joint	46	C	23	C	23	C	C
+without_chen_links	change_L	own	51	C	27	C	24	C	C
+without_chen_links	change_L	joint	46	C	23	C	23	C	C
+without_chen_links	change_e	own	181	C	92	C	89	C	C
+without_chen_links	change_e	joint	46	C	23	C	23	C	C
+without_chen_links	both	own	51	C	26	C	25	C	C
+without_chen_links	both	joint	46	C	23	C	23	C	C

@@ -73,13 +73,15 @@ function inventory(d,p) {
   const files=roles.filter(k=>d.bindings[k].plans===plan);
   const role=pick(p.role,files), item=d.bindings[role];
   const c=doc.counts;
+  const target=Number(/^plan\.g(\d+)$/.exec(plan)?.[1]);
   return `<h3>${t("按资料版查证据表","Evidence tables by edition")}</h3>
     ${bar(choose("release",t("研究资料版","Research edition"),[...editions].reverse().map(id=>[id,id]),release),
       choose("plan",t("研究计划","Study plan"),plans.map(v=>[v,v.replaceAll("plan.g","G")]),plan),
       choose("role",t("证据表","Evidence table"),files.map(v=>[v,v]),role))}
     <div class="j-answer"><h4>${source(item.file)}</h4>
       <p>${t("首次登记","Introduced in")} ${h(item.release)} · ${t("行键顺序","Key order")} <code>${h(item.keys)}</code></p>
-      ${command(["ledger","--release",release,"file."+role])}</div>
+      ${command(["ledger","--release",release,"file."+role])}
+      ${[72,85,88,89,91,92,94].includes(target)?rec(target,t("查看对应研究","Open related study")+" G"+target):""}</div>
     <p>${h(release)} · TEL ${h(doc.tel)} · ${t("该版累计","Edition totals")}</p>
     <dl class="j-metrics">${metric(t("研究计划","Study plans"),count(c.studyPlans))}
       ${metric(t("证据附件","Attachments"),count(c.evidenceFiles))}

@@ -26,7 +26,7 @@ G82 另核撤去编号与原位置、分半样本数、各边际精确下界与�
 
 [单字段扰动](../../tests/fixtures/tel_combinations.json)仅列测试所用原键、列、原值、替换值和期望拒绝原因。运行 `.venv/bin/python -B -m unittest tests.test_study_combinations` 在内存中逐例生成变体，重新计该表摘要后调用逻辑检查。没有修改研究表、版本号、规范摘要或双编码。
 
-补强前按清单隔离 736 份数据执行全链 --check，result 与冻结清单全等。增量隔离 43 份数据，在补强前后分别执行 --replay，规范摘要相同。补强后 39 项 TEL 定向测试通过，含 11 项单字段扰动逐项拒绝。定向测试命令如下。
+代码补强前后，分别按清单隔离 736 份数据执行全链 --check。两次输出逐字节相同，result 与冻结清单全等。增量隔离 43 份数据，在补强前后分别执行 --replay，规范摘要相同。补强后 39 项 TEL 定向测试通过，含 11 项单字段扰动逐项拒绝。定向测试命令如下。
 
 ```sh
 .venv/bin/python -B -m unittest tests.test_study_conditions tests.test_study_crosschecks tests.test_study_windows tests.test_study_explain tests.test_study_retests tests.test_study_layers tests.test_study_combinations

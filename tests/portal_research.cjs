@@ -96,18 +96,80 @@ async function run(browser,width) {
     await contains(".j-paper details[open]","--row");
     await param("example","two_memberships");
     await contains(".j-facts","[46,47]");
+    await param("release","p20261229.8");
+    await param("plan","plan.g91");
+    await param("role","g91.results.pairs");
+    await contains(".j-answer","study/g91/results/pairs.tsv.gz");
+    await contains(".j-answer","G91");
+    await contains(".j-metrics","758");
     await param("release","p20261227.1");
     await contains(".j-answer","p20261227.1");
     await param("plan","plan.g11");
     await param("role","g11.decisions");
     await contains(".j-answer","file.g11.decisions");
+    await visit("#research?study=72","#clade-answer");
+    await contains("#clade-answer","i10-n36987");
+    await contains("#clade-answer","104–105");
+    await contains("#clade-answer","tbm033888");
+    await param("clade","control");
+    await contains("#clade-answer","保持原成员");
+    await loc("#clade-term").fill("tbm033888");
+    assert(await loc("#clade-hits button").count()>1);
+    await loc("#clade-term").fill("i10-n36987");
+    assert.equal(await loc("#clade-hits button").count(),1);
+    await loc("#clade-term").press("Enter");
+    await p.waitForURL(/clade=i10-n36987/);
+    await ready("#clade-answer");
+    await click("a[href*='study=75'][href*='case=m10']");
+    await ready(".g75-chart");
+    await contains(".g75-chart","49.31%");
+    await param("locus","4942");
+    await contains(".j-paper","4,606");
+    await click('[data-param="half"][value="all"]');
+    await p.waitForURL(/half=all/);
+    await ready(".g75-chart");
+    await contains(".g75-chart","50.35%");
+    await param("case","m09");
+    assert(!p.url().includes("locus=") && !p.url().includes("half="));
+    await contains(".j-feature","仅缩小编号范围");
+    await click("#language");
+    await p.waitForSelector("html[lang=en] .g75-chart");
+    await contains(".j-feature","Restricting");
+    await p.reload();
+    await ready(".g75-chart");
+    await contains(".j-feature","tbm004876");
+    await visit("#research?study=72&lang=zh&node=i10-n00939","#clade-answer");
+    await contains(".j-paper","整侧为空");
+    await click('[data-param="layer"][value="working"]');
+    await p.waitForURL(/layer=working/);
+    await ready("#clade-answer");
+    await contains("#clade-answer","无全硬解");
     await visit("#research?study=77",".j-paper .j-feature");
     await contains(".j-paper","571/617");
     await param("node","i10-n09963");
     await contains(".j-paper","两个解");
     await visit("#research?study=83&terminal=%3F&policy=no_same_name");
     await contains(".j-paper","G83");
-    for (const id of [37,38,33,34,35,36,27,28,31,30,65,68,71,74,62,29,80,86,89,92,61,64,67,63,70,73,76,79,82,85,40,46,49,54]) {
+    await visit("#research?study=91&pair=i10-n00037%2Fi10-n00038&a=1&b=0");
+    await contains(".j-answer","78,501");
+    await param("a","2");
+    await contains(".j-answer","67,267");
+    await param("a","0");
+    await param("b","1");
+    await contains(".j-answer","无法同时实现");
+    await visit("#research?study=110&case=both");
+    await contains(".j-paper","2.5521%");
+    await click('[data-param="case"][value="outside"]');
+    await p.waitForURL(/case=outside/);
+    await ready(".j-paper");
+    await click("#language");
+    await p.waitForSelector("html[lang=en] .j-paper");
+    await contains(".j-paper","Shared failure share");
+    await visit("#research?study=98&lang=zh&locus=6544");
+    await click('[data-param="mode"][value="both"]');
+    await p.waitForURL(/mode=both/);
+    await ready(".j-paper");
+    for (const id of [37,38,33,34,35,36,27,28,31,30,65,68,71,74,62,29,80,86,89,92,61,64,67,63,70,73,76,79,82,85,88,91,94,97,100,103,106,95,98,101,104,107,110,40,46,49,54]) {
       await visit("#research?study="+id);
       await contains(".j-paper","G"+id);
     }
@@ -116,7 +178,9 @@ async function run(browser,width) {
     assert.equal(await loc(".study-list li:not([hidden])").count(),1);
     await click(".study-list li:not([hidden]) h2 a");
     await ready("#role-answer");
-    for(const fragment of ["66&node=__proto__","69&chen=tbm000000","37&node=toString",
+    for(const fragment of ["66&node=__proto__","69&chen=tbm000000","37&node=toString","72&clade=__proto__",
+      "75&case=toString","75&locus=0","91&a=16","95&k3=__proto__",
+      "110&case=__proto__","100&plan=__proto__",
       "tel&role=nonexistent","79&target=%3Cscript%3E","unsafe"]){
       await visit("#research?study="+fragment,"#missing-record");
     }
